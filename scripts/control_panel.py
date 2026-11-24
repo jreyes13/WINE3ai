@@ -45,7 +45,13 @@ def check_process_alive(pid_path, script_pattern=None):
     try:
         with open(pid_path, "r") as f:
             pid = int(f.read().strip())
-        os.kill(pid, 0)
+        res = subprocess.run(["ps", "-o", "state=", "-p", str(pid)], capture_output=True, text=True)
+        state = res.stdout.strip()
+        if not state or "Z" in state:
+            if os.path.exists(pid_path):
+                try: os.remove(pid_path)
+                except Exception: pass
+            return False, None
         return True, pid
     except (OSError, ValueError):
         if os.path.exists(pid_path):

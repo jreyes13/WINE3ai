@@ -5,6 +5,7 @@ Delegates generation, translations, summaries, and text processing
 to the local LM Studio instance running on http://localhost:1234.
 """
 
+import os
 import sys
 import json
 import urllib.request
