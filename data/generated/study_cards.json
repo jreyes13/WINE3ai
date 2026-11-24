@@ -5613,5 +5613,44 @@
     "solution_es": "Consejo Práctico: Sirve el Sancerre entre 8-10°C para exaltar la acidez y mineralidad. Mnemotecnia: 'Sancerre = Piedra (Flint); Marlborough = Maracuyá (Passionfruit)'.",
     "solution_en": "Practical Advice: Serve Sancerre at 8-10°C to highlight acidity and minerality. Mnemonic: 'Sancerre = Stone/Flint; Marlborough = Passionfruit/Pulp'.",
     "citation": "Canon oficial CMS & The Oxford Companion to Wine"
+  },
+  {
+    "id": "card_wset3_383",
+    "standard": "WSET3",
+    "category": "Sostenibilidad & Legislación (WSET3)",
+    "category_en": "Sustainability & Legislation (WSET3)",
+    "question_es": "Un cliente pregunta sobre una botella de 'Rioja Reserva'. Según el pliego de condiciones del Consejo Regulador, ¿cuáles son los tiempos mínimos de crianza en barrica y botella para vinos tintos?",
+    "question_en": "A client asks about a bottle of 'Rioja Reserva'. According to the Regulatory Council's conditions, what are the minimum barrel and bottle aging times for red wines?",
+    "answer_es": "Para Rioja Tinta Reserva: Mínimo 36 meses totales (12 meses barrica + 24 meses botella). Gran Reserva: Mínimo 60 meses totales (24 meses barrica + 36 meses botella).",
+    "answer_en": "For Rioja Red Reserva: Minimum 36 months total (12 months oak + 24 months bottle). Gran Reserva: Minimum 60 months total (24 months oak + 36 months bottle).",
+    "solution_es": "Verificar la etiqueta de 'Reserva' implica un envejecimiento controlado que garantiza complejidad y longevidad.",
+    "solution_en": "Verify 'Reserva' label implies controlled aging ensuring complexity and longevity.",
+    "citation": "Canon oficial WSET3 & The Oxford Companion to Wine"
+  },
+  {
+    "id": "card_wset3_391",
+    "standard": "WSET3",
+    "category": "Factores de Calidad (WSET3)",
+    "category_en": "Quality Factors (WSET3)",
+    "question_es": "¿Cómo influye el tipo de cierre en la evolución de los defectos reductivos durante el envejecimiento del vino?",
+    "question_en": "How does closure type influence the evolution of reductive faults during wine aging?",
+    "answer_es": "El corcho natural permite micro-oxigenación (MOX), oxidando lentamente compuestos azufrados volátiles (H2S) y reduciendo defectos reductivos. Los cierres de rosca o Diam tienen OTR casi nulo, preservando aromas primarios pero atrapando reducción si el vino no se estabiliza. El Diam es más estable que el corcho frente a la oxidación excesiva.",
+    "answer_en": "Natural cork allows micro-oxygenation (MOX), slowly oxidizing volatile sulfur compounds (H2S) and reducing reductive faults. Screw caps or Diam have near-zero OTR, preserving primary aromas but trapping reduction if the wine is not stabilized. Diam is more stable than cork against excessive oxidation.",
+    "solution_es": "Para vinos con cierres de corcho, decantar antes de servir para integrar oxígeno residual. Para rosca/Diam, servir joven o en copa amplia para volatilizar compuestos azufrados.",
+    "solution_en": "For cork wines, decant before serving to integrate residual oxygen. For screw/Diam, serve young or in wide glass to volatilize sulfur compounds.",
+    "citation": "Canon oficial WSET3 & The Oxford Companion to Wine"
+  },
+  {
+    "id": "card_cms_423",
+    "standard": "CMS",
+    "category": "Identificación a Ciegas: Blancos (CMS)",
+    "category_en": "Blind Identification: Whites (CMS)",
+    "question_es": "En una cata ciega, dos botellas de Riesling alemán presentan perfiles distintos. La Botella A muestra notas de miel y manzana verde con un equilibrio ácido-dulce notable, mientras que la Botella B presenta fruta madura, cuerpo medio y ausencia de dulzor perceptible. ¿Cuál es cada vino según el canon CMS?",
+    "question_en": "In a blind tasting, two German Rieslings present distinct profiles. Bottle A shows honey and green apple notes with a notable acid-sweet balance, while Bottle B presents ripe fruit, medium body, and no perceptible sweetness. According to the CMS canon, which wine is each?",
+    "answer_es": "Botella A: Mosel Riesling Kabinett. La alta acidez natural de la región combinada con el nivel de azúcar residual (RS) define este estilo. El dulzor se percibe en el paladar sin ser azucarado, y la textura es ligera y eléctrica. Botella B: Rheingau Riesling Trocken. 'Trocken' indica seco (<9g/L RS). La acidez está integrada con mayor cuerpo y alcohol, mostrando fruta más madura y menos frescura inmediata.",
+    "answer_en": "Bottle A: Mosel Riesling Kabinett. High natural acidity combined with residual sugar (RS) defines this style. Sweetness is perceived on the palate without being sugary, texture is light and electric. Bottle B: Rheingau Riesling Trocken. 'Trocken' indicates dry (<9g/L RS). Acidity is integrated with more body and alcohol, showing riper fruit and less immediate freshness.",
+    "solution_es": "Mnemotecnia: K = Keep Sweet (Kabinett), T = Totally Dry (Trocken). En sala, prueba la textura en el paladar para detectar el azúcar residual antes de preguntar por el origen.",
+    "solution_en": "Mnemonic: K = Keep Sweet (Kabinett), T = Totally Dry (Trocken). On the floor, test texture on the palate to detect residual sugar before asking about origin.",
+    "citation": "Canon oficial CMS & The Oxford Companion to Wine"
   }
 ]

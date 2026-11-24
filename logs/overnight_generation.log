@@ -4367,3 +4367,1252 @@ IndentationError: unexpected indent
    📈 Acumulado sesión : 1,065,469 tokens locales | Fichas nuevas: 308
 ──────────────────────────────────────────────────────────────────────────────
 
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-23 11:24:59
+🛑 FINALIZACIÓN PROGRAMADA : 2026-11-23 16:15:00 (Duración: 4:50:00.614857)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-23 11:24:59] Worker running. Scheduled end: 2026-11-23 16:15:00. Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #333/1450] Tokaj: Furmint, Hárslevelű y Sárgamuskotály [WINEp3dIA]
+   Estado: ✓ ÉXITO (189.3s)
+   📊 Tokens LM Studio : 4,655 tokens (Prompt: 543 | Gen: 4,112 | Razonamiento: 3,271)
+   📈 Acumulado sesión : 4,655 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #611/1450] Barolo Chinato: maceración de Nebbiolo con corteza de quina calisaya, ruibarbo y especias; servicio como vino de meditación [ASI Exam]
+   Estado: ✓ ÉXITO (126.3s)
+   📊 Tokens LM Studio : 3,159 tokens (Prompt: 367 | Gen: 2,792 | Razonamiento: 2,330)
+   📈 Acumulado sesión : 7,814 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #614/1450] Rutherglen Muscat de Australia: uva Brown Muscat, añejamiento en barricas expuestas al calor y sistema de soleras [ASI Exam]
+   Estado: ✓ ÉXITO (87.2s)
+   📊 Tokens LM Studio : 2,302 tokens (Prompt: 361 | Gen: 1,941 | Razonamiento: 1,531)
+   📈 Acumulado sesión : 10,116 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #682/1450] Maridaje con pescados grasos (atún rojo, salmón a la brasa): tintos ligeros con poco tanino o blancos con crianza sobre lías [CMS Exam]
+   Estado: ✓ ÉXITO (120.4s)
+   📊 Tokens LM Studio : 3,045 tokens (Prompt: 361 | Gen: 2,684 | Razonamiento: 2,132)
+   📈 Acumulado sesión : 13,161 tokens locales | Fichas nuevas: 4
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #683/1450] La regla de la salsa en el maridaje: por qué la salsa determina el vino con mayor peso que la proteína base [CMS Exam]
+   Estado: ✓ ÉXITO (236.4s)
+   📊 Tokens LM Studio : 2,895 tokens (Prompt: 348 | Gen: 2,547 | Razonamiento: 2,159)
+   📈 Acumulado sesión : 16,056 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #684/1450] Maridaje con platos ahumados: por qué la madera tostada y la Syrah armonizan molecularmente con el humo [CMS Exam]
+   Estado: ✓ ÉXITO (156.9s)
+   📊 Tokens LM Studio : 3,498 tokens (Prompt: 350 | Gen: 3,148 | Razonamiento: 2,812)
+   📈 Acumulado sesión : 19,554 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #685/1450] Maridaje con quesos de cabra jóvenes y curados: acidez cítrica cortante de Sauvignon Blanc vs frutos secos de Amontillado [CMS Exam]
+   Estado: ✓ ÉXITO (129.7s)
+   📊 Tokens LM Studio : 3,049 tokens (Prompt: 356 | Gen: 2,693 | Razonamiento: 2,201)
+   📈 Acumulado sesión : 22,603 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #686/1450] Técnica de corte de cápsula bajo el anillo inferior (cavage) para evitar que el vino entre en contacto con el metal [CMS Exam]
+   Estado: ✓ ÉXITO (118.0s)
+   📊 Tokens LM Studio : 2,960 tokens (Prompt: 343 | Gen: 2,617 | Razonamiento: 2,203)
+   📈 Acumulado sesión : 25,563 tokens locales | Fichas nuevas: 8
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #687/1450] Uso del descorchador de láminas gemelas (Ah-So) en corchos reblandecidos o pegados a la pared del cuello [CMS Exam]
+   Estado: ✓ ÉXITO (133.4s)
+   📊 Tokens LM Studio : 3,329 tokens (Prompt: 348 | Gen: 2,981 | Razonamiento: 2,568)
+   📈 Acumulado sesión : 28,892 tokens locales | Fichas nuevas: 9
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #688/1450] Acondicionamiento térmico de emergencia en sala: uso de cubitera con agua, hielo y sal para descenso rápido [CMS Exam]
+   Estado: ✓ ÉXITO (121.7s)
+   📊 Tokens LM Studio : 3,091 tokens (Prompt: 341 | Gen: 2,750 | Razonamiento: 2,254)
+   📈 Acumulado sesión : 31,983 tokens locales | Fichas nuevas: 10
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #689/1450] Protocolo de cata de la primera copa por parte del sumiller antes del servicio al comensal en restaurantes 3 estrellas [CMS Exam]
+   Estado: ✓ ÉXITO (104.8s)
+   📊 Tokens LM Studio : 2,680 tokens (Prompt: 341 | Gen: 2,339 | Razonamiento: 1,999)
+   📈 Acumulado sesión : 34,663 tokens locales | Fichas nuevas: 11
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #690/1450] Manejo del carrito de destilados y protocolo de servicio de licores digestivos en copa tulipa a temperatura adecuada [CMS Exam]
+   Estado: ✓ ÉXITO (112.7s)
+   📊 Tokens LM Studio : 2,861 tokens (Prompt: 341 | Gen: 2,520 | Razonamiento: 1,926)
+   📈 Acumulado sesión : 37,524 tokens locales | Fichas nuevas: 12
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #691/1450] La curvatura del borde de la copa y su impacto en la dirección del flujo líquido hacia el dorso o punta de la lengua [CMS Exam]
+   Estado: ✓ ÉXITO (129.9s)
+   📊 Tokens LM Studio : 3,262 tokens (Prompt: 352 | Gen: 2,910 | Razonamiento: 2,362)
+   📈 Acumulado sesión : 40,786 tokens locales | Fichas nuevas: 13
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #692/1450] Por qué las copas sopladas a mano ultra-finas mejoran la percepción organoléptica frente al vidrio prensado grueso [CMS Exam]
+   Estado: ✓ ÉXITO (84.1s)
+   📊 Tokens LM Studio : 2,224 tokens (Prompt: 352 | Gen: 1,872 | Razonamiento: 1,478)
+   📈 Acumulado sesión : 43,010 tokens locales | Fichas nuevas: 14
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #693/1450] Lectura psicológica del cliente y asesoramiento del vino respetando presupuestos implícitos con elegancia [CMS Exam]
+   Estado: ✓ ÉXITO (111.2s)
+   📊 Tokens LM Studio : 2,814 tokens (Prompt: 338 | Gen: 2,476 | Razonamiento: 2,090)
+   📈 Acumulado sesión : 45,824 tokens locales | Fichas nuevas: 15
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #694/1450] Gestión de desacuerdos entre comensales al elegir vino para platos antagónicos: selección de vinos puente versátiles [CMS Exam]
+   Estado: ✓ ÉXITO (120.0s)
+   📊 Tokens LM Studio : 2,918 tokens (Prompt: 343 | Gen: 2,575 | Razonamiento: 2,101)
+   📈 Acumulado sesión : 48,742 tokens locales | Fichas nuevas: 16
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #695/1450] Elaboración de una carta de vinos rentable: matriz Boston Consulting Group (Estrellas, Vacas, Perros e Interrogantes) [CMS Exam]
+   Estado: ✓ ÉXITO (115.5s)
+   📊 Tokens LM Studio : 2,981 tokens (Prompt: 346 | Gen: 2,635 | Razonamiento: 2,218)
+   📈 Acumulado sesión : 51,723 tokens locales | Fichas nuevas: 17
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #696/1450] La prueba de identificación sensorial a ciegas en copa negra: graduación alcohólica, destilado base y origen [ASI Exam]
+   Estado: ✓ ÉXITO (106.1s)
+   📊 Tokens LM Studio : 2,762 tokens (Prompt: 340 | Gen: 2,422 | Razonamiento: 1,725)
+   📈 Acumulado sesión : 54,485 tokens locales | Fichas nuevas: 18
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #697/1450] Detección de cartas de vinos manipuladas: corrección de AOC erróneas, añadas inexistentes y bodegas mal clasificadas [ASI Exam]
+   Estado: ✓ ÉXITO (110.0s)
+   📊 Tokens LM Studio : 2,852 tokens (Prompt: 344 | Gen: 2,508 | Razonamiento: 1,850)
+   📈 Acumulado sesión : 57,337 tokens locales | Fichas nuevas: 19
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #698/1450] Prueba de maridaje relámpago con menú sorpresa de 5 platos: justificación de armonías en 6 minutos ante el jurado [ASI Exam]
+   Estado: ✓ ÉXITO (129.3s)
+   📊 Tokens LM Studio : 3,187 tokens (Prompt: 345 | Gen: 2,842 | Razonamiento: 2,136)
+   📈 Acumulado sesión : 60,524 tokens locales | Fichas nuevas: 20
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #699/1450] Protocolo de decantación con vela cronometrado: preparación del velador, limpieza de botella y trasiego continuo [ASI Exam]
+   Estado: ✓ ÉXITO (95.6s)
+   📊 Tokens LM Studio : 2,502 tokens (Prompt: 341 | Gen: 2,161 | Razonamiento: 1,754)
+   📈 Acumulado sesión : 63,026 tokens locales | Fichas nuevas: 21
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #700/1450] Servicio de espumosos en copa de cata amplia: por qué la flauta tradicional ha sido desterrada de los concursos ASI [ASI Exam]
+   Estado: ✓ ÉXITO (49.2s)
+   📊 Tokens LM Studio : 1,439 tokens (Prompt: 342 | Gen: 1,097 | Razonamiento: 757)
+   📈 Acumulado sesión : 64,465 tokens locales | Fichas nuevas: 22
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #701/1450] Protocolo de escanciado simultáneo de una botella en 12 copas con dosificación idéntica y sin retorno de gota [ASI Exam]
+   Estado: ✓ ÉXITO (113.8s)
+   📊 Tokens LM Studio : 2,948 tokens (Prompt: 346 | Gen: 2,602 | Razonamiento: 2,126)
+   📈 Acumulado sesión : 67,413 tokens locales | Fichas nuevas: 23
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #702/1450] Sake Awasake (Sake Espumoso de fermentación natural): normativa oficial y armonía gastronómica [ASI Exam]
+   Estado: ✓ ÉXITO (80.7s)
+   📊 Tokens LM Studio : 2,181 tokens (Prompt: 342 | Gen: 1,839 | Razonamiento: 1,396)
+   📈 Acumulado sesión : 69,594 tokens locales | Fichas nuevas: 24
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #703/1450] Koshu: el sake envejecido tradicional de color ámbar y notas de caramelo, setas y salsa de soja [ASI Exam]
+   Estado: ✓ ÉXITO (103.1s)
+   📊 Tokens LM Studio : 2,689 tokens (Prompt: 346 | Gen: 2,343 | Razonamiento: 1,762)
+   📈 Acumulado sesión : 72,283 tokens locales | Fichas nuevas: 25
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #704/1450] Cervezas Geuze Oude: mezcla de lambics de 1, 2 y 3 años con refermentación en botella y acidez acética/láctica [ASI Exam]
+   Estado: ✓ ÉXITO (149.4s)
+   📊 Tokens LM Studio : 3,717 tokens (Prompt: 355 | Gen: 3,362 | Razonamiento: 2,897)
+   📈 Acumulado sesión : 76,000 tokens locales | Fichas nuevas: 26
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #705/1450] El servicio de la sidra natural en sala: métodos de escanciado y oxigenación para liberar carbónico endógeno [ASI Exam]
+   Estado: ✓ ÉXITO (122.6s)
+   📊 Tokens LM Studio : 3,098 tokens (Prompt: 346 | Gen: 2,752 | Razonamiento: 2,366)
+   📈 Acumulado sesión : 79,098 tokens locales | Fichas nuevas: 27
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #706/1450] Identificación de estilos de Ron: Ron de melaza estilo inglés (Navy/Jamaica) vs estilo hispano vs Rhum Agricole [ASI Exam]
+   Estado: ✓ ÉXITO (164.0s)
+   📊 Tokens LM Studio : 4,024 tokens (Prompt: 350 | Gen: 3,674 | Razonamiento: 3,082)
+   📈 Acumulado sesión : 83,122 tokens locales | Fichas nuevas: 28
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #707/1450] Armagnac: tipología de añadas y envejecimiento (Hors d'Âge, Vintage millésimé) en roble negro de Gascuña [ASI Exam]
+   Estado: ✓ ÉXITO (87.6s)
+   📊 Tokens LM Studio : 2,296 tokens (Prompt: 356 | Gen: 1,940 | Razonamiento: 1,401)
+   📈 Acumulado sesión : 85,418 tokens locales | Fichas nuevas: 29
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #708/1450] Whisky japonés: influencia del roble Mizunara (sándalo e incienso), aguas de deshielo alpino y mezclas de malta [ASI Exam]
+   Estado: ✓ ÉXITO (104.9s)
+   📊 Tokens LM Studio : 2,701 tokens (Prompt: 354 | Gen: 2,347 | Razonamiento: 1,902)
+   📈 Acumulado sesión : 88,119 tokens locales | Fichas nuevas: 30
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #709/1450] Pisco peruano Puro vs Acholado vs Mosto Verde: destilación discontinua en falca y reposo en recipientes inertes [ASI Exam]
+   Estado: ✓ ÉXITO (126.0s)
+   📊 Tokens LM Studio : 3,190 tokens (Prompt: 351 | Gen: 2,839 | Razonamiento: 2,260)
+   📈 Acumulado sesión : 91,309 tokens locales | Fichas nuevas: 31
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #710/1450] Aguardientes de orujo y grappa: destilación al baño maría vs alambique tradicional y monovarietales aromáticos [ASI Exam]
+   Estado: ✓ ÉXITO (121.8s)
+   📊 Tokens LM Studio : 3,091 tokens (Prompt: 349 | Gen: 2,742 | Razonamiento: 2,219)
+   📈 Acumulado sesión : 94,400 tokens locales | Fichas nuevas: 32
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #711/1450] Té blanco Silver Needle (Bai Hao Yin Zhen): marchitamiento suave, secado al sol y maridaje con pescados delicados [ASI Exam]
+   Estado: ✓ ÉXITO (70.4s)
+   📊 Tokens LM Studio : 1,939 tokens (Prompt: 347 | Gen: 1,592 | Razonamiento: 1,236)
+   📈 Acumulado sesión : 96,339 tokens locales | Fichas nuevas: 33
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #712/1450] Té Gyokuro japonés: técnica de sombreado previo de tres semanas, riqueza en teanina y explosión de Umami [ASI Exam]
+   Estado: ✓ ÉXITO (131.5s)
+   📊 Tokens LM Studio : 3,355 tokens (Prompt: 345 | Gen: 3,010 | Razonamiento: 2,585)
+   📈 Acumulado sesión : 99,694 tokens locales | Fichas nuevas: 34
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #713/1450] Té Oolong de roca Wuyi (Da Hong Pao): oxidación media, tostado al carbón y armonía con carnes asadas [ASI Exam]
+   Estado: ✓ ÉXITO (121.0s)
+   📊 Tokens LM Studio : 3,107 tokens (Prompt: 349 | Gen: 2,758 | Razonamiento: 2,295)
+   📈 Acumulado sesión : 102,801 tokens locales | Fichas nuevas: 35
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #714/1450] Café Geisha de Panamá y Etiopía: procesos anaeróbicos, notas florales de jazmín y servicio en copa de vino [ASI Exam]
+   Estado: ✓ ÉXITO (113.4s)
+   📊 Tokens LM Studio : 2,935 tokens (Prompt: 346 | Gen: 2,589 | Razonamiento: 2,061)
+   📈 Acumulado sesión : 105,736 tokens locales | Fichas nuevas: 36
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #715/1450] El refractómetro en café de especialidad: cálculo del Total de Sólidos Disueltos (TDS) y porcentaje de extracción [ASI Exam]
+   Estado: ✓ ÉXITO (150.6s)
+   📊 Tokens LM Studio : 3,788 tokens (Prompt: 347 | Gen: 3,441 | Razonamiento: 3,012)
+   📈 Acumulado sesión : 109,524 tokens locales | Fichas nuevas: 37
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #716/1450] Mineralización del agua y su impacto en sala: aguas de alta salinidad y gas natural con platos cárnicos intensos [ASI Exam]
+   Estado: ✓ ÉXITO (155.8s)
+   📊 Tokens LM Studio : 3,910 tokens (Prompt: 347 | Gen: 3,563 | Razonamiento: 2,965)
+   📈 Acumulado sesión : 113,434 tokens locales | Fichas nuevas: 38
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #717/1450] Anatomía de un cigarro puro: Capa, Capote y Tripa (Ligero, Seco, Volado) y su conservación higrométrica [ASI Exam]
+   Estado: ✓ ÉXITO (133.2s)
+   📊 Tokens LM Studio : 3,391 tokens (Prompt: 356 | Gen: 3,035 | Razonamiento: 2,558)
+   📈 Acumulado sesión : 116,825 tokens locales | Fichas nuevas: 39
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #718/1450] Corte de puro: corte recto vs punzón (punch) vs corte en V y su impacto en la concentración de humo [ASI Exam]
+   Estado: ✓ ÉXITO (99.5s)
+   📊 Tokens LM Studio : 2,615 tokens (Prompt: 351 | Gen: 2,264 | Razonamiento: 1,845)
+   📈 Acumulado sesión : 119,440 tokens locales | Fichas nuevas: 40
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #719/1450] Control de temperatura e higrometría en cavas de guarda: riesgo de mohos en corcho a >80% y secado a <60% [ASI Exam]
+   Estado: ✓ ÉXITO (80.5s)
+   📊 Tokens LM Studio : 2,185 tokens (Prompt: 352 | Gen: 1,833 | Razonamiento: 1,441)
+   📈 Acumulado sesión : 121,625 tokens locales | Fichas nuevas: 41
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #720/1450] Cálculo del Beverage Cost: coste de compras vs inventario final y estrategias de reducción de mermas [ASI Exam]
+   Estado: ✓ ÉXITO (107.7s)
+   📊 Tokens LM Studio : 2,803 tokens (Prompt: 341 | Gen: 2,462 | Razonamiento: 1,937)
+   📈 Acumulado sesión : 124,428 tokens locales | Fichas nuevas: 42
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #721/1450] Código deontológico ASI: principios de honestidad comercial, neutralidad de marca y respeto a la privacidad [ASI Exam]
+   Estado: ✓ ÉXITO (88.7s)
+   📊 Tokens LM Studio : 2,359 tokens (Prompt: 338 | Gen: 2,021 | Razonamiento: 1,683)
+   📈 Acumulado sesión : 126,787 tokens locales | Fichas nuevas: 43
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #722/1450] El sumiller como embajador de la sostenibilidad: selección de productores con baja huella de carbono y regeneración [ASI Exam]
+   Estado: ✓ ÉXITO (124.6s)
+   📊 Tokens LM Studio : 3,189 tokens (Prompt: 340 | Gen: 2,849 | Razonamiento: 2,269)
+   📈 Acumulado sesión : 129,976 tokens locales | Fichas nuevas: 44
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #723/1450] Gestión diplomática ante mesas de estado: protocolo de seguridad alimentaria, verificación de alérgenos y etiqueta diplomática [ASI Exam]
+   Estado: ✓ ÉXITO (112.4s)
+   📊 Tokens LM Studio : 2,910 tokens (Prompt: 344 | Gen: 2,566 | Razonamiento: 2,136)
+   📈 Acumulado sesión : 132,886 tokens locales | Fichas nuevas: 45
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #724/1450] Resolución de derrames accidentales en sala: sustitución inmediata de cubertería, secado con muletón y calma protocolaria [ASI Exam]
+   Estado: ✓ ÉXITO (127.8s)
+   📊 Tokens LM Studio : 3,265 tokens (Prompt: 347 | Gen: 2,918 | Razonamiento: 2,467)
+   📈 Acumulado sesión : 136,151 tokens locales | Fichas nuevas: 46
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #725/1450] El metabolismo del alcohol por la enzima alcohol deshidrogenasa (ADH) y pautas de hidratación y moderación en el servicio [ASI Exam]
+   Estado: ✓ ÉXITO (104.9s)
+   📊 Tokens LM Studio : 2,742 tokens (Prompt: 351 | Gen: 2,391 | Razonamiento: 1,962)
+   📈 Acumulado sesión : 138,893 tokens locales | Fichas nuevas: 47
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #726/1450] Manejo del dosel vegetal mediante deshojado basal para optimizar la exposición solar de pirazinas y prevenir botrytis [WSET3 Exam]
+   Estado: ✓ ÉXITO (151.9s)
+   📊 Tokens LM Studio : 3,825 tokens (Prompt: 357 | Gen: 3,468 | Razonamiento: 2,960)
+   📈 Acumulado sesión : 142,718 tokens locales | Fichas nuevas: 48
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #727/1450] Uso de portainjertos resistentes a sequía (110R, 140Ru) versus portainjertos reductores de vigor (Riparia Gloire) [WSET3 Exam]
+   Estado: ✓ ÉXITO (123.9s)
+   📊 Tokens LM Studio : 3,214 tokens (Prompt: 370 | Gen: 2,844 | Razonamiento: 2,384)
+   📈 Acumulado sesión : 145,932 tokens locales | Fichas nuevas: 49
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #728/1450] Índice de Huglin y su correlación con la suma térmica requerida para la maduración fenólica completa [WSET3 Exam]
+   Estado: ✓ ÉXITO (140.4s)
+   📊 Tokens LM Studio : 3,565 tokens (Prompt: 355 | Gen: 3,210 | Razonamiento: 2,718)
+   📈 Acumulado sesión : 149,497 tokens locales | Fichas nuevas: 50
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #729/1450] Efectos fisiológicos del estrés hídrico regulado (RDI) en la síntesis de antocianos y polifenoles en uvas tintas [WSET3 Exam]
+   Estado: ✓ ÉXITO (86.4s)
+   📊 Tokens LM Studio : 2,326 tokens (Prompt: 364 | Gen: 1,962 | Razonamiento: 1,449)
+   📈 Acumulado sesión : 151,823 tokens locales | Fichas nuevas: 51
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #730/1450] Impacto de la poda tardía de invierno como estrategia de adaptación ante heladas primaverales tardías [WSET3 Exam]
+   Estado: ✓ ÉXITO (129.6s)
+   📊 Tokens LM Studio : 3,313 tokens (Prompt: 351 | Gen: 2,962 | Razonamiento: 2,431)
+   📈 Acumulado sesión : 155,136 tokens locales | Fichas nuevas: 52
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #731/1450] Manejo de cubiertas vegetales permanentes versus laboreo: competencia por nitrógeno y agua en viñedos vigorosos [WSET3 Exam]
+   Estado: ✓ ÉXITO (140.6s)
+   📊 Tokens LM Studio : 3,575 tokens (Prompt: 358 | Gen: 3,217 | Razonamiento: 2,767)
+   📈 Acumulado sesión : 158,711 tokens locales | Fichas nuevas: 53
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #732/1450] Mapeo de vigor mediante índice NDVI con drones para vendimias diferenciales de precisión [WSET3 Exam]
+   Estado: ✓ ÉXITO (72.3s)
+   📊 Tokens LM Studio : 1,983 tokens (Prompt: 350 | Gen: 1,633 | Razonamiento: 1,174)
+   📈 Acumulado sesión : 160,694 tokens locales | Fichas nuevas: 54
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #733/1450] Técnicas de aclareo de racimos (vendimia en verde): momento óptimo en el envero y equilibrio de rendimiento [WSET3 Exam]
+   Estado: ✓ ÉXITO (102.5s)
+   📊 Tokens LM Studio : 2,689 tokens (Prompt: 357 | Gen: 2,332 | Razonamiento: 1,813)
+   📈 Acumulado sesión : 163,383 tokens locales | Fichas nuevas: 55
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #734/1450] Efecto de la orientación de las hileras (Norte-Sur vs Este-Oeste) sobre el golpe de calor y la preservación de ácido málico [WSET3 Exam]
+   Estado: ✓ ÉXITO (166.7s)
+   📊 Tokens LM Studio : 4,179 tokens (Prompt: 365 | Gen: 3,814 | Razonamiento: 3,354)
+   📈 Acumulado sesión : 167,562 tokens locales | Fichas nuevas: 56
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #735/1450] Fisiología del marchitamiento del racimo (waterberry / bunch stem necrosis) asociado a desequilibrios de potasio y magnesio [WSET3 Exam]
+   Estado: ✓ ÉXITO (118.7s)
+   📊 Tokens LM Studio : 3,076 tokens (Prompt: 363 | Gen: 2,713 | Razonamiento: 2,187)
+   📈 Acumulado sesión : 170,638 tokens locales | Fichas nuevas: 57
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #736/1450] Química de la reducción enológica: formación de sulfuro de hidrógeno (H2S) y mercaptanos volátiles por deficiencia de YAN [WSET3 Exam]
+   Estado: ✓ ÉXITO (77.9s)
+   📊 Tokens LM Studio : 2,117 tokens (Prompt: 361 | Gen: 1,756 | Razonamiento: 1,193)
+   📈 Acumulado sesión : 172,755 tokens locales | Fichas nuevas: 58
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #737/1450] Uso de levaduras no-Saccharomyces (Torulaspora delbrueckii, Metschnikowia pulcherrima) en bio-protección prefermentativa [WSET3 Exam]
+   Estado: ✓ ÉXITO (123.7s)
+   📊 Tokens LM Studio : 3,175 tokens (Prompt: 365 | Gen: 2,810 | Razonamiento: 2,377)
+   📈 Acumulado sesión : 175,930 tokens locales | Fichas nuevas: 59
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #738/1450] Fermentación espontánea con levaduras indígenas versus inoculación con cepas seleccionadas de Saccharomyces cerevisiae [WSET3 Exam]
+   Estado: ✓ ÉXITO (152.0s)
+   📊 Tokens LM Studio : 3,805 tokens (Prompt: 353 | Gen: 3,452 | Razonamiento: 2,976)
+   📈 Acumulado sesión : 179,735 tokens locales | Fichas nuevas: 60
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #739/1450] Maceración carbónica estricta versus semi-carbónica en Beaujolais: enzimas intracelulares y ésteres aromáticos [WSET3 Exam]
+   Estado: ✓ ÉXITO (95.3s)
+   📊 Tokens LM Studio : 2,515 tokens (Prompt: 358 | Gen: 2,157 | Razonamiento: 1,638)
+   📈 Acumulado sesión : 182,250 tokens locales | Fichas nuevas: 61
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #740/1450] Termovinificación y flash-détente: principios térmicos de extracción rápida y riesgos de pérdida de tipicidad varietal [WSET3 Exam]
+   Estado: ✓ ÉXITO (99.9s)
+   📊 Tokens LM Studio : 2,630 tokens (Prompt: 355 | Gen: 2,275 | Razonamiento: 1,648)
+   📈 Acumulado sesión : 184,880 tokens locales | Fichas nuevas: 62
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #741/1450] Microoxigenación (MOX) en vinos tintos: cinética de polimerización tanino-antociano y estabilización del color [WSET3 Exam]
+   Estado: ✓ ÉXITO (157.4s)
+   📊 Tokens LM Studio : 3,970 tokens (Prompt: 358 | Gen: 3,612 | Razonamiento: 3,071)
+   📈 Acumulado sesión : 188,850 tokens locales | Fichas nuevas: 63
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #742/1450] Estabilización tartárica mediante carboximetilcelulosa (CMC) y poliaspartato de potasio versus choque térmico en frío [WSET3 Exam]
+   Estado: ✓ ÉXITO (100.6s)
+   📊 Tokens LM Studio : 2,664 tokens (Prompt: 361 | Gen: 2,303 | Razonamiento: 1,805)
+   📈 Acumulado sesión : 191,514 tokens locales | Fichas nuevas: 64
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #743/1450] Factores que desencadenan la fermentación maloláctica en barrica: temperatura, pH, SO2 libre y cepas de Oenococcus oeni [WSET3 Exam]
+   Estado: ✓ ÉXITO (88.2s)
+   📊 Tokens LM Studio : 2,376 tokens (Prompt: 361 | Gen: 2,015 | Razonamiento: 1,561)
+   📈 Acumulado sesión : 193,890 tokens locales | Fichas nuevas: 65
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #744/1450] Composición de manoproteínas parietales de levaduras durante la crianza sobre lías finas y battonage [WSET3 Exam]
+   Estado: ✓ ÉXITO (87.9s)
+   📊 Tokens LM Studio : 2,360 tokens (Prompt: 354 | Gen: 2,006 | Razonamiento: 1,465)
+   📈 Acumulado sesión : 196,250 tokens locales | Fichas nuevas: 66
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #745/1450] Química de la oxidación enzimática (polifenol oxidasa / tirosinasa) y no enzimática (oxidación fenton mediada por hierro y cobre) [WSET3 Exam]
+   Estado: ✓ ÉXITO (123.6s)
+   📊 Tokens LM Studio : 3,196 tokens (Prompt: 363 | Gen: 2,833 | Razonamiento: 2,269)
+   📈 Acumulado sesión : 199,446 tokens locales | Fichas nuevas: 67
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #746/1450] Suelos calcáreos de Kimmeridgiense en Chablis Grand Cru versus Portlandiense en Petit Chablis [WSET3 Exam]
+   Estado: ✓ ÉXITO (117.3s)
+   📊 Tokens LM Studio : 3,049 tokens (Prompt: 361 | Gen: 2,688 | Razonamiento: 2,275)
+   📈 Acumulado sesión : 202,495 tokens locales | Fichas nuevas: 68
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #747/1450] Régimen pluviométrico y efecto sombra de lluvia de la Cordillera de los Vosgos en los viñedos de Alsacia [WSET3 Exam]
+   Estado: ✓ ÉXITO (81.5s)
+   📊 Tokens LM Studio : 2,219 tokens (Prompt: 362 | Gen: 1,857 | Razonamiento: 1,429)
+   📈 Acumulado sesión : 204,714 tokens locales | Fichas nuevas: 69
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #748/1450] Estratigrafía del suelo en la Côte d'Or: margas del Jurásico y calizas oolíticas en Côte de Nuits vs Côte de Beaune [WSET3 Exam]
+   Estado: ✓ ÉXITO (116.4s)
+   📊 Tokens LM Studio : 3,041 tokens (Prompt: 369 | Gen: 2,672 | Razonamiento: 2,129)
+   📈 Acumulado sesión : 207,755 tokens locales | Fichas nuevas: 70
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #749/1450] Los suelos de esquisto azul (Blauschiefer) en los viñedos empinados de Wehlener Sonnenuhr en Mosel [WSET3 Exam]
+   Estado: ✓ ÉXITO (108.1s)
+   📊 Tokens LM Studio : 2,821 tokens (Prompt: 364 | Gen: 2,457 | Razonamiento: 1,954)
+   📈 Acumulado sesión : 210,576 tokens locales | Fichas nuevas: 71
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #750/1450] Topoclimas y suelos volcánicos del Somló y Tokaj en Hungría: impacto en la frescura y longevidad del Furmint [WSET3 Exam]
+   Estado: ✓ ÉXITO (82.5s)
+   📊 Tokens LM Studio : 2,242 tokens (Prompt: 366 | Gen: 1,876 | Razonamiento: 1,429)
+   📈 Acumulado sesión : 212,818 tokens locales | Fichas nuevas: 72
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #751/1450] Los cantos rodados (galets roulés) en Châteauneuf-du-Pape y su función termorreguladora nocturna [WSET3 Exam]
+   Estado: ✓ ÉXITO (121.3s)
+   📊 Tokens LM Studio : 3,131 tokens (Prompt: 364 | Gen: 2,767 | Razonamiento: 2,279)
+   📈 Acumulado sesión : 215,949 tokens locales | Fichas nuevas: 73
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #752/1450] El papel del viento Mistral en el Valle del Ródano meridional: deshidratación, sanidad fúngica y estrés mecánico [WSET3 Exam]
+   Estado: ✓ ÉXITO (114.3s)
+   📊 Tokens LM Studio : 2,952 tokens (Prompt: 364 | Gen: 2,588 | Razonamiento: 2,154)
+   📈 Acumulado sesión : 218,901 tokens locales | Fichas nuevas: 74
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #753/1450] Valle de Casablanca en Chile: corriente fría de Humboldt, camanchaca costera y tipicidad del Sauvignon Blanc [WSET3 Exam]
+   Estado: ✓ ÉXITO (115.6s)
+   📊 Tokens LM Studio : 2,990 tokens (Prompt: 359 | Gen: 2,631 | Razonamiento: 2,183)
+   📈 Acumulado sesión : 221,891 tokens locales | Fichas nuevas: 75
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #754/1450] Suelos de terra rossa sobre piedra caliza en Coonawarra: drenaje, retención de agua y Cabernet Sauvignon [WSET3 Exam]
+   Estado: ✓ ÉXITO (113.8s)
+   📊 Tokens LM Studio : 2,962 tokens (Prompt: 361 | Gen: 2,601 | Razonamiento: 2,195)
+   📈 Acumulado sesión : 224,853 tokens locales | Fichas nuevas: 76
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #755/1450] Influencia del canal de Marlborough (Wairau vs Awatere Valley): temperaturas medias diurnas y perfiles herbáceos vs tropicales [WSET3 Exam]
+   Estado: ✓ ÉXITO (120.4s)
+   📊 Tokens LM Studio : 3,118 tokens (Prompt: 365 | Gen: 2,753 | Razonamiento: 2,188)
+   📈 Acumulado sesión : 227,971 tokens locales | Fichas nuevas: 77
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #756/1450] Método Tradicional: ciclo biológico de la toma de espuma en botella según la ecuación de Gay-Lussac (4 g/L de azúcar = 1 bar) [WSET3 Exam]
+   Estado: ✓ ÉXITO (107.3s)
+   📊 Tokens LM Studio : 2,817 tokens (Prompt: 365 | Gen: 2,452 | Razonamiento: 1,947)
+   📈 Acumulado sesión : 230,788 tokens locales | Fichas nuevas: 78
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #757/1450] Papel del licor de expedición (dosage) y perfiles sensoriales de Brut Nature (0-3 g/L) a Doux (>50 g/L) [WSET3 Exam]
+   Estado: ✓ ÉXITO (75.1s)
+   📊 Tokens LM Studio : 2,074 tokens (Prompt: 365 | Gen: 1,709 | Razonamiento: 1,201)
+   📈 Acumulado sesión : 232,862 tokens locales | Fichas nuevas: 79
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #758/1450] Método Ancestral (Pét-Nat): control de densidad al embotellar y ausencia de degüelle o dosage [WSET3 Exam]
+   Estado: ✓ ÉXITO (84.8s)
+   📊 Tokens LM Studio : 2,286 tokens (Prompt: 357 | Gen: 1,929 | Razonamiento: 1,466)
+   📈 Acumulado sesión : 235,148 tokens locales | Fichas nuevas: 80
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #759/1450] Método Charmat / Martinotti para Prosecco y Asti: preservación de precursores tiólicos y terpenos primarios [WSET3 Exam]
+   Estado: ✓ ÉXITO (118.4s)
+   📊 Tokens LM Studio : 3,066 tokens (Prompt: 359 | Gen: 2,707 | Razonamiento: 2,024)
+   📈 Acumulado sesión : 238,214 tokens locales | Fichas nuevas: 81
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #760/1450] Sistemas de prensado de racimo entero en Champagne (prensa Coquard): extracción de cuvée (2050L) y taille (500L) [WSET3 Exam]
+   Estado: ✓ ÉXITO (151.3s)
+   📊 Tokens LM Studio : 3,824 tokens (Prompt: 367 | Gen: 3,457 | Razonamiento: 2,877)
+   📈 Acumulado sesión : 242,038 tokens locales | Fichas nuevas: 82
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #761/1450] Cava de Guarda Superior: requisitos de envejecimiento mínimo para Reserva (18 meses) y Gran Reserva (30 meses) [WSET3 Exam]
+   Estado: ✓ ÉXITO (169.8s)
+   📊 Tokens LM Studio : 4,241 tokens (Prompt: 358 | Gen: 3,883 | Razonamiento: 3,263)
+   📈 Acumulado sesión : 246,279 tokens locales | Fichas nuevas: 83
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #762/1450] Cap Classique sudafricano: evolución en lías de un mínimo de 12 a 24 meses y variedades permitidas [WSET3 Exam]
+   Estado: ✓ ÉXITO (88.6s)
+   📊 Tokens LM Studio : 2,388 tokens (Prompt: 359 | Gen: 2,029 | Razonamiento: 1,485)
+   📈 Acumulado sesión : 248,667 tokens locales | Fichas nuevas: 84
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #763/1450] Franciacorta Satèn: presión máxima reducida a 5 bares y utilización exclusiva de uvas blancas (Blanc de Blancs) [WSET3 Exam]
+   Estado: ✓ ÉXITO (125.5s)
+   📊 Tokens LM Studio : 3,227 tokens (Prompt: 359 | Gen: 2,868 | Razonamiento: 2,404)
+   📈 Acumulado sesión : 251,894 tokens locales | Fichas nuevas: 85
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #764/1450] Impacto del descorche por chorro de hielo en el cuello de la botella (dégorgement à la volée vs par congélation) [WSET3 Exam]
+   Estado: ✓ ÉXITO (143.4s)
+   📊 Tokens LM Studio : 3,637 tokens (Prompt: 363 | Gen: 3,274 | Razonamiento: 2,722)
+   📈 Acumulado sesión : 255,531 tokens locales | Fichas nuevas: 86
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #765/1450] Evolución oxidativa posdegüelle: la reacción de Maillard estimulada por el azúcar del licor de expedición [WSET3 Exam]
+   Estado: ✓ ÉXITO (142.5s)
+   📊 Tokens LM Studio : 3,619 tokens (Prompt: 356 | Gen: 3,263 | Razonamiento: 2,829)
+   📈 Acumulado sesión : 259,150 tokens locales | Fichas nuevas: 87
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #766/1450] Sistemas de Criaderas y Soleras en el Marco de Jerez: flujo fraccional de rocío y saca anual [WSET3 Exam]
+   Estado: ✓ ÉXITO (178.7s)
+   📊 Tokens LM Studio : 4,428 tokens (Prompt: 362 | Gen: 4,066 | Razonamiento: 3,550)
+   📈 Acumulado sesión : 263,578 tokens locales | Fichas nuevas: 88
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #767/1450] Condiciones ecológicas para el desarrollo del velo de flor: humedad 70%, 15-20°C y graduación 15-15.5% vol [WSET3 Exam]
+   Estado: ✓ ÉXITO (157.0s)
+   📊 Tokens LM Studio : 3,961 tokens (Prompt: 373 | Gen: 3,588 | Razonamiento: 3,135)
+   📈 Acumulado sesión : 267,539 tokens locales | Fichas nuevas: 89
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #768/1450] Porto Vintage versus Colheita versus Tawny con indicación de edad: maduración reductiva en botella vs oxidativa en pipas [WSET3 Exam]
+   Estado: ✓ ÉXITO (144.9s)
+   📊 Tokens LM Studio : 3,678 tokens (Prompt: 368 | Gen: 3,310 | Razonamiento: 2,790)
+   📈 Acumulado sesión : 271,217 tokens locales | Fichas nuevas: 90
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #769/1450] Madeira: proceso de estufagem (calentamiento artificial a 45-50°C) versus canteiro (maduración solar en buhardillas) [WSET3 Exam]
+   Estado: ✓ ÉXITO (115.1s)
+   📊 Tokens LM Studio : 2,996 tokens (Prompt: 371 | Gen: 2,625 | Razonamiento: 2,080)
+   📈 Acumulado sesión : 274,213 tokens locales | Fichas nuevas: 91
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #770/1450] Sauternes y Barsac: concentración de azúcares y glicerol inducida por Botrytis cinerea y microclima del río Ciron [WSET3 Exam]
+   Estado: ✓ ÉXITO (114.3s)
+   📊 Tokens LM Studio : 2,981 tokens (Prompt: 370 | Gen: 2,611 | Razonamiento: 2,126)
+   📈 Acumulado sesión : 277,194 tokens locales | Fichas nuevas: 92
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #771/1450] Eiswein alemán y canadiense: vendimia a temperaturas mínimas de -7°C a -8°C y prensado en frío de cristales de hielo [WSET3 Exam]
+   Estado: ✓ ÉXITO (80.3s)
+   📊 Tokens LM Studio : 2,195 tokens (Prompt: 369 | Gen: 1,826 | Razonamiento: 1,421)
+   📈 Acumulado sesión : 279,389 tokens locales | Fichas nuevas: 93
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #772/1450] Vin Doux Naturel de Rivesaltes y Banyuls: técnica de mutage sobre mosto o sobre hollejos con alcohol neutro al 96% [WSET3 Exam]
+   Estado: ✓ ÉXITO (85.5s)
+   📊 Tokens LM Studio : 2,317 tokens (Prompt: 371 | Gen: 1,946 | Razonamiento: 1,440)
+   📈 Acumulado sesión : 281,706 tokens locales | Fichas nuevas: 94
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #773/1450] Marsala Vergine o Soleras: crianza mínima de 5 años en madera y graduación mínima de 18% sin adición de mosto cotto [WSET3 Exam]
+   Estado: ✓ ÉXITO (112.4s)
+   📊 Tokens LM Studio : 2,943 tokens (Prompt: 371 | Gen: 2,572 | Razonamiento: 2,137)
+   📈 Acumulado sesión : 284,649 tokens locales | Fichas nuevas: 95
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #774/1450] Commandaria de Chipre: uvas Mavro y Xynisteri asoladas en esteras y crianza bajo sistema similar a solera (Mána) [WSET3 Exam]
+   Estado: ✓ ÉXITO (122.7s)
+   📊 Tokens LM Studio : 3,173 tokens (Prompt: 371 | Gen: 2,802 | Razonamiento: 2,383)
+   📈 Acumulado sesión : 287,822 tokens locales | Fichas nuevas: 96
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #775/1450] Rutherglen Muscat: clasificación por edad (Rutherglen, Classic, Grand, Rare) y graduación de azúcares residuales (>200 g/L) [WSET3 Exam]
+   Estado: ✓ ÉXITO (158.0s)
+   📊 Tokens LM Studio : 3,987 tokens (Prompt: 374 | Gen: 3,613 | Razonamiento: 3,030)
+   📈 Acumulado sesión : 291,809 tokens locales | Fichas nuevas: 97
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #776/1450] Normativa europea de etiquetado nutricional (Reglamento UE 2021/2117): valor energético y lista de ingredientes por código QR [WSET3 Exam]
+   Estado: ✓ ÉXITO (124.0s)
+   📊 Tokens LM Studio : 3,198 tokens (Prompt: 366 | Gen: 2,832 | Razonamiento: 2,281)
+   📈 Acumulado sesión : 295,007 tokens locales | Fichas nuevas: 98
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #777/1450] Principios de biodinámica según Rudolf Steiner y certificación Demeter: preparados 500 (sílice de cuerno) y 501 [WSET3 Exam]
+   Estado: ✓ ÉXITO (87.9s)
+   📊 Tokens LM Studio : 2,363 tokens (Prompt: 365 | Gen: 1,998 | Razonamiento: 1,530)
+   📈 Acumulado sesión : 297,370 tokens locales | Fichas nuevas: 99
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #778/1450] Límites máximos de anhídrido sulfuroso total (SO2) en la UE para vinos convencionales, ecológicos y biodinámicos [WSET3 Exam]
+   Estado: ✓ ÉXITO (114.6s)
+   📊 Tokens LM Studio : 2,988 tokens (Prompt: 365 | Gen: 2,623 | Razonamiento: 1,938)
+   📈 Acumulado sesión : 300,358 tokens locales | Fichas nuevas: 100
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #779/1450] Sistema de Appelations en Francia: jerarquía INAO de AOP/AOC, IGP y Vin de France [WSET3 Exam]
+   Estado: ✓ ÉXITO (162.3s)
+   📊 Tokens LM Studio : 4,072 tokens (Prompt: 357 | Gen: 3,715 | Razonamiento: 3,096)
+   📈 Acumulado sesión : 304,430 tokens locales | Fichas nuevas: 101
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #780/1450] Regulaciones de la TTB en Estados Unidos: requisito del 85% de uva procedente del AVA declarada en la etiqueta [WSET3 Exam]
+   Estado: ✓ ÉXITO (150.1s)
+   📊 Tokens LM Studio : 3,777 tokens (Prompt: 362 | Gen: 3,415 | Razonamiento: 2,931)
+   📈 Acumulado sesión : 308,207 tokens locales | Fichas nuevas: 102
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #781/1450] Indicaciones Geográficas (GI) en Australia: zonas, regiones y subregiones reguladas por Wine Australia [WSET3 Exam]
+   Estado: ✓ ÉXITO (75.3s)
+   📊 Tokens LM Studio : 2,050 tokens (Prompt: 356 | Gen: 1,694 | Razonamiento: 1,307)
+   📈 Acumulado sesión : 310,257 tokens locales | Fichas nuevas: 103
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #782/1450] Legislación de Vinos de Pago en España: requisitos de finca única, vinificación propia y trazabilidad estricta [WSET3 Exam]
+   Estado: ✓ ÉXITO (138.5s)
+   📊 Tokens LM Studio : 3,548 tokens (Prompt: 358 | Gen: 3,190 | Razonamiento: 2,602)
+   📈 Acumulado sesión : 313,805 tokens locales | Fichas nuevas: 104
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #783/1450] La mención 'Reserva' y 'Gran Reserva' en Rioja: tiempos mínimos de barrica y botella según el pliego de condiciones [WSET3 Exam]
+   Estado: ⚠️ FALLO / REINTENTO (218.0s)
+   📊 Tokens LM Studio : 5,362 tokens (Prompt: 362 | Gen: 5,000 | Razonamiento: 4,784)
+   📈 Acumulado sesión : 319,167 tokens locales | Fichas nuevas: 104
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #784/1450] Certificaciones de huella de carbono y gestión del agua: International Wineries for Climate Action (IWCA) [WSET3 Exam]
+   Estado: ✓ ÉXITO (108.3s)
+   📊 Tokens LM Studio : 2,838 tokens (Prompt: 354 | Gen: 2,484 | Razonamiento: 2,033)
+   📈 Acumulado sesión : 322,005 tokens locales | Fichas nuevas: 105
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #785/1450] Nuevas variedades de vid resistentes a enfermedades fúngicas (PIWI) y su inclusión en las denominaciones de origen europeas [WSET3 Exam]
+   Estado: ✓ ÉXITO (100.5s)
+   📊 Tokens LM Studio : 2,657 tokens (Prompt: 361 | Gen: 2,296 | Razonamiento: 1,853)
+   📈 Acumulado sesión : 324,662 tokens locales | Fichas nuevas: 106
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #786/1450] Evaluación del equilibrio: relación entre acidez total, concentración frutal, taninos y alcohol en boca [WSET3 Exam]
+   Estado: ✓ ÉXITO (105.6s)
+   📊 Tokens LM Studio : 2,763 tokens (Prompt: 350 | Gen: 2,413 | Razonamiento: 1,895)
+   📈 Acumulado sesión : 327,425 tokens locales | Fichas nuevas: 107
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #787/1450] Evaluación de la persistencia aromática (caudalías): distinción entre persistencia gustativa y amargor retronasal [WSET3 Exam]
+   Estado: ✓ ÉXITO (111.0s)
+   📊 Tokens LM Studio : 2,894 tokens (Prompt: 356 | Gen: 2,538 | Razonamiento: 1,978)
+   📈 Acumulado sesión : 330,319 tokens locales | Fichas nuevas: 108
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #788/1450] Evaluación de la complejidad: coexistencia de capas aromáticas primarias (varietales), secundarias (fermentación) y terciarias (crianza) [WSET3 Exam]
+   Estado: ✓ ÉXITO (79.6s)
+   📊 Tokens LM Studio : 2,182 tokens (Prompt: 363 | Gen: 1,819 | Razonamiento: 1,460)
+   📈 Acumulado sesión : 332,501 tokens locales | Fichas nuevas: 109
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #789/1450] Evaluación de la tipicidad varietal y geográfica: fidelidad al perfil clásico de la cepa y al macroclima del origen [WSET3 Exam]
+   Estado: ✓ ÉXITO (95.6s)
+   📊 Tokens LM Studio : 2,535 tokens (Prompt: 357 | Gen: 2,178 | Razonamiento: 1,794)
+   📈 Acumulado sesión : 335,036 tokens locales | Fichas nuevas: 110
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #790/1450] Potencial de envejecimiento en botella: presencia de suficiente concentración de acidez, taninos estructurados y extracto seco [WSET3 Exam]
+   Estado: ✓ ÉXITO (96.2s)
+   📊 Tokens LM Studio : 2,554 tokens (Prompt: 355 | Gen: 2,199 | Razonamiento: 1,763)
+   📈 Acumulado sesión : 337,590 tokens locales | Fichas nuevas: 111
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #791/1450] Impacto del tipo de cierre (corcho natural de una pieza vs tapón de rosca vs microgranulado Diam) en el envejecimiento reductivo [WSET3 Exam]
+   Estado: ⚠️ FALLO / REINTENTO (218.5s)
+   📊 Tokens LM Studio : 5,362 tokens (Prompt: 362 | Gen: 5,000 | Razonamiento: 4,867)
+   📈 Acumulado sesión : 342,952 tokens locales | Fichas nuevas: 111
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #792/1450] Tasa de transmisión de oxígeno (OTR) de los diferentes tipos de cierres y prevención de prematura oxidación o reducción [WSET3 Exam]
+   Estado: ✓ ÉXITO (121.4s)
+   📊 Tokens LM Studio : 3,115 tokens (Prompt: 355 | Gen: 2,760 | Razonamiento: 2,309)
+   📈 Acumulado sesión : 346,067 tokens locales | Fichas nuevas: 112
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #793/1450] Efectos del tostado de la barrica (ligero, medio, medio-plus, pesado) en la liberación de furanos, vainillina y eugenol [WSET3 Exam]
+   Estado: ✓ ÉXITO (144.3s)
+   📊 Tokens LM Studio : 3,669 tokens (Prompt: 364 | Gen: 3,305 | Razonamiento: 2,696)
+   📈 Acumulado sesión : 349,736 tokens locales | Fichas nuevas: 113
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #794/1450] Diferencia de porosidad y aporte aromático entre roble francés (Quercus petraea/robur) y roble americano (Quercus alba) [WSET3 Exam]
+   Estado: ✓ ÉXITO (123.6s)
+   📊 Tokens LM Studio : 3,189 tokens (Prompt: 363 | Gen: 2,826 | Razonamiento: 2,371)
+   📈 Acumulado sesión : 352,925 tokens locales | Fichas nuevas: 114
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #795/1450] Uso de recipientes de hormigón crudo y ánforas de terracota: microoxigenación pasiva sin aporte de compuestos de madera [WSET3 Exam]
+   Estado: ✓ ÉXITO (91.3s)
+   📊 Tokens LM Studio : 2,434 tokens (Prompt: 359 | Gen: 2,075 | Razonamiento: 1,675)
+   📈 Acumulado sesión : 355,359 tokens locales | Fichas nuevas: 115
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #796/1450] Clarificación con agentes orgánicos (albúmina de huevo, cola de pescado) vs minerales (bentonita) vs vegetales (proteína de guisante) [WSET3 Exam]
+   Estado: ✓ ÉXITO (130.5s)
+   📊 Tokens LM Studio : 3,350 tokens (Prompt: 363 | Gen: 2,987 | Razonamiento: 2,417)
+   📈 Acumulado sesión : 358,709 tokens locales | Fichas nuevas: 116
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #797/1450] Filtración por placas celulósicas versus filtración tangencial (cross-flow): impacto en la limpidez y estructura coloidal [WSET3 Exam]
+   Estado: ✓ ÉXITO (136.9s)
+   📊 Tokens LM Studio : 3,488 tokens (Prompt: 354 | Gen: 3,134 | Razonamiento: 2,609)
+   📈 Acumulado sesión : 362,197 tokens locales | Fichas nuevas: 117
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #798/1450] Criterios para determinar la madurez óptima de la uva: madurez tecnológica (azúcares/ácidos) vs madurez fenólica (taninos/color) [WSET3 Exam]
+   Estado: ✓ ÉXITO (126.0s)
+   📊 Tokens LM Studio : 3,247 tokens (Prompt: 365 | Gen: 2,882 | Razonamiento: 2,414)
+   📈 Acumulado sesión : 365,444 tokens locales | Fichas nuevas: 118
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #799/1450] El pH del vino como parámetro rector de la estabilidad microbiana, eficacia del SO2 y sensación táctil de frescura [WSET3 Exam]
+   Estado: ✓ ÉXITO (112.8s)
+   📊 Tokens LM Studio : 2,929 tokens (Prompt: 356 | Gen: 2,573 | Razonamiento: 2,043)
+   📈 Acumulado sesión : 368,373 tokens locales | Fichas nuevas: 119
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #800/1450] Rendimientos por hectárea: correlación entre carga de yemas, vigor del viñedo y concentración de extracto seco en el mosto [WSET3 Exam]
+   Estado: ✓ ÉXITO (84.3s)
+   📊 Tokens LM Studio : 2,278 tokens (Prompt: 358 | Gen: 1,920 | Razonamiento: 1,428)
+   📈 Acumulado sesión : 370,651 tokens locales | Fichas nuevas: 120
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #801/1450] Deducción de edad y variedad mediante la profundidad del color y la anchura del ribete acuoso (rim variation) [CMS Exam]
+   Estado: ✓ ÉXITO (113.2s)
+   📊 Tokens LM Studio : 2,943 tokens (Prompt: 352 | Gen: 2,591 | Razonamiento: 2,073)
+   📈 Acumulado sesión : 373,594 tokens locales | Fichas nuevas: 121
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #802/1450] Reflejos verdosos versus pajizos versus dorados en vinos blancos: indicación de clima frío, edad o crianza en roble [CMS Exam]
+   Estado: ✓ ÉXITO (96.2s)
+   📊 Tokens LM Studio : 2,553 tokens (Prompt: 359 | Gen: 2,194 | Razonamiento: 1,760)
+   📈 Acumulado sesión : 376,147 tokens locales | Fichas nuevas: 122
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #803/1450] Intensidad y color de las lágrimas (legs/tears): viscosidad debida a glicerol y porcentaje de alcohol por efecto Marangoni [CMS Exam]
+   Estado: ✓ ÉXITO (102.8s)
+   📊 Tokens LM Studio : 2,702 tokens (Prompt: 360 | Gen: 2,342 | Razonamiento: 1,836)
+   📈 Acumulado sesión : 378,849 tokens locales | Fichas nuevas: 123
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #804/1450] Presencia de turbidez coloidal o partículas en suspensión: filtración no invasiva, vino natural o decantación requerida [CMS Exam]
+   Estado: ✓ ÉXITO (105.2s)
+   📊 Tokens LM Studio : 2,762 tokens (Prompt: 355 | Gen: 2,407 | Razonamiento: 1,873)
+   📈 Acumulado sesión : 381,611 tokens locales | Fichas nuevas: 124
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #805/1450] Matiz teja o atejado (garnet / tawny) en vinos tintos jóvenes: uvas ricas en fenoles oxidables como Nebbiolo o Sangiovese [CMS Exam]
+   Estado: ✓ ÉXITO (123.2s)
+   📊 Tokens LM Studio : 3,186 tokens (Prompt: 369 | Gen: 2,817 | Razonamiento: 2,392)
+   📈 Acumulado sesión : 384,797 tokens locales | Fichas nuevas: 125
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #806/1450] Deducción de clima: fruta ácida y fresca (cítricos, manzana verde) vs fruta madura o compotada (fruta negra, higos, mermeladas) [CMS Exam]
+   Estado: ✓ ÉXITO (137.2s)
+   📊 Tokens LM Studio : 3,513 tokens (Prompt: 369 | Gen: 3,144 | Razonamiento: 2,638)
+   📈 Acumulado sesión : 388,310 tokens locales | Fichas nuevas: 126
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #807/1450] Marcadores de pirazinas (pimiento verde, tallo de tomate): Cabernet Franc y Sauvignon Blanc en zonas de clima moderado [CMS Exam]
+   Estado: ✓ ÉXITO (143.3s)
+   📊 Tokens LM Studio : 3,640 tokens (Prompt: 361 | Gen: 3,279 | Razonamiento: 2,743)
+   📈 Acumulado sesión : 391,950 tokens locales | Fichas nuevas: 127
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #808/1450] Marcadores de rotundona (pimienta negra y blanca recién molida): Syrah de clima frío (Ródano Norte) y Grüner Veltliner [CMS Exam]
+   Estado: ✓ ÉXITO (168.6s)
+   📊 Tokens LM Studio : 4,227 tokens (Prompt: 367 | Gen: 3,860 | Razonamiento: 3,343)
+   📈 Acumulado sesión : 396,177 tokens locales | Fichas nuevas: 128
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #809/1450] Marcador de TDN (1,1,6-trimetil-1,2-dihidronaftaleno): hidrocarburos y queroseno en Riesling maduros con crianza en botella [CMS Exam]
+   Estado: ✓ ÉXITO (113.9s)
+   📊 Tokens LM Studio : 2,965 tokens (Prompt: 376 | Gen: 2,589 | Razonamiento: 1,988)
+   📈 Acumulado sesión : 399,142 tokens locales | Fichas nuevas: 129
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #810/1450] Marcadores terpénicos (linalool, geraniol): notas florales a azahar, jazmín y uva fresca en Torrontés, Moscatel y Gewürztraminer [CMS Exam]
+   Estado: ✓ ÉXITO (96.9s)
+   📊 Tokens LM Studio : 2,564 tokens (Prompt: 375 | Gen: 2,189 | Razonamiento: 1,703)
+   📈 Acumulado sesión : 401,706 tokens locales | Fichas nuevas: 130
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #811/1450] Marcadores tiólicos (3MH, 3MHA): fruta de la pasión, pomelo rosado y boj en Sauvignon Blanc de Marlborough [CMS Exam]
+   Estado: ✓ ÉXITO (124.1s)
+   📊 Tokens LM Studio : 3,198 tokens (Prompt: 363 | Gen: 2,835 | Razonamiento: 2,256)
+   📈 Acumulado sesión : 404,904 tokens locales | Fichas nuevas: 131
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #812/1450] Marcadores de lactonas de roble (whisky lactone): coco rallado, eneldo y serrín fresco típicos de barrica de roble americano [CMS Exam]
+   Estado: ✓ ÉXITO (124.0s)
+   📊 Tokens LM Studio : 3,202 tokens (Prompt: 366 | Gen: 2,836 | Razonamiento: 2,270)
+   📈 Acumulado sesión : 408,106 tokens locales | Fichas nuevas: 132
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #813/1450] Deducción de suelo y mineralidad: pedernal (flint/gunsmoke) en Pouilly-Fumé vs piedra caliza mojada en Chablis [CMS Exam]
+   Estado: ✓ ÉXITO (168.5s)
+   📊 Tokens LM Studio : 4,217 tokens (Prompt: 365 | Gen: 3,852 | Razonamiento: 3,298)
+   📈 Acumulado sesión : 412,323 tokens locales | Fichas nuevas: 133
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #814/1450] Aromas de autólisis: brioche recién horneado, masa madre, galleta y tostadas en Champagne de largo envejecimiento [CMS Exam]
+   Estado: ✓ ÉXITO (133.6s)
+   📊 Tokens LM Studio : 3,423 tokens (Prompt: 365 | Gen: 3,058 | Razonamiento: 2,662)
+   📈 Acumulado sesión : 415,746 tokens locales | Fichas nuevas: 134
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #815/1450] Aromas botríticos: miel de acacia, orejones de albaricoque, cera de abejas y mermelada de naranja amarga [CMS Exam]
+   Estado: ✓ ÉXITO (102.9s)
+   📊 Tokens LM Studio : 2,714 tokens (Prompt: 366 | Gen: 2,348 | Razonamiento: 1,874)
+   📈 Acumulado sesión : 418,460 tokens locales | Fichas nuevas: 135
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #816/1450] Sensación de tanino en encías vs lengua vs garganta: taninos de hollejo maduros y poliméricos vs taninos verdes de raspón o madera [CMS Exam]
+   Estado: ✓ ÉXITO (126.2s)
+   📊 Tokens LM Studio : 3,252 tokens (Prompt: 365 | Gen: 2,887 | Razonamiento: 2,413)
+   📈 Acumulado sesión : 421,712 tokens locales | Fichas nuevas: 136
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #817/1450] Evaluación de acidez salival: salivación lateral fluida (ácido málico/tartárico) vs acidez láctica redonda y cremosa [CMS Exam]
+   Estado: ✓ ÉXITO (129.6s)
+   📊 Tokens LM Studio : 3,325 tokens (Prompt: 363 | Gen: 2,962 | Razonamiento: 2,489)
+   📈 Acumulado sesión : 425,037 tokens locales | Fichas nuevas: 137
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #818/1450] Calidez del alcohol en la orofaringe: calibración precisa del porcentaje de alcohol entre 12.5% y 15.5% vol [CMS Exam]
+   Estado: ✓ ÉXITO (122.5s)
+   📊 Tokens LM Studio : 3,166 tokens (Prompt: 363 | Gen: 2,803 | Razonamiento: 2,274)
+   📈 Acumulado sesión : 428,203 tokens locales | Fichas nuevas: 138
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #819/1450] Sensación de textura y cuerpo: aporte del extracto seco libre de azúcares y volumen de polisacáridos coloidales [CMS Exam]
+   Estado: ✓ ÉXITO (99.8s)
+   📊 Tokens LM Studio : 2,637 tokens (Prompt: 358 | Gen: 2,279 | Razonamiento: 1,808)
+   📈 Acumulado sesión : 430,840 tokens locales | Fichas nuevas: 139
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #820/1450] Identificación de azúcar residual imperceptible (2-5 g/L): diferenciación entre dulzor verdadero y fruta madura glicérica [CMS Exam]
+   Estado: ✓ ÉXITO (113.6s)
+   📊 Tokens LM Studio : 2,954 tokens (Prompt: 357 | Gen: 2,597 | Razonamiento: 2,191)
+   📈 Acumulado sesión : 433,794 tokens locales | Fichas nuevas: 140
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #821/1450] Diferenciación a ciegas: Chablis Premier Cru vs Napa Valley Chardonnay con roble nuevo al 50% [CMS Exam]
+   Estado: ✓ ÉXITO (83.8s)
+   📊 Tokens LM Studio : 2,261 tokens (Prompt: 362 | Gen: 1,899 | Razonamiento: 1,468)
+   📈 Acumulado sesión : 436,055 tokens locales | Fichas nuevas: 141
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #822/1450] Diferenciación a ciegas: Sancerre (Sauvignon Blanc calizo) vs Marlborough Sauvignon Blanc (tioles punzantes) [CMS Exam]
+   Estado: ✓ ÉXITO (93.6s)
+   📊 Tokens LM Studio : 2,504 tokens (Prompt: 364 | Gen: 2,140 | Razonamiento: 1,550)
+   📈 Acumulado sesión : 438,559 tokens locales | Fichas nuevas: 142
+──────────────────────────────────────────────────────────────────────────────
+
+[2026-11-23 16:16:00] Hora de corte alcanzada (16:15:00). Finalizando generador con gracia.
+[2026-11-23 16:16:00] Hora de corte alcanzada (16:15:00). Finalizando generador con gracia.
+
+==============================================================================
+🎉 GENERACIÓN NOCTURNA COMPLETADA CON ÉXITO
+==============================================================================
+⏰ HORA DE FINALIZACIÓN       : 2026-11-23 16:16:00
+⏱️ TIEMPO TOTAL TRANSCURRIDO  : 4:51:01
+📋 FICHAS NUEVAS GENERADAS     : 142
+   ├─ Artículos WINEp3dIA      : 403 acumulados
+   ├─ Flashcards de Estudio    : 434 acumuladas
+   └─ Perfiles de Uva          : 125 acumulados
+📊 TOKENS LM STUDIO INVERTIDOS : 438,559 tokens locales
+   ├─ Prompt tokens            : 51,647
+   ├─ Generation tokens        : 386,912
+   └─ Reasoning (Pensamiento)  : 316,461
+💰 GASTO EN LA NUBE            : 0€ (0 tokens externos consumidos)
+==============================================================================
+
+[2026-11-23 16:16:00] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+⚡ Compilando automáticamente en los ficheros de producción de WINE³ai...
+Compiling overnight generated content into production files safely...
+Winepedia: Merged 1 new articles (Total: 427).
+Study Cards: Merged 141 new cards (Total: 457).
+Grape Varieties: Enriched 81 varieties.
+Done!
+✓ Compilación a ficheros de producción completada con éxito.
+Traceback (most recent call last):
+  File "/Users/jreyes13/GitHub/WINE3ai/scripts/overnight_worker.py", line 29, in <module>
+    from scripts.lm_studio import query_lm
+  File "/Users/jreyes13/GitHub/WINE3ai/scripts/lm_studio.py", line 13, in <module>
+    LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "localhost:1234")
+NameError: name 'os' is not defined
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-24 23:42:26
+🛑 FINALIZACIÓN PROGRAMADA : INDEFINIDA (Modo continuo hasta detención manual)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-24 23:42:26] Worker running. Scheduled end: INDEFINIDO (Detención Manual). Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #783/1450] La mención 'Reserva' y 'Gran Reserva' en Rioja: tiempos mínimos de barrica y botella según el pliego de condiciones [WSET3 Exam]
+   Estado: ✓ ÉXITO (120.1s)
+   📊 Tokens LM Studio : 2,800 tokens (Prompt: 362 | Gen: 2,438 | Razonamiento: 2,041)
+   📈 Acumulado sesión : 2,800 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #791/1450] Impacto del tipo de cierre (corcho natural de una pieza vs tapón de rosca vs microgranulado Diam) en el envejecimiento reductivo [WSET3 Exam]
+   Estado: ✓ ÉXITO (159.6s)
+   📊 Tokens LM Studio : 3,723 tokens (Prompt: 362 | Gen: 3,361 | Razonamiento: 2,911)
+   📈 Acumulado sesión : 6,523 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #823/1450] Diferenciación a ciegas: Mosel Riesling Kabinett (azúcar residual y acidez punzante) vs Rheingau Riesling Trocken [CMS Exam]
+   Estado: ✓ ÉXITO (99.7s)
+   📊 Tokens LM Studio : 2,263 tokens (Prompt: 366 | Gen: 1,897 | Razonamiento: 1,342)
+   📈 Acumulado sesión : 8,786 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
