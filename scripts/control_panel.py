@@ -103,10 +103,32 @@ def get_stats():
         except Exception:
             pass
 
+    target_articles = 400
+    target_cards = 550
+    target_grapes = 500
+    total_target = target_articles + target_cards + target_grapes
+
+    pending_articles = max(0, target_articles - articles_count)
+    pending_cards = max(0, target_cards - cards_count)
+    pending_grapes = max(0, target_grapes - grapes_count)
+    total_pending = pending_articles + pending_cards + pending_grapes
+    total_generated = articles_count + cards_count + grapes_count
+    percent_done = round((total_generated / total_target) * 100, 1) if total_target else 0
+
     return {
         "articles": articles_count,
+        "articles_target": target_articles,
+        "articles_pending": pending_articles,
         "cards": cards_count,
+        "cards_target": target_cards,
+        "cards_pending": pending_cards,
         "grapes": grapes_count,
+        "grapes_target": target_grapes,
+        "grapes_pending": pending_grapes,
+        "total_generated": total_generated,
+        "total_target": total_target,
+        "total_pending": total_pending,
+        "percent_done": percent_done,
         "audit_findings": audit_findings_count
     }
 
@@ -390,27 +412,56 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </div>
     </header>
 
+    <!-- Progress & Queue Overview Banner -->
+    <div class="p-5 rounded-2xl bg-gradient-to-r from-[#171a26] via-[#1a121e] to-[#12141c] border border-white/10 shadow-lg">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-3">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">📊 Estado Global del Catálogo Ampliado (1.450 Fichas)</span>
+          <h3 class="text-lg font-bold text-white mt-0.5">Progreso de Inferencia Local: <span id="global-percent" class="text-amber-300 font-mono">--%</span></h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono text-slate-400">Restan por generar:</span>
+          <span id="global-pending" class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-mono font-bold text-sm border border-amber-500/30">-- fichas</span>
+        </div>
+      </div>
+      <div class="w-full bg-black/50 rounded-full h-3 p-0.5 border border-white/10">
+        <div id="global-bar" class="bg-gradient-to-r from-amber-500 via-rose-500 to-emerald-400 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+
     <!-- Stats Counter Bar -->
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 font-mono">
       <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[11px] text-slate-400 uppercase tracking-wider mb-1">📚 WINEp3dIA</div>
-        <div class="text-2xl sm:text-3xl font-bold text-amber-300" id="stat-articles">--</div>
-        <div class="text-[10px] text-slate-500 mt-1">Artículos Canónicos</div>
+        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>📚 WINEp3dIA</span>
+          <span id="stat-articles-badge" class="text-emerald-400 font-bold">100%</span>
+        </div>
+        <div class="text-2xl sm:text-3xl font-bold text-amber-300"><span id="stat-articles">--</span> <span class="text-sm font-normal text-slate-500">/ 400</span></div>
+        <div class="text-[10px] text-slate-400 mt-1" id="stat-articles-sub">Meta completada</div>
       </div>
       <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[11px] text-slate-400 uppercase tracking-wider mb-1">🎴 Flashcards</div>
-        <div class="text-2xl sm:text-3xl font-bold text-purple-300" id="stat-cards">--</div>
-        <div class="text-[10px] text-slate-500 mt-1">WSET 3, CMS y ASI</div>
+        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>🎴 Flashcards</span>
+          <span id="stat-cards-badge" class="text-amber-400 font-bold">--%</span>
+        </div>
+        <div class="text-2xl sm:text-3xl font-bold text-purple-300"><span id="stat-cards">--</span> <span class="text-sm font-normal text-slate-500">/ 550</span></div>
+        <div class="text-[10px] text-slate-400 mt-1" id="stat-cards-sub">Quedan -- pendientes</div>
       </div>
       <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[11px] text-slate-400 uppercase tracking-wider mb-1">🍇 Uvas</div>
-        <div class="text-2xl sm:text-3xl font-bold text-rose-300" id="stat-grapes">--</div>
-        <div class="text-[10px] text-slate-500 mt-1">Perfiles de Cata</div>
+        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>🍇 Uvas</span>
+          <span id="stat-grapes-badge" class="text-rose-400 font-bold">--%</span>
+        </div>
+        <div class="text-2xl sm:text-3xl font-bold text-rose-300"><span id="stat-grapes">--</span> <span class="text-sm font-normal text-slate-500">/ 500</span></div>
+        <div class="text-[10px] text-slate-400 mt-1" id="stat-grapes-sub">Quedan -- pendientes</div>
       </div>
       <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[11px] text-slate-400 uppercase tracking-wider mb-1">🗺️ Auditoría Mapas</div>
+        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>🗺️ Auditoría</span>
+          <span class="text-slate-500">Pliegos</span>
+        </div>
         <div class="text-2xl sm:text-3xl font-bold text-emerald-300" id="stat-audit">--</div>
-        <div class="text-[10px] text-slate-500 mt-1">Incidencias / Pliegos</div>
+        <div class="text-[10px] text-slate-500 mt-1">Incidencias GeoJSON</div>
       </div>
     </div>
 
@@ -611,6 +662,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         document.getElementById('stat-grapes').textContent = data.stats.grapes;
         document.getElementById('stat-audit').textContent = data.stats.audit_findings;
         document.getElementById('system-clock').textContent = data.time.split(' ')[1];
+
+        // Advanced Queue and Progress Metrics
+        if (data.stats.percent_done !== undefined) {
+          document.getElementById('global-percent').textContent = `${data.stats.percent_done}% (${data.stats.total_generated} / ${data.stats.total_target})`;
+          document.getElementById('global-pending').textContent = `${data.stats.total_pending} fichas`;
+          document.getElementById('global-bar').style.width = `${Math.min(100, data.stats.percent_done)}%`;
+
+          document.getElementById('stat-articles-badge').textContent = data.stats.articles_pending === 0 ? '✓ 100%' : `${Math.round(data.stats.articles / data.stats.articles_target * 100)}%`;
+          document.getElementById('stat-articles-sub').textContent = data.stats.articles_pending === 0 ? 'Meta completada' : `Quedan ${data.stats.articles_pending} pendientes`;
+
+          const cardsPercent = Math.round((data.stats.cards / data.stats.cards_target) * 100);
+          document.getElementById('stat-cards-badge').textContent = `${cardsPercent}%`;
+          document.getElementById('stat-cards-sub').textContent = `Quedan ${data.stats.cards_pending} pendientes`;
+
+          const grapesPercent = Math.round((data.stats.grapes / data.stats.grapes_target) * 100);
+          document.getElementById('stat-grapes-badge').textContent = `${grapesPercent}%`;
+          document.getElementById('stat-grapes-sub').textContent = `Quedan ${data.stats.grapes_pending} pendientes`;
+        }
 
         // LM Studio Readiness
         const lmBadge = document.getElementById('lm-studio-badge');

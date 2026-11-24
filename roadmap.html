@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap & Estado del Proyecto | WINE³ai</title>
+  <meta name="description" content="Mapa de ruta oficial y cronología de desarrollo de WINE³ai: de la cartografía GIS oficial y la tabla periódica de uvas a la enciclopedia técnica y SebastIAn.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261119_v2">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#5E1C37">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            wine: {
+              950: '#1a050b',
+              900: '#2b0711',
+              800: '#4c0c1e',
+              700: '#72122c',
+              600: '#9b183b',
+              500: '#be123c',
+              400: '#e11d48'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0d13; color: #e2e8f0; }
+    .font-serif-wine { font-family: 'Cinzel', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Light mode adaptations */
+    [data-theme="light"] body { background-color: #f8fafc !important; color: #0f172a !important; }
+    [data-theme="light"] header { background-color: rgba(255, 255, 255, 0.95) !important; border-bottom-color: #e2e8f0 !important; }
+    [data-theme="light"] footer { background-color: #ffffff !important; border-top-color: #e2e8f0 !important; color: #64748b !important; }
+    [data-theme="light"] .text-white { color: #0f172a !important; }
+    [data-theme="light"] .text-slate-300 { color: #334155 !important; }
+    [data-theme="light"] .text-slate-400 { color: #64748b !important; }
+    [data-theme="light"] .roadmap-card { background-color: #ffffff !important; border-color: #e2e8f0 !important; box-shadow: 0 10px 30px rgba(0,0,0,0.06) !important; }
+    [data-theme="light"] .bg-white\/5 { background-color: #f1f5f9 !important; border-color: #e2e8f0 !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0b0d13] text-slate-200">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-[#0b0d13]/90 backdrop-blur-md border-b border-white/10 px-4 lg:px-8 py-3 transition-colors">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index_es.html" class="flex items-center gap-3 group">
+        <img src="assets/logo.svg" alt="WINE³ Logo" class="w-9 h-9 transform group-hover:rotate-6 transition-transform">
+        <div>
+          <div class="flex items-center gap-1 font-serif-wine text-lg font-bold text-white tracking-wider">
+            <span>WINE³</span>
+            <span class="bg-[#5E1C37] text-white text-[11px] font-black px-1.5 py-0.5 rounded border border-[#B08D4B]/40 shadow-sm ml-0.5 uppercase tracking-wider">ai</span>
+          </div>
+          <div class="text-[10px] tracking-wider uppercase text-slate-400 font-mono">Hoja de Ruta & Transparencia</div>
+        </div>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5 font-medium">
+          <span>🗺️</span> Mapa
+        </a>
+        <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5 font-medium">
+          <span>🍇</span> Uvas
+        </a>
+        <a href="winepedia.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5 font-medium">
+          <span>📚</span> WINEp3dIA
+        </a>
+        <a href="flashcards.html" class="text-slate-300 hover:text-rose-300 transition-colors flex items-center gap-1.5 font-medium">
+          <span>🎴</span> Flashcards
+        </a>
+        <a href="sebastian.html" class="text-slate-300 hover:text-purple-300 transition-colors flex items-center gap-1.5 font-medium">
+          <span>🍷</span> Sebast<strong class="text-amber-400">IA</strong>n
+        </a>
+        <a href="roadmap.html" class="text-amber-400 font-bold flex items-center gap-1.5 border-b-2 border-amber-400 pb-0.5">
+          <span>🧭</span> Roadmap
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- Theme toggle -->
+        <button id="btn-theme-toggle" class="p-2 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 text-slate-300 transition-colors" title="Cambiar tema claro/oscuro">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="flex-grow max-w-6xl mx-auto px-4 py-8 lg:py-12 w-full">
+
+    <!-- HERO HEADER -->
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono uppercase tracking-wider mb-4">
+        <span>🧭</span> Cronología del Proyecto · Versión 2.4
+      </div>
+      <h1 class="text-3xl md:text-5xl font-serif-wine font-black text-white tracking-wide mb-4">
+        El Mapa de Ruta de <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-rose-300 to-amber-200">WINE³ai</span>
+      </h1>
+      <p class="text-slate-300 text-base md:text-lg leading-relaxed">
+        Construyendo la plataforma de conocimiento vitivinícola y sumillería molecular más rigurosa, visual y accesible del mundo. Conoce cada fase completada, el estado actual de la inferencia local y lo que viene.
+      </p>
+    </div>
+
+    <!-- LIVE METRICS BAR -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-14">
+      <div class="roadmap-card bg-white/5 border border-white/10 rounded-xl p-4 text-center">
+        <div class="text-2xl md:text-3xl font-black font-mono text-amber-400">962</div>
+        <div class="text-xs uppercase tracking-wider text-slate-400 mt-1 font-mono">Fichas Generadas</div>
+        <div class="text-[11px] text-emerald-400 mt-1">66.3% del total ampliado</div>
+      </div>
+      <div class="roadmap-card bg-white/5 border border-white/10 rounded-xl p-4 text-center">
+        <div class="text-2xl md:text-3xl font-black font-mono text-emerald-400">403</div>
+        <div class="text-xs uppercase tracking-wider text-slate-400 mt-1 font-mono">WINEp3dIA Articles</div>
+        <div class="text-[11px] text-emerald-300 mt-1">100% Completado</div>
+      </div>
+      <div class="roadmap-card bg-white/5 border border-white/10 rounded-xl p-4 text-center">
+        <div class="text-2xl md:text-3xl font-black font-mono text-rose-400">434</div>
+        <div class="text-xs uppercase tracking-wider text-slate-400 mt-1 font-mono">Flashcards Canónicas</div>
+        <div class="text-[11px] text-amber-300 mt-1">79% (WSET, CMS, ASI)</div>
+      </div>
+      <div class="roadmap-card bg-white/5 border border-white/10 rounded-xl p-4 text-center">
+        <div class="text-2xl md:text-3xl font-black font-mono text-purple-400">0,00 €</div>
+        <div class="text-xs uppercase tracking-wider text-slate-400 mt-1 font-mono">Gasto en Nube</div>
+        <div class="text-[11px] text-slate-300 mt-1">100% LM Studio Local</div>
+      </div>
+    </div>
+
+    <!-- TIMELINE CONTAINER -->
+    <div class="relative border-l-2 border-white/10 ml-4 md:ml-32 space-y-12 pb-12">
+
+      <!-- STEP 1: MAPS -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-emerald-500 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-emerald-500/20 text-black font-bold">
+          ✓
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Fase 1</span>
+          <span class="block text-[10px] text-slate-500">Completada</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-emerald-500/40 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">🗺️</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">Cartografía Vitivinícola Oficial (WINE³ Maps)</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">100% Activo</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            Delimitaciones cartográficas vectoriales en GeoJSON de todas las apelaciones protegidas del mundo: DOP y DOCa (España), AOC (Francia), DOCG/DOC (Italia) y AVAs (Estados Unidos), con altimetría y buscador espacial interactivo.
+          </p>
+          <a href="map.html" class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 hover:text-emerald-300 transition-colors">
+            Explorar WINE³ Maps →
+          </a>
+        </div>
+      </div>
+
+      <!-- STEP 2: GRAPES & PERIODIC TABLE -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-emerald-500 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-emerald-500/20 text-black font-bold">
+          ✓
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Fase 2</span>
+          <span class="block text-[10px] text-slate-500">Completada</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-rose-500/40 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">🍇</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">Ampelografía & La Tabla Periódica de las Uvas</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">100% Activo</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            Catálogo exhaustivo de 718 variedades de vid vinífera, ordenadas en la célebre Tabla Periódica por densidad de cuerpo, acidez y taninos. Vinculación directa con los 54 aromas de <em>Le Nez du Vin</em> y el árbol genealógico de parentesco ampelográfico.
+          </p>
+          <a href="grapes.html" class="inline-flex items-center gap-2 text-xs font-mono text-rose-400 hover:text-rose-300 transition-colors">
+            Abrir Tabla Periódica →
+          </a>
+        </div>
+      </div>
+
+      <!-- STEP 3: CLIMATE -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-emerald-500 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-emerald-500/20 text-black font-bold">
+          ✓
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Fase 3</span>
+          <span class="block text-[10px] text-slate-500">Completada</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/40 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">☀️</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">Climatología Mundial Köppen-Geiger para el Terruño</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">100% Activo</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            Capa bioclimática global que cruza regímenes térmicos y pluviométricos (Mediterráneo Csa/Csb, Oceánico Cfb, Semiárido BSk) con la aptitud enológica de cada variedad, explicando por qué cada cepa triunfa en su terruño específico.
+          </p>
+          <a href="map.html" class="inline-flex items-center gap-2 text-xs font-mono text-amber-400 hover:text-amber-300 transition-colors">
+            Ver Zonas Climáticas en el Mapa →
+          </a>
+        </div>
+      </div>
+
+      <!-- STEP 4: WINEPEDIA -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-emerald-500 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-emerald-500/20 text-black font-bold">
+          ✓
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-emerald-400 font-bold">Fase 4</span>
+          <span class="block text-[10px] text-slate-500">Completada</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/40 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">📚</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">WINEp3dIA — La Enciclopedia Técnica Canónica</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">403 Artículos (100%)</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            Tratados monográficos bilingües sobre bioquímica de la fermentación (diacetilo, ésteres, autólisis de manoproteínas), suelos enológicos (albariza, llicorella, esquisto, galets, toba volcánica) y todas las regiones vitícolas de España, Francia, Italia y Nuevo Mundo.
+          </p>
+          <a href="winepedia.html" class="inline-flex items-center gap-2 text-xs font-mono text-amber-300 hover:text-amber-200 transition-colors">
+            Consultar WINEp3dIA →
+          </a>
+        </div>
+      </div>
+
+      <!-- STEP 5: FLASHCARDS -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-amber-500 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-amber-500/20 text-black font-bold animate-pulse">
+          ⏳
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-amber-400 font-bold">Fase 5</span>
+          <span class="block text-[10px] text-amber-300">En Curso (79%)</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-amber-500/30 rounded-2xl p-6 hover:border-amber-500/50 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">🎴</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">Flashcards de Examen Internacional (WSET, CMS, ASI)</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-amber-500/10 text-amber-300 border border-amber-500/30">434 / 550 Tarjetas</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            Banco interactivo de preparación para los exámenes más rigurosos del mundo: Cuadrícula deductiva del Court of Master Sommeliers (CMS), viticultura y estilos WSET Nivel 3 y Diploma, y escenarios de concurso de la Association de la Sommellerie Internationale (ASI).
+          </p>
+          <div class="w-full bg-white/10 rounded-full h-2 mb-3">
+            <div class="bg-gradient-to-r from-amber-500 to-rose-500 h-2 rounded-full" style="width: 79%"></div>
+          </div>
+          <a href="flashcards.html" class="inline-flex items-center gap-2 text-xs font-mono text-rose-300 hover:text-rose-200 transition-colors">
+            Practicar Flashcards →
+          </a>
+        </div>
+      </div>
+
+      <!-- STEP 6: TESTS & TASTING JOURNAL -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-slate-700 border-4 border-[#0b0d13] flex items-center justify-center text-xs text-slate-300 font-bold">
+          6
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-slate-400 font-bold">Fase 6</span>
+          <span class="block text-[10px] text-slate-500">Próxima</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">📝</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">Simulador de Exámenes & Cuaderno de Cata Profesional</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-white/5 text-slate-400 border border-white/10">En Diseño</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-2">
+            Ficha de cata digital interactiva bajo los dos grandes formatos oficiales: <strong>WSET SAT</strong> (Systematic Approach to Tasting) y <strong>CMS Deductive Grid</strong>, con evaluador que contrasta las notas del usuario con el canon oficial del vino.
+          </p>
+        </div>
+      </div>
+
+      <!-- STEP 7: SEBASTIAN TRIAD & VISION -->
+      <div class="relative pl-6 md:pl-10 group">
+        <div class="absolute -left-[17px] top-1.5 w-8 h-8 rounded-full bg-purple-600 border-4 border-[#0b0d13] flex items-center justify-center text-xs shadow-lg shadow-purple-600/30 text-white font-bold">
+          7
+        </div>
+        <div class="hidden md:block absolute -left-32 top-2 text-right w-24">
+          <span class="text-xs font-mono uppercase text-purple-400 font-bold">Fase 7</span>
+          <span class="block text-[10px] text-purple-300">Alpha Activa</span>
+        </div>
+        <div class="roadmap-card bg-white/5 border border-purple-500/30 rounded-2xl p-6 hover:border-purple-500/50 transition-colors">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-2xl">🍷</span>
+            <h3 class="text-xl font-bold font-serif-wine text-white">SebastIAn · La Tríada Canónica y Visión Móvil</h3>
+            <span class="ml-auto px-2 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-purple-500/10 text-purple-300 border border-purple-500/30">Visión & Pasaporte</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed mb-4">
+            El asistente inteligente de sumillería de bolsillo. Reconocimiento de botellas por foto, escáner OCR multi-foto de cartas de vino de restaurantes y maridajes moleculares en tres presupuestos.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 rounded-xl bg-black/40 border border-white/10 text-xs mb-4">
+            <div>
+              <span class="font-bold text-amber-300">🤵 SebastIAn</span>
+              <p class="text-slate-400 text-[11px] mt-0.5">Sumiller mentor clásico de sala y servicio de gala.</p>
+            </div>
+            <div>
+              <span class="font-bold text-rose-300">👩‍💼 SebastIAne</span>
+              <p class="text-slate-400 text-[11px] mt-0.5">Head Sommelier contemporánea, analítica y terruños.</p>
+            </div>
+            <div>
+              <span class="font-bold text-cyan-300">🏛️ SebastIAnus</span>
+              <p class="text-slate-400 text-[11px] mt-0.5">El tratado clásico latino; ciencia atemporal pura.</p>
+            </div>
+          </div>
+          <a href="sebastian.html" class="inline-flex items-center gap-2 text-xs font-mono text-purple-300 hover:text-purple-200 transition-colors">
+            Probar SebastIAn Alpha →
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#07080c] py-8 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-serif-wine font-bold text-slate-300 text-sm">WINE³ai</span>
+        <span>— El Universo del Vino en Tres Dimensiones</span>
+      </div>
+      <div class="flex items-center gap-4 text-slate-400 font-mono text-[11px]">
+        <a href="map.html" class="hover:text-amber-400">Mapas</a>
+        <a href="grapes.html" class="hover:text-rose-400">Uvas</a>
+        <a href="winepedia.html" class="hover:text-amber-300">WINEp3dIA</a>
+        <a href="flashcards.html" class="hover:text-rose-300">Flashcards</a>
+        <a href="sebastian.html" class="hover:text-purple-300">SebastIAn</a>
+        <a href="roadmap.html" class="text-amber-400 font-bold">Roadmap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const themeBtn = document.getElementById('btn-theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    themeBtn?.addEventListener('click', () => {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('wine3_theme', 'dark');
+        themeIcon.textContent = '☀️';
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+        localStorage.setItem('wine3_theme', 'light');
+        themeIcon.textContent = '🌙';
+      }
+    });
+    if (localStorage.getItem('wine3_theme') === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      if (themeIcon) themeIcon.textContent = '🌙';
+    }
+  </script>
+</body>
+</html>
