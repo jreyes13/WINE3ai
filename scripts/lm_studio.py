@@ -10,7 +10,8 @@ import json
 import urllib.request
 import urllib.error
 
-LM_STUDIO_URL = "http://localhost:1234/v1/chat/completions"
+LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "localhost:1234")
+LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1/chat/completions"
 DEFAULT_MODEL = "qwen/qwen3.5-9b"
 
 def query_lm(prompt, system_prompt=None, model=DEFAULT_MODEL, max_tokens=5000, temperature=0.2, return_usage=False):

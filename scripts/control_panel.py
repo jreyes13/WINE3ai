@@ -32,7 +32,8 @@ PID_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "worker.pid")
 PID_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.pid")
 GEN_DIR = os.path.join(ROOT_DIR, "data", "generated")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
-LM_STUDIO_URL = "http://127.0.0.1:1234/v1"
+LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
+LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
 
 os.makedirs(os.path.join(ROOT_DIR, "logs"), exist_ok=True)
 os.makedirs(REPORTS_DIR, exist_ok=True)
