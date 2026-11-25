@@ -1,11 +1,11 @@
 # 🍷 WINE³ai — Informe de Generación Nocturna (LM Studio)
 
-- **Fecha y hora de finalización:** 2026-11-23 16:16:00
+- **Fecha y hora de finalización:** 2026-11-25 16:15:30
 - **Consumo de tokens en la nube:** **0 tokens** (100% inferencia local GPU en Apple Silicon)
-- **Total tokens procesados localmente:** **438,559 tokens**
+- **Total tokens procesados localmente:** **614,942 tokens**
 - **Total artículos técnicos generados:** 403
-- **Total fichas de examen generadas:** 434
-- **Total perfiles de uvas generados:** 125
+- **Total fichas de examen generadas:** 564
+- **Total perfiles de uvas generados:** 396
 
 ## 1. Artículos Nuevos de WINEp3dIA
 
@@ -849,6 +849,136 @@
 - **[CMS]** En una cata cega, ¿cómo diferenciar técnicamente un dulzor residual real de 2-5 g/L de la sensación de fruta madura glicérica en la boca, sin usar análisis de laboratorio?
 - **[CMS]** Describe las diferencias sensoriales clave para distinguir un Chablis Premier Cru de un Napa Valley Chardonnay con 50% roble nuevo, enfocándose en acidez, textura y notas aromáticas.
 - **[CMS]** En una prueba ciega de dos blancos con perfil Sauvignon Blanc, ¿qué indicadores olfativos y gustativos te permitirían distinguir inequívocamente un Sancerre del Loire frente a uno de Marlborough?
+- **[WSET3]** Un cliente pregunta sobre una botella de 'Rioja Reserva'. Según el pliego de condiciones del Consejo Regulador, ¿cuáles son los tiempos mínimos de crianza en barrica y botella para vinos tintos?
+- **[WSET3]** ¿Cómo influye el tipo de cierre en la evolución de los defectos reductivos durante el envejecimiento del vino?
+- **[CMS]** En una cata ciega, dos botellas de Riesling alemán presentan perfiles distintos. La Botella A muestra notas de miel y manzana verde con un equilibrio ácido-dulce notable, mientras que la Botella B presenta fruta madura, cuerpo medio y ausencia de dulzor perceptible. ¿Cuál es cada vino según el canon CMS?
+- **[CMS]** En una cata ciega, presenta dos blancos. El A muestra notas de sal marina, flores blancas y acidez vibrante con hueso mineral. El B muestra notas de melocotón, flor de azahar pero con textura oleosa y acidez baja. Identifique la variedad y región de cada uno.
+- **[CMS]** En una cata ciega, el vino muestra notas de pimienta blanca y rábano en nariz, con acidez vibrante. Identifique la variedad y justifique por qué no es Pinot Gris.
+- **[CMS]** Cata de dos blancos madurados en botella. Uno presenta notas de cera, petrol y cítricos ácidos sin madera. El otro muestra vainilla, tostado ligero y textura más cremosa. Identifique la procedencia.
+- **[CMS]** En una cata ciega, el vino A presenta notas de membrillo, lanolina y acidez vibrante. El vino B muestra mineralidad flinty, frutos de hueso maduros y un perfil más redondo. ¿Cuál es cada varietal y región? Argumente basándose en la textura y los marcadores aromáticos específicos.
+- **[CMS]** Dos copas de vino blanco. Una muestra notas de almendra amarga y hierbas secas; la otra, acidez vibrante con cítricos y manzana verde. ¿Cuál es cada uno?
+- **[CMS]** En una cata ciega de tres copas, ¿qué marcadores sensoriales definitivos permitirían clasificar un Verdicchio dei Castelli di Jesi frente a un Pinot Grigio del Friuli, enfocándose en la nariz y el paladar?
+- **[CMS]** En una prueba ciega, el Vino A muestra acidez vibrante, notas de sal marina, pomelo y mineralidad volcánica. El Vino B presenta texturas estriadas, aromas a piedra húmeda, flint y manzana verde. Identifique cada vino según el Canon CMS y justifique la distinción sensorial.
+- **[CMS]** En una cata ciega, dos copas presentan aromas de cereza y tierra húmeda. La copa A muestra notas de hongo, salmón ahumado y taninos finos con acidez media. La copa B destaca por frutillas brillantes, notas florales (rosas) y un perfil más ácido y ligero. ¿Cuál es cada vino y qué indicadores sensoriales justifican esta distinción?
+- **[CMS]** Al realizar una cata ciega de dos tintos italianos de alta gama, el vino A presenta un color rubí pálido con bordes teñidos de granate y notas olfativas dominantes de rosa seca, alquitrán y trufa. El vino B muestra un color rojo intenso con toques cereza fresca y aromas secundarios de cuero curtido y tierra húmeda. ¿Qué denominación corresponde a cada uno basándose en la estructura tánica y el perfil varietal?
+- **[CMS]** En una cata ciega, el vino A presenta notas de cedro, grosella negra fresca y taninos finos con acidez vibrante. El vino B muestra frutos negros maduros (ciruela), vainilla tostada, alcohol elevado y taninos más suaves. ¿Cuál es cada región y qué marcadores sensoriales justifican la distinción?
+- **[CMS]** En una cata a ciegas, la muestra A revela notas de mora negra, vainilla tostada y eucalipto en el olfato. La muestra B presenta pimienta negra, aceituna verde y toques de caza. Identifique la región y variedad predominante de cada muestra.
+- **[CMS]** En una cata ciega, el vino A presenta notas de cuero viejo, eneldo y un toque sutil de coco con taninos suaves. El vino B muestra cereza ácida, violeta, tierra húmeda y ausencia de notas de madera dulce. ¿Cuál es cada uno y por qué?
+- **[CMS]** En una cata a ciegas, el vino A presenta notas primarias de violeta y ciruela negra con taninos redondos; el vino B muestra perfiles secundarios de tierra húmeda y carbón con taninos más ásperos. ¿Cuál es el origen geográfico más probable para cada perfil?
+- **[CMS]** En una cata ciega, el vino presenta notas primarias de pimiento verde asado y frambuesa silvestre, con acidez vibrante y taninos medios. ¿Es un Chinon o un Carmenère chileno? Justifique su elección basándose en la estructura y tipicidad varietal.
+- **[CMS]** Describa el perfil sensorial de una muestra que presenta notas de fruta negra intensa, pizarra y cuarzo, alcohol elevado (>14.5%) y taninos firmes. Compare con una muestra de Châteauneuf-du-Pape clásica.
+- **[CMS]** Ante una muestra de tinto con notas de fruta negra madura, taninos de alta estructura y un perfil de alcohol elevado, ¿cómo diferenciaría técnicamente entre Ribera del Duero y Toro basándose en la textura?
+- **[CMS]** En una cata ciega, el perfil olfativo presenta notas dominantes de plátano tostado, ahumado y zarzamora. ¿Qué variedad y origen geográfico sugiere este perfil según el Canon CMS?
+- **[CMS]** Un vino muestra notas de 'cartón mojado' y 'moho'. ¿Cuál es el umbral de detección humano para el TCA y cómo se distingue la causa química del defecto de la mera presencia física de moho en la bodega?
+- **[CMS]** Durante una cata de un vino tinto joven, detecta notas intensas de 'sudor de caballo' y 'medicina'. ¿Qué compuesto volátil específico es responsable de cada nota y cuál es su origen biosintético principal en el contexto del Canon CMS?
+- **[CMS]** Un cliente describe notas de vinagre y pegamento en un vino blanco. Identifique el defecto químico, la causa biológica según el Canon CMS y explique cómo diferenciarlo de la oxidación simple.
+- **[CMS]** Un cliente describe notas de manzana pasada y almendra tostada en un Chardonnay joven sin crianza oxidativa. ¿Es defecto o estilo? Explique la química sensorial.
+- **[CMS]** Un cliente detecta un olor a 'huevo podrido' o 'skunk' en una botella de vino blanco joven almacenada cerca de una ventana. Identifique la causa química específica y el compuesto volátil responsable.
+- **[CMS]** Un cliente describe un aroma a 'urina de ratón' o cartón mojado en una uve blanca. ¿Qué compuestos volátiles y mecanismo fisiológico explican este defecto según el Canon CMS?
+- **[CMS]** En una cata vertical de un Bordeaux 2018, detecta un aroma medicinal y bromado distintivo en lugar del clásico cartón mojado (TCA). El vino se almacenó en palets de madera en un almacén previamente usado para biocidas agrícolas. ¿Qué defecto específico es esto y cuál es su origen químico?
+- **[CMS]** En una cata de examen, identifica el defecto 'Geosmina'. Diferencia su perfil olfativo de aromas terrosos naturales y corrige la premisa microbiológica sobre Penicillium expansum en vendimias con podredumbre gris según el Canon.
+- **[CMS]** Un vino blanco joven presenta notas de aroma a geranio. El análisis revela la presencia de bacterias lácticas activas y niveles bajos de SO2 libre. ¿Cuál es el mecanismo bioquímico preciso que explica este defecto según el Canon CMS, y cómo se diferencia de un aroma varietal?
+- **[CMS]** Un vino blanco seco de 12 meses muestra color ámbar y notas de almendra tostada. ¿Qué mecanismo químico específico indica la degradación del glutatión y el cierre defectuoso?
+- **[CMS]** En el servicio de mesa, ¿por qué es imperativo mantener la botella a 45 grados y rotar la base en lugar del cuello durante el descorche?
+- **[CMS]** Durante la decantación de un tinto añejo, ¿cuál es la posición óptima del hombro de la botella y el criterio visual exacto para detener el vertido sin arrastrar sedimento?
+- **[CMS]** ¿Cuál es el protocolo técnico exacto para la cata inicial al anfitrión (host tasting) antes del servicio general, especificando volumen, confirmación y orden de distribución?
+- **[CMS]** Analice la justificación técnica del Canon CMS respecto a las temperaturas de servicio: ¿Cómo afecta el frío excesivo o insuficiente a la expresión química y sensorial de espumosos, blancos ligeros y tintos de guarda?
+- **[CMS]** En un servicio de sala de élite, se requiere abrir una botella de Oporto vintage con corcho adherido y vidrio grueso. Describa el protocolo técnico preciso para el uso de tenazas de Oporto: calentamiento al fuego, choque térmico con agua helada y corte limpio del vidrio. Justifique la seguridad y la integridad del producto.
+- **[CMS]** Un cliente queja de que su vino tinto está demasiado caliente. El camarero sugiere usar un cubo con hielo, agua y sal para enfriarlo rápidamente antes de servirlo. ¿Cuál es la respuesta técnica correcta según el Canon CMS?
+- **[CMS]** ¿Por qué la selección de copas Bordeaux vs Burgundy afecta la percepción del vino y cómo el pulido con detergente altera químicamente la experiencia en sala?
+- **[CMS]** En un servicio de sala de alta gama, ¿cuál es la justificación técnica y sensorial para utilizar astilla de cedro en lugar de encendedor y una guillotina de doble hoja para habanos premium?
+- **[CMS]** Durante la presentación de la botella al comensal en servicio de sala de élite, ¿cómo debe posicionarse el agarre con la mano izquierda y cuál es la orientación obligatoria de la etiqueta según el Canon CMS?
+- **[CMS]** En un servicio de mesa clásico, ¿cuál es la secuencia jerárquica correcta para el sommelier al servir vino y alimentos?
+- **[CMS]** Analice las diferencias de destilación y perfil sensorial entre un whisky Islay y uno Speyside según el Canon CMS. ¿Cómo influyen los fenoles marinos y la fermentación en la percepción del 'mouthfeel' y aromas?
+- **[CMS]** ¿Cómo determina la elección entre el alambique Charentais de doble destilación y el alambique de columna Armagnacais la composición química del eau-de-vie, su perfil aromático y las regulaciones de envejecimiento en barrica?
+- **[CMS]** Analice la diferencia sensorial y técnica entre un Mezcal artesanal de horno de tierra bajo leña y un Tequila 100% agave industrial. ¿Cómo influye el método de cocción del corazón en la expresión del terroir y el perfil aromático?
+- **[CMS]** En el canon CMS, ¿cómo se diferencian técnicamente las clasificaciones de Sake Ginjo y Daiginjo respecto al Seimaibuai, y cuál es la implicación exacta del término 'Junmai' en relación con la adición de alcohol?
+- **[CMS]** En una cata comparativa, un Ale presenta notas frutales y cuerpo medio, mientras que una Lager muestra limpieza y amargor seco. Explique técnicamente cómo la cepa de levadura (*Saccharomyces cerevisiae* vs *S. pastorianus*) y el rango de temperatura de fermentación determinan estos perfiles sensoriales específicos en el Canon CMS.
+- **[ASI]** Analice la siguiente carta de vinos: ¿Por qué es imposible servir un 'Chianti Classico Riserva 2017' si el año fue declarado de sequía extrema por la DOCG, y cómo se detecta una DO inexistente como 'Valle del Sol'?
+- **[ASI]** Dado un Magnum de Champagne (1.5L) y 15 copas idénticas, calcule el volumen exacto por copa para agotar la botella sin retorno. Describa la técnica de servicio simultáneo para mantener la presión y temperatura, asegurando que ninguna copa se devuelva al decanter o botella original durante el cronometraje.
+- **[ASI]** En copa negra (sin color), identifique a ciegas 5 destilados en <3 min: Tequila, Bourbon, Vodka, Cognac, Gin. Describa la lógica deductiva para determinar origen, materia prima y alcohol.
+- **[ASI]** Diseña una justificación física y química para un maridaje de 5 tiempos en servicio, explicando la evolución sensorial del vino frente a cada plato.
+- **[ASI]** Un cliente VIP afirma que un vino de 50 años está viciado por falta de fruta primaria. ¿Cómo diagnostica y responde técnicamente según el Canon ASI?
+- **[ASI]** Un comensal con anafilaxia severa a sulfitos y proteína de huevo solicita un vino natural. ¿Cómo gestionas la cata técnica considerando que la filtración tangencial no elimina sulfitos disueltos, y qué criterio de selección aplicas según el Canon ASI sobre seguridad alérgica?
+- **[ASI]** Un cliente pide un Cabernet Sauvignon de la región, pero el presupuesto es limitado. ¿Cómo sugiere una venta de alta gama respetando su perfil gustativo sin forzar?
+- **[ASI]** Cata rápida de 90 segundos: Color amarillo pálido con reflejos verdosos. Nariz intensa en manzana verde, hueso de cereza y pizarra húmeda. Palato seco, ácido vibrante, notas de sal marina y mineralidad esculpida.
+- **[ASI]** Un restaurante vende una botella a 80€. El coste de la botella es 15€. ¿Cuál es el margen de beneficio real? Si el objetivo es un margen del 70%, ¿cuál debe ser el precio de venta? Explique por qué no se puede usar el markup simple.
+- **[ASI]** Evaluar una muestra de agua mineral premium bajo el canon ASI, correlacionando el residuo seco a 180°C y el balance bicarbonato-calcio con la percepción sensorial en copa.
+- **[ASI]** Desde la perspectiva de la química aromática, ¿cuál es el mecanismo específico que permite la afinidad entre las pirazinas del Sauvignon Blanc y los compuestos volátiles generados en los espárragos trigueros a la brasa?
+- **[ASI]** Analice la interacción molecular entre los taninos de alta astringencia del Nebbiolo y las proteínas colágenas del ossobuco cocción lenta. ¿Cómo modula la grasa saturada la percepción táctil y química en el paladar, considerando el riesgo de oxidación acelerada?
+- **[ASI]** Desde la perspectiva del Canon ASI, analice la interacción molecular entre los altos niveles de glutamato en quesos curados (Parmesano/Manchego) y el perfil oxidativo-aldehídico de un Palo Cortado. ¿Cómo afecta esto a la percepción sensorial del umami y la textura?
+- **[ASI]** Un cliente pide un vino para acompañar una comida tailandesa picante. ¿Por qué el tinto con taninos es contraproducente y qué parámetros químicos deben buscarse en la etiqueta?
+- **[ASI]** ¿Cómo se equilibran los taninos del chocolate amargo (>70%) con el Oporto Vintage o Banyuls, y qué rol juega la acidez en la percepción de astringencia?
+- **[ASI]** Analice la interacción molecular entre la salinidad de las ostras frescas y los componentes del vino en una Manzanilla Pasada versus un Muscadet Sèvre et Maine sobre lías, enfocándose en la percepción del umami y el equilibrio ácido-salino.
+- **[ASI]** Analice la interacción química de la cinarina en las alcachofas y justifique, bajo el canon ASI, la elección entre un espumoso método tradicional o un vino fortificado seco (ej. Fino) para maximizar la afinidad molecular.
+- **[ASI]** ¿Cuál es la interacción química específica entre los polifenoles de un Barolo Riserva y las proteínas de una caza con salsa reducida?
+- **[ASI]** Analice la interacción química y sensorial entre el ceviche de corvina (proteínas desnaturalizadas por ácido cítrico) y un Riesling Trocken o Albariño en lías. ¿Por qué la acidez del vino no debe ser superior a la del limón, sino complementaria?
+- **[ASI]** ¿Por qué el Tokaji Aszú 5 Puttonyos suele superar al Sauternes en maridaje con foie gras micuit salado, considerando la química de acidez y dulzor?
+- **[ASI]** ¿Cómo influyen las fluctuaciones térmicas superiores a 1°C en la integridad del corcho y la oxidación reductora, y por qué es vital la ausencia de vibración para la sedimentación?
+- **[ASI]** En el contexto de una carta de vinos premium, ¿cómo se debe gestionar la rotación de stock para añadas de reserva que no siguen estrictamente el FIFO debido a sus ventanas de consumo extendidas?
+- **[ASI]** ¿Cuál es el impacto crítico de la orientación del almacenamiento (horizontal vs vertical) en la tasa de intercambio gaseoso y la oxidación en vinos espumosos?
+- **[ASI]** ¿Cómo se mitiga el riesgo de choque térmico en una carga de vinos blancos y espumosos durante un tránsito marítimo internacional en contenedor Reefer, considerando la variación de temperatura entre la bodega de origen y el puerto de destino?
+- **[ASI]** Analice los niveles de cuello aceptables en botellas de Burdeos y Borgoña según su antigüedad. ¿Cuál es el umbral crítico de merma que indica riesgo oxidativo significativo antes del servicio?
+- **[ASI]** ¿Cuál es el protocolo técnico para la reposición de volumen y reencorchado de una botella de 1945 con pérdida del 15% de contenido, asegurando la integridad química sin oxidación?
+- **[ASI]** Diseñando una cava visible en sala, ¿cómo equilibra el cálculo de carga térmica total con la preservación del vino y el confort acústico?
+- **[ASI]** En una subasta de vinos raros, un cliente presenta una botella de Romanée-Santén 1945 con etiqueta intacta pero sin Prooftag original. ¿Qué pasos técnicos priorizaría para auditar la autenticidad antes del martillo?
+- **[ASI]** Ante una inundación catastrófica o fallo de compresor en bodega, ¿cómo se determina el valor indemnizable de añadas míticas y qué protocolos de salvaguardia inmediata deben activarse según el Canon ASI?
+- **[ASI]** Durante una cata vertical, el flujo del Coravin se vuelve errático y la aguja presenta residuos visuales. ¿Cómo afecta esto a la integridad química del vino y cuál es el protocolo de intervención inmediato según el canon ASI?
+- **[ASI]** En el servicio ceremonial de alta gama, ¿cuáles son las diferencias críticas en temperatura del agua y técnica de preparación entre Baihao Yinzhen (té blanco) y Matcha (té verde pulverizado) para evitar defectos?
+- **[ASI]** En el marco del canon ASI, evalúe la distinción entre oxidación enzimática y fermentación microbiana en el Pu-erh Shou madurado en cuevas de Yunnan. ¿Cómo influye este proceso en su capacidad para emparejar con platos de pato asado rico en grasas?
+- **[ASI]** En un servicio Michelin, se presenta café de especialidad con tostado ligero varietal (ej. Geisha). Analice cómo el ratio de extracción 1:16 frente a 1:18 modifica la percepción sensorial y su compatibilidad con vinos blancos.
+- **[ASI]** En la cata oficial de AOVE, ¿cuál es el rol del vaso azul cobalto y la temperatura de 28°C en la percepción de los atributos positivos?
+- **[ASI]** ¿Cómo influye la destilación al vacío en alambique de cobre sobre el perfil aromático y químico de una ginebra botánica, comparado con la destilación atmosférica tradicional?
+- **[ASI]** Analice cómo la combinación específica de ajenjo, díctamo y azúcar caramelizado define el perfil sensorial del Vermouth tradicional de Reus y Torino según el canon ASI.
+- **[ASI]** ¿Cómo influye la destilación directa del jugo de caña fresco (vesou) en el perfil sensorial y la denominación AOC Rhum Agricole de Martinica, comparado con el ron de melaza?
+- **[ASI]** Analice cómo la doble destilación en alambique de cobre y el uso exclusivo de manzanas ácidas y amargas definen el perfil aromático del Calvados du Pays d'Auge frente a otras AOC, considerando la eliminación de compuestos volátiles indeseables.
+- **[ASI]** ¿Cómo influye la destilación discontinua al baño maría en el perfil aromático y estructural de una Grappa monovarietal de Nebbiolo frente a una de Moscato, considerando el uso exclusivo de orujos frescos?
+- **[ASI]** ¿Cómo influye la proporción 5:1 en el perfil sensorial de un Martini y qué rol juega la elección del garnish (aceituna vs twist) en la percepción de amargor y acidez? ¿Por qué se prefiere mezclar sobre agitar?
+- **[ASI]** Analice cómo la técnica de vinificación en Qvevri influye en el perfil organoléptico y la preservación histórica del vino georgiano, vinculando geología y tradición.
+- **[ASI]** Analice la viabilidad técnica y geopolítica del auge de los espumosos ingleses en Sussex y Kent frente al cambio climático. ¿Cómo redefine el 'terroir' tradicional y qué implicaciones económicas presenta para el mercado global comparado con Champagne?
+- **[ASI]** ¿Por qué la Clasificación de 1855 se considera 'congelada' y cuál es su principal excepción histórica en el Médoc, implicando una decisión geopolítica?
+- **[ASI]** Analice la evolución de la viticultura en Ningxia Helan Mountain desde la era soviética hasta el mercado premium actual, considerando factores geopolíticos y climáticos.
+- **[ASI]** En el contexto de la diplomacia enológica portuguesa, ¿cómo redefine la certificación 'Vinho de Talha' la narrativa del Alentejo frente a la globalización, y qué implicaciones técnicas tiene para el servicio?
+- **[ASI]** Compare la influencia del Alberello en Pantelleria (Patrimonio UNESCO) frente a la Pergola Trentina. Analice cómo cada sistema de conducción modula el microclima, la concentración fenólica y la identidad cultural regional.
+- **[ASI]** ¿Cómo transformó la plaga del Daktulosphaira vitifoliae el mapa vitivinícola europeo y cuál fue la intervención técnica definitiva que permitió la supervivencia de las cepas europeas?
+- **[ASI]** Analice la viabilidad vitícola de los viñedos en pie franco en Colares, Toro y el Valle del Loira. ¿Qué factor geológico permite esta excepción histórica frente a la plaga del filoxera y cómo impacta esto en la autenticidad terroir?
+- **[ASI]** ¿Cómo transformó el 'Juicio de París' de 1976 la percepción geopolítica del vino en el mercado global, específicamente en relación con los vinos de California frente a Burdeos y Borgoña?
+- **[ASI]** Analice la relevancia geopolítica del Vin de Constance en el siglo XVIII y explique cómo su renacimiento moderno redefine la identidad del vino dulce sudafricano frente a los estilos franceses.
+- **[ASI]** ¿Cómo narrar la historia de un productor en sala sin caer en clichés comerciales como 'legendaria' o 'exclusiva', manteniendo precisión técnica?
+- **[ASI]** Un comensal mantiene la mirada baja y evita el contacto visual tras la degustación, aunque no pide nada. ¿Cuál es la deducción técnica para distinguir entre disfrute silencioso o incomodidad sin voz?
+- **[ASI]** Un cliente solicita un vino 20 minutos antes del plato principal. La cocina informa un retraso de 10 minutos en el servicio. ¿Cómo gestionas la apertura, temperatura y presentación para mantener la experiencia óptima sin comprometer el flujo?
+- **[ASI]** Durante la fase de calibración de un jurado internacional, ¿qué protocolo específico se aplica para eliminar el sesgo del orden de servicio y asegurar la consistencia entre catadores?
+- **[ASI]** ¿Cómo impacta la organización por peso versus geografía en la psicología del cliente y la velocidad de decisión durante el servicio?
+- **[WSET3]** En el marco de la poda regenerativa Guyot, ¿cómo se mitiga específicamente la propagación de Yesca y Eutipiosis durante la operación de corte, considerando que estas enfermedades afectan la madera?
+- **[WSET3]** Un viñedo muestra síntomas de corrimiento (coulure) y millerandage a pesar de un riego adecuado. ¿Qué deficiencia micronutriente es la causa más probable y cuál es su función fisiológica específica en el cuajado floral?
+- **[WSET3]** Un enólogo mide el potencial hídrico foliar pre-amanecer (-Ψ) usando una cámara de Scholander y obtiene -1.2 MPa. El umbral crítico para calidad premium es -1.5 MPa. ¿Qué estrategia de riego deficitario se infiere?
+- **[WSET3]** ¿Cómo contribuye la adición de biochar y compost maduro a la sostenibilidad del viñedo, específicamente en relación con la fijación de carbono estable y la capacidad de intercambio catiónico (CIC)?
+- **[WSET3]** Un enólogo planea un replanteo post-filoxera. Debe elegir entre selección masal y clonal. Analice cómo esta decisión afecta la expresión del terroir, la consistencia de lote a lote y la resiliencia climática a largo plazo según el canon WSET3.
+- **[WSET3]** ¿Por qué un Cabernet Sauvignon almacenado en botellas claras cerca de una ventana pierde sus notas verdes características tras meses?
+- **[WSET3]** ¿Por qué es crítico añadir oxígeno en las primeras etapas de la fermentación alcohólica, incluso si el objetivo final es una reducción anaeróbica?
+- **[WSET3]** Un enólogo añade enzimas pectolíticas al mosto blanco antes de la fermentación. Explique técnicamente los dos efectos principales sobre la química del mosto y el rendimiento físico, basándose en la hidrólisis de la pectina.
+- **[WSET3]** Durante los primeros 12 meses en barrica nueva, ¿cómo evoluciona la concentración de lactonas y elagitaninos en el vino, y qué impacto sensorial inmediato tiene esta cinética química?
+- **[WSET3]** Un enólogo desea estabilizar proteínas en un vino blanco joven para evitar la turbidez, pero teme perder aromas frutales volátiles. ¿Cuál es el agente de finado óptimo entre bentonita cálcica y sódica según WSET3, y cómo se mitiga la pérdida aromática?
+- **[CMS]** En una cata de Madeira Colheita y Oloroso, detecta notas de avellana tostada, piel de naranja confitada y toffee. ¿Cómo argumentas técnicamente que estas son marcas de crianza oxidativa noble y no defectos de reducción o botella?
+- **[CMS]** Un vino blanco presenta notas de té negro, bergamota y albaricoque seco con una textura táctil notable. ¿Qué proceso enológico específico indica esta combinación sensorial y cómo se traduce técnicamente en la estructura del vino?
+- **[CMS]** En un vino tradicional de alta acidez, ¿cómo distingue el examinador entre una acidez volátil sutil que aporta complejidad aromática ('lift') y la acidez acética irreversible (vinagre)?
+- **[CMS]** Durante una cata, un vino presenta taninos que provocan sequedad inmediata y sensación de arena. Otro muestra una sensación de recubrimiento mineral y salino sin sequedad agresiva. ¿Qué diferencia estructural en los suelos y polifenoles explica esta distinción?
+- **[CMS]** En una prueba de cata a ciegas, dos vinos tintos presentan perfiles distintos. El Vino A muestra notas primarias de pimiento rojo dulce y páprika con un fondo de cacao amargo y acidez media-alta. El Vino B exhibe fruta de ciruela negra, textura aterciopelada, notas de chocolate suave y baja acidez. ¿Cómo deduce la variedad, región y estructura de cada uno?
+- **[CMS]** En una cata ciega, el vino A presenta notas de pasas frescas, chocolate amargo y un cuerpo denso con alcohol perceptible. El vino B muestra fruta roja fresca, taninos más finos y menor intensidad alcohólica. ¿Cuál es cada uno?
+- **[CMS]** Durante una cata a ciegas, ¿qué indicadores sensoriales específicos permiten distinguir un Bandol Mourvèdre de un Madiran Tannat, considerando su perfil tánico y notas terroir?
+- **[CMS]** Un vino tinto joven presenta aromas a huevo podrido y coliflor cocida que no desaparecen tras 30 minutos de aireación en copa. ¿Qué defecto específico sugiere esto y cómo debe gestionarse el servicio?
+- **[CMS]** En un servicio de sala de alta gama, una botella presenta un corcho partido a la mitad. ¿Cuál es el protocolo técnico exacto para la extracción y decantado seguro utilizando un descorchador de láminas The Durand y doble filtrado?
+- **[CMS]** ¿Cuál es la justificación técnica para servir vinos dulces en copas de bordelesa pequeña o Riedel Vinum Sauternes a 10-12°C, considerando la volatilidad aromática y el equilibrio paladar?
+- **[ASI]** Diseña un plato de alta cocina para maridar con Château Chalon 2012, justificando la elección basada en el perfil organoléptico del Vin Jaune.
+- **[ASI]** Durante una cena de gala, al servir un vino tinto añejo, el decantador se rompe en la mesa, derramando líquido sobre el invitado principal. ¿Cuál es el protocolo inmediato de servicio y recuperación técnica según el Canon ASI?
+- **[ASI]** ¿Cómo influye el contraste térmico entre helado de queso azul y reducción de Pedro Ximénez en la percepción sensorial del umbral dulce y salino?
+- **[ASI]** ¿Por qué el acidez volátil y la salinidad del Fino en rama potencian la textura grasa del salmón ahumado, mientras que los fenoles del whisky de Islay evitan la fatiga olfativa?
+- **[ASI]** Una cava subterránea sufre una avería crítica en el sistema HVAC. Detalla los primeros 30 minutos de protocolo de contingencia para estabilizar la humedad relativa y minimizar el estrés oxidativo, priorizando las zonas más sensibles.
+- **[ASI]** En una bodega histórica sin renovación eléctrica, ¿por qué la instalación de filtros ámbar en ventanas y luces es crítica para vinos blancos jóvenes almacenados a menos de 14°C?
+- **[ASI]** ¿Cómo influye la adición de fruta en un melomel frente a un hidromiel seco en la percepción del dulzor residual y qué rango de temperatura óptimo se debe aplicar para cada estilo según el canon ASI?
+- **[ASI]** Analice el impacto químico de la crioextracción natural a -15°C en el perfil sensorial del cidre de glace y justifique técnicamente su sinergia con quesos de corteza lavada, considerando la interacción grasa-dulzor.
+- **[ASI]** Analice cómo el riego por goteo computarizado en el desierto del Néguev altera la fisiología de la vid frente a la sequía extrema, y su impacto geopolítico en la sostenibilidad de la producción israelí.
+- **[ASI]** Analice la viabilidad científica del término 'viticultura submarina' versus el envejecimiento de botellas en jaulas a 20-30m. ¿Cómo afectan las condiciones de presión, salinidad y temperatura al perfil químico del vino comparado con una bodega tradicional? Identifique los riesgos principales para la integridad de la cápsula y el corcho.
 
 ## 3. Variedades de Uva Enriquecidas
 
@@ -977,3 +1107,274 @@
 - **Agiorgitiko**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carne roja a la parrilla, Quesos curados de cabra, Pasta con salsas de tomate
 - **Petit Verdot**: Acidez: Alta | Tanino: Muy Alto | Maridaje: Carne de cordero asada, Estofado de ternera, Quesos curados duros
 - **Dolcetto**: Acidez: Media-Alta | Tanino: Bajo a Medio | Maridaje: Carnes asadas a la brasa, Pasta con salsa de tomate, Trufas y quesos frescos
+- **Touriga Franca**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Cordero asado, Quesos curados de oveja, Carne roja a la brasa
+- **Nero d'Avola**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne a la brasa, Pescado con especias, Quesos curados
+- **Molinara**: Acidez: Alta | Tanino: Bajo | Maridaje: Pasta con ragù, Carnes rojas magras, Quesos frescos
+- **Montepulciano**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la parrilla, Salami picante, Quesos curados
+- **Corvinone**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Quesos curados (Parmigiano), Carnes rojas asadas, Risotto de setas
+- **Sagrantino**: Acidez: Alta | Tanino: Muy Alto | Maridaje: Queso Pecorino, Carnes rojas asadas, Salumi curados
+- **Tinta Roriz**: Acidez: Media-Alta | Tanino: Alto | Maridaje: Carnes rojas asadas, Quesos curados, Caza
+- **Tinta Barroca**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pescado fresco, Cerdo asado, Quesos frescos
+- **Trincadeira**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Caza, Quesos curados, Carne a la brasa
+- **Castelao**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Caza menor, Quesos curados
+- **Cinsault**: Acidez: Media | Tanino: Medio-Bajo | Maridaje: Cordero asado, Mariscos a la brasa, Tapas mediterráneas
+- **Counoise**: Acidez: Alta | Tanino: Bajo a Medio | Maridaje: Cordero asado, Caza de montaña, Platos picantes
+- **Teroldego**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Caza y carnes rojas, Quesos curados, Pasta con salsas fuertes
+- **Lagrein**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Caza y carnes rojas, Quesos curados duros, Setas asadas
+- **St Laurent**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pavo asado, Cerdo con miel, Quesos semicurados
+- **Plavac Mali**: Acidez: Media-Alta | Tanino: Alto | Maridaje: Carne de cordero a la brasa, Quesos curados duros, Mariscos frescos
+- **Riesling**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Mariscos, Cerdo, Platos picantes
+- **Chenin Blanc**: Acidez: Alta / Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Queso de cabra, Platos picantes
+- **Semillon**: Acidez: Media | Tanino: Bajo | Maridaje: Foie gras, Mariscos, Quesos curados, Cocina asiática picante
+- **Gewurztraminer**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Cocina asiática picante, Patos y aves de corral, Quesos suaves como Brie
+- **Gruner Veltliner**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Queso de cabra, Pollo asado, Mariscos, Comida asiática picante
+- **Assyrtiko**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Queso de cabra, Pescado a la parrilla, Moussaka
+- **Furmint**: Acidez: Alta | Tanino: Bajo | Maridaje: Foie gras, Mariscos frescos, Pollo asado
+- **Marsanne**: Acidez: Media | Tanino: Bajo | Maridaje: Pollo asado, Queso de cabra, Mariscos
+- **Roussanne**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Queso cabra, Pollo asado, Mariscos
+- **Melon de Bourgogne**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Ostras, Mariscos frescos, Ensaladas ligeras
+- **Savagnin**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Foie gras
+- **Aligote**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Ensaladas, Queso de cabra
+- **Garganega**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pasta con salsas ligeras, Queso de cabra
+- **Cortese**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Risotto con limón, Pollo a la plancha
+- **Verdicchio**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Pescados, Pastas con salsa blanca
+- **Fiano**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos curados, Carnes a la parrilla
+- **Greco di Tufo**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado a la parrilla, Pasta con salsa blanca, Quesos frescos de cabra
+- **Vermentino**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescado a la brasa, Pastas con salsa de tomate ligero
+- **Carricante**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Ceviche, Pastas con pescados
+- **Moschofilero**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Queso de cabra, Aves blancas
+- **Torrontes Riojano**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Quesos frescos, Mariscos
+- **Pinot Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra, Pastas con salsas ligeras
+- **Silvaner**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Cerdo asado, Quesos frescos, Platos de pescado blanco
+- **Muller-Thurgau**: Acidez: Media | Tanino: Bajo | Maridaje: Salmón a la parrilla, Ensaladas frescas, Carpaccio de pollo
+- **Clairette**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Queso fresco, Ensaladas
+- **Grenache Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado a la brasa, Tapas mediterráneas, Quesos curados
+- **Picpoul de Pinet**: Acidez: Alta | Tanino: Bajo | Maridaje: Ostiones, Mariscos frescos, Pescado blanco
+- **Bourboulenc**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Queso de cabra, Carpaccio
+- **Mauzac**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Queso de cabra, Foie gras ligero
+- **Petit Manseng**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos frescos, Quesos de cabra curados, Postres con miel
+- **Gros Manseng**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Quesos curados, Foie gras
+- **Arneis**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Risotto de mariscos, Pescado blanco, Queso cabrales suave
+- **Pecorino**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Carpaccio de cordero, Quesos frescos
+- **Ribolla Gialla**: Acidez: Alta / Media-Alta | Tanino: Nulo / Bajo | Maridaje: Pescado blanco, Mariscos frescos, Queso de cabra
+- **Friulano**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Risotto, Pescado blanco, Queso de cabra
+- **Trebbiano Toscano**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pasta al pomodoro, Mariscos frescos, Ensaladas con aceite de oliva
+- **Catarratto**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pastas con salsa blanca, Arancini sicilianos
+- **Inzolia**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Pescado fresco, Mariscos, Pastas ligeras
+- **Maturana Blanca**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Ensaladas de verano
+- **Moravia Dulce**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Queso de cabra, Postres de chocolate, Mariscos dulces
+- **Tortosí**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Tapas mediterráneas, Pescado blanco, Carnes magras
+- **Escanyavella**: Acidez: Media | Tanino: Medio | Maridaje: Carnes rojas, Caza menor, Quesos curados
+- **Malvasía de Sitges**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Sabro**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos, Ceviche, Quesos frescos
+- **Baboso Blanco**: Acidez: Media-Alta | Tanino: Nulo/Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Gual**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Quesos frescos de cabra, Ensaladas con aceite de oliva
+- **Verdello**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescados blancos, Mariscos frescos, Queso Bitto
+- **Albillo Criollo**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de oveja, Tapas de jamón ibérico
+- **Forastera Gomera**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Pescado a la parrilla, Arroz con marisco, Queso de cabra
+- **Juan García**: Acidez: Media / No registrada (Variedad no oficial) | Tanino: Medio / Variable | Maridaje: Carne roja a la brasa, Quesos curados, Estofados de caza
+- **Carrasquín**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Jamón ibérico, Carnes blancas, Quesos frescos
+- **Merenzao**: Acidez: Alta | Tanino: Medio | Maridaje: Carne roja a la brasa, Quesos curados, Cazuela de caza
+- **Ferrón**: Acidez: Media | Tanino: Medio-Bajo | Maridaje: Pescado blanco, Mariscos frescos, Queso fresco de cabra
+- **Doña Blanca**: Acidez: Media | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Castañal**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos frescos, Tapas ligeras
+- **Pedral**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Sousón**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescado blanco a la plancha, Quesos de cabra
+- **Caíño da Terra**: Acidez: Alta | Tanino: Bajo / Medio | Maridaje: Mariscos y mejillones, Carnes magras a la plancha, Quesos frescos de cabra
+- **Mandó**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Carnes rojas a la parrilla, Quesos curados de oveja, Guisos de caza
+- **Monastrell de Alicante**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Cordero asado, Quesos curados
+- **Albarín Blanco**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescado blanco, Ensaladas
+- **Airén de la Mancha**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Tapas y frituras, Pescado blanco, Jamón ibérico
+- **Schiava**: Acidez: Alta | Tanino: Bajo | Maridaje: Carnes curadas, Pasta ligera, Quesos frescos
+- **Marzemino**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Cazadores de caza menor, Quesos curados duros
+- **Refosco dal Peduncolo Rosso**: Acidez: Alta / Media-Alta | Tanino: Medio | Maridaje: Carne asada, Quesos curados, Platos de setas
+- **Picolit**: Acidez: Alta | Tanino: Bajo | Maridaje: Queso azul, Foie gras, Postres de miel
+- **Schiopettino**: Acidez: Alta | Tanino: Medio | Maridaje: Carne asada, Caza, Quesos curados
+- **Timorasso**: Acidez: Alta | Tanino: Bajo | Maridaje: Pollo asado con hierbas, Quesos curados de cabra, Platos de trufa blanca
+- **Nascetta**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescados blancos, Pastas ligeras con aceite de oliva
+- **Freisa**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Caza, Empanadas de carne, Quesos curados
+- **Grignolino**: Acidez: Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Caza, Quesos curados
+- **Ruché**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Caza y cordero, Quesos curados de cabra, Trufas negras
+- **Pelaverga**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas asadas, Quesos curados de cabra, Setas y hongos
+- **Erbaluce**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Pescado blanco, Quesos frescos, Risotto
+- **Pigato**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado a la brasa, Mariscos frescos, Risotto ligure con pesto
+- **Rossese**: Acidez: Alta | Tanino: Medio | Maridaje: Pescado fresco, Mariscos, Carnes a la brasa
+- **Nerello Cappuccio**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Pescado a la brasa, Carnes magras asadas, Quesos curados de cabra
+- **Nocera**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pizza ligure, Pescado a la brasa, Focaccia con sardinas
+- **Frappato**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pasta fresca, Frutos de mar, Carne magra
+- **Gaglioppo**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Salami siciliano, Pasta con ragù, Carnes a la brasa
+- **Planta Fina**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Tapas de jamón ibérico, Quesos curados, Mariscos a la plancha
+- **Nero d'Avola**: Acidez: Media | Tanino: Medio-Alto | Maridaje: Carne a la parrilla, Caza, Pasta con salsa de tomate, Quesos curados
+- **Harlevelu**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carne roja, Quesos curados, Cazuela de caza
+- **Albarín Negro**: Acidez: Alta | Tanino: Medio | Maridaje: Carnes rojas a la brasa, Mariscos gallegos, Queso curado
+- **Greco Nero**: Acidez: Media / Alta | Tanino: Medio / Medio-Alto | Maridaje: Carne roja asada, Cazadores de caza menor, Quesos curados
+- **Magliocco**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pesce fresco della Costiera, Pizza Napoletana, Antipasti caldi
+- **Susumaniello**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pescado a la brasa, Carpaccio de carne, Pasta con salsa de tomate
+- **Uva di Troia**: Acidez: Media | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Quesos curados duros, Salsas de tomate intenso
+- **Bombino Bianco**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Pescado blanco, Pastas frescas, Empanadas de marisco
+- **Falanghina**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco fresco, Mariscos al vapor, Pastas con salsa de tomate ligero
+- **Coda di Volpe**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pasta con salsas ligeras, Antipasti mediterráneos
+- **Pallagrello Nero**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de cabra, Pastas con salsa de carne
+- **Casavecchia**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pasta ligera al limón, Antipasti sicilianos
+- **Piedirosso**: Acidez: Media | Tanino: Medio | Maridaje: Pizza Napoletana, Carnes a la brasa, Pasta al pomodoro
+- **Tintilia**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Quesos curados, Carne a la brasa, Setas salteadas
+- **Bovale Sardo**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pasta con ragù, Carnes a la brasa, Quesos curados
+- **Cannonau**: Acidez: Media | Tanino: Medio-Alto | Maridaje: Cordero asado, Empanadas de carne, Quesos curados, Pasta con salsa roja
+- **Vermentino di Gallura**: Acidez: Media-Alta | Tanino: Bajo / Nulo | Maridaje: Pescado a la brasa, Mariscos frescos, Quesos frescos de oveja
+- **Carignano del Sulcis**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas asadas, Caza salvaje, Quesos curados
+- **Nuragus**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Pastas con salsa ligera
+- **Vernaccia di San Gimignano**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos y pescados a la plancha, Quesos frescos tipo Pecorino Toscano, Pasta ligera con aceite de oliva
+- **Grechetto**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pastas cremosas, Quesos frescos
+- **Poulsard**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Queso de cabra, Pollo a la brasa, Setas salteadas
+- **Trousseau**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes de caza, Quesos curados, Setas
+- **Jacquère**: Acidez: Alta | Tanino: Bajo | Maridaje: Trucha, Quesos de cabra, Mariscos
+- **Altesse**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Queso de cabra, Pollo asado, Pescado blanco
+- **Mondeuse Noire**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Caza, Pato asado, Quesos curados
+- **Gringet**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Aves de corral, Quesos suizos ligeros
+- **Persan**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Ensaladas frescas, Queso de cabra
+- **Braquet**: Acidez: Alta | Tanino: Medio | Maridaje: Pescado a la parrilla, Queso de cabra curado, Carne magra asada
+- **Folle Blanche**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos y crustáceos, Quesos de cabra curados, Pollo a la plancha
+- **Colombard**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Aves, Quesos frescos
+- **Ugni Blanc**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Queso de cabra, Ensaladas ligeras
+- **Petit Courbu**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Quesos de cabra, Platos salados ligeros
+- **Arrufiac**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Tapas catalanas, Carnes a la brasa, Mariscos
+- **Fer Servadou**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Caza, Cordero asado, Quesos curados
+- **Duras**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Ensaladas con aceite de oliva, Pescado blanco a la plancha
+- **Prunelard**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Caza, Pollo asado, Platos mediterráneos
+- **Loin de l'Oeil**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pato asado, Cordero a la brasa, Quesos curados
+- **Négrette**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne de cordero, Pato asado, Quesos curados
+- **Sciaccarello**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pescado fresco, Mariscos a la plancha, Carne magra asada
+- **Nielluccio**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Tomates asadas, Cordero a la brasa, Quesos curados
+- **Vermentinu**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Mariscos frescos, Pasta con salsa de tomate
+- **Romorantin**: Acidez: Alta | Tanino: Nulo | Maridaje: Queso de cabra, Aves blancas, Mariscos frescos
+- **Pineau d Aunis**: Acidez: Alta | Tanino: Bajo a Medio | Maridaje: Carnes de caza, Quesos curados, Setas
+- **Grolleau**: Acidez: Alta | Tanino: Bajo | Maridaje: Ensaladas frescas, Mariscos ligeros, Queso de cabra
+- **Baco Noir**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carne asada, Caza, Quesos curados
+- **Chasselas**: Acidez: Media / Alta | Tanino: Bajo | Maridaje: Pescado blanco fresco, Queso de cabra, Ensaladas ligeras
+- **Hárslevelű**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pollo asado, Quesos de cabra
+- **Juhfark**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas, Quesos curados, Platos de caza
+- **Kadarka**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas, Caza, Quesos curados
+- **Kékfrankos**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne asada, Caza, Quesos curados
+- **Blaufränkisch**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne asada, Caza, Quesos curados
+- **Grüner Veltliner**: Acidez: Alta | Tanino: Bajo | Maridaje: Queso cabra, Pescado blanco, Carnes blancas
+- **Roter Veltliner**: Acidez: Alta / Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pollo a la plancha, Quesos frescos
+- **Neuburger**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pollo asado, Queso de cabra
+- **Rotgipfler**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pollo asado, Quesos frescos
+- **Zierfandler**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pato asado, Quesos curados, Cerdo con hierbas
+- **Graševina**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Ensaladas frescas, Queso de cabra
+- **Pošip**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado fresco, Mariscos, Quesos de cabra
+- **Grk**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado a la parrilla, Mariscos frescos, Queso de cabra
+- **Teran**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas asadas, Caza, Quesos curados
+- **Malvazija Istarska**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Queso de cabra
+- **Vranac**: Acidez: Media-Alta | Tanino: Alto | Maridaje: Carne roja a la parrilla, Cazuela de caza, Quesos curados
+- **Rkatsiteli**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pollo asado, Queso Adjaruli
+- **Kisi**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Queso de cabra, Ensaladas frescas
+- **Mtsvane**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Queso de cabra fresco, Mariscos al vapor
+- **Malagousia**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Queso de cabra, Cocina mediterránea
+- **Mavrodaphne**: Acidez: Media-Baja | Tanino: Medio-Alto | Maridaje: Queso azul, Carnes rojas, Chocolate negro
+- **Roditis**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado a la plancha, Mariscos frescos, Ensaladas mediterráneas
+- **Savatiano**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Pescado a la plancha, Mariscos frescos, Queso de cabra
+- **Vidiano**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Vilana**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescado blanco, Quesos frescos
+- **Limnio**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne a la parrilla, Quesos curados, Caza mediterránea
+- **Tinto Cão**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes a la brasa, Quesos curados, Gambas y mariscos frescos
+- **Castelão**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Quesos curados de oveja, Pescado graso
+- **Alfrocheiro**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Pescado blanco, Carnes magras, Quesos frescos
+- **Jaen**: Acidez: Media | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Quesos curados, Guisos de caza
+- **Vinhão**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas asadas, Quesos curados, Embutidos
+- **Loureiro**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Pescado blanco, Queso de cabra
+- **Alvarinho**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Sushi, Queso de cabra
+- **Arinto**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pescado a la brasa, Quesos de cabra
+- **Antão Vaz**: Acidez: Alta | Tanino: Bajo / Medio | Maridaje: Pescado a la brasa, Mariscos frescos, Quesos curados
+- **Encruzado**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Aves blancas
+- **Fernão Pires**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Queso de cabra, Ensaladas ligeras
+- **Bical**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Pastas ligeras
+- **Cercial**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Mariscos frescos, Quesos de cabra curados
+- **Verdelho dos Açores**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Sushi, Queso fresco de cabra, Ceviche
+- **Sercial**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos frescos, Postres salados
+- **Boal**: Acidez: Alta | Tanino: Bajo | Maridaje: Queso azul, Foie gras, Postres de chocolate, Carnes ahumadas
+- **Malvasia Fina**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado fresco, Mariscos, Pastas ligeras
+- **Trajadura**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos, Tapas de aceite
+- **Avesso**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Pescado a la brasa, Mariscos frescos, Carnes magras
+- **Aledo**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Queso de cabra, Tapas frescas
+- **Albaranzeuli Bianco**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Pastas con salsa blanca, Quesos de cabra
+- **Albaranzeuli Nero**: Acidez: Media | Tanino: Medio | Maridaje: Carne roja a la parrilla, Pasta con salsa de tomate, Cazuela de caza
+- **Benedicto**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados, Embutidos tradicionales
+- **Bermejuela**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos y crustáceos, Pescado blanco a la plancha, Quesos frescos de cabra
+- **Calagraño**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la brasa, Quesos curados gallegos, Embutidos tradicionales
+- **Camaralet**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Ensaladas con aceite de oliva
+- **Castellana Blanca**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de oveja, Postres dulces
+- **Chasselas Doré**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Aves a la plancha
+- **Coira**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Mariscos frescos, Pescado blanco a la plancha, Quesos de cabra
+- **Corval**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pescado a la brasa, Carne magra asada, Queso fresco de cabra
+- **Escursac**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados, Platos de caza
+- **Esperon de Gallo**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Empanadas de cordero, Quesos curados
+- **Folgasão**: Acidez: Alta | Tanino: Bajo a Medio | Maridaje: Pescado blanco, Aves asadas, Quesos frescos
+- **Gouveio Real**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Ensaladas de verano
+- **Graciano 15**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Cordero asado, Queso curado, Carne de caza
+- **Jaén Blanco**: Acidez: Alta | Tanino: Bajo | Maridaje: Tapas de marisco, Salmón fresco, Quesos frescos, Ensaladas ligeras
+- **Legitimo Blanco**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos, Quesos frescos
+- **Mancés de Tibés**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la brasa, Caza asada, Quesos curados
+- **Molinera**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescados a la plancha, Postres de queso, Mariscos frescos
+- **Moribel**: Acidez: Alta | Tanino: Medio | Maridaje: Carnes rojas, Caza, Quesos curados
+- **Obeidi**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado a la parrilla, Arroz pilaf, Carpaccio de cordero
+- **Pardillo**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Ensaladas, Quesos frescos
+- **Parrellada**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos frescos, Quesos de cabra, Tapas ligeras
+- **Perruno**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos y pescados, Ensaladas frescas, Quesos de cabra
+- **Picapoll Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Ensaladas con aceite de oliva
+- **Picapoll Negre**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Ibéricos curados, Tapas mediterráneas, Risotto de setas
+- **Rojal**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Tapas mediterráneas, Pescado a la brasa, Jamón ibérico joven
+- **Tinta Francisca**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Jamón ibérico, Carnes a la brasa, Estofados de caza
+- **Tinta Miúda**: Acidez: Media | Tanino: Medio | Maridaje: Carnes rojas, Caza, Quesos curados
+- **Trincadeira das Pratas**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas asadas, Caza, Quesos curados
+- **Turruntés de Rioja**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Mariscos, Quesos frescos, Ensaladas de verano
+- **Valenci Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Tapas de jamón ibérico, Ensaladas con aceite de oliva
+- **Valenci Negre**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Tapas ibéricas, Carnes a la brasa, Pescado blanco
+- **Verdil**: Acidez: Alta | Tanino: Nulo | Maridaje: Pescado blanco, Mariscos frescos, Queso de cabra
+- **Vidadillo**: Acidez: Media | Tanino: Bajo / Medio | Maridaje: Queso fresco de oveja, Caza menor, Pescado blanco
+- **Abbuoto**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carnes a la brasa, Quesos curados pecorino, Empanadas de cordero
+- **Albarola**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado fresco, Mariscos, Pasta con pesto
+- **Aleatico**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Postres de chocolate, Quesos curados, Frutas secas
+- **Ancellotta**: Acidez: Alta | Tanino: Bajo a Medio | Maridaje: Pasta con salsa de carne, Carpaccio de res, Setas a la plancha
+- **Arvesiniadu**: Acidez: Desconocida | Tanino: No registrada | Maridaje: 
+- **Barbera Sarda**: Acidez: Alta | Tanino: Bajo | Maridaje: Pasta al pomodoro, Carne a la brasa, Quesos frescos
+- **Barsaglina**: Acidez: Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Caza de montaña, Quesos curados tipo Pecorino
+- **Bellone Lazio**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Quesos curados, Caza
+- **Biancame**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Risotto de mariscos, Antipasti frescos
+- **Biancolella**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Mariscos frescos, Pastas ligeras, Postres de fruta
+- **Bovale Grande**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pasta con salsas de carne, Carnes a la parrilla, Quesos curados
+- **Brugneto**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pasta con salsa de carne, Carnes a la brasa, Quesos curados
+- **Calabrese**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Pastas frescas con marisco, Quesos de cabra curados
+- **Canaiolo Bianco**: Acidez: Alta | Tanino: Nulo | Maridaje: Pescado blanco, Pastas frescas, Empanadas de marisco
+- **Caprettone**: Acidez: Media | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Pastas con salsa de tomate, Quesos curados
+- **Carricante Bianco**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos a la plancha, Pasta con frutti di mare, Arancini siciliani
+- **Cascitello**: Acidez: Media | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Cordero asado, Quesos curados
+- **Catalanesca**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Tapas y embutidos, Carnes rojas magras, Quesos frescos
+- **Cavrara**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pastas frescas, Antipasti marinos
+- **Centesimino**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pescado a la brasa, Carnes rojas magras, Quesos frescos
+- **Centesimino di Faenza**: Acidez: Media | Tanino: Medio | Maridaje: Pasta con ragù, Carnes a la parrilla, Quesos curados
+- **Cesanese Comune**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pasta con ragù, Carne a la brasa, Quesos curados
+- **Cesanese di Olevano**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pasta con ragù de caza, Queso Pecorino, Carne a la brasa
+- **Cococciola**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne roja, Cazadores, Quesos curados
+- **Coda di Pecora**: Acidez: Alta | Tanino: Nulo | Maridaje: Pescado blanco, Mariscos frescos, Pastas ligeras
+- **Colorino del Valdarno**: Acidez: Media | Tanino: Medio | Maridaje: Carne roja a la parrilla, Quesos curados tipo Pecorino, Pasta con salsa de tomate
+- **Cornalin**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Caza, Pollo asado, Quesos curados
+- **Cordenossa**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Caza, Quesos curados
+- **Durella**: Acidez: Alta / Media-Alta | Tanino: Nulo | Maridaje: Pescado blanco, Mariscos frescos, Pastas con salsa ligera
+- **Enantio**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos, Ensaladas, Quesos frescos
+- **Famoso**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pulpo a la gallega, Carne de caza, Quesos frescos
+- **Fiano Minutolo**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pasta con salsas ligeras, Quesos frescos
+- **Foglia Tonda**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Pescado blanco a la plancha, Pastas frescas con mariscos, Quesos de cabra curados
+- **Forastera**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Queso curado, Tapas con aceite de oliva
+- **Frappato di Vittoria**: Acidez: Alta | Tanino: Medio | Maridaje: Pasta con salsa ligera, Carne magra a la parrilla, Quesos frescos
+- **Garganega Veronese**: Acidez: Alta / Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco a la plancha, Risotto con mariscos, Queso fresco de cabra
+- **Grechetto di Todi**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pastas con marisco, Queso Pecorino, Ensaladas frescas
+- **Greco Bianco**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pasta ligera, Quesos frescos
+- **Grignolino d'Asti**: Acidez: Alta / Media-Alta | Tanino: Medio | Maridaje: Carnes rojas asadas, Quesos curados de cabra, Pasta con salsas de tomate
+- **Lacrima di Morro d'Alba**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Quesos curados pecorino, Cazuela de caza
+- **Laurot**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos frescos, Pescado blanco a la plancha, Queso de cabra
+- **Lumassina**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Bistecca alla Fiorentina, Caza de cordero, Pasta con salsa de carne
+- **Magliocco Canino**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Pasta con salsa de tomate, Quesos curados
+- **Malbo Gentile**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de cabra, Estofados de caza
+- **Malvasia di Candia Aromatica**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Frutos de mar frescos, Quesos frescos y florales, Pastas con salsas ligeras
+- **Malvasia di Lipari**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Frutos de mar, Pastas frescas con salsa blanca, Postres ligeros

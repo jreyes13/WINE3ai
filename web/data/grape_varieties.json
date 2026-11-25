@@ -35949,7 +35949,41 @@
       "blend": 38,
       "monovarietal_pct": 5.0,
       "blend_pct": 95.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándano",
+        "Pimienta"
+      ],
+      "aromas_secondary": [
+        "Vainilla",
+        "Tostado",
+        "Hervido"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tierra",
+        "Hierbas secas"
+      ],
+      "benchmark_appellations": [
+        "Steiermark (Austria)",
+        "Burgenland (Austria)",
+        "Franken (Alemania)"
+      ],
+      "ideal_food_pairings": [
+        "Carne asada",
+        "Caza",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad de cuerpo medio a completo con acidez vibrante y taninos firmes. Presenta una firma aromática distintiva de frutos rojos frescos acompañada de notas especiado y terrosas.",
+    "sommelier_note_en": "Medium to full-bodied red with vibrant acidity and firm tannins. Distinctive signature of fresh red fruits accompanied by spicy and earthy notes."
   },
   {
     "id": "riesling",
@@ -47119,7 +47153,42 @@
       "blend": 19,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos verdes",
+        "Manzana verde",
+        "Flores blancas",
+        "Hierbas frescas"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Huevos duros"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Cítricos secos",
+        "Mineral",
+        "Salino"
+      ],
+      "benchmark_appellations": [
+        "Lisboa (Portugal)",
+        "Dão (Portugal)",
+        "Setúbal (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Pescado a la brasa",
+        "Quesos de cabra"
+      ]
+    },
+    "sommelier_note_es": "Variedad portuguesa clásica con alta acidez y notas cítricas verdes que aportan frescura y estructura mineral, ideal para vinos blancos jóvenes o envejecidos sobre lías.",
+    "sommelier_note_en": "Classic Portuguese variety with high acidity and green citrus notes providing freshness and mineral structure, ideal for young whites or lees-aged wines."
   },
   {
     "id": "sauvignon",
@@ -51194,7 +51263,41 @@
       "blend": 13,
       "monovarietal_pct": 13.3,
       "blend_pct": 86.7
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Manzana verde",
+        "Pera",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Miel floral"
+      ],
+      "aromas_tertiary": [
+        "Mineral",
+        "Higos secos",
+        "Cítricos maduros"
+      ],
+      "benchmark_appellations": [
+        "Kakheti (Georgia)",
+        "Imereti (Georgia)",
+        "Kartli (Georgia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pollo asado",
+        "Queso Adjaruli"
+      ]
+    },
+    "sommelier_note_es": "Rkatsiteli destaca por su acidez vibrante y notas cítricas frescas, típicas de los vinos blancos georgianos. Su perfil ligero la hace ideal para maridajes con pescados y platos ligeros.",
+    "sommelier_note_en": "Rkatsiteli stands out for its vibrant acidity and fresh citrus notes, typical of Georgian white wines. Its light profile makes it ideal for pairing with fish and light dishes."
   },
   {
     "id": "malvas-a",
@@ -54050,7 +54153,43 @@
       "blend": 13,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Alto (13-14%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Fresa",
+        "Cereza",
+        "Arándano",
+        "Florales sutiles"
+      ],
+      "aromas_secondary": [
+        "Hierbas secas",
+        "Tierra",
+        "Especias",
+        "Fruta seca"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Madera tostada",
+        "Almendras"
+      ],
+      "benchmark_appellations": [
+        "Alentejo (Portugal)",
+        "Dão (Portugal)",
+        "Lisboa (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas a la brasa",
+        "Quesos curados de oveja",
+        "Pescado graso"
+      ]
+    },
+    "sommelier_note_es": "Castelão presenta una estructura robusta con acidez vibrante y taninos presentes, evocando frutos rojos y notas florales en su juventud. Con el tiempo, desarrolla complejidad de cuero y especias, ideal para maridajes con carnes grasas.",
+    "sommelier_note_en": "Castelão presents a robust structure with vibrant acidity and present tannins, evoking red fruits and floral notes in its youth. With age, it develops leather and spice complexity, ideal for pairing with fatty meats."
   },
   {
     "id": "bourboulenc",
@@ -54828,7 +54967,42 @@
       "blend": 5,
       "monovarietal_pct": 61.5,
       "blend_pct": 38.5
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Flores blancas",
+        "Cítricos",
+        "Pera",
+        "Mineralidad"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Huevos duros"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nueces",
+        "Cera de abeja",
+        "Melocotón seco"
+      ],
+      "benchmark_appellations": [
+        "Arbois (Francia)",
+        "L'Étoile (Francia)",
+        "Château-Chalon (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Queso de cabra",
+        "Pollo asado",
+        "Pescado blanco"
+      ]
+    },
+    "sommelier_note_es": "Altesse ofrece una elegancia mineral con notas florales y cítricas, ideal para maridar con quesos de cabra o platos de ave.",
+    "sommelier_note_en": "Altesse offers a mineral elegance with floral and citrus notes, ideal for pairing with goat cheese or poultry dishes."
   },
   {
     "id": "vermentino",
@@ -57317,7 +57491,41 @@
       "blend": 7,
       "monovarietal_pct": 36.4,
       "blend_pct": 63.6
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Limón verde",
+        "Pimienta blanca",
+        "Flor de melocotón",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Citrinos secos",
+        "Miel",
+        "Petróleo (raro)"
+      ],
+      "benchmark_appellations": [
+        "Wachau (Austria)",
+        "Kamptal (Austria)",
+        "Steiermark (Austria)"
+      ],
+      "ideal_food_pairings": [
+        "Queso cabra",
+        "Pescado blanco",
+        "Carnes blancas"
+      ]
+    },
+    "sommelier_note_es": "Variedad austriaca emblemática con acidez vibrante y notas minerales distintivas. Ideal para maridajes ligeros que resalten su frescura y complejidad aromática.",
+    "sommelier_note_en": "Austrian emblematic variety with vibrant acidity and distinct mineral notes. Ideal for light pairings that highlight its freshness and aromatic complexity."
   },
   {
     "id": "chasselas",
@@ -57653,7 +57861,42 @@
       "blend": 6,
       "monovarietal_pct": 45.5,
       "blend_pct": 54.5
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media / Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Pera",
+        "Manzana verde",
+        "Fresa blanca",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel",
+        "Brioche",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Fruta de hueso seca",
+        "Nuez",
+        "Oxidativo suave"
+      ],
+      "benchmark_appellations": [
+        "Vaud (Suiza)",
+        "Valais (Suiza)",
+        "Touraine (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco fresco",
+        "Queso de cabra",
+        "Ensaladas ligeras"
+      ]
+    },
+    "sommelier_note_es": "El Chasselas destaca por su frescura y acidez vibrante, ofreciendo notas primarias de pera y manzana verde con un perfil floral sutil. Ideal para vinos jóvenes o crianza sobre lías que desarrollan matices de miel y brioche.",
+    "sommelier_note_en": "Chasselas is renowned for its vibrant acidity and fresh profile, offering primary notes of green apple and pear with subtle floral nuances. Best suited for young wines or lees-aged styles that develop honey and brioche characteristics."
   },
   {
     "id": "moscatel-de-alejandr-a",
@@ -58243,7 +58486,39 @@
       "blend": 6,
       "monovarietal_pct": 40.0,
       "blend_pct": 60.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Acacia",
+        "Cítricos verdes",
+        "Mineral",
+        "Pera"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Fermentación alcohólica"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nuez tostada"
+      ],
+      "benchmark_appellations": [
+        "Savoie (Francia)",
+        "Apremont (Francia)",
+        "Abymes (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Trucha",
+        "Quesos de cabra",
+        "Mariscos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca savoyarda de alta acidez y aromas florales delicados como la acacia. Ideal para vinos frescos que acompañan pescados blancos y quesos suaves.",
+    "sommelier_note_en": "Savoyard white variety with high acidity and delicate floral notes like acacia. Ideal for fresh wines pairing well with white fish and soft cheeses."
   },
   {
     "id": "bobal",
@@ -61182,7 +61457,40 @@
       "blend": 7,
       "monovarietal_pct": 12.5,
       "blend_pct": 87.5
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Limón",
+        "Cítricos verdes",
+        "Flor de melocotón",
+        "Hierbas frescas"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Panadería fina"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Sal marina",
+        "Algas secas"
+      ],
+      "benchmark_appellations": [
+        "Cinque Terre (Italia)",
+        "Elba (Italia)",
+        "Corsica (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco a la plancha",
+        "Mariscos frescos",
+        "Pasta con salsa de tomate"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca mediterránea de alta acidez y notas cítricas dominantes, ideal para vinos frescos o envejecidos que aportan matices salinos y minerales.",
+    "sommelier_note_en": "Mediterranean white variety with high acidity and dominant citrus notes, ideal for fresh wines or barrel-aged styles offering saline and mineral nuances."
   },
   {
     "id": "traminer",
@@ -63644,7 +63952,45 @@
       "blend": 8,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Flore blanco",
+        "Cítricos (lima, limón)",
+        "Pera",
+        "Manzana",
+        "Flor de acacia"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Huevos duros",
+        "Brioche"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Frutas secas",
+        "Nuez",
+        "Caramelo suave"
+      ],
+      "benchmark_appellations": [
+        "Lisboa (Portugal)",
+        "Alentejo (Portugal)",
+        "Dão (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos frescos",
+        "Queso de cabra",
+        "Ensaladas ligeras"
+      ]
+    },
+    "sommelier_note_es": "Fernão Pires es la reina del aroma floral, destacando por sus notas intensas de flores blancas y cítricos frescos. Su estructura ligera y acidez vibrante lo convierten en un compañero ideal para mariscos y platos de pescado.",
+    "sommelier_note_en": "Fernão Pires stands out for its intense floral character, featuring prominent white flower and fresh citrus notes. Its light structure and vibrant acidity make it an ideal companion for seafood and fish dishes."
   },
   {
     "id": "fer-servadou",
@@ -63886,7 +64232,43 @@
       "blend": 8,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándano",
+        "Flor"
+      ],
+      "aromas_secondary": [
+        "Especias",
+        "Panadería",
+        "Levadura",
+        "Tomate seco"
+      ],
+      "aromas_tertiary": [
+        "Tierra",
+        "Húmus",
+        "Tabaco",
+        "Cuero"
+      ],
+      "benchmark_appellations": [
+        "Gaillac (Francia)",
+        "Côtes du Marmandais (Francia)",
+        "Irouléguy (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Caza",
+        "Cordero asado",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad autóctona del sudoeste francés con acidez vibrante y taninos finos que evocan frutos rojos y notas terrosas. Ideal para maridajes de caza y carnes rojas maduradas.",
+    "sommelier_note_en": "Native to Southwest France with vibrant acidity and fine tannins evoking red fruits and earthy notes. Ideal for game meats and aged red meats pairings."
   },
   {
     "id": "barbera",
@@ -65117,7 +65499,41 @@
       "blend": 7,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo-Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero-Medio",
+      "aromas_primary": [
+        "Rosa",
+        "Cereza",
+        "Fresa silvestre",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Compota de frutos rojos",
+        "Especias suaves",
+        "Vainilla ligera"
+      ],
+      "aromas_tertiary": [
+        "Higos secos",
+        "Tierra húmeda",
+        "Miel oxidada"
+      ],
+      "benchmark_appellations": [
+        "Arbois (Francia)",
+        "L'Étoile (Francia)",
+        "Côtes du Jura (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Queso de cabra",
+        "Pollo a la brasa",
+        "Setas salteadas"
+      ]
+    },
+    "sommelier_note_es": "Poulsard ofrece una elegancia frágil con acidez vibrante y notas florales dominantes como rosa y cereza. Ideal para maridar con quesos de cabra locales y platos ligeros de la región del Jura.",
+    "sommelier_note_en": "Poulsard delivers a delicate elegance with vibrant acidity and dominant floral notes like rose and cherry. Ideally paired with local goat cheeses and light dishes from the Jura region."
   },
   {
     "id": "pedro-xim-nez",
@@ -66062,7 +66478,41 @@
       "blend": 7,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Floral",
+        "Citrus",
+        "Miel",
+        "Fruta Tropical"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Huevos de codorniz",
+        "Caramelo"
+      ],
+      "aromas_tertiary": [
+        "Miel oxidada",
+        "Nuez",
+        "Flor seca"
+      ],
+      "benchmark_appellations": [
+        "Sicilia DOC (Italia)",
+        "Puglia DOC (Italia)",
+        "Cava DO (España)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado fresco",
+        "Mariscos",
+        "Pastas ligeras"
+      ]
+    },
+    "sommelier_note_es": "La Malvasia Fina ofrece una estructura equilibrada con acidez vibrante y notas florales intensas de azahar y miel. Su perfil aromático evoluciona hacia matices terrosos y frutales maduros en crianza, ideal para vinos blancos frescos o dulces.",
+    "sommelier_note_en": "Malvasia Fina delivers a balanced structure with vibrant acidity and intense floral notes of orange blossom and honey. Its aromatic profile evolves towards earthy and ripe fruit nuances upon aging, perfect for fresh white wines or sweet styles."
   },
   {
     "id": "gual",
@@ -71285,7 +71735,41 @@
       "blend": 5,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Manzana verde",
+        "Pera",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nuez",
+        "Fruta seca oxidativa"
+      ],
+      "benchmark_appellations": [
+        "Cognac (Francia)",
+        "Armagnac (Francia)",
+        "Loire Valley (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Queso de cabra",
+        "Ensaladas ligeras"
+      ]
+    },
+    "sommelier_note_es": "Variedad de alta acidez y bajo tanino, fundamental para la destilación de cognac pero también produce vinos blancos secos frescos. Presenta aromas primarios cítricos y florales que evolucionan hacia notas tostadas en barrica.",
+    "sommelier_note_en": "High acidity and low tannin profile, essential for Cognac distillation yet also yielding fresh dry whites. Exhibits primary citrus and floral notes evolving into toasted characteristics upon oak aging."
   },
   {
     "id": "trousseau",
@@ -71450,7 +71934,40 @@
       "blend": 5,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frambuesa",
+        "Cereza",
+        "Rosa",
+        "Violeta"
+      ],
+      "aromas_secondary": [
+        "Mermelada de frutos rojos",
+        "Especias"
+      ],
+      "aromas_tertiary": [
+        "Tierra",
+        "Cuero",
+        "Hierbas secas"
+      ],
+      "benchmark_appellations": [
+        "Côtes du Jura (Francia)",
+        "Arbois (Francia)",
+        "L'Étoile (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes de caza",
+        "Quesos curados",
+        "Setas"
+      ]
+    },
+    "sommelier_note_es": "El Trousseau ofrece una acidez vibrante y taninos finos que evocan frutos rojos frescos y notas florales sutiles. Con el envejecimiento desarrolla complejidad terrosa y especiosa ideal para maridajes robustos.",
+    "sommelier_note_en": "Trousseau delivers vibrant acidity and fine tannins evoking fresh red fruits and subtle floral notes. With aging, it develops earthy and spicy complexity ideal for robust pairings."
   },
   {
     "id": "trincadeira",
@@ -74599,7 +75116,39 @@
       "blend": 3,
       "monovarietal_pct": 25.0,
       "blend_pct": 75.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Flores blancas",
+        "Mineral",
+        "Salino"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Fruta seca",
+        "Aceite de oliva",
+        "Especias suaves"
+      ],
+      "benchmark_appellations": [
+        "Pico DOP (Portugal)",
+        "Azores IGP (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Pescado blanco",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Vilana destaca por su acidez vibrante y notas minerales salinas derivadas del suelo volcánico de Pico. Es ideal para vinos blancos frescos que acompañan perfectamente a la gastronomía costera azoriana.",
+    "sommelier_note_en": "Vilana stands out for its vibrant acidity and saline mineral notes derived from the volcanic soil of Pico. It is ideal for fresh white wines that perfectly accompany Azorean coastal cuisine."
   },
   {
     "id": "vijariego-negro",
@@ -77362,7 +77911,41 @@
       "blend": 4,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13.5%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Acacia",
+        "Limón",
+        "Pera",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Hueva",
+        "Miel",
+        "Caramelo suave"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Especias suaves",
+        "Mineral"
+      ],
+      "benchmark_appellations": [
+        "Tokaj (Hungría)",
+        "Eger (Hungría)",
+        "Szekszárd (Hungría)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Pollo asado",
+        "Quesos de cabra"
+      ]
+    },
+    "sommelier_note_es": "Variedad húngara clásica con acidez vibrante y notas florales dominantes como la acacia, ideal para vinos secos o dulces nobles. Su estructura ligera permite maridajes elegantes con pescados y platos de caza suave.",
+    "sommelier_note_en": "Classic Hungarian variety featuring vibrant acidity and dominant floral notes like acacia, perfect for dry or noble sweet wines. Its light structure allows elegant pairings with seafood and mild game dishes."
   },
   {
     "id": "grenache-blanc",
@@ -79820,7 +80403,42 @@
       "blend": 3,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Limón",
+        "Lima",
+        "Flor de melocotón",
+        "Sal marina"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Manzana verde",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Cítricos secos",
+        "Mineralidad volcánica"
+      ],
+      "benchmark_appellations": [
+        "DO Pico",
+        "IGP Açores",
+        "Vinho da Terra Açores"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Sushi",
+        "Queso fresco de cabra",
+        "Ceviche"
+      ]
+    },
+    "sommelier_note_es": "El Verdelho dos Açores destaca por su acidez vibrante y notas florales cítricas intensas, típicas del microclima volcánico de las islas. Su perfil mineral y cuerpo ligero lo convierten en un compañero ideal para la gastronomía marina local.",
+    "sommelier_note_en": "Verdelho dos Açores stands out for its vibrant acidity and intense citrus floral notes, typical of the volcanic islands' microclimate. Its mineral profile and light body make it an ideal companion for local seafood cuisine."
   },
   {
     "id": "t-m-ioas-rom-neasc",
@@ -81087,7 +81705,40 @@
       "blend": 2,
       "monovarietal_pct": 33.3,
       "blend_pct": 66.7
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Pomo de piedra",
+        "Flores blancas",
+        "Minerales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Madera tostada"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nuez",
+        "Salado"
+      ],
+      "benchmark_appellations": [
+        "PDO Peloponnese (Grecia)",
+        "PDO Crete (Grecia)",
+        "PDO Nemea (Grecia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la plancha",
+        "Mariscos frescos",
+        "Ensaladas mediterráneas"
+      ]
+    },
+    "sommelier_note_es": "Roditis destaca por su acidez vibrante y aromas cítricos complejos, ideal para vinos blancos jóvenes o con ligero envejecimiento en barrica de roble. Su perfil mineral le confiere una elegancia distintiva frente al mar.",
+    "sommelier_note_en": "Roditis stands out for its vibrant acidity and complex citrus aromas, ideal for young white wines or those with slight oak aging. Its mineral profile grants a distinct elegance against the sea."
   },
   {
     "id": "rizling-vla-sk",
@@ -81578,7 +82229,41 @@
       "blend": 3,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Fresa",
+        "Flor"
+      ],
+      "aromas_secondary": [
+        "Especias rojas",
+        "Vainilla",
+        "Miel"
+      ],
+      "aromas_tertiary": [
+        "Tierra",
+        "Tabaco",
+        "Húmedo"
+      ],
+      "benchmark_appellations": [
+        "Sannio DOC (Italia)",
+        "Irpinia DOC (Italia)",
+        "Aglianico del Vulture DOCG (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pizza Napoletana",
+        "Carnes a la brasa",
+        "Pasta al pomodoro"
+      ]
+    },
+    "sommelier_note_es": "Piedirosso ofrece un perfil medio con acidez equilibrada y taninos suaves, destacando por notas frutales de cereza y flor. Es ideal para vinos frescos que evolucionan hacia matices terrosos en barrica.",
+    "sommelier_note_en": "Piedirosso presents a medium profile with balanced acidity and soft tannins, highlighting cherry and floral notes. It is ideal for fresh wines evolving towards earthy nuances in barrel."
   },
   {
     "id": "petit-courbu",
@@ -81690,7 +82375,40 @@
       "blend": 3,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio-Alto (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Floral (Loto)",
+        "Mineral",
+        "Hierbas"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Especias suaves"
+      ],
+      "aromas_tertiary": [
+        "Rancio",
+        "Miel oxidado",
+        "Cuero"
+      ],
+      "benchmark_appellations": [
+        "Collioure (Francia)",
+        "Banyuls (Francia)",
+        "Maury (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Quesos de cabra",
+        "Platos salados ligeros"
+      ]
+    },
+    "sommelier_note_es": "Variedad aromática intensa con notas florales y cítricas, ideal para vinos secos o dulces oxidados. Requiere maduración en barrica para desarrollar complejidad ranciada.",
+    "sommelier_note_en": "Intense aromatic variety with floral and citrus notes, ideal for dry or oxidized sweet wines. Requires barrel aging to develop rancio complexity."
   },
   {
     "id": "ondenc",
@@ -81916,40 +82634,42 @@
       "blend_pct": 100.0
     },
     "organoleptic_profile": {
-      "acidity": "Media-Alta",
+      "acidity": "Media",
       "tannin": "Medio-Alto",
-      "alcohol": "Alto (14-15%)",
+      "alcohol": "Alto (13-15%)",
       "body": "Completo",
       "aromas_primary": [
-        "Cereza negra",
         "Frutos rojos",
-        "Higo",
-        "Tomate seco"
+        "Cereza",
+        "Fresa",
+        "Florales"
       ],
       "aromas_secondary": [
-        "Especias cálidas",
-        "Albahaca",
         "Vainilla",
-        "Miel"
+        "Especias",
+        "Hervido",
+        "Tomate"
       ],
       "aromas_tertiary": [
         "Cuero",
         "Tabaco",
-        "Caramelo tostado"
+        "Fruta pasa",
+        "Tierra"
       ],
       "benchmark_appellations": [
-        "Etna DOC (Italia)",
+        "Sicilia DOC (Italia)",
         "Cerasuolo di Vittoria DOCG (Italia)",
-        "Noto DOC (Italia)"
+        "Etna Rosso DOC (Italia)"
       ],
       "ideal_food_pairings": [
-        "Carne a la brasa",
-        "Pescado con especias",
+        "Carne a la parrilla",
+        "Caza",
+        "Pasta con salsa de tomate",
         "Quesos curados"
       ]
     },
-    "sommelier_note_es": "Variedad robusta de Sicilia con cuerpo completo y alcohol elevado, destacando por notas frutales primarias de cereza y frutos rojos acompañadas de toques herbáceos mediterráneos.",
-    "sommelier_note_en": "Robustic Sicilian variety with full body and high alcohol, featuring primary cherry and red fruit notes accompanied by Mediterranean herbal nuances."
+    "sommelier_note_es": "Variedad robusta siciliana que ofrece una estructura tánica notable y aromas frutales intensos, evolucionando hacia notas terrosas en añejamiento.",
+    "sommelier_note_en": "Robust Sicilian variety offering notable tannic structure and intense fruity aromas, evolving towards earthy notes with aging."
   },
   {
     "id": "nerello-mascalese",
@@ -82665,7 +83385,40 @@
       "blend": 1,
       "monovarietal_pct": 66.7,
       "blend_pct": 33.3
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Fresa",
+        "Arándano",
+        "Cereza",
+        "Flor de rosa"
+      ],
+      "aromas_secondary": [
+        "Fruta roja fermentada",
+        "Tierra húmeda"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Especias",
+        "Flores secas"
+      ],
+      "benchmark_appellations": [
+        "Savoie (Francia)",
+        "Bugey (Francia)",
+        "Gattinara (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Caza",
+        "Pato asado",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "La Mondeuse Noire destaca por su frescura ácida y aromas florales de fresa, ofreciendo una elegancia frutal que envejece hacia notas terrosas y especias.",
+    "sommelier_note_en": "Mondeuse Noire stands out for its crisp acidity and strawberry floral notes, offering fruity elegance that evolves into earthy and spicy nuances with age."
   },
   {
     "id": "modr-portugal",
@@ -83784,7 +84537,40 @@
       "blend": 3,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero-Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Manzana verde",
+        "Flores blancas",
+        "Pera"
+      ],
+      "aromas_secondary": [
+        "Hueva",
+        "Miel",
+        "Levadura"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Hierbas secas",
+        "Fruta seca"
+      ],
+      "benchmark_appellations": [
+        "Imereti (Georgia)",
+        "Kisi Valley (Georgia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Queso de cabra",
+        "Ensaladas frescas"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca georgiana con carácter floral y cítrico, ideal para maridajes ligeros.",
+    "sommelier_note_en": "Georgian white variety with floral and citrus character, ideal for light pairings."
   },
   {
     "id": "khikhvi",
@@ -87003,7 +87789,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Floral acacia",
+        "Pera blanca",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Miel de flores"
+      ],
+      "aromas_tertiary": [
+        "Hidrolizados cítricos",
+        "Especias suaves",
+        "Salinidad"
+      ],
+      "benchmark_appellations": [
+        "Terra Alta (España)",
+        "Priorat (España)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos frescos",
+        "Quesos de cabra"
+      ]
+    },
+    "sommelier_note_es": "Vidiano presenta una estructura equilibrada con acidez vibrante y notas cítricas dominantes que definen su frescura. Es ideal para mariscos debido a su mineralidad y cuerpo medio.",
+    "sommelier_note_en": "Vidiano presents a balanced structure with vibrant acidity and dominant citrus notes that define its freshness. It is ideal for seafood due to its minerality and medium body."
   },
   {
     "id": "vespolina",
@@ -87175,7 +87994,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Nulo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos verdes",
+        "Fresas blancas",
+        "Flor de acacia",
+        "Hierbas frescas"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Madera fina"
+      ],
+      "aromas_tertiary": [
+        "Manzana madura",
+        "Huevo duro",
+        "Minerales"
+      ],
+      "benchmark_appellations": [
+        "Ribera del Duero (España)",
+        "Navarra (España)",
+        "Rioja Alta (España)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos frescos",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Verdil presenta una acidez vibrante y notas cítricas dominantes, con un perfil floral que recuerda sutilmente al Verdejo pero más ligero. Ideal para vinos jóvenes que destacan su frescura mineral y complejidad herbácea en la boca.",
+    "sommelier_note_en": "Verdil exhibits vibrant acidity and dominant citrus notes, with a floral profile reminiscent of Verdejo but lighter in weight. Ideal for young wines highlighting its mineral freshness and herbal complexity on the palate."
   },
   {
     "id": "verdicchio",
@@ -87984,7 +88836,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio a Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Fresa",
+        "Florales sutiles"
+      ],
+      "aromas_secondary": [
+        "Fermentación alcohólica",
+        "Notas terrosas"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Hierbas secas",
+        "Especias maderadas"
+      ],
+      "benchmark_appellations": [
+        "Vinho Verde (Portugal)",
+        "Douro (Portugal)",
+        "Alentejo (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes a la brasa",
+        "Quesos curados",
+        "Gambas y mariscos frescos"
+      ]
+    },
+    "sommelier_note_es": "Tinto Cão aporta estructura tánica notable y acidez vibrante, ideal para vinos de guarda en el norte de Portugal. Su perfil evolutivo muestra notas de frutos rojos que maduran hacia tonos terrosos y especiado.",
+    "sommelier_note_en": "Tinto Cão contributes notable tannic structure and vibrant acidity, ideal for aging wines in northern Portugal. Its evolving profile shows red fruit notes maturing towards earthy and spicy tones."
   },
   {
     "id": "tinta-negra",
@@ -88538,7 +89423,39 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos verdes",
+        "Limón",
+        "Acacia",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Miel sutil"
+      ],
+      "aromas_tertiary": [
+        "Salmuera",
+        "Piedra",
+        "Cera de abeja"
+      ],
+      "benchmark_appellations": [
+        "Madeira DOC (Portugal)",
+        "Vinho da Madeira (IGP)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos frescos",
+        "Postres salados"
+      ]
+    },
+    "sommelier_note_es": "Sercial es la uva base del estilo más seco de Madeira, destacando por su acidez vibrante y notas cítricas dominantes. Su perfil mineral y floral se mantiene elegante incluso tras el proceso de estufado.",
+    "sommelier_note_en": "Sercial forms the backbone of dry Madeira styles, characterized by vibrant acidity and dominant citrus notes. Its mineral and floral profile remains elegant even after the estufa process."
   },
   {
     "id": "schwarzriesling",
@@ -90901,7 +91818,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Floral",
+        "Manzana verde",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel",
+        "Fruta seca"
+      ],
+      "aromas_tertiary": [
+        "Hierbas secas",
+        "Piedra",
+        "Caramelo suave"
+      ],
+      "benchmark_appellations": [
+        "Shiraz (Iran)",
+        "Isfahan (Iran)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la parrilla",
+        "Arroz pilaf",
+        "Carpaccio de cordero"
+      ]
+    },
+    "sommelier_note_es": "Variedad antigua persa con acidez vibrante y notas florales intensas, ideal para vinos blancos secos que evocan el carácter mineral del suelo iraní.",
+    "sommelier_note_en": "Ancient Persian variety featuring vibrant acidity and intense floral notes, perfect for dry white wines that evoke the mineral character of Iranian soils."
   },
   {
     "id": "n-grette",
@@ -90987,7 +91937,43 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Mirtillo",
+        "Cereza negra",
+        "Violeta",
+        "Frutos del bosque"
+      ],
+      "aromas_secondary": [
+        "Especias",
+        "Miel tostada",
+        "Albahaca",
+        "Vainilla"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Hongo",
+        "Terciopelo"
+      ],
+      "benchmark_appellations": [
+        "Cahors (Francia)",
+        "Saint-Mont (Francia)",
+        "Gaillac (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Carne de cordero",
+        "Pato asado",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "La Négrette ofrece una estructura robusta con taninos firmes y acidez vibrante, destacando por notas primarias de frutos del bosque y violetas. Con el tiempo, desarrolla complejidad terciaria de cuero y tabaco, ideal para maridajes con carnes rojas.",
+    "sommelier_note_en": "Négrette presents a robust structure with firm tannins and vibrant acidity, highlighted by primary notes of blackberry and violet. With age, it develops tertiary complexity of leather and tobacco, ideal for pairing with red meats."
   },
   {
     "id": "neuburger",
@@ -91081,7 +92067,41 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio a Completo",
+      "aromas_primary": [
+        "Cítricos",
+        "Pera",
+        "Fresa blanca",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Huevos fritos",
+        "Miel",
+        "Yerba dulce"
+      ],
+      "aromas_tertiary": [
+        "Huevo duro",
+        "Miel tostada",
+        "Mineralidad"
+      ],
+      "benchmark_appellations": [
+        "Wachau (Austria)",
+        "Mosel (Alemania)",
+        "Alsace (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pollo asado",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Neuburger ofrece una estructura equilibrada con acidez vibrante y notas cítricas que evolucionan hacia matices florales y minerales. Ideal para vinos blancos frescos o envejecidos que muestran complejidad sin perder frescura.",
+    "sommelier_note_en": "Neuburger offers a balanced structure with vibrant acidity and citrus notes evolving into floral and mineral nuances. Ideal for fresh white wines or aged ones showing complexity without losing freshness."
   },
   {
     "id": "nero-di-troia",
@@ -92326,7 +93346,43 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Baja",
+      "tannin": "Medio-Alto",
+      "alcohol": "Alto (14-15%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Frambuesa negra",
+        "Cereza",
+        "Mora",
+        "Pasiflora"
+      ],
+      "aromas_secondary": [
+        "Vainilla",
+        "Clavo",
+        "Caramelo",
+        "Especias"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Higos secos",
+        "Tabaco",
+        "Chocolate amargo"
+      ],
+      "benchmark_appellations": [
+        "Nemea (Grecia)",
+        "Patras (Grecia)",
+        "Santorini (Grecia)"
+      ],
+      "ideal_food_pairings": [
+        "Queso azul",
+        "Carnes rojas",
+        "Chocolate negro"
+      ]
+    },
+    "sommelier_note_es": "Mavrodaphne ofrece un perfil dulce y robusto con notas de frutas oscuras y madera, ideal para vinos fortificados o envejecidos que evocan complejidad y cuerpo.",
+    "sommelier_note_en": "Mavrodaphne delivers a robust sweet or dry profile with dark fruit and oak notes, perfect for fortified wines or aged expressions that evoke complexity and body."
   },
   {
     "id": "manto-negro",
@@ -93166,7 +94222,42 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Alto (13-14%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Violeta",
+        "Pimienta negra",
+        "Tomate seco"
+      ],
+      "aromas_secondary": [
+        "Mermelada de cereza",
+        "Especias tostadas",
+        "Hierbas secas"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Tierra húmeda",
+        "Albahaca seca"
+      ],
+      "benchmark_appellations": [
+        "PDO Limnio (Grecia)",
+        "PDO Crete (Grecia)",
+        "PDO Macedonia (Grecia)"
+      ],
+      "ideal_food_pairings": [
+        "Carne a la parrilla",
+        "Quesos curados",
+        "Caza mediterránea"
+      ]
+    },
+    "sommelier_note_es": "Limnio ofrece una estructura robusta con acidez vibrante y taninos finos que evolucionan hacia notas terrosas. Su perfil aromático combina frutos rojos frescos con matices florales y especiados característicos de la isla de Rodas.",
+    "sommelier_note_en": "Limnio exhibits a robust structure with vibrant acidity and fine tannins that evolve towards earthy notes. Its aromatic profile combines fresh red fruits with floral and spicy nuances characteristic of Rhodes island."
   },
   {
     "id": "liatiko",
@@ -94166,7 +95257,39 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Fresa",
+        "Rosa",
+        "Cereza",
+        "Flor blanca"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Fruta seca leve"
+      ],
+      "aromas_tertiary": [
+        "Tierra",
+        "Especias suaves"
+      ],
+      "benchmark_appellations": [
+        "Anjou (Francia)",
+        "Saumur (Francia)",
+        "Touraine (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Ensaladas frescas",
+        "Mariscos ligeros",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Variedad clave en rosados del Loira, aporta acidez vibrante y notas frutales rojas sin amargor. Ideal para vinos jóvenes y frescos.",
+    "sommelier_note_en": "Key variety in Loire rosés, providing vibrant acidity and red fruit notes without bitterness. Ideal for young and fresh wines."
   },
   {
     "id": "gringet",
@@ -94252,7 +95375,39 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Flores blancas",
+        "Cítricos",
+        "Mineral",
+        "Frutos del bosque"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Vainilla ligera"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Especias suaves",
+        "Madera tostada"
+      ],
+      "benchmark_appellations": [
+        "Valais DOC (Suiza)",
+        "Gringet AOC (Suiza)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Aves de corral",
+        "Quesos suizos ligeros"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca autóctona del Valle de la Ródano en Suiza, conocida por sus notas florales y cítricas frescas con un cuerpo medio y acidez equilibrada. Ideal para maridajes con pescados blancos y quesos suizos madurados.",
+    "sommelier_note_en": "Native white variety from the Rhône Valley in Switzerland, known for fresh floral and citrus notes with a medium body and balanced acidity. Ideal for pairing with white fish and aged Swiss cheeses."
   },
   {
     "id": "greco-bianco",
@@ -94338,7 +95493,40 @@
       "blend": 1,
       "monovarietal_pct": 50.0,
       "blend_pct": 50.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Limón",
+        "Pomelo",
+        "Acacia",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Manzana oxidada"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Huevo duro",
+        "Especias cálidas"
+      ],
+      "benchmark_appellations": [
+        "Greco di Tufo DOCG (Italia)",
+        "Avellino DOCG (Italia)",
+        "Campania IGT (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pasta ligera",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca de alta acidez y cuerpo medio, con perfil aromático dominante en cítricos blancos y notas florales de acacia. Requiere maduración para expresar su complejidad mineral y evolución hacia matices terciarios de miel.",
+    "sommelier_note_en": "High-acidity white variety with medium body, featuring a dominant profile of white citrus and acacia floral notes. Requires maturation to express its mineral complexity and evolve towards tertiary honey nuances."
   },
   {
     "id": "grechetto",
@@ -94424,7 +95612,41 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio / Completo",
+      "aromas_primary": [
+        "Cítricos",
+        "Pera",
+        "Fresa blanca",
+        "Acacia"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche",
+        "Huevos de codorniz"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Cera de abeja",
+        "Flor seca"
+      ],
+      "benchmark_appellations": [
+        "Orvieto DOC (Italia)",
+        "Colli Albani DOCG (Italia)",
+        "Grechetto di Orvieto DOC (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pastas cremosas",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca umbra con notable acidez y notas florales de acacia, evolucionando hacia matices minerales y miel en botella.",
+    "sommelier_note_en": "Umbrian white variety with notable acidity and floral acacia notes, evolving towards mineral and honey nuances in bottle."
   },
   {
     "id": "goruli-mtsvane",
@@ -95014,7 +96236,38 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Floral",
+        "Pera",
+        "Limón"
+      ],
+      "aromas_secondary": [
+        "Lías",
+        "Pan tostado"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Fruta seca"
+      ],
+      "benchmark_appellations": [
+        "Navarra DO (España)",
+        "Rioja Alavesa DO (España)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Ensaladas",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca de alta acidez y cuerpo medio-ligero, con notas primarias cítricas y florales que aportan frescura.",
+    "sommelier_note_en": "High-acidity white variety with medium body, featuring primary citrus and floral notes that impart freshness."
   },
   {
     "id": "emir",
@@ -95272,7 +96525,41 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero-Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Manzana verde",
+        "Pera",
+        "Flores blancas"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Madera roble",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Frutos secos",
+        "Cera de abeja"
+      ],
+      "benchmark_appellations": [
+        "Cognac (Francia)",
+        "Armagnac (Francia)",
+        "Limoux (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Aves",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Colombard ofrece una acidez vibrante y aromas cítricos dominantes, ideal para vinos blancos secos o destilados como el Cognac. Su perfil ligero lo hace perfecto para maridajes con pescados y quesos de pasta blanda.",
+    "sommelier_note_en": "Colombard delivers vibrant acidity and dominant citrus aromas, ideal for dry white wines or spirits like Cognac. Its light profile makes it perfect for pairings with seafood and soft cheeses."
   },
   {
     "id": "coda-di-volpe",
@@ -95358,7 +96645,41 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Floral blanco",
+        "Pera",
+        "Limón"
+      ],
+      "aromas_secondary": [
+        "Levadura limpia",
+        "Miel",
+        "Fruta seca leve"
+      ],
+      "aromas_tertiary": [
+        "Mineral",
+        "Salino",
+        "Humedad"
+      ],
+      "benchmark_appellations": [
+        "Abruzzo DOC (Italia)",
+        "Colline Teramane DOCG (Italia)",
+        "Molise DOC (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Pasta con salsas ligeras",
+        "Antipasti mediterráneos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca de alta acidez y carácter floral-cítrico, típica del Abruzzo italiano.",
+    "sommelier_note_en": "High-acid white varietal with a distinct floral-citrus signature, native to the Italian Abruzzo region."
   },
   {
     "id": "clairette-blanche",
@@ -96197,7 +97518,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Flores blancas",
+        "Frutas de hueso",
+        "Hierbas suaves"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Miel ahumada"
+      ],
+      "aromas_tertiary": [
+        "Cera de abeja",
+        "Nuez",
+        "Hiedra"
+      ],
+      "benchmark_appellations": [
+        "Vinho Verde (Portugal)",
+        "Dão (Portugal)",
+        "Alentejo (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos de cabra",
+        "Pastas ligeras"
+      ]
+    },
+    "sommelier_note_es": "Bical destaca por su acidez vibrante y perfil floral, ofreciendo elegancia en vinos blancos portugueses. Su estructura equilibrada lo convierte en un compañero perfecto para mariscos y platos ligeros.",
+    "sommelier_note_en": "Bical stands out for its vibrant acidity and floral profile, offering elegance in Portuguese white wines. Its balanced structure makes it a perfect companion for seafood and light dishes."
   },
   {
     "id": "bianca",
@@ -96757,7 +98111,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Fresa",
+        "Frambuesa",
+        "Cereza",
+        "Flor"
+      ],
+      "aromas_secondary": [
+        "Pan tostado",
+        "Levadura"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tierra",
+        "Especias suaves"
+      ],
+      "benchmark_appellations": [
+        "Alella (España)",
+        "Penedès (España)",
+        "Tarragona (España)"
+      ],
+      "ideal_food_pairings": [
+        "Tapas catalanas",
+        "Carnes a la brasa",
+        "Mariscos"
+      ]
+    },
+    "sommelier_note_es": "Arrufiac aporta color y frescura con notas frutales rojas y acidez vibrante, ideal para vinos jóvenes o crianza corta en barricas de roble.",
+    "sommelier_note_en": "Arrufiac contributes color and freshness with red fruit notes and vibrant acidity, ideal for young wines or short oak aging."
   },
   {
     "id": "arneis",
@@ -97048,7 +98435,40 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Fresa",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Especias",
+        "Vainilla",
+        "Fermentación alcohólica"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tierra",
+        "Madera"
+      ],
+      "benchmark_appellations": [
+        "Vinho Verde (Portugal)",
+        "Douro (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Carnes magras",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Alfrocheiro presenta una acidez vibrante y taninos medios que aportan estructura al cuerpo medio del vino. Sus aromas primarios de frutos rojos y notas florales evolucionan hacia especias y madera en el envejecimiento.",
+    "sommelier_note_en": "Alfrocheiro displays vibrant acidity and medium tannins that provide structure to the medium-bodied wine. Its primary red fruit and floral aromas evolve into spices and wood notes during aging."
   },
   {
     "id": "albar-n-blanco",
@@ -97646,7 +99066,43 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Peso",
+      "aromas_primary": [
+        "Ciruela",
+        "Melocotón",
+        "Flor blanca",
+        "Cítricos"
+      ],
+      "aromas_secondary": [
+        "Miel",
+        "Levadura",
+        "Pasas",
+        "Botrytis"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Mineral",
+        "Cera de abeja",
+        "Dulzura"
+      ],
+      "benchmark_appellations": [
+        "Wachau (Austria)",
+        "Kamptal (Austria)",
+        "Kremstal (Austria)"
+      ],
+      "ideal_food_pairings": [
+        "Pato asado",
+        "Quesos curados",
+        "Cerdo con hierbas"
+      ]
+    },
+    "sommelier_note_es": "Zierfandler ofrece una textura cremosa y alta acidez que equilibra su dulzor natural, evocando ciruelas y flores blancas en sus mejores expresiones. Es el padre del Roter Veltliner y destaca por su complejidad mineral en los viñedos de Wachau.",
+    "sommelier_note_en": "Zierfandler offers a creamy texture and high acidity that balances its natural sweetness, evoking plums and white flowers in its best expressions. It is the parent of Roter Veltliner and stands out for its mineral complexity in Wachau vineyards."
   },
   {
     "id": "zibibbo",
@@ -98279,7 +99735,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Violeta",
+        "Frambuesa negra",
+        "Mirtilo",
+        "Cereza"
+      ],
+      "aromas_secondary": [
+        "Tabaco",
+        "Café tostado",
+        "Especias rojas"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Húmedo de bosque",
+        "Miel oxidada"
+      ],
+      "benchmark_appellations": [
+        "Douro DOC (Portugal)",
+        "Porto (Portugal)",
+        "Vinho Verde DOC (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas asadas",
+        "Quesos curados",
+        "Embutidos"
+      ]
+    },
+    "sommelier_note_es": "Vinhão, frecuentemente sinónimo de Touriga Nacional, ofrece una estructura tánica robusta y acidez vibrante con notas florales intensas y frutales oscuros.",
+    "sommelier_note_en": "Vinhão, often synonymous with Touriga Nacional, offers robust tannic structure and vibrant acidity with intense floral and dark fruit notes."
   },
   {
     "id": "vijiriego",
@@ -98399,7 +99889,42 @@
       "blend": 0,
       "monovarietal_pct": 100.0,
       "blend_pct": 0.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos (limón, pomelo)",
+        "Flores blancas (acacia)",
+        "Fruta de hueso (pera)",
+        "Hierbas finas (tomillo)"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Huevos duros"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Cítricos secos",
+        "Almendra amarga",
+        "Mineral salino"
+      ],
+      "benchmark_appellations": [
+        "Vernaccia di San Gimignano DOCG (Italia)",
+        "Colli Senesi DOC (Italia)",
+        "Vermentino di Gallura DOCG (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos y pescados a la plancha",
+        "Quesos frescos tipo Pecorino Toscano",
+        "Pasta ligera con aceite de oliva"
+      ]
+    },
+    "sommelier_note_es": "La Vernaccia destaca por su notable acidez y notas minerales, evocando cítricos y almendras tostadas. Es ideal para maridajes fríos que resalten su frescura y elegancia.",
+    "sommelier_note_en": "Vernaccia stands out for its notable acidity and mineral notes, evoking citrus and toasted almonds. It is ideal for cold pairings that highlight its freshness and elegance."
   },
   {
     "id": "vernaccia-di-oristano",
@@ -99152,7 +100677,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Manzana verde",
+        "Pera",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nuez",
+        "Fruta seca oxidativa"
+      ],
+      "benchmark_appellations": [
+        "Cognac (Francia)",
+        "Armagnac (Francia)",
+        "Loire Valley (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Queso de cabra",
+        "Ensaladas ligeras"
+      ]
+    },
+    "sommelier_note_es": "Variedad de alta acidez y bajo tanino, fundamental para la destilación de cognac pero también produce vinos blancos secos frescos. Presenta aromas primarios cítricos y florales que evolucionan hacia notas tostadas en barrica.",
+    "sommelier_note_en": "High acidity and low tannin profile, essential for Cognac distillation yet also yielding fresh dry whites. Exhibits primary citrus and floral notes evolving into toasted characteristics upon oak aging."
   },
   {
     "id": "t-lia",
@@ -99944,7 +101503,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Floral",
+        "Peach",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Nuez",
+        "Cítrico seco"
+      ],
+      "benchmark_appellations": [
+        "DO Valdepeñas (España)",
+        "DO Ribera del Guadiana (España)",
+        "Jerez-Xérès-Sherry (España)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos",
+        "Tapas de aceite"
+      ]
+    },
+    "sommelier_note_es": "La Trajadura ofrece frescura cítrica y notas florales con una acidez vibrante que equilibra su cuerpo medio, ideal para vinos blancos jóvenes o crianza sobre lías. Su perfil mineral la distingue dentro del panorama vitivinícola español.",
+    "sommelier_note_en": "The Trajadura delivers vibrant citrus freshness and floral notes balanced by medium body acidity, perfect for young whites or lees-aged styles. Its mineral signature distinguishes it within the Spanish wine landscape."
   },
   {
     "id": "tozot",
@@ -100733,7 +102325,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Completo",
+      "aromas_primary": [
+        "Cereza",
+        "Frambuesa",
+        "Flor de cerezo",
+        "Notas herbáceas"
+      ],
+      "aromas_secondary": [
+        "Pan tostado",
+        "Especias rojas",
+        "Vainilla (si barrica)"
+      ],
+      "aromas_tertiary": [
+        "Tierra húmeda",
+        "Cuero",
+        "Tabaco fino"
+      ],
+      "benchmark_appellations": [
+        "Prigorje (Croacia)",
+        "Zagorje (Croacia)",
+        "Croatia IGP"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas asadas",
+        "Caza",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad autóctona croata de piel gruesa y color negro intenso. Ofrece un equilibrio entre acidez vibrante y taninos suaves que evolucionan hacia notas terrosas en barrica.",
+    "sommelier_note_en": "Croatian indigenous variety with thick skin and deep black color. Offers a balance between vibrant acidity and soft tannins that evolve into earthy notes in barrel aging."
   },
   {
     "id": "tempranillo-blanco",
@@ -102075,7 +103701,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Nulo / Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio-Ligero",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Manzana verde",
+        "Flores blancas",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Pan tostado",
+        "Brioche suave"
+      ],
+      "aromas_tertiary": [
+        "Miel oxidada",
+        "Cítricos secos",
+        "Almendra tostada"
+      ],
+      "benchmark_appellations": [
+        "PDO Attica (Grecia)",
+        "PDO Paros (Grecia)",
+        "PDO Nemea (Grecia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la plancha",
+        "Mariscos frescos",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Savatiano ofrece una acidez vibrante y notas cítricas dominantes con un perfil mineral distintivo. Ideal para vinos jóvenes que resaltan su frescura sin necesidad de crianza prolongada.",
+    "sommelier_note_en": "Savatiano delivers vibrant acidity and dominant citrus notes with a distinct mineral profile. Best suited for young wines that highlight freshness without requiring extended aging."
   },
   {
     "id": "savagnin-rose",
@@ -102975,7 +104635,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Fruta de hueso",
+        "Flores blancas",
+        "Mineralidad"
+      ],
+      "aromas_secondary": [
+        "Levadura brioche",
+        "Vainilla ligera"
+      ],
+      "aromas_tertiary": [
+        "Miel tostada",
+        "Especias suaves",
+        "Cera de abeja"
+      ],
+      "benchmark_appellations": [
+        "Wachau (Austria)",
+        "Kamptal (Austria)",
+        "Kremstal (Austria)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pollo asado",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca austriaca de cuerpo medio con acidez vibrante y notas primarias de cítricos y fruta de hueso. Requiere maduración en barrica para desarrollar complejidad terciaria de miel y especias.",
+    "sommelier_note_en": "Austrian white variety with medium body, vibrant acidity, and primary notes of citrus and stone fruit. Needs barrel aging to develop tertiary complexity of honey and spices."
   },
   {
     "id": "roter-veltliner",
@@ -103035,7 +104728,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta / Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13.5%)",
+      "body": "Medio-Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Pera verde",
+        "Fresas blancas",
+        "Floral"
+      ],
+      "aromas_secondary": [
+        "Miel",
+        "Hueva de huevo",
+        "Yerba dulce"
+      ],
+      "aromas_tertiary": [
+        "Especiado",
+        "Mineral",
+        "Caramelo suave"
+      ],
+      "benchmark_appellations": [
+        "Wachau (Austria)",
+        "Kamptal (Austria)",
+        "Baden (Alemania)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Pollo a la plancha",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca austriaca de alta acidez y cuerpo medio, con notas primarias cítricas y florales que evolucionan hacia matices minerales envejecidos. Ideal para vinos secos vibrantes.",
+    "sommelier_note_en": "Austrian white variety with high acidity and medium body, featuring primary citrus and floral notes that evolve into mineral nuances when aged. Ideal for vibrant dry wines."
   },
   {
     "id": "romorantin",
@@ -103095,7 +104822,39 @@
       "blend": 0,
       "monovarietal_pct": 100.0,
       "blend_pct": 0.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Nulo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Piedra mojada",
+        "Cítricos verdes",
+        "Fresas blancas",
+        "Flores blancas"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Higos secos",
+        "Especias finas"
+      ],
+      "benchmark_appellations": [
+        "Sancerre (Francia)",
+        "Pouilly-Fumé (Francia)",
+        "Menetou-Salon (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Queso de cabra",
+        "Aves blancas",
+        "Mariscos frescos"
+      ]
+    },
+    "sommelier_note_es": "Variedad noble del Sancerre con acidez vibrante y notas minerales distintivas que evocan pizarra húmeda. Requiere maduración cuidadosa para evitar oxidación prematura.",
+    "sommelier_note_en": "Noble variety of the Sancerre with vibrant acidity and distinctive mineral notes evoking wet slate. Requires careful maturation to avoid premature oxidation."
   },
   {
     "id": "robola",
@@ -104267,7 +106026,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Florales",
+        "Pera",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel",
+        "Huevos de codorniz"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Higos",
+        "Miel oxidada"
+      ],
+      "benchmark_appellations": [
+        "Pošip DOP (Croacia)",
+        "Korčula DOP",
+        "Hvar DOP"
+      ],
+      "ideal_food_pairings": [
+        "Pescado fresco",
+        "Mariscos",
+        "Quesos de cabra"
+      ]
+    },
+    "sommelier_note_es": "Pošip destaca por su acidez vibrante y notas florales de acacia, evolucionando hacia matices apiricos y minerales. Es un vino blanco elegante ideal para mariscos y pescados blancos.",
+    "sommelier_note_en": "Pošip stands out for its vibrant acidity and floral acacia notes, evolving towards apricot and mineral nuances. It is an elegant white wine perfect for seafood and white fish."
   },
   {
     "id": "portugizac",
@@ -108994,7 +110787,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Florales",
+        "Peach",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Sal marina",
+        "Flores secas"
+      ],
+      "benchmark_appellations": [
+        "Istra (Croacia)",
+        "Kvarner (Croacia)",
+        "Collio Goriziano (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos frescos",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca istriana con alta acidez y notas florales intensas, ideal para vinos jóvenes o crianza breve.",
+    "sommelier_note_en": "Istrian white variety with high acidity and intense floral notes, perfect for young wines or short aging."
   },
   {
     "id": "malvas-a-rosada",
@@ -109354,7 +111180,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Jazmín",
+        "Limón",
+        "Pimienta blanca",
+        "Fresa"
+      ],
+      "aromas_secondary": [
+        "Huevos de codorniz",
+        "Miel",
+        "Levadura"
+      ],
+      "aromas_tertiary": [
+        "Caramelo",
+        "Nuez",
+        "Flor seca"
+      ],
+      "benchmark_appellations": [
+        "Rías Baixas (España)",
+        "Monterrei (España)",
+        "Valdeorras (España)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Pescado blanco",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "Variedad gallega de alta acidez y notas florales intensas como jazmín y limón, ideal para mariscos frescos. Requiere vendimia temprana para preservar su carácter vibrante y aromático.",
+    "sommelier_note_en": "Aromatic Galician variety with high acidity and intense floral notes like jasmine and lemon, ideal for fresh seafood. Requires early harvest to preserve its vibrant and aromatic character."
   },
   {
     "id": "loureira-tinta",
@@ -110772,7 +112632,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándano",
+        "Floral"
+      ],
+      "aromas_secondary": [
+        "Especias rojas",
+        "Vainilla",
+        "Alcohol limpio"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Tierra",
+        "Frutos secos"
+      ],
+      "benchmark_appellations": [
+        "Tokaj (Hungría)",
+        "Villány (Hungría)",
+        "Eger (Hungría)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas",
+        "Quesos curados",
+        "Platos de caza"
+      ]
+    },
+    "sommelier_note_es": "Juhfark ofrece una estructura equilibrada con acidez vibrante y notas frutales primarias intensas que evolucionan hacia matices especiados en barrica. Ideal para maridajes con carnes rojas o quesos curados.",
+    "sommelier_note_en": "Juhfark offers a balanced structure with vibrant acidity and intense primary fruity notes that evolve into spicy nuances when aged in oak. Ideal for pairing with red meats or aged cheeses."
   },
   {
     "id": "juan-garc-a",
@@ -111379,7 +113273,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio-Alto (13-14%)",
+      "body": "Medio-Completo",
+      "aromas_primary": [
+        "Limón",
+        "Pera",
+        "Acacia",
+        "Minerales"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Higos secos",
+        "Sal marina",
+        "Hierbas"
+      ],
+      "benchmark_appellations": [
+        "Istra (Croacia)",
+        "Premantura (Croacia)",
+        "Soča (Eslovenia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la parrilla",
+        "Mariscos frescos",
+        "Queso de cabra"
+      ]
+    },
+    "sommelier_note_es": "El Grk destaca por su acidez vibrante y notas minerales que evocan el mar Adriático, con un perfil aromático de cítricos y flores blancas. Es una variedad versátil que mantiene frescura incluso en vinos de guarda.",
+    "sommelier_note_en": "Grk stands out for its vibrant acidity and mineral notes reminiscent of the Adriatic Sea, with an aromatic profile of citrus and white flowers. It is a versatile variety that maintains freshness even in aged wines."
   },
   {
     "id": "grillo",
@@ -113107,7 +115034,41 @@
       "blend": 0,
       "monovarietal_pct": 100.0,
       "blend_pct": 0.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Flores blancas",
+        "Cítricos",
+        "Miel",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Especias suaves",
+        "Fruta desecada"
+      ],
+      "aromas_tertiary": [
+        "Cera de abeja",
+        "Humedad mineral",
+        "Nuez"
+      ],
+      "benchmark_appellations": [
+        "Anjou (Francia)",
+        "Saumur (Francia)",
+        "Cognac (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos y crustáceos",
+        "Quesos de cabra curados",
+        "Pollo a la plancha"
+      ]
+    },
+    "sommelier_note_es": "Variedad clásica del Loira con acidez vibrante y cuerpo medio, ideal para vinos secos frescos o bases espirituosas como el Cognac.",
+    "sommelier_note_en": "Classic Loire variety with vibrant acidity and medium body, ideal for dry fresh wines or base spirits like Cognac."
   },
   {
     "id": "fogoneu",
@@ -113688,7 +115649,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Ligero",
+      "aromas_primary": [
+        "Cítricos frescos",
+        "Floral blanco",
+        "Pera",
+        "Manzana verde"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Huevos de codorniz",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Fruta seca",
+        "Almendras amargas"
+      ],
+      "benchmark_appellations": [
+        "Falanghina del Sannio DOC (Italia)",
+        "Falanghina del Benevento DOC (Italia)",
+        "Campania DOC (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco fresco",
+        "Mariscos al vapor",
+        "Pastas con salsa de tomate ligero"
+      ]
+    },
+    "sommelier_note_es": "Fresca y aromática, con notas florales y cítricas que evocan el Mediterráneo; ideal para mariscos y pastas ligeras.",
+    "sommelier_note_en": "Fresh and aromatic, with floral and citrus notes evoking the Mediterranean; ideal for seafood and light pasta dishes."
   },
   {
     "id": "estaladi-a",
@@ -114023,7 +116018,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Pera",
+        "Fresa blanca",
+        "Floral"
+      ],
+      "aromas_secondary": [
+        "Miel",
+        "Especias suaves",
+        "Hortalizas blancas"
+      ],
+      "aromas_tertiary": [
+        "Mineral",
+        "Aceite de oliva",
+        "Caramelo tostado"
+      ],
+      "benchmark_appellations": [
+        "Dão DOC (Portugal)",
+        "Vinho Verde DOC (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos de cabra",
+        "Aves blancas"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca noble del Dão y Vinho Verde, destacando por su notable acidez y perfil mineral con notas florales y frutales. Requiere maduración en barrica para desarrollar complejidad sin perder frescura.",
+    "sommelier_note_en": "Noble white variety from Dão and Vinho Verde, distinguished by notable acidity and a mineral profile with floral and fruity notes. Requires barrel aging to develop complexity without losing freshness."
   },
   {
     "id": "elbling",
@@ -114203,7 +116231,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Cítricos verdes",
+        "Pera",
+        "Fresa blanca",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Hueva de huevo",
+        "Yerba",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Mineral",
+        "Salado",
+        "Cristalino"
+      ],
+      "benchmark_appellations": [
+        "Navarra (España)",
+        "Rioja (Historia)",
+        "País Vasco"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Ensaladas con aceite de oliva",
+        "Pescado blanco a la plancha"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca autóctona de Navarra y Rioja, conocida por su alta acidez y perfil cítrico-frutal. Se utiliza principalmente en vinos blancos jóvenes o como base para rosados.",
+    "sommelier_note_en": "Native white variety from Navarra and Rioja, noted for high acidity and citrus-fruit profile. Primarily used in young whites or as a base for rosés."
   },
   {
     "id": "dunaj",
@@ -115291,7 +117353,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cereza",
+        "Fresa",
+        "Flor blanca",
+        "Tomate seco"
+      ],
+      "aromas_secondary": [
+        "Especias de panadería",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Tierra húmeda",
+        "Hongo",
+        "Fruta desecada"
+      ],
+      "benchmark_appellations": [
+        "Valais DOC (Suiza)",
+        "Cornalin de la Vallée AOC (Suiza)",
+        "Crans-Montana (Suiza)"
+      ],
+      "ideal_food_pairings": [
+        "Caza",
+        "Pollo asado",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "El Cornalin es una variedad roja suiza del Valle de Ródano, reconocida por sus notas frutales rojas y mineralidad distintiva. Requiere maduración para desarrollar complejidad sin perder su frescura natural.",
+    "sommelier_note_en": "Cornalin is a red Swiss variety from the Rhône Valley, known for its distinctive red fruit notes and minerality. It requires maturity to develop complexity while retaining its natural freshness."
   },
   {
     "id": "completer",
@@ -115771,7 +117866,41 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cereza",
+        "Fresa",
+        "Violeta",
+        "Tomate"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Especias suaves",
+        "Madera ligera"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Hierbas",
+        "Tierra"
+      ],
+      "benchmark_appellations": [
+        "Cesanese del Piglio DOCG (Italia)",
+        "Colli Albani DOCG (Italia)",
+        "Marino DOC (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pasta con ragù",
+        "Carne a la brasa",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "El Cesanese Comune destaca por su acidez vibrante y notas florales de violeta que aportan elegancia. Con el tiempo, revela matices terrosos y de cuero sin perder frescura.",
+    "sommelier_note_en": "Cesanese Comune stands out for its vibrant acidity and floral violet notes that add elegance. With time, it reveals earthy and leather nuances without losing freshness."
   },
   {
     "id": "cerseial",
@@ -116648,7 +118777,39 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándanos",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Especias",
+        "Levadura tostada"
+      ],
+      "aromas_tertiary": [
+        "Tierra",
+        "Tabaco",
+        "Cuero"
+      ],
+      "benchmark_appellations": [
+        "Chianti Classico DOCG (Toscana)",
+        "Vino Nobile di Montepulciano DOCG (Toscana)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas a la parrilla",
+        "Pastas con salsa de tomate",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Caprettone es una variedad tinta antigua de Toscana, conocida por aportar cuerpo y estructura equilibrada a las mezclas tradicionales del Chianti. Sus notas aromáticas evocan frutos rojos frescos con matices terrosos que envejecen bien en barrica.",
+    "sommelier_note_en": "Caprettone is an ancient Tuscan red variety, known for adding body and balanced structure to traditional Chianti blends. Its aromatic profile evokes fresh red fruits with earthy nuances that age well in oak."
   },
   {
     "id": "camaralet",
@@ -116708,7 +118869,39 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Floral",
+        "Pera verde",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Brioche suave"
+      ],
+      "aromas_tertiary": [
+        "Higos secos",
+        "Citrus confitado",
+        "Miel"
+      ],
+      "benchmark_appellations": [
+        "Navarra DO (España)",
+        "Rioja DOCa (España)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos de cabra",
+        "Ensaladas con aceite de oliva"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca autóctona de Navarra destacando por su acidez vibrante y perfil floral limpio. Requiere maduración sobre lías para desarrollar complejidad sin perder frescura.",
+    "sommelier_note_en": "Native white variety from Navarra, distinguished by vibrant acidity and a clean floral profile. Requires lees aging to develop complexity without losing freshness."
   },
   {
     "id": "cabinda",
@@ -117462,7 +119655,39 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Fresa",
+        "Rosa silvestre",
+        "Cereza",
+        "Lavanda"
+      ],
+      "aromas_secondary": [
+        "Pan tostado",
+        "Miel suave"
+      ],
+      "aromas_tertiary": [
+        "Tierra húmeda",
+        "Especias cálidas"
+      ],
+      "benchmark_appellations": [
+        "Ajaccio (Córcega)",
+        "Patrimonio (Córcega)",
+        "Sardinia DOC"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la parrilla",
+        "Queso de cabra curado",
+        "Carne magra asada"
+      ]
+    },
+    "sommelier_note_es": "El Braquet presenta una acidez vibrante y notas frutales rojas frescas, características de las viñas de Córcega. Su estructura equilibrada lo hace ideal para maridajes con pescados y quesos curados.",
+    "sommelier_note_en": "The Braquet presents vibrant acidity and fresh red fruit notes, characteristic of Corsican vines. Its balanced structure makes it ideal for pairings with fish and aged cheeses."
   },
   {
     "id": "brachetto",
@@ -117882,7 +120107,43 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio-Alto (18-20%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Cítricos",
+        "Flores blancas",
+        "Frutas de hueso",
+        "Miel"
+      ],
+      "aromas_secondary": [
+        "Pasas",
+        "Almendra",
+        "Caramelo",
+        "Azúcar quemado"
+      ],
+      "aromas_tertiary": [
+        "Nuez tostada",
+        "Cuero",
+        "Vainilla",
+        "Oxidación noble"
+      ],
+      "benchmark_appellations": [
+        "Madeira (Portugal)",
+        "Azores - Pico (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Queso azul",
+        "Foie gras",
+        "Postres de chocolate",
+        "Carnes ahumadas"
+      ]
+    },
+    "sommelier_note_es": "Variedad autóctona de Madeira con acidez vibrante que equilibra su dulzor residual y alcohol elevado tras la fortificación. Notas oxidativas complejas evolucionan hacia maderización noble y frutos secos tostados.",
+    "sommelier_note_en": "Native to Madeira with vibrant acidity balancing residual sweetness and high alcohol post-fortification. Complex oxidative notes evolve into noble maderization and toasted nuts."
   },
   {
     "id": "blauer-zweigelt",
@@ -118242,7 +120503,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Nulo / Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Floral",
+        "Pera verde",
+        "Fresa blanca"
+      ],
+      "aromas_secondary": [
+        "Huevos de codorniz",
+        "Miel",
+        "Yerba"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Dulce oxidado",
+        "Caramelo"
+      ],
+      "benchmark_appellations": [
+        "DOC Pantelleria (Italia)",
+        "IGP Sicilia (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Pastas ligeras",
+        "Postres de fruta"
+      ]
+    },
+    "sommelier_note_es": "Biancolella aporta frescura y acidez vibrante a los vinos sicilianos. Destaca por notas florales y cítricas que equilibran la dulzura en estilos passito.",
+    "sommelier_note_en": "Biancolella contributes vibrant acidity and freshness to Sicilian wines. It stands out for floral and citrus notes that balance sweetness in passito styles."
   },
   {
     "id": "bianchetta",
@@ -118363,7 +120657,39 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Citrus (limón, pomelo)",
+        "Floral (acacia, jazmín)",
+        "Mineral (piedra húmeda)"
+      ],
+      "aromas_secondary": [
+        "Hueso blanco",
+        "Manzana verde",
+        "Flor de melocotón"
+      ],
+      "aromas_tertiary": [
+        "Miel tostada",
+        "Sal marina",
+        "Nuez"
+      ],
+      "benchmark_appellations": [
+        "Ribeiro (Galicia)",
+        "Valdeorras (Galicia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos y crustáceos",
+        "Pescado blanco a la plancha",
+        "Quesos frescos de cabra"
+      ]
+    },
+    "sommelier_note_es": "Bermejuela ofrece vinos blancos con alta acidez y cuerpo medio, destacando por notas florales y cítricas frescas. Ideal para mariscos, aporta frescura y complejidad mineral en la boca.",
+    "sommelier_note_en": "Bermejuela delivers white wines with high acidity and medium body, standing out for fresh floral and citrus notes. Ideal for seafood, it adds freshness and mineral complexity on the palate."
   },
   {
     "id": "belokranjec-ptp",
@@ -119208,7 +121534,39 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (12-13%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Fresa",
+        "Flor"
+      ],
+      "aromas_secondary": [
+        "Panadería",
+        "Levadura roja"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Tierra",
+        "Especias"
+      ],
+      "benchmark_appellations": [
+        "Vinho Verde (Portugal)",
+        "Douro (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la brasa",
+        "Mariscos frescos",
+        "Carnes magras"
+      ]
+    },
+    "sommelier_note_es": "La Avesso presenta una acidez vibrante y taninos presentes, con un perfil aromático de frutos rojos y notas florales que evolucionan hacia maderas finas en barrica.",
+    "sommelier_note_en": "Avesso displays vibrant acidity and present tannins, with a red fruit and floral aromatic profile that evolves towards fine oak notes in barrel."
   },
   {
     "id": "aubin-blanc",
@@ -119509,7 +121867,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo / Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Flores blancas",
+        "Frutas de hueso",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura tostada",
+        "Vainilla"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Especias",
+        "Madera seca"
+      ],
+      "benchmark_appellations": [
+        "Alentejo (Portugal)",
+        "Borba (Portugal)",
+        "Palmela (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado a la brasa",
+        "Mariscos frescos",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca del Alentejo con acidez vibrante y notas florales de acacia. Ideal para vinos frescos o envejecidos en barrica que muestran matices minerales.",
+    "sommelier_note_en": "Alentejo white variety with vibrant acidity and acacia floral notes. Ideal for fresh wines or barrel-aged expressions showing mineral nuances."
   },
   {
     "id": "ansonica",
@@ -120083,7 +122474,43 @@
       "blend": 0,
       "monovarietal_pct": 100.0,
       "blend_pct": 0.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo-Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Fresa",
+        "Rosa",
+        "Cereza",
+        "Florales"
+      ],
+      "aromas_secondary": [
+        "Miel",
+        "Pasas",
+        "Especias",
+        "Melocotón"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Nuez",
+        "Caramelo",
+        "Tabaco"
+      ],
+      "benchmark_appellations": [
+        "Colli Bolognesi DOC (Italia)",
+        "Aleatico di Castellina DOC (Italia)",
+        "Ribera del Duero Aleatico (España)"
+      ],
+      "ideal_food_pairings": [
+        "Postres de chocolate",
+        "Quesos curados",
+        "Frutas secas"
+      ]
+    },
+    "sommelier_note_es": "Variedad tintorera aromática con notas frutales rojas y florales predominantes, ideal para vinos dulces o pasitos. Estructura suave que permite un envejecimiento elegante con matices de miel y especias.",
+    "sommelier_note_en": "Aromatic teinturier variety featuring prominent red fruit and floral notes, best suited for sweet or passito styles. Soft structure allows elegant aging with nuances of honey and spices."
   },
   {
     "id": "alca-n",
@@ -120263,7 +122690,40 @@
       "blend": 1,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cereza",
+        "Frambuesa",
+        "Violeta",
+        "Tierra"
+      ],
+      "aromas_secondary": [
+        "Pan tostado",
+        "Especias rojas"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Madera de roble"
+      ],
+      "benchmark_appellations": [
+        "Monterrei (España)",
+        "Valdeorras (España)",
+        "Ribeira Sacra (España)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas a la brasa",
+        "Mariscos gallegos",
+        "Queso curado"
+      ]
+    },
+    "sommelier_note_es": "Variedad roja gallega de baja producción, con acidez vibrante y perfil frutal similar a la Mencía pero con notas florales distintivas. Requiere maduración para suavizar taninos y desarrollar complejidad terciaria.",
+    "sommelier_note_en": "Rare Galician red variety with vibrant acidity and fruit profile akin to Mencía but with distinct floral notes. Requires maturation to soften tannins and develop tertiary complexity."
   },
   {
     "id": "alarije",
@@ -120882,7 +123342,41 @@
       "blend": 2,
       "monovarietal_pct": 50.0,
       "blend_pct": 50.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Alto",
+      "alcohol": "Medio-Alto (13.5-14.5%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Cereza negra",
+        "Arándano",
+        "Ciruela",
+        "Violeta"
+      ],
+      "aromas_secondary": [
+        "Especias de roble",
+        "Canela",
+        "Almendras tostadas"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Hierbas secas"
+      ],
+      "benchmark_appellations": [
+        "Vranje (Serbia)",
+        "Pelagonia (Macedonia)",
+        "Dalmatia (Croacia)"
+      ],
+      "ideal_food_pairings": [
+        "Carne roja a la parrilla",
+        "Cazuela de caza",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Vranac ofrece un cuerpo robusto con taninos firmes y notas primarias intensas de frutas negras. Requiere maduración para suavizar su estructura y desarrollar complejidad terciaria.",
+    "sommelier_note_en": "Vranac presents a robust body with firm tannins and intense primary notes of black fruits. It requires aging to soften its structure and develop tertiary complexity."
   },
   {
     "id": "prokupac",
@@ -123068,6 +125562,40 @@
       "blend": 1,
       "monovarietal_pct": 50.0,
       "blend_pct": 50.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero-Medio",
+      "aromas_primary": [
+        "Cítricos",
+        "Manzana verde",
+        "Pera",
+        "Flores blancas"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Madera roble",
+        "Huevo duro"
+      ],
+      "aromas_tertiary": [
+        "Miel",
+        "Frutos secos",
+        "Cera de abeja"
+      ],
+      "benchmark_appellations": [
+        "Cognac (Francia)",
+        "Armagnac (Francia)",
+        "Limoux (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos",
+        "Aves",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Colombard ofrece una acidez vibrante y aromas cítricos dominantes, ideal para vinos blancos secos o destilados como el Cognac. Su perfil ligero lo hace perfecto para maridajes con pescados y quesos de pasta blanda.",
+    "sommelier_note_en": "Colombard delivers vibrant acidity and dominant citrus aromas, ideal for dry white wines or spirits like Cognac. Its light profile makes it perfect for pairings with seafood and soft cheeses."
   }
 ]
