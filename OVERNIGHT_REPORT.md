@@ -1,11 +1,11 @@
 # 🍷 WINE³ai — Informe de Generación Nocturna (LM Studio)
 
-- **Fecha y hora de finalización:** 2026-11-25 16:15:30
+- **Fecha y hora de finalización:** 2026-11-25 22:41:31
 - **Consumo de tokens en la nube:** **0 tokens** (100% inferencia local GPU en Apple Silicon)
-- **Total tokens procesados localmente:** **614,942 tokens**
+- **Total tokens procesados localmente:** **244,960 tokens**
 - **Total artículos técnicos generados:** 403
 - **Total fichas de examen generadas:** 564
-- **Total perfiles de uvas generados:** 396
+- **Total perfiles de uvas generados:** 460
 
 ## 1. Artículos Nuevos de WINEp3dIA
 
@@ -1378,3 +1378,67 @@
 - **Malbo Gentile**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de cabra, Estofados de caza
 - **Malvasia di Candia Aromatica**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Frutos de mar frescos, Quesos frescos y florales, Pastas con salsas ligeras
 - **Malvasia di Lipari**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Frutos de mar, Pastas frescas con salsa blanca, Postres ligeros
+- **Nero d'Avola**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carne roja a la parrilla, Cazuela de caza, Quesos curados
+- **Loin de l Oeil**: Acidez: Media | Tanino: Medio | Maridaje: Pavo asado, Cono de caza, Setas a la plancha
+- **César**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos, Ensaladas frescas, Quesos frescos
+- **Hebén**: Acidez: Alta | Tanino: Nulo / Bajo | Maridaje: Pescado blanco, Quesos frescos, Ensaladas de verano
+- **Uva de Rey**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Tapas de marisco, Arroz con leche, Quesos frescos
+- **Cagnulari**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pasta con salsas ligeras, Aves de caza, Quesos curados
+- **Guardavalle**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la brasa, Quesos curados de oveja, Estofados de caza
+- **Magliocco Dolce**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pasta con salsa de tomate, Carne magra a la parrilla, Quesos frescos
+- **Malvasia Puntinata**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pasta con marisco, Quesos frescos
+- **Mantonico**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Bistecca alla Fiorentina, Pasta con salsa de tomate, Quesos curados
+- **Mayolet**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Carnes rojas a la brasa, Setas y quesos curados, Pescado blanco salmón
+- **Montuni**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos y pescados blancos, Ensaladas frescas, Quesos de cabra
+- **Moscato di Scanzo**: Acidez: Alta | Tanino: Medio | Maridaje: Queso azul añejo, Foie gras ahumado, Chocolate negro 70%
+- **Nascetta di Novello**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Carpaccio de cordero, Queso fresco
+- **Nero Buono**: Acidez: Media | Tanino: Medio | Maridaje: Pasta con ragù, Carnes a la brasa, Pizza siciliana
+- **Neyret**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Caza, Carne de cordero asada, Quesos curados fuertes
+- **Nosiola**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos de cabra
+- **Ortrugo**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Pastas ligeras
+- **Passerina**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Ceviche, Tacos al pastor
+- **Pecorino d'Abruzzo**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Pastas con salsas ligeras
+- **Pedevenda**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pollo a la brasa, Carne magra con hierbas, Setas salteadas
+- **Perricone**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carne roja asada, Cazuela de caza, Quesos curados
+- **Petit Rouge**: Acidez: Media | Tanino: Bajo | Maridaje: Pescado blanco, Carnes a la plancha, Quesos frescos
+- **Pignoletto**: Acidez: Alta / Media-Alta | Tanino: Nulo / Bajo | Maridaje: Pasta con salsas cremosas, Mariscos frescos, Quesos de cabra
+- **Prié Blanc**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos frescos, Quesos de cabra, Pato confitado
+- **Raboso Piave**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Quesos duros, Carne de caza, Pasta con salsa fuerte
+- **Raboso Veronese**: Acidez: Alta | Tanino: Bajo | Maridaje: Queso duro curado, Carnes asadas, Risotto de setas
+- **Rebo**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pescado blanco, Carnes magras, Quesos frescos
+- **Rossese di Dolceacqua**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pescado a la brasa, Carnes rojas magras, Quesos frescos
+- **Roussette d'Ayze**: Acidez: Alta | Tanino: Nulo | Maridaje: Mariscos, Queso de cabra, Aves blancas
+- **Ruchè di Castagnole**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Trufas blancas, Carnes magras, Quesos curados
+- **Sciaglin**: Acidez: Alta | Tanino: Nulo | Maridaje: Pescados blancos, Antipasti friulanos, Carpaccio de cordero
+- **Sgavetta**: Acidez: Media / Alta | Tanino: Medio | Maridaje: Salumi sicilianos, Pasta al pomodoro, Carne a la brasa
+- **Tazzelenghe Friulano**: Acidez: Media-Alta | Tanino: Nulo | Maridaje: Pescado blanco a la plancha, Risotto con mariscos, Quesos frescos de cabra
+- **Terrano**: Acidez: Alta | Tanino: Medio | Maridaje: Carpaccio de cordero, Pasta con salsa de tomate, Quesos frescos
+- **Tintilia del Molise**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Cordero asado, Carne de caza, Quesos curados
+- **Trebbiano d'Abruzzo**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Pastas frescas, Antipasti mediterráneos
+- **Trebbiano di Soave**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos y pescados blancos, Pastas frescas con salsas ligeras, Quesos de cabra
+- **Trebbiano Spoletino**: Acidez: Alta | Tanino: Nulo | Maridaje: Pescado blanco al horno, Pastas con salsas ligeras, Quesos frescos de cabra
+- **Uva Longanesi**: Acidez: Media | Tanino: Bajo | Maridaje: Pescado blanco, Pastas frescas, Antipasti mediterráneos
+- **Verdeca**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Ensaladas de verano
+- **Verduzzo Friulano**: Acidez: Alta / Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos curados suaves, Carnes blancas a la parrilla
+- **Verduzzo Trevigiano**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos curados, Carnes blancas a la plancha
+- **Vespolina di Gattinara**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carne roja asada, Quesos curados, Setas y trufas
+- **Vien de Nus**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco fresco, Queso de cabra, Ensaladas ligeras
+- **Vitouska del Carso**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de cabra, Cazador y setas
+- **Araux**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Quesos frescos, Platos de marisco
+- **Aramon Noir**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Tapas mediterráneas, Carnes a la brasa, Quesos frescos
+- **Aubun**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Ensaladas de verano, Quesos de cabra
+- **Auxerrois Blanc**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Pescado blanco al vapor
+- **Baco Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Ensaladas de verano
+- **Bébian**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Jamón ibérico, Carnes de caza, Quesos curados
+- **Béquignol**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Pollo asado, Caza menor, Quesos de cabra
+- **Blanc Dame**: Acidez: Media | Tanino: Bajo | Maridaje: Pescado blanco, Quesos frescos, Mariscos
+- **Bouchalès**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos y pescados blancos, Quesos frescos de cabra, Ensaladas con aceite de oliva
+- **Brun Argenté**: Acidez: Media | Tanino: Bajo a Medio | Maridaje: Quesos de cabra, Setas salteadas, Pollo a la plancha
+- **Camaralet de Lasseube**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Mariscos frescos, Cordero asado, Quesos de cabra curados
+- **Castets de Bordeaux**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados, Platos de caza
+- **Chasan**: Acidez: Media-Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la parrilla, Caza asada, Quesos curados
+- **Chenanson**: Acidez: Media | Tanino: Medio | Maridaje: Pollo asado, Caza ligera, Quesos de cabra
+- **Clairette Blanche**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Aves blancas
+- **Claverie**: Acidez: Media | Tanino: Bajo / Medio | Maridaje: Pollo asado, Setas a la plancha, Queso de cabra suave
+- **Corbeau (Douce Noire)**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pollo a la plancha, Quesos de cabra suaves, Carpaccio de ternera
+- **Courbu Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Aves a la plancha
