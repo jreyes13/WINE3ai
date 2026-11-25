@@ -8,8 +8,8 @@
 
 ```
 Pilar I:   WINE³ Maps (GIS & Köppen)       [████████████████████] 100% COMPLETADO
-Pilar II:  Ampelografía & Tabla Periódica  [████████████████████] 100% BASE / 25% ENRIQUECIDA
-Pilar III: WINEp3dIA & Flashcards          [████████████████░░░░]  83% COMPLETADO (837/950)
+Pilar II:  Ampelografía & Tabla Periódica  [████████████████████] 100% COMPLETADO (460 uvas enriquecidas)
+Pilar III: WINEp3dIA & Flashcards          [████████████████████] 100% COMPLETADO (967 fichas canónicas)
 Agente:    SebastIAn (Pocket Sommelier)    [██████████░░░░░░░░░░]  50% ALPHA ACTIVA
 ```
 

@@ -7468,3 +7468,2150 @@ NameError: name 'os' is not defined
 ▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
 
 ▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1037/1450] Planta Fina [Variedad de Uva]
+   Estado: ✓ ÉXITO (193.1s)
+   📊 Tokens LM Studio : 4,577 tokens (Prompt: 382 | Gen: 4,195 | Razonamiento: 3,787)
+   📈 Acumulado sesión : 4,577 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1061/1450] Nero d Avola [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.3s)
+   📊 Tokens LM Studio : 2,861 tokens (Prompt: 384 | Gen: 2,477 | Razonamiento: 2,104)
+   📈 Acumulado sesión : 7,438 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1111/1450] Harlevelu [Variedad de Uva]
+   Estado: ✓ ÉXITO (215.3s)
+   📊 Tokens LM Studio : 5,217 tokens (Prompt: 380 | Gen: 4,837 | Razonamiento: 4,424)
+   📈 Acumulado sesión : 12,655 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1121/1450] Len de l El [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (228.6s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,813)
+   📈 Acumulado sesión : 18,037 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1134/1450] Albarín Negro [Variedad de Uva]
+   Estado: ✓ ÉXITO (212.8s)
+   📊 Tokens LM Studio : 5,050 tokens (Prompt: 382 | Gen: 4,668 | Razonamiento: 4,254)
+   📈 Acumulado sesión : 23,087 tokens locales | Fichas nuevas: 4
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1193/1450] Greco Nero [Variedad de Uva]
+   Estado: ✓ ÉXITO (96.8s)
+   📊 Tokens LM Studio : 2,535 tokens (Prompt: 380 | Gen: 2,155 | Razonamiento: 1,785)
+   📈 Acumulado sesión : 25,622 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1194/1450] Magliocco [Variedad de Uva]
+   Estado: ✓ ÉXITO (126.9s)
+   📊 Tokens LM Studio : 3,169 tokens (Prompt: 380 | Gen: 2,789 | Razonamiento: 2,420)
+   📈 Acumulado sesión : 28,791 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1195/1450] Susumaniello [Variedad de Uva]
+   Estado: ✓ ÉXITO (120.7s)
+   📊 Tokens LM Studio : 3,047 tokens (Prompt: 382 | Gen: 2,665 | Razonamiento: 2,245)
+   📈 Acumulado sesión : 31,838 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1196/1450] Uva di Troia [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.9s)
+   📊 Tokens LM Studio : 3,217 tokens (Prompt: 384 | Gen: 2,833 | Razonamiento: 2,450)
+   📈 Acumulado sesión : 35,055 tokens locales | Fichas nuevas: 8
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1197/1450] Bombino Bianco [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.9s)
+   📊 Tokens LM Studio : 3,291 tokens (Prompt: 380 | Gen: 2,911 | Razonamiento: 2,526)
+   📈 Acumulado sesión : 38,346 tokens locales | Fichas nuevas: 9
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1198/1450] Falanghina [Variedad de Uva]
+   Estado: ✓ ÉXITO (88.7s)
+   📊 Tokens LM Studio : 2,161 tokens (Prompt: 382 | Gen: 1,779 | Razonamiento: 1,429)
+   📈 Acumulado sesión : 40,507 tokens locales | Fichas nuevas: 10
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1199/1450] Coda di Volpe [Variedad de Uva]
+   Estado: ✓ ÉXITO (155.8s)
+   📊 Tokens LM Studio : 3,867 tokens (Prompt: 384 | Gen: 3,483 | Razonamiento: 3,112)
+   📈 Acumulado sesión : 44,374 tokens locales | Fichas nuevas: 11
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1200/1450] Pallagrello Nero [Variedad de Uva]
+   Estado: ✓ ÉXITO (81.4s)
+   📊 Tokens LM Studio : 2,183 tokens (Prompt: 384 | Gen: 1,799 | Razonamiento: 1,454)
+   📈 Acumulado sesión : 46,557 tokens locales | Fichas nuevas: 12
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1201/1450] Casavecchia [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.8s)
+   📊 Tokens LM Studio : 3,706 tokens (Prompt: 380 | Gen: 3,326 | Razonamiento: 2,950)
+   📈 Acumulado sesión : 50,263 tokens locales | Fichas nuevas: 13
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1202/1450] Piedirosso [Variedad de Uva]
+   Estado: ✓ ÉXITO (112.3s)
+   📊 Tokens LM Studio : 2,896 tokens (Prompt: 380 | Gen: 2,516 | Razonamiento: 2,138)
+   📈 Acumulado sesión : 53,159 tokens locales | Fichas nuevas: 14
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1203/1450] Tintilia [Variedad de Uva]
+   Estado: ✓ ÉXITO (122.7s)
+   📊 Tokens LM Studio : 3,102 tokens (Prompt: 380 | Gen: 2,722 | Razonamiento: 2,340)
+   📈 Acumulado sesión : 56,261 tokens locales | Fichas nuevas: 15
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1204/1450] Bovale Sardo [Variedad de Uva]
+   Estado: ✓ ÉXITO (146.6s)
+   📊 Tokens LM Studio : 3,712 tokens (Prompt: 384 | Gen: 3,328 | Razonamiento: 2,946)
+   📈 Acumulado sesión : 59,973 tokens locales | Fichas nuevas: 16
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1205/1450] Cannonau [Variedad de Uva]
+   Estado: ✓ ÉXITO (85.9s)
+   📊 Tokens LM Studio : 2,283 tokens (Prompt: 380 | Gen: 1,903 | Razonamiento: 1,545)
+   📈 Acumulado sesión : 62,256 tokens locales | Fichas nuevas: 17
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1206/1450] Vermentino di Gallura [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.2s)
+   📊 Tokens LM Studio : 3,372 tokens (Prompt: 386 | Gen: 2,986 | Razonamiento: 2,600)
+   📈 Acumulado sesión : 65,628 tokens locales | Fichas nuevas: 18
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1207/1450] Carignano del Sulcis [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.0s)
+   📊 Tokens LM Studio : 2,722 tokens (Prompt: 384 | Gen: 2,338 | Razonamiento: 1,964)
+   📈 Acumulado sesión : 68,350 tokens locales | Fichas nuevas: 19
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1208/1450] Nuragus [Variedad de Uva]
+   Estado: ✓ ÉXITO (158.8s)
+   📊 Tokens LM Studio : 3,732 tokens (Prompt: 380 | Gen: 3,352 | Razonamiento: 2,975)
+   📈 Acumulado sesión : 72,082 tokens locales | Fichas nuevas: 20
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1209/1450] Vernaccia di San Gimignano [Variedad de Uva]
+   Estado: ✓ ÉXITO (128.0s)
+   📊 Tokens LM Studio : 2,998 tokens (Prompt: 388 | Gen: 2,610 | Razonamiento: 2,151)
+   📈 Acumulado sesión : 75,080 tokens locales | Fichas nuevas: 21
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1210/1450] Grechetto [Variedad de Uva]
+   Estado: ✓ ÉXITO (179.1s)
+   📊 Tokens LM Studio : 3,805 tokens (Prompt: 378 | Gen: 3,427 | Razonamiento: 3,055)
+   📈 Acumulado sesión : 78,885 tokens locales | Fichas nuevas: 22
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1212/1450] Poulsard [Variedad de Uva]
+   Estado: ✓ ÉXITO (99.6s)
+   📊 Tokens LM Studio : 2,304 tokens (Prompt: 382 | Gen: 1,922 | Razonamiento: 1,536)
+   📈 Acumulado sesión : 81,189 tokens locales | Fichas nuevas: 23
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1213/1450] Trousseau [Variedad de Uva]
+   Estado: ✓ ÉXITO (113.7s)
+   📊 Tokens LM Studio : 2,662 tokens (Prompt: 380 | Gen: 2,282 | Razonamiento: 1,856)
+   📈 Acumulado sesión : 83,851 tokens locales | Fichas nuevas: 24
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1214/1450] Jacquère [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.5s)
+   📊 Tokens LM Studio : 2,704 tokens (Prompt: 380 | Gen: 2,324 | Razonamiento: 1,984)
+   📈 Acumulado sesión : 86,555 tokens locales | Fichas nuevas: 25
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1215/1450] Altesse [Variedad de Uva]
+   Estado: ✓ ÉXITO (167.8s)
+   📊 Tokens LM Studio : 3,732 tokens (Prompt: 380 | Gen: 3,352 | Razonamiento: 2,893)
+   📈 Acumulado sesión : 90,287 tokens locales | Fichas nuevas: 26
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1216/1450] Mondeuse Noire [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.2s)
+   📊 Tokens LM Studio : 2,519 tokens (Prompt: 384 | Gen: 2,135 | Razonamiento: 1,722)
+   📈 Acumulado sesión : 92,806 tokens locales | Fichas nuevas: 27
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1217/1450] Gringet [Variedad de Uva]
+   Estado: ✓ ÉXITO (108.6s)
+   📊 Tokens LM Studio : 2,588 tokens (Prompt: 380 | Gen: 2,208 | Razonamiento: 1,847)
+   📈 Acumulado sesión : 95,394 tokens locales | Fichas nuevas: 28
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1218/1450] Persan [Variedad de Uva]
+   Estado: ✓ ÉXITO (195.7s)
+   📊 Tokens LM Studio : 4,198 tokens (Prompt: 378 | Gen: 3,820 | Razonamiento: 3,420)
+   📈 Acumulado sesión : 99,592 tokens locales | Fichas nuevas: 29
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1219/1450] Braquet [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.9s)
+   📊 Tokens LM Studio : 2,821 tokens (Prompt: 378 | Gen: 2,443 | Razonamiento: 2,073)
+   📈 Acumulado sesión : 102,413 tokens locales | Fichas nuevas: 30
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1220/1450] Folle Blanche [Variedad de Uva]
+   Estado: ✓ ÉXITO (132.0s)
+   📊 Tokens LM Studio : 3,073 tokens (Prompt: 382 | Gen: 2,691 | Razonamiento: 2,326)
+   📈 Acumulado sesión : 105,486 tokens locales | Fichas nuevas: 31
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1221/1450] Colombard [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.4s)
+   📊 Tokens LM Studio : 2,885 tokens (Prompt: 380 | Gen: 2,505 | Razonamiento: 2,116)
+   📈 Acumulado sesión : 108,371 tokens locales | Fichas nuevas: 32
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1222/1450] Ugni Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (131.4s)
+   📊 Tokens LM Studio : 3,185 tokens (Prompt: 380 | Gen: 2,805 | Razonamiento: 2,361)
+   📈 Acumulado sesión : 111,556 tokens locales | Fichas nuevas: 33
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1225/1450] Petit Courbu [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.0s)
+   📊 Tokens LM Studio : 3,239 tokens (Prompt: 382 | Gen: 2,857 | Razonamiento: 2,481)
+   📈 Acumulado sesión : 114,795 tokens locales | Fichas nuevas: 34
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1226/1450] Arrufiac [Variedad de Uva]
+   Estado: ✓ ÉXITO (103.0s)
+   📊 Tokens LM Studio : 2,465 tokens (Prompt: 380 | Gen: 2,085 | Razonamiento: 1,750)
+   📈 Acumulado sesión : 117,260 tokens locales | Fichas nuevas: 35
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1227/1450] Fer Servadou [Variedad de Uva]
+   Estado: ✓ ÉXITO (150.8s)
+   📊 Tokens LM Studio : 3,666 tokens (Prompt: 380 | Gen: 3,286 | Razonamiento: 2,872)
+   📈 Acumulado sesión : 120,926 tokens locales | Fichas nuevas: 36
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1228/1450] Duras [Variedad de Uva]
+   Estado: ✓ ÉXITO (132.1s)
+   📊 Tokens LM Studio : 3,375 tokens (Prompt: 378 | Gen: 2,997 | Razonamiento: 2,620)
+   📈 Acumulado sesión : 124,301 tokens locales | Fichas nuevas: 37
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1229/1450] Prunelard [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.9s)
+   📊 Tokens LM Studio : 3,215 tokens (Prompt: 382 | Gen: 2,833 | Razonamiento: 2,439)
+   📈 Acumulado sesión : 127,516 tokens locales | Fichas nuevas: 38
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1230/1450] Loin de l Oeil [Variedad de Uva]
+   Estado: ✓ ÉXITO (141.0s)
+   📊 Tokens LM Studio : 3,573 tokens (Prompt: 386 | Gen: 3,187 | Razonamiento: 2,831)
+   📈 Acumulado sesión : 131,089 tokens locales | Fichas nuevas: 39
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1231/1450] Négrette [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.5s)
+   📊 Tokens LM Studio : 2,884 tokens (Prompt: 380 | Gen: 2,504 | Razonamiento: 2,096)
+   📈 Acumulado sesión : 133,973 tokens locales | Fichas nuevas: 40
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1232/1450] Sciaccarello [Variedad de Uva]
+   Estado: ✓ ÉXITO (155.1s)
+   📊 Tokens LM Studio : 3,888 tokens (Prompt: 382 | Gen: 3,506 | Razonamiento: 3,015)
+   📈 Acumulado sesión : 137,861 tokens locales | Fichas nuevas: 41
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1233/1450] Nielluccio [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.8s)
+   📊 Tokens LM Studio : 3,462 tokens (Prompt: 380 | Gen: 3,082 | Razonamiento: 2,609)
+   📈 Acumulado sesión : 141,323 tokens locales | Fichas nuevas: 42
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1234/1450] Vermentinu [Variedad de Uva]
+   Estado: ✓ ÉXITO (112.2s)
+   📊 Tokens LM Studio : 2,930 tokens (Prompt: 380 | Gen: 2,550 | Razonamiento: 2,143)
+   📈 Acumulado sesión : 144,253 tokens locales | Fichas nuevas: 43
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1235/1450] Romorantin [Variedad de Uva]
+   Estado: ✓ ÉXITO (121.0s)
+   📊 Tokens LM Studio : 3,135 tokens (Prompt: 380 | Gen: 2,755 | Razonamiento: 2,340)
+   📈 Acumulado sesión : 147,388 tokens locales | Fichas nuevas: 44
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1236/1450] Pineau d Aunis [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.8s)
+   📊 Tokens LM Studio : 2,534 tokens (Prompt: 386 | Gen: 2,148 | Razonamiento: 1,807)
+   📈 Acumulado sesión : 149,922 tokens locales | Fichas nuevas: 45
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1237/1450] Grolleau [Variedad de Uva]
+   Estado: ✓ ÉXITO (108.9s)
+   📊 Tokens LM Studio : 2,857 tokens (Prompt: 382 | Gen: 2,475 | Razonamiento: 2,117)
+   📈 Acumulado sesión : 152,779 tokens locales | Fichas nuevas: 46
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1238/1450] César [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (219.1s)
+   📊 Tokens LM Studio : 5,378 tokens (Prompt: 378 | Gen: 5,000 | Razonamiento: 4,887)
+   📈 Acumulado sesión : 158,157 tokens locales | Fichas nuevas: 46
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1239/1450] Baco Noir [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.4s)
+   📊 Tokens LM Studio : 3,293 tokens (Prompt: 380 | Gen: 2,913 | Razonamiento: 2,528)
+   📈 Acumulado sesión : 161,450 tokens locales | Fichas nuevas: 47
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1240/1450] Chasselas [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.9s)
+   📊 Tokens LM Studio : 2,840 tokens (Prompt: 380 | Gen: 2,460 | Razonamiento: 2,062)
+   📈 Acumulado sesión : 164,290 tokens locales | Fichas nuevas: 48
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1242/1450] Hárslevelű [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.4s)
+   📊 Tokens LM Studio : 2,826 tokens (Prompt: 382 | Gen: 2,444 | Razonamiento: 2,056)
+   📈 Acumulado sesión : 167,116 tokens locales | Fichas nuevas: 49
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1243/1450] Juhfark [Variedad de Uva]
+   Estado: ✓ ÉXITO (72.4s)
+   📊 Tokens LM Studio : 2,016 tokens (Prompt: 382 | Gen: 1,634 | Razonamiento: 1,265)
+   📈 Acumulado sesión : 169,132 tokens locales | Fichas nuevas: 50
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1244/1450] Kadarka [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.6s)
+   📊 Tokens LM Studio : 3,448 tokens (Prompt: 380 | Gen: 3,068 | Razonamiento: 2,715)
+   📈 Acumulado sesión : 172,580 tokens locales | Fichas nuevas: 51
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1245/1450] Kékfrankos [Variedad de Uva]
+   Estado: ✓ ÉXITO (144.8s)
+   📊 Tokens LM Studio : 3,676 tokens (Prompt: 384 | Gen: 3,292 | Razonamiento: 2,844)
+   📈 Acumulado sesión : 176,256 tokens locales | Fichas nuevas: 52
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1246/1450] Blaufränkisch [Variedad de Uva]
+   Estado: ✓ ÉXITO (130.0s)
+   📊 Tokens LM Studio : 3,340 tokens (Prompt: 384 | Gen: 2,956 | Razonamiento: 2,576)
+   📈 Acumulado sesión : 179,596 tokens locales | Fichas nuevas: 53
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1249/1450] Grüner Veltliner [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.1s)
+   📊 Tokens LM Studio : 3,180 tokens (Prompt: 386 | Gen: 2,794 | Razonamiento: 2,404)
+   📈 Acumulado sesión : 182,776 tokens locales | Fichas nuevas: 54
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1250/1450] Roter Veltliner [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.9s)
+   📊 Tokens LM Studio : 3,103 tokens (Prompt: 384 | Gen: 2,719 | Razonamiento: 2,324)
+   📈 Acumulado sesión : 185,879 tokens locales | Fichas nuevas: 55
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1251/1450] Neuburger [Variedad de Uva]
+   Estado: ✓ ÉXITO (96.4s)
+   📊 Tokens LM Studio : 2,558 tokens (Prompt: 380 | Gen: 2,178 | Razonamiento: 1,801)
+   📈 Acumulado sesión : 188,437 tokens locales | Fichas nuevas: 56
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1252/1450] Rotgipfler [Variedad de Uva]
+   Estado: ✓ ÉXITO (135.0s)
+   📊 Tokens LM Studio : 3,459 tokens (Prompt: 384 | Gen: 3,075 | Razonamiento: 2,633)
+   📈 Acumulado sesión : 191,896 tokens locales | Fichas nuevas: 57
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1253/1450] Zierfandler [Variedad de Uva]
+   Estado: ✓ ÉXITO (132.4s)
+   📊 Tokens LM Studio : 3,398 tokens (Prompt: 382 | Gen: 3,016 | Razonamiento: 2,569)
+   📈 Acumulado sesión : 195,294 tokens locales | Fichas nuevas: 58
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1255/1450] Graševina [Variedad de Uva]
+   Estado: ✓ ÉXITO (131.3s)
+   📊 Tokens LM Studio : 3,372 tokens (Prompt: 382 | Gen: 2,990 | Razonamiento: 2,592)
+   📈 Acumulado sesión : 198,666 tokens locales | Fichas nuevas: 59
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1256/1450] Pošip [Variedad de Uva]
+   Estado: ✓ ÉXITO (145.7s)
+   📊 Tokens LM Studio : 3,683 tokens (Prompt: 380 | Gen: 3,303 | Razonamiento: 2,924)
+   📈 Acumulado sesión : 202,349 tokens locales | Fichas nuevas: 60
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1257/1450] Grk [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.1s)
+   📊 Tokens LM Studio : 2,864 tokens (Prompt: 378 | Gen: 2,486 | Razonamiento: 2,098)
+   📈 Acumulado sesión : 205,213 tokens locales | Fichas nuevas: 61
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1258/1450] Teran [Variedad de Uva]
+   Estado: ✓ ÉXITO (102.3s)
+   📊 Tokens LM Studio : 2,697 tokens (Prompt: 378 | Gen: 2,319 | Razonamiento: 1,935)
+   📈 Acumulado sesión : 207,910 tokens locales | Fichas nuevas: 62
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1259/1450] Malvazija Istarska [Variedad de Uva]
+   Estado: ✓ ÉXITO (138.9s)
+   📊 Tokens LM Studio : 3,549 tokens (Prompt: 388 | Gen: 3,161 | Razonamiento: 2,812)
+   📈 Acumulado sesión : 211,459 tokens locales | Fichas nuevas: 63
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1260/1450] Vranac [Variedad de Uva]
+   Estado: ✓ ÉXITO (133.6s)
+   📊 Tokens LM Studio : 3,412 tokens (Prompt: 380 | Gen: 3,032 | Razonamiento: 2,642)
+   📈 Acumulado sesión : 214,871 tokens locales | Fichas nuevas: 64
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1262/1450] Rkatsiteli [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.0s)
+   📊 Tokens LM Studio : 3,729 tokens (Prompt: 382 | Gen: 3,347 | Razonamiento: 2,956)
+   📈 Acumulado sesión : 218,600 tokens locales | Fichas nuevas: 65
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1263/1450] Kisi [Variedad de Uva]
+   Estado: ✓ ÉXITO (187.9s)
+   📊 Tokens LM Studio : 4,530 tokens (Prompt: 378 | Gen: 4,152 | Razonamiento: 3,806)
+   📈 Acumulado sesión : 223,130 tokens locales | Fichas nuevas: 66
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1264/1450] Mtsvane [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.5s)
+   📊 Tokens LM Studio : 3,000 tokens (Prompt: 382 | Gen: 2,618 | Razonamiento: 2,205)
+   📈 Acumulado sesión : 226,130 tokens locales | Fichas nuevas: 67
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1269/1450] Malagousia [Variedad de Uva]
+   Estado: ✓ ÉXITO (158.1s)
+   📊 Tokens LM Studio : 3,922 tokens (Prompt: 382 | Gen: 3,540 | Razonamiento: 3,179)
+   📈 Acumulado sesión : 230,052 tokens locales | Fichas nuevas: 68
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1270/1450] Mavrodaphne [Variedad de Uva]
+   Estado: ✓ ÉXITO (141.6s)
+   📊 Tokens LM Studio : 3,535 tokens (Prompt: 384 | Gen: 3,151 | Razonamiento: 2,757)
+   📈 Acumulado sesión : 233,587 tokens locales | Fichas nuevas: 69
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1271/1450] Roditis [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.8s)
+   📊 Tokens LM Studio : 2,763 tokens (Prompt: 378 | Gen: 2,385 | Razonamiento: 2,008)
+   📈 Acumulado sesión : 236,350 tokens locales | Fichas nuevas: 70
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1272/1450] Savatiano [Variedad de Uva]
+   Estado: ✓ ÉXITO (131.3s)
+   📊 Tokens LM Studio : 3,329 tokens (Prompt: 380 | Gen: 2,949 | Razonamiento: 2,573)
+   📈 Acumulado sesión : 239,679 tokens locales | Fichas nuevas: 71
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1273/1450] Vidiano [Variedad de Uva]
+   Estado: ✓ ÉXITO (101.4s)
+   📊 Tokens LM Studio : 2,648 tokens (Prompt: 380 | Gen: 2,268 | Razonamiento: 1,902)
+   📈 Acumulado sesión : 242,327 tokens locales | Fichas nuevas: 72
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1274/1450] Vilana [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.0s)
+   📊 Tokens LM Studio : 3,575 tokens (Prompt: 380 | Gen: 3,195 | Razonamiento: 2,806)
+   📈 Acumulado sesión : 245,902 tokens locales | Fichas nuevas: 73
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1275/1450] Limnio [Variedad de Uva]
+   Estado: ✓ ÉXITO (104.8s)
+   📊 Tokens LM Studio : 2,717 tokens (Prompt: 378 | Gen: 2,339 | Razonamiento: 1,931)
+   📈 Acumulado sesión : 248,619 tokens locales | Fichas nuevas: 74
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1280/1450] Tinto Cão [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.3s)
+   📊 Tokens LM Studio : 3,269 tokens (Prompt: 382 | Gen: 2,887 | Razonamiento: 2,477)
+   📈 Acumulado sesión : 251,888 tokens locales | Fichas nuevas: 75
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1283/1450] Castelão [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.4s)
+   📊 Tokens LM Studio : 3,115 tokens (Prompt: 380 | Gen: 2,735 | Razonamiento: 2,269)
+   📈 Acumulado sesión : 255,003 tokens locales | Fichas nuevas: 76
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1284/1450] Alfrocheiro [Variedad de Uva]
+   Estado: ✓ ÉXITO (196.1s)
+   📊 Tokens LM Studio : 4,536 tokens (Prompt: 382 | Gen: 4,154 | Razonamiento: 3,687)
+   📈 Acumulado sesión : 259,539 tokens locales | Fichas nuevas: 77
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1285/1450] Jaen [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.8s)
+   📊 Tokens LM Studio : 3,029 tokens (Prompt: 378 | Gen: 2,651 | Razonamiento: 2,252)
+   📈 Acumulado sesión : 262,568 tokens locales | Fichas nuevas: 78
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1286/1450] Vinhão [Variedad de Uva]
+   Estado: ✓ ÉXITO (188.4s)
+   📊 Tokens LM Studio : 4,482 tokens (Prompt: 380 | Gen: 4,102 | Razonamiento: 3,715)
+   📈 Acumulado sesión : 267,050 tokens locales | Fichas nuevas: 79
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1287/1450] Loureiro [Variedad de Uva]
+   Estado: ✓ ÉXITO (167.7s)
+   📊 Tokens LM Studio : 4,127 tokens (Prompt: 380 | Gen: 3,747 | Razonamiento: 3,273)
+   📈 Acumulado sesión : 271,177 tokens locales | Fichas nuevas: 80
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1288/1450] Alvarinho [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.8s)
+   📊 Tokens LM Studio : 2,873 tokens (Prompt: 380 | Gen: 2,493 | Razonamiento: 2,082)
+   📈 Acumulado sesión : 274,050 tokens locales | Fichas nuevas: 81
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1289/1450] Arinto [Variedad de Uva]
+   Estado: ✓ ÉXITO (143.1s)
+   📊 Tokens LM Studio : 3,131 tokens (Prompt: 380 | Gen: 2,751 | Razonamiento: 2,384)
+   📈 Acumulado sesión : 277,181 tokens locales | Fichas nuevas: 82
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1290/1450] Antão Vaz [Variedad de Uva]
+   Estado: ✓ ÉXITO (170.9s)
+   📊 Tokens LM Studio : 3,810 tokens (Prompt: 382 | Gen: 3,428 | Razonamiento: 3,032)
+   📈 Acumulado sesión : 280,991 tokens locales | Fichas nuevas: 83
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1291/1450] Encruzado [Variedad de Uva]
+   Estado: ✓ ÉXITO (210.6s)
+   📊 Tokens LM Studio : 4,487 tokens (Prompt: 380 | Gen: 4,107 | Razonamiento: 3,698)
+   📈 Acumulado sesión : 285,478 tokens locales | Fichas nuevas: 84
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1292/1450] Fernão Pires [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.2s)
+   📊 Tokens LM Studio : 3,319 tokens (Prompt: 382 | Gen: 2,937 | Razonamiento: 2,510)
+   📈 Acumulado sesión : 288,797 tokens locales | Fichas nuevas: 85
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1293/1450] Bical [Variedad de Uva]
+   Estado: ✓ ÉXITO (114.9s)
+   📊 Tokens LM Studio : 2,734 tokens (Prompt: 378 | Gen: 2,356 | Razonamiento: 1,934)
+   📈 Acumulado sesión : 291,531 tokens locales | Fichas nuevas: 86
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1294/1450] Cercial [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.9s)
+   📊 Tokens LM Studio : 2,797 tokens (Prompt: 378 | Gen: 2,419 | Razonamiento: 2,046)
+   📈 Acumulado sesión : 294,328 tokens locales | Fichas nuevas: 87
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1295/1450] Verdelho dos Açores [Variedad de Uva]
+   Estado: ✓ ÉXITO (175.6s)
+   📊 Tokens LM Studio : 4,007 tokens (Prompt: 386 | Gen: 3,621 | Razonamiento: 3,209)
+   📈 Acumulado sesión : 298,335 tokens locales | Fichas nuevas: 88
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1296/1450] Sercial [Variedad de Uva]
+   Estado: ✓ ÉXITO (114.9s)
+   📊 Tokens LM Studio : 2,715 tokens (Prompt: 378 | Gen: 2,337 | Razonamiento: 1,973)
+   📈 Acumulado sesión : 301,050 tokens locales | Fichas nuevas: 89
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1297/1450] Boal [Variedad de Uva]
+   Estado: ✓ ÉXITO (122.3s)
+   📊 Tokens LM Studio : 2,812 tokens (Prompt: 378 | Gen: 2,434 | Razonamiento: 2,051)
+   📈 Acumulado sesión : 303,862 tokens locales | Fichas nuevas: 90
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1298/1450] Malvasia Fina [Variedad de Uva]
+   Estado: ✓ ÉXITO (177.8s)
+   📊 Tokens LM Studio : 3,401 tokens (Prompt: 384 | Gen: 3,017 | Razonamiento: 2,613)
+   📈 Acumulado sesión : 307,263 tokens locales | Fichas nuevas: 91
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1299/1450] Trajadura [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.9s)
+   📊 Tokens LM Studio : 3,155 tokens (Prompt: 380 | Gen: 2,775 | Razonamiento: 2,395)
+   📈 Acumulado sesión : 310,418 tokens locales | Fichas nuevas: 92
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1300/1450] Avesso [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.8s)
+   📊 Tokens LM Studio : 3,638 tokens (Prompt: 378 | Gen: 3,260 | Razonamiento: 2,886)
+   📈 Acumulado sesión : 314,056 tokens locales | Fichas nuevas: 93
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1301/1450] Aledo [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.2s)
+   📊 Tokens LM Studio : 2,818 tokens (Prompt: 378 | Gen: 2,440 | Razonamiento: 2,058)
+   📈 Acumulado sesión : 316,874 tokens locales | Fichas nuevas: 94
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1302/1450] Albaranzeuli Bianco [Variedad de Uva]
+   Estado: ✓ ÉXITO (80.8s)
+   📊 Tokens LM Studio : 2,205 tokens (Prompt: 384 | Gen: 1,821 | Razonamiento: 1,490)
+   📈 Acumulado sesión : 319,079 tokens locales | Fichas nuevas: 95
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1303/1450] Albaranzeuli Nero [Variedad de Uva]
+   Estado: ✓ ÉXITO (106.3s)
+   📊 Tokens LM Studio : 2,808 tokens (Prompt: 384 | Gen: 2,424 | Razonamiento: 2,100)
+   📈 Acumulado sesión : 321,887 tokens locales | Fichas nuevas: 96
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1304/1450] Benedicto [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.2s)
+   📊 Tokens LM Studio : 2,811 tokens (Prompt: 380 | Gen: 2,431 | Razonamiento: 2,076)
+   📈 Acumulado sesión : 324,698 tokens locales | Fichas nuevas: 97
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1305/1450] Bermejuela [Variedad de Uva]
+   Estado: ✓ ÉXITO (180.3s)
+   📊 Tokens LM Studio : 4,436 tokens (Prompt: 380 | Gen: 4,056 | Razonamiento: 3,643)
+   📈 Acumulado sesión : 329,134 tokens locales | Fichas nuevas: 98
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1306/1450] Borba [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (219.5s)
+   📊 Tokens LM Studio : 5,380 tokens (Prompt: 380 | Gen: 5,000 | Razonamiento: 4,888)
+   📈 Acumulado sesión : 334,514 tokens locales | Fichas nuevas: 98
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1307/1450] Calagraño [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.7s)
+   📊 Tokens LM Studio : 3,351 tokens (Prompt: 380 | Gen: 2,971 | Razonamiento: 2,610)
+   📈 Acumulado sesión : 337,865 tokens locales | Fichas nuevas: 99
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1308/1450] Camaralet [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.6s)
+   📊 Tokens LM Studio : 2,922 tokens (Prompt: 380 | Gen: 2,542 | Razonamiento: 2,194)
+   📈 Acumulado sesión : 340,787 tokens locales | Fichas nuevas: 100
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1309/1450] Castellana Blanca [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.1s)
+   📊 Tokens LM Studio : 3,329 tokens (Prompt: 382 | Gen: 2,947 | Razonamiento: 2,536)
+   📈 Acumulado sesión : 344,116 tokens locales | Fichas nuevas: 101
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1310/1450] Chasselas Doré [Variedad de Uva]
+   Estado: ✓ ÉXITO (144.6s)
+   📊 Tokens LM Studio : 3,607 tokens (Prompt: 384 | Gen: 3,223 | Razonamiento: 2,792)
+   📈 Acumulado sesión : 347,723 tokens locales | Fichas nuevas: 102
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1311/1450] Coira [Variedad de Uva]
+   Estado: ✓ ÉXITO (101.3s)
+   📊 Tokens LM Studio : 2,595 tokens (Prompt: 378 | Gen: 2,217 | Razonamiento: 1,846)
+   📈 Acumulado sesión : 350,318 tokens locales | Fichas nuevas: 103
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1312/1450] Corval [Variedad de Uva]
+   Estado: ✓ ÉXITO (165.9s)
+   📊 Tokens LM Studio : 4,112 tokens (Prompt: 378 | Gen: 3,734 | Razonamiento: 3,316)
+   📈 Acumulado sesión : 354,430 tokens locales | Fichas nuevas: 104
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1313/1450] Escursac [Variedad de Uva]
+   Estado: ✓ ÉXITO (85.5s)
+   📊 Tokens LM Studio : 2,293 tokens (Prompt: 380 | Gen: 1,913 | Razonamiento: 1,572)
+   📈 Acumulado sesión : 356,723 tokens locales | Fichas nuevas: 105
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1314/1450] Esperon de Gallo [Variedad de Uva]
+   Estado: ✓ ÉXITO (82.9s)
+   📊 Tokens LM Studio : 2,233 tokens (Prompt: 386 | Gen: 1,847 | Razonamiento: 1,507)
+   📈 Acumulado sesión : 358,956 tokens locales | Fichas nuevas: 106
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1315/1450] Folgasão [Variedad de Uva]
+   Estado: ✓ ÉXITO (204.4s)
+   📊 Tokens LM Studio : 4,481 tokens (Prompt: 382 | Gen: 4,099 | Razonamiento: 3,718)
+   📈 Acumulado sesión : 363,437 tokens locales | Fichas nuevas: 107
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1316/1450] Gouveio Real [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.5s)
+   📊 Tokens LM Studio : 2,661 tokens (Prompt: 382 | Gen: 2,279 | Razonamiento: 1,922)
+   📈 Acumulado sesión : 366,098 tokens locales | Fichas nuevas: 108
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1317/1450] Graciano 15 [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.0s)
+   📊 Tokens LM Studio : 2,897 tokens (Prompt: 386 | Gen: 2,511 | Razonamiento: 2,170)
+   📈 Acumulado sesión : 368,995 tokens locales | Fichas nuevas: 109
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1318/1450] Hebén [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (227.5s)
+   📊 Tokens LM Studio : 5,380 tokens (Prompt: 380 | Gen: 5,000 | Razonamiento: 4,888)
+   📈 Acumulado sesión : 374,375 tokens locales | Fichas nuevas: 109
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1319/1450] Jaén Blanco [Variedad de Uva]
+   Estado: ✓ ÉXITO (152.4s)
+   📊 Tokens LM Studio : 3,605 tokens (Prompt: 380 | Gen: 3,225 | Razonamiento: 2,833)
+   📈 Acumulado sesión : 377,980 tokens locales | Fichas nuevas: 110
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1320/1450] Legitimo Blanco [Variedad de Uva]
+   Estado: ✓ ÉXITO (226.5s)
+   📊 Tokens LM Studio : 5,243 tokens (Prompt: 382 | Gen: 4,861 | Razonamiento: 4,464)
+   📈 Acumulado sesión : 383,223 tokens locales | Fichas nuevas: 111
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1321/1450] Mancés de Tibés [Variedad de Uva]
+   Estado: ✓ ÉXITO (185.1s)
+   📊 Tokens LM Studio : 4,433 tokens (Prompt: 386 | Gen: 4,047 | Razonamiento: 3,651)
+   📈 Acumulado sesión : 387,656 tokens locales | Fichas nuevas: 112
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1322/1450] Molinera [Variedad de Uva]
+   Estado: ✓ ÉXITO (164.8s)
+   📊 Tokens LM Studio : 3,772 tokens (Prompt: 380 | Gen: 3,392 | Razonamiento: 3,004)
+   📈 Acumulado sesión : 391,428 tokens locales | Fichas nuevas: 113
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1323/1450] Moribel [Variedad de Uva]
+   Estado: ✓ ÉXITO (176.8s)
+   📊 Tokens LM Studio : 4,042 tokens (Prompt: 378 | Gen: 3,664 | Razonamiento: 3,313)
+   📈 Acumulado sesión : 395,470 tokens locales | Fichas nuevas: 114
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1324/1450] Obeidi [Variedad de Uva]
+   Estado: ✓ ÉXITO (146.3s)
+   📊 Tokens LM Studio : 3,315 tokens (Prompt: 380 | Gen: 2,935 | Razonamiento: 2,586)
+   📈 Acumulado sesión : 398,785 tokens locales | Fichas nuevas: 115
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1325/1450] Pardillo [Variedad de Uva]
+   Estado: ✓ ÉXITO (138.9s)
+   📊 Tokens LM Studio : 3,286 tokens (Prompt: 380 | Gen: 2,906 | Razonamiento: 2,550)
+   📈 Acumulado sesión : 402,071 tokens locales | Fichas nuevas: 116
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1326/1450] Parrellada [Variedad de Uva]
+   Estado: ✓ ÉXITO (116.8s)
+   📊 Tokens LM Studio : 2,831 tokens (Prompt: 380 | Gen: 2,451 | Razonamiento: 2,120)
+   📈 Acumulado sesión : 404,902 tokens locales | Fichas nuevas: 117
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1327/1450] Perruno [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.0s)
+   📊 Tokens LM Studio : 2,988 tokens (Prompt: 380 | Gen: 2,608 | Razonamiento: 2,247)
+   📈 Acumulado sesión : 407,890 tokens locales | Fichas nuevas: 118
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1328/1450] Picapoll Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.9s)
+   📊 Tokens LM Studio : 2,459 tokens (Prompt: 382 | Gen: 2,077 | Razonamiento: 1,710)
+   📈 Acumulado sesión : 410,349 tokens locales | Fichas nuevas: 119
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1329/1450] Picapoll Negre [Variedad de Uva]
+   Estado: ✓ ÉXITO (103.9s)
+   📊 Tokens LM Studio : 2,596 tokens (Prompt: 384 | Gen: 2,212 | Razonamiento: 1,839)
+   📈 Acumulado sesión : 412,945 tokens locales | Fichas nuevas: 120
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1330/1450] Rojal [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.7s)
+   📊 Tokens LM Studio : 2,222 tokens (Prompt: 380 | Gen: 1,842 | Razonamiento: 1,482)
+   📈 Acumulado sesión : 415,167 tokens locales | Fichas nuevas: 121
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1331/1450] Tinta Francisca [Variedad de Uva]
+   Estado: ✓ ÉXITO (102.3s)
+   📊 Tokens LM Studio : 2,604 tokens (Prompt: 382 | Gen: 2,222 | Razonamiento: 1,870)
+   📈 Acumulado sesión : 417,771 tokens locales | Fichas nuevas: 122
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1332/1450] Tinta Miúda [Variedad de Uva]
+   Estado: ✓ ÉXITO (118.6s)
+   📊 Tokens LM Studio : 2,975 tokens (Prompt: 384 | Gen: 2,591 | Razonamiento: 2,230)
+   📈 Acumulado sesión : 420,746 tokens locales | Fichas nuevas: 123
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1333/1450] Trincadeira das Pratas [Variedad de Uva]
+   Estado: ✓ ÉXITO (175.5s)
+   📊 Tokens LM Studio : 3,950 tokens (Prompt: 386 | Gen: 3,564 | Razonamiento: 3,183)
+   📈 Acumulado sesión : 424,696 tokens locales | Fichas nuevas: 124
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1334/1450] Turruntés de Rioja [Variedad de Uva]
+   Estado: ✓ ÉXITO (195.3s)
+   📊 Tokens LM Studio : 4,714 tokens (Prompt: 386 | Gen: 4,328 | Razonamiento: 3,979)
+   📈 Acumulado sesión : 429,410 tokens locales | Fichas nuevas: 125
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1335/1450] Uva de Rey [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (220.4s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,910)
+   📈 Acumulado sesión : 434,792 tokens locales | Fichas nuevas: 125
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1336/1450] Valenci Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (168.6s)
+   📊 Tokens LM Studio : 4,206 tokens (Prompt: 380 | Gen: 3,826 | Razonamiento: 3,427)
+   📈 Acumulado sesión : 438,998 tokens locales | Fichas nuevas: 126
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1337/1450] Valenci Negre [Variedad de Uva]
+   Estado: ✓ ÉXITO (92.2s)
+   📊 Tokens LM Studio : 2,438 tokens (Prompt: 382 | Gen: 2,056 | Razonamiento: 1,712)
+   📈 Acumulado sesión : 441,436 tokens locales | Fichas nuevas: 127
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1338/1450] Verdelho Tinto [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (222.1s)
+   📊 Tokens LM Studio : 5,384 tokens (Prompt: 384 | Gen: 5,000 | Razonamiento: 4,599)
+   📈 Acumulado sesión : 446,820 tokens locales | Fichas nuevas: 127
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1339/1450] Verdil [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.3s)
+   📊 Tokens LM Studio : 3,017 tokens (Prompt: 378 | Gen: 2,639 | Razonamiento: 2,278)
+   📈 Acumulado sesión : 449,837 tokens locales | Fichas nuevas: 128
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1340/1450] Vidadillo [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.8s)
+   📊 Tokens LM Studio : 3,201 tokens (Prompt: 380 | Gen: 2,821 | Razonamiento: 2,455)
+   📈 Acumulado sesión : 453,038 tokens locales | Fichas nuevas: 129
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1341/1450] Abbuoto [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.3s)
+   📊 Tokens LM Studio : 3,086 tokens (Prompt: 380 | Gen: 2,706 | Razonamiento: 2,346)
+   📈 Acumulado sesión : 456,124 tokens locales | Fichas nuevas: 130
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1342/1450] Albarola [Variedad de Uva]
+   Estado: ✓ ÉXITO (81.0s)
+   📊 Tokens LM Studio : 2,207 tokens (Prompt: 380 | Gen: 1,827 | Razonamiento: 1,476)
+   📈 Acumulado sesión : 458,331 tokens locales | Fichas nuevas: 131
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1343/1450] Aleatico [Variedad de Uva]
+   Estado: ✓ ÉXITO (128.3s)
+   📊 Tokens LM Studio : 3,295 tokens (Prompt: 378 | Gen: 2,917 | Razonamiento: 2,468)
+   📈 Acumulado sesión : 461,626 tokens locales | Fichas nuevas: 132
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1344/1450] Ancellotta [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.7s)
+   📊 Tokens LM Studio : 3,009 tokens (Prompt: 380 | Gen: 2,629 | Razonamiento: 2,226)
+   📈 Acumulado sesión : 464,635 tokens locales | Fichas nuevas: 133
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1345/1450] Arvesiniadu [Variedad de Uva]
+   Estado: ✓ ÉXITO (184.8s)
+   📊 Tokens LM Studio : 4,599 tokens (Prompt: 382 | Gen: 4,217 | Razonamiento: 3,927)
+   📈 Acumulado sesión : 469,234 tokens locales | Fichas nuevas: 134
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1346/1450] Barbera Sarda [Variedad de Uva]
+   Estado: ✓ ÉXITO (91.8s)
+   📊 Tokens LM Studio : 2,451 tokens (Prompt: 384 | Gen: 2,067 | Razonamiento: 1,684)
+   📈 Acumulado sesión : 471,685 tokens locales | Fichas nuevas: 135
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1347/1450] Barsaglina [Variedad de Uva]
+   Estado: ✓ ÉXITO (87.0s)
+   📊 Tokens LM Studio : 2,351 tokens (Prompt: 380 | Gen: 1,971 | Razonamiento: 1,626)
+   📈 Acumulado sesión : 474,036 tokens locales | Fichas nuevas: 136
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1348/1450] Bellone Lazio [Variedad de Uva]
+   Estado: ✓ ÉXITO (136.7s)
+   📊 Tokens LM Studio : 3,439 tokens (Prompt: 380 | Gen: 3,059 | Razonamiento: 2,694)
+   📈 Acumulado sesión : 477,475 tokens locales | Fichas nuevas: 137
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1349/1450] Biancame [Variedad de Uva]
+   Estado: ✓ ÉXITO (90.4s)
+   📊 Tokens LM Studio : 2,432 tokens (Prompt: 380 | Gen: 2,052 | Razonamiento: 1,695)
+   📈 Acumulado sesión : 479,907 tokens locales | Fichas nuevas: 138
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1350/1450] Biancolella [Variedad de Uva]
+   Estado: ✓ ÉXITO (188.2s)
+   📊 Tokens LM Studio : 4,360 tokens (Prompt: 382 | Gen: 3,978 | Razonamiento: 3,591)
+   📈 Acumulado sesión : 484,267 tokens locales | Fichas nuevas: 139
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1351/1450] Bovale Grande [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.1s)
+   📊 Tokens LM Studio : 3,089 tokens (Prompt: 382 | Gen: 2,707 | Razonamiento: 2,333)
+   📈 Acumulado sesión : 487,356 tokens locales | Fichas nuevas: 140
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1352/1450] Brugneto [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.3s)
+   📊 Tokens LM Studio : 3,050 tokens (Prompt: 382 | Gen: 2,668 | Razonamiento: 2,288)
+   📈 Acumulado sesión : 490,406 tokens locales | Fichas nuevas: 141
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1353/1450] Calabrese [Variedad de Uva]
+   Estado: ✓ ÉXITO (202.7s)
+   📊 Tokens LM Studio : 4,893 tokens (Prompt: 380 | Gen: 4,513 | Razonamiento: 4,086)
+   📈 Acumulado sesión : 495,299 tokens locales | Fichas nuevas: 142
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1354/1450] Cagnulari [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (233.0s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,910)
+   📈 Acumulado sesión : 500,681 tokens locales | Fichas nuevas: 142
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1355/1450] Canaiolo Bianco [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.6s)
+   📊 Tokens LM Studio : 3,346 tokens (Prompt: 382 | Gen: 2,964 | Razonamiento: 2,576)
+   📈 Acumulado sesión : 504,027 tokens locales | Fichas nuevas: 143
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1356/1450] Caprettone [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.9s)
+   📊 Tokens LM Studio : 2,782 tokens (Prompt: 380 | Gen: 2,402 | Razonamiento: 2,015)
+   📈 Acumulado sesión : 506,809 tokens locales | Fichas nuevas: 144
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1357/1450] Carricante Bianco [Variedad de Uva]
+   Estado: ✓ ÉXITO (160.8s)
+   📊 Tokens LM Studio : 3,542 tokens (Prompt: 382 | Gen: 3,160 | Razonamiento: 2,795)
+   📈 Acumulado sesión : 510,351 tokens locales | Fichas nuevas: 145
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1358/1450] Cascitello [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.8s)
+   📊 Tokens LM Studio : 2,677 tokens (Prompt: 382 | Gen: 2,295 | Razonamiento: 1,923)
+   📈 Acumulado sesión : 513,028 tokens locales | Fichas nuevas: 146
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1359/1450] Catalanesca [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.0s)
+   📊 Tokens LM Studio : 2,972 tokens (Prompt: 382 | Gen: 2,590 | Razonamiento: 2,232)
+   📈 Acumulado sesión : 516,000 tokens locales | Fichas nuevas: 147
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1360/1450] Cavrara [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.9s)
+   📊 Tokens LM Studio : 2,712 tokens (Prompt: 380 | Gen: 2,332 | Razonamiento: 1,980)
+   📈 Acumulado sesión : 518,712 tokens locales | Fichas nuevas: 148
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1361/1450] Centesimino [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.4s)
+   📊 Tokens LM Studio : 2,916 tokens (Prompt: 382 | Gen: 2,534 | Razonamiento: 2,169)
+   📈 Acumulado sesión : 521,628 tokens locales | Fichas nuevas: 149
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1362/1450] Centesimino di Faenza [Variedad de Uva]
+   Estado: ✓ ÉXITO (138.5s)
+   📊 Tokens LM Studio : 3,443 tokens (Prompt: 388 | Gen: 3,055 | Razonamiento: 2,691)
+   📈 Acumulado sesión : 525,071 tokens locales | Fichas nuevas: 150
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1363/1450] Cesanese Comune [Variedad de Uva]
+   Estado: ✓ ÉXITO (109.5s)
+   📊 Tokens LM Studio : 2,782 tokens (Prompt: 382 | Gen: 2,400 | Razonamiento: 2,013)
+   📈 Acumulado sesión : 527,853 tokens locales | Fichas nuevas: 151
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1364/1450] Cesanese di Olevano [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.3s)
+   📊 Tokens LM Studio : 2,763 tokens (Prompt: 388 | Gen: 2,375 | Razonamiento: 1,996)
+   📈 Acumulado sesión : 530,616 tokens locales | Fichas nuevas: 152
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1365/1450] Cococciola [Variedad de Uva]
+   Estado: ✓ ÉXITO (78.7s)
+   📊 Tokens LM Studio : 2,117 tokens (Prompt: 384 | Gen: 1,733 | Razonamiento: 1,404)
+   📈 Acumulado sesión : 532,733 tokens locales | Fichas nuevas: 153
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1366/1450] Coda di Pecora [Variedad de Uva]
+   Estado: ✓ ÉXITO (128.2s)
+   📊 Tokens LM Studio : 3,221 tokens (Prompt: 384 | Gen: 2,837 | Razonamiento: 2,456)
+   📈 Acumulado sesión : 535,954 tokens locales | Fichas nuevas: 154
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1367/1450] Colorino del Valdarno [Variedad de Uva]
+   Estado: ✓ ÉXITO (104.2s)
+   📊 Tokens LM Studio : 2,676 tokens (Prompt: 384 | Gen: 2,292 | Razonamiento: 1,918)
+   📈 Acumulado sesión : 538,630 tokens locales | Fichas nuevas: 155
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1368/1450] Cornalin [Variedad de Uva]
+   Estado: ✓ ÉXITO (112.0s)
+   📊 Tokens LM Studio : 2,885 tokens (Prompt: 378 | Gen: 2,507 | Razonamiento: 2,124)
+   📈 Acumulado sesión : 541,515 tokens locales | Fichas nuevas: 156
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1369/1450] Cordenossa [Variedad de Uva]
+   Estado: ✓ ÉXITO (120.5s)
+   📊 Tokens LM Studio : 2,883 tokens (Prompt: 380 | Gen: 2,503 | Razonamiento: 2,147)
+   📈 Acumulado sesión : 544,398 tokens locales | Fichas nuevas: 157
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1370/1450] Durella [Variedad de Uva]
+   Estado: ✓ ÉXITO (166.0s)
+   📊 Tokens LM Studio : 3,828 tokens (Prompt: 380 | Gen: 3,448 | Razonamiento: 3,069)
+   📈 Acumulado sesión : 548,226 tokens locales | Fichas nuevas: 158
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1371/1450] Enantio [Variedad de Uva]
+   Estado: ✓ ÉXITO (86.2s)
+   📊 Tokens LM Studio : 2,216 tokens (Prompt: 380 | Gen: 1,836 | Razonamiento: 1,522)
+   📈 Acumulado sesión : 550,442 tokens locales | Fichas nuevas: 159
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1372/1450] Famoso [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.7s)
+   📊 Tokens LM Studio : 3,247 tokens (Prompt: 380 | Gen: 2,867 | Razonamiento: 2,508)
+   📈 Acumulado sesión : 553,689 tokens locales | Fichas nuevas: 160
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1373/1450] Fiano Minutolo [Variedad de Uva]
+   Estado: ✓ ÉXITO (140.8s)
+   📊 Tokens LM Studio : 3,383 tokens (Prompt: 384 | Gen: 2,999 | Razonamiento: 2,639)
+   📈 Acumulado sesión : 557,072 tokens locales | Fichas nuevas: 161
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1374/1450] Foglia Tonda [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.6s)
+   📊 Tokens LM Studio : 3,169 tokens (Prompt: 384 | Gen: 2,785 | Razonamiento: 2,424)
+   📈 Acumulado sesión : 560,241 tokens locales | Fichas nuevas: 162
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1375/1450] Forastera [Variedad de Uva]
+   Estado: ✓ ÉXITO (140.0s)
+   📊 Tokens LM Studio : 3,367 tokens (Prompt: 380 | Gen: 2,987 | Razonamiento: 2,624)
+   📈 Acumulado sesión : 563,608 tokens locales | Fichas nuevas: 163
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1376/1450] Frappato di Vittoria [Variedad de Uva]
+   Estado: ✓ ÉXITO (96.0s)
+   📊 Tokens LM Studio : 2,376 tokens (Prompt: 386 | Gen: 1,990 | Razonamiento: 1,642)
+   📈 Acumulado sesión : 565,984 tokens locales | Fichas nuevas: 164
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1377/1450] Garganega Veronese [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.8s)
+   📊 Tokens LM Studio : 3,381 tokens (Prompt: 386 | Gen: 2,995 | Razonamiento: 2,578)
+   📈 Acumulado sesión : 569,365 tokens locales | Fichas nuevas: 165
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1378/1450] Grechetto di Todi [Variedad de Uva]
+   Estado: ✓ ÉXITO (130.1s)
+   📊 Tokens LM Studio : 3,159 tokens (Prompt: 384 | Gen: 2,775 | Razonamiento: 2,396)
+   📈 Acumulado sesión : 572,524 tokens locales | Fichas nuevas: 166
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1379/1450] Greco Bianco [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.0s)
+   📊 Tokens LM Studio : 3,097 tokens (Prompt: 380 | Gen: 2,717 | Razonamiento: 2,332)
+   📈 Acumulado sesión : 575,621 tokens locales | Fichas nuevas: 167
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1380/1450] Grignolino d'Asti [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.1s)
+   📊 Tokens LM Studio : 2,746 tokens (Prompt: 386 | Gen: 2,360 | Razonamiento: 2,014)
+   📈 Acumulado sesión : 578,367 tokens locales | Fichas nuevas: 168
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1381/1450] Guardavalle [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (240.9s)
+   📊 Tokens LM Studio : 5,380 tokens (Prompt: 380 | Gen: 5,000 | Razonamiento: 4,898)
+   📈 Acumulado sesión : 583,747 tokens locales | Fichas nuevas: 168
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1382/1450] Incrocio Manzoni 6.0.13 [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (233.7s)
+   📊 Tokens LM Studio : 5,398 tokens (Prompt: 398 | Gen: 5,000 | Razonamiento: 4,562)
+   📈 Acumulado sesión : 589,145 tokens locales | Fichas nuevas: 168
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1383/1450] Lacrima di Morro d'Alba [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.5s)
+   📊 Tokens LM Studio : 3,277 tokens (Prompt: 396 | Gen: 2,881 | Razonamiento: 2,489)
+   📈 Acumulado sesión : 592,422 tokens locales | Fichas nuevas: 169
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1384/1450] Laurot [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.1s)
+   📊 Tokens LM Studio : 3,235 tokens (Prompt: 380 | Gen: 2,855 | Razonamiento: 2,502)
+   📈 Acumulado sesión : 595,657 tokens locales | Fichas nuevas: 170
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1385/1450] Lumassina [Variedad de Uva]
+   Estado: ✓ ÉXITO (97.3s)
+   📊 Tokens LM Studio : 2,379 tokens (Prompt: 382 | Gen: 1,997 | Razonamiento: 1,617)
+   📈 Acumulado sesión : 598,036 tokens locales | Fichas nuevas: 171
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1386/1450] Magliocco Canino [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.0s)
+   📊 Tokens LM Studio : 3,035 tokens (Prompt: 384 | Gen: 2,651 | Razonamiento: 2,271)
+   📈 Acumulado sesión : 601,071 tokens locales | Fichas nuevas: 172
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1387/1450] Magliocco Dolce [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (224.9s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,907)
+   📈 Acumulado sesión : 606,453 tokens locales | Fichas nuevas: 172
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1388/1450] Malbo Gentile [Variedad de Uva]
+   Estado: ✓ ÉXITO (87.3s)
+   📊 Tokens LM Studio : 2,326 tokens (Prompt: 382 | Gen: 1,944 | Razonamiento: 1,595)
+   📈 Acumulado sesión : 608,779 tokens locales | Fichas nuevas: 173
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1389/1450] Malvasia di Candia Aromatica [Variedad de Uva]
+   Estado: ✓ ÉXITO (103.8s)
+   📊 Tokens LM Studio : 2,707 tokens (Prompt: 392 | Gen: 2,315 | Razonamiento: 1,911)
+   📈 Acumulado sesión : 611,486 tokens locales | Fichas nuevas: 174
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1390/1450] Malvasia di Lipari [Variedad de Uva]
+   Estado: ✓ ÉXITO (140.4s)
+   📊 Tokens LM Studio : 3,456 tokens (Prompt: 386 | Gen: 3,070 | Razonamiento: 2,667)
+   📈 Acumulado sesión : 614,942 tokens locales | Fichas nuevas: 175
+──────────────────────────────────────────────────────────────────────────────
+
+[2026-11-25 16:15:30] Hora de corte alcanzada (16:15:00). Finalizando generador con gracia.
+[2026-11-25 16:15:30] Hora de corte alcanzada (16:15:00). Finalizando generador con gracia.
+
+==============================================================================
+🎉 GENERACIÓN NOCTURNA COMPLETADA CON ÉXITO
+==============================================================================
+⏰ HORA DE FINALIZACIÓN       : 2026-11-25 16:15:30
+⏱️ TIEMPO TOTAL TRANSCURRIDO  : 7:06:23
+📋 FICHAS NUEVAS GENERADAS     : 175
+   ├─ Artículos WINEp3dIA      : 403 acumulados
+   ├─ Flashcards de Estudio    : 564 acumuladas
+   └─ Perfiles de Uva          : 396 acumulados
+📊 TOKENS LM STUDIO INVERTIDOS : 614,942 tokens locales
+   ├─ Prompt tokens            : 70,612
+   ├─ Generation tokens        : 544,330
+   └─ Reasoning (Pensamiento)  : 475,721
+💰 GASTO EN LA NUBE            : 0€ (0 tokens externos consumidos)
+==============================================================================
+
+[2026-11-25 16:15:30] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+⚡ Compilando automáticamente en los ficheros de producción de WINE³ai...
+Compiling overnight generated content into production files safely...
+Winepedia: Merged 0 new articles (Total: 427).
+Study Cards: Merged 0 new cards (Total: 587).
+Grape Varieties: Enriched 230 varieties.
+Done!
+✓ Compilación a ficheros de producción completada con éxito.
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-25 19:33:39
+🛑 FINALIZACIÓN PROGRAMADA : 2026-11-26 16:15:00 (Duración: 20:41:20.723272)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-25 19:33:39] Worker running. Scheduled end: 2026-11-26 16:15:00. Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1061/1450] Nero d Avola [Variedad de Uva]
+   Estado: ✓ ÉXITO (238.4s)
+   📊 Tokens LM Studio : 4,378 tokens (Prompt: 384 | Gen: 3,994 | Razonamiento: 3,544)
+   📈 Acumulado sesión : 4,378 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1121/1450] Len de l El [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (275.5s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,852)
+   📈 Acumulado sesión : 9,760 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1230/1450] Loin de l Oeil [Variedad de Uva]
+   Estado: ✓ ÉXITO (231.6s)
+   📊 Tokens LM Studio : 3,908 tokens (Prompt: 386 | Gen: 3,522 | Razonamiento: 3,135)
+   📈 Acumulado sesión : 13,668 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1238/1450] César [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.0s)
+   📊 Tokens LM Studio : 2,252 tokens (Prompt: 378 | Gen: 1,874 | Razonamiento: 1,557)
+   📈 Acumulado sesión : 15,920 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Error] timeout: timed out
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1306/1450] Borba [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (300.1s)
+   📊 Tokens LM Studio : 0 tokens (Prompt: 0 | Gen: 0 | Razonamiento: 0)
+   📈 Acumulado sesión : 15,920 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1318/1450] Hebén [Variedad de Uva]
+   Estado: ✓ ÉXITO (259.2s)
+   📊 Tokens LM Studio : 3,913 tokens (Prompt: 380 | Gen: 3,533 | Razonamiento: 3,139)
+   📈 Acumulado sesión : 19,833 tokens locales | Fichas nuevas: 4
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1335/1450] Uva de Rey [Variedad de Uva]
+   Estado: ✓ ÉXITO (254.9s)
+   📊 Tokens LM Studio : 4,768 tokens (Prompt: 382 | Gen: 4,386 | Razonamiento: 3,992)
+   📈 Acumulado sesión : 24,601 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1338/1450] Verdelho Tinto [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (248.3s)
+   📊 Tokens LM Studio : 5,384 tokens (Prompt: 384 | Gen: 5,000 | Razonamiento: 4,720)
+   📈 Acumulado sesión : 29,985 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1354/1450] Cagnulari [Variedad de Uva]
+   Estado: ✓ ÉXITO (149.3s)
+   📊 Tokens LM Studio : 3,446 tokens (Prompt: 382 | Gen: 3,064 | Razonamiento: 2,657)
+   📈 Acumulado sesión : 33,431 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1381/1450] Guardavalle [Variedad de Uva]
+   Estado: ✓ ÉXITO (165.2s)
+   📊 Tokens LM Studio : 3,632 tokens (Prompt: 380 | Gen: 3,252 | Razonamiento: 2,862)
+   📈 Acumulado sesión : 37,063 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1382/1450] Incrocio Manzoni 6.0.13 [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (253.1s)
+   📊 Tokens LM Studio : 5,398 tokens (Prompt: 398 | Gen: 5,000 | Razonamiento: 4,851)
+   📈 Acumulado sesión : 42,461 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1387/1450] Magliocco Dolce [Variedad de Uva]
+   Estado: ✓ ÉXITO (165.2s)
+   📊 Tokens LM Studio : 3,475 tokens (Prompt: 382 | Gen: 3,093 | Razonamiento: 2,711)
+   📈 Acumulado sesión : 45,936 tokens locales | Fichas nuevas: 8
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1391/1450] Malvasia Puntinata [Variedad de Uva]
+   Estado: ✓ ÉXITO (141.4s)
+   📊 Tokens LM Studio : 3,039 tokens (Prompt: 386 | Gen: 2,653 | Razonamiento: 2,287)
+   📈 Acumulado sesión : 48,975 tokens locales | Fichas nuevas: 9
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1392/1450] Mantonico [Variedad de Uva]
+   Estado: ✓ ÉXITO (91.6s)
+   📊 Tokens LM Studio : 2,268 tokens (Prompt: 380 | Gen: 1,888 | Razonamiento: 1,562)
+   📈 Acumulado sesión : 51,243 tokens locales | Fichas nuevas: 10
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1393/1450] Mayolet [Variedad de Uva]
+   Estado: ✓ ÉXITO (186.0s)
+   📊 Tokens LM Studio : 3,937 tokens (Prompt: 378 | Gen: 3,559 | Razonamiento: 3,148)
+   📈 Acumulado sesión : 55,180 tokens locales | Fichas nuevas: 11
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1394/1450] Montuni [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.8s)
+   📊 Tokens LM Studio : 2,501 tokens (Prompt: 378 | Gen: 2,123 | Razonamiento: 1,781)
+   📈 Acumulado sesión : 57,681 tokens locales | Fichas nuevas: 12
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1395/1450] Moscato di Scanzo [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.5s)
+   📊 Tokens LM Studio : 3,064 tokens (Prompt: 386 | Gen: 2,678 | Razonamiento: 2,271)
+   📈 Acumulado sesión : 60,745 tokens locales | Fichas nuevas: 13
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1396/1450] Nascetta di Novello [Variedad de Uva]
+   Estado: ✓ ÉXITO (151.1s)
+   📊 Tokens LM Studio : 3,309 tokens (Prompt: 386 | Gen: 2,923 | Razonamiento: 2,557)
+   📈 Acumulado sesión : 64,054 tokens locales | Fichas nuevas: 14
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1397/1450] Nero Buono [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.5s)
+   📊 Tokens LM Studio : 2,576 tokens (Prompt: 382 | Gen: 2,194 | Razonamiento: 1,843)
+   📈 Acumulado sesión : 66,630 tokens locales | Fichas nuevas: 15
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1398/1450] Neyret [Variedad de Uva]
+   Estado: ✓ ÉXITO (145.0s)
+   📊 Tokens LM Studio : 3,199 tokens (Prompt: 380 | Gen: 2,819 | Razonamiento: 2,431)
+   📈 Acumulado sesión : 69,829 tokens locales | Fichas nuevas: 16
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1399/1450] Nosiola [Variedad de Uva]
+   Estado: ✓ ÉXITO (141.9s)
+   📊 Tokens LM Studio : 3,145 tokens (Prompt: 380 | Gen: 2,765 | Razonamiento: 2,353)
+   📈 Acumulado sesión : 72,974 tokens locales | Fichas nuevas: 17
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1400/1450] Ortrugo [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.7s)
+   📊 Tokens LM Studio : 2,734 tokens (Prompt: 380 | Gen: 2,354 | Razonamiento: 1,978)
+   📈 Acumulado sesión : 75,708 tokens locales | Fichas nuevas: 18
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1401/1450] Passerina [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.6s)
+   📊 Tokens LM Studio : 2,863 tokens (Prompt: 380 | Gen: 2,483 | Razonamiento: 2,120)
+   📈 Acumulado sesión : 78,571 tokens locales | Fichas nuevas: 19
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1402/1450] Pecorino d'Abruzzo [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.8s)
+   📊 Tokens LM Studio : 2,760 tokens (Prompt: 392 | Gen: 2,368 | Razonamiento: 1,955)
+   📈 Acumulado sesión : 81,331 tokens locales | Fichas nuevas: 20
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1403/1450] Pedevenda [Variedad de Uva]
+   Estado: ✓ ÉXITO (84.3s)
+   📊 Tokens LM Studio : 2,140 tokens (Prompt: 380 | Gen: 1,760 | Razonamiento: 1,393)
+   📈 Acumulado sesión : 83,471 tokens locales | Fichas nuevas: 21
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1404/1450] Perricone [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.8s)
+   📊 Tokens LM Studio : 3,264 tokens (Prompt: 380 | Gen: 2,884 | Razonamiento: 2,512)
+   📈 Acumulado sesión : 86,735 tokens locales | Fichas nuevas: 22
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1405/1450] Petit Rouge [Variedad de Uva]
+   Estado: ✓ ÉXITO (136.4s)
+   📊 Tokens LM Studio : 3,224 tokens (Prompt: 380 | Gen: 2,844 | Razonamiento: 2,467)
+   📈 Acumulado sesión : 89,959 tokens locales | Fichas nuevas: 23
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1406/1450] Pignoletto [Variedad de Uva]
+   Estado: ✓ ÉXITO (121.6s)
+   📊 Tokens LM Studio : 2,952 tokens (Prompt: 382 | Gen: 2,570 | Razonamiento: 2,164)
+   📈 Acumulado sesión : 92,911 tokens locales | Fichas nuevas: 24
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1407/1450] Prié Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (109.5s)
+   📊 Tokens LM Studio : 2,733 tokens (Prompt: 380 | Gen: 2,353 | Razonamiento: 1,954)
+   📈 Acumulado sesión : 95,644 tokens locales | Fichas nuevas: 25
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1408/1450] Raboso Piave [Variedad de Uva]
+   Estado: ✓ ÉXITO (133.3s)
+   📊 Tokens LM Studio : 3,200 tokens (Prompt: 384 | Gen: 2,816 | Razonamiento: 2,414)
+   📈 Acumulado sesión : 98,844 tokens locales | Fichas nuevas: 26
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1409/1450] Raboso Veronese [Variedad de Uva]
+   Estado: ✓ ÉXITO (105.0s)
+   📊 Tokens LM Studio : 2,552 tokens (Prompt: 384 | Gen: 2,168 | Razonamiento: 1,810)
+   📈 Acumulado sesión : 101,396 tokens locales | Fichas nuevas: 27
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1410/1450] Rebo [Variedad de Uva]
+   Estado: ✓ ÉXITO (150.8s)
+   📊 Tokens LM Studio : 3,381 tokens (Prompt: 378 | Gen: 3,003 | Razonamiento: 2,651)
+   📈 Acumulado sesión : 104,777 tokens locales | Fichas nuevas: 28
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1411/1450] Rossese di Dolceacqua [Variedad de Uva]
+   Estado: ✓ ÉXITO (174.9s)
+   📊 Tokens LM Studio : 3,786 tokens (Prompt: 384 | Gen: 3,402 | Razonamiento: 2,951)
+   📈 Acumulado sesión : 108,563 tokens locales | Fichas nuevas: 29
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1412/1450] Roussette d'Ayze [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.6s)
+   📊 Tokens LM Studio : 3,117 tokens (Prompt: 390 | Gen: 2,727 | Razonamiento: 2,328)
+   📈 Acumulado sesión : 111,680 tokens locales | Fichas nuevas: 30
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1413/1450] Ruchè di Castagnole [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.3s)
+   📊 Tokens LM Studio : 2,919 tokens (Prompt: 388 | Gen: 2,531 | Razonamiento: 2,128)
+   📈 Acumulado sesión : 114,599 tokens locales | Fichas nuevas: 31
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1414/1450] Sciaglin [Variedad de Uva]
+   Estado: ✓ ÉXITO (161.7s)
+   📊 Tokens LM Studio : 3,761 tokens (Prompt: 380 | Gen: 3,381 | Razonamiento: 3,056)
+   📈 Acumulado sesión : 118,360 tokens locales | Fichas nuevas: 32
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1415/1450] Sgavetta [Variedad de Uva]
+   Estado: ✓ ÉXITO (98.2s)
+   📊 Tokens LM Studio : 2,450 tokens (Prompt: 382 | Gen: 2,068 | Razonamiento: 1,723)
+   📈 Acumulado sesión : 120,810 tokens locales | Fichas nuevas: 33
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1416/1450] Tazzelenghe Friulano [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.7s)
+   📊 Tokens LM Studio : 2,358 tokens (Prompt: 390 | Gen: 1,968 | Razonamiento: 1,629)
+   📈 Acumulado sesión : 123,168 tokens locales | Fichas nuevas: 34
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1417/1450] Terrano [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.3s)
+   📊 Tokens LM Studio : 3,234 tokens (Prompt: 378 | Gen: 2,856 | Razonamiento: 2,452)
+   📈 Acumulado sesión : 126,402 tokens locales | Fichas nuevas: 35
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1418/1450] Tintilia del Molise [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.4s)
+   📊 Tokens LM Studio : 3,096 tokens (Prompt: 386 | Gen: 2,710 | Razonamiento: 2,318)
+   📈 Acumulado sesión : 129,498 tokens locales | Fichas nuevas: 36
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1419/1450] Trebbiano d'Abruzzo [Variedad de Uva]
+   Estado: ✓ ÉXITO (97.6s)
+   📊 Tokens LM Studio : 2,343 tokens (Prompt: 390 | Gen: 1,953 | Razonamiento: 1,562)
+   📈 Acumulado sesión : 131,841 tokens locales | Fichas nuevas: 37
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1420/1450] Trebbiano di Soave [Variedad de Uva]
+   Estado: ✓ ÉXITO (148.9s)
+   📊 Tokens LM Studio : 3,591 tokens (Prompt: 386 | Gen: 3,205 | Razonamiento: 2,818)
+   📈 Acumulado sesión : 135,432 tokens locales | Fichas nuevas: 38
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1421/1450] Trebbiano Spoletino [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.2s)
+   📊 Tokens LM Studio : 2,700 tokens (Prompt: 386 | Gen: 2,314 | Razonamiento: 1,932)
+   📈 Acumulado sesión : 138,132 tokens locales | Fichas nuevas: 39
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1422/1450] Uva Longanesi [Variedad de Uva]
+   Estado: ✓ ÉXITO (190.9s)
+   📊 Tokens LM Studio : 4,446 tokens (Prompt: 384 | Gen: 4,062 | Razonamiento: 3,705)
+   📈 Acumulado sesión : 142,578 tokens locales | Fichas nuevas: 40
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1423/1450] Uva Rara [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (241.0s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,867)
+   📈 Acumulado sesión : 147,960 tokens locales | Fichas nuevas: 40
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1424/1450] Verdeca [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.3s)
+   📊 Tokens LM Studio : 3,285 tokens (Prompt: 380 | Gen: 2,905 | Razonamiento: 2,544)
+   📈 Acumulado sesión : 151,245 tokens locales | Fichas nuevas: 41
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1425/1450] Verduzzo Friulano [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.8s)
+   📊 Tokens LM Studio : 3,067 tokens (Prompt: 386 | Gen: 2,681 | Razonamiento: 2,290)
+   📈 Acumulado sesión : 154,312 tokens locales | Fichas nuevas: 42
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1426/1450] Verduzzo Trevigiano [Variedad de Uva]
+   Estado: ✓ ÉXITO (158.3s)
+   📊 Tokens LM Studio : 3,815 tokens (Prompt: 386 | Gen: 3,429 | Razonamiento: 3,018)
+   📈 Acumulado sesión : 158,127 tokens locales | Fichas nuevas: 43
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1427/1450] Vespolina di Gattinara [Variedad de Uva]
+   Estado: ✓ ÉXITO (148.4s)
+   📊 Tokens LM Studio : 3,654 tokens (Prompt: 392 | Gen: 3,262 | Razonamiento: 2,867)
+   📈 Acumulado sesión : 161,781 tokens locales | Fichas nuevas: 44
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1428/1450] Vien de Nus [Variedad de Uva]
+   Estado: ✓ ÉXITO (104.3s)
+   📊 Tokens LM Studio : 2,680 tokens (Prompt: 380 | Gen: 2,300 | Razonamiento: 1,917)
+   📈 Acumulado sesión : 164,461 tokens locales | Fichas nuevas: 45
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1429/1450] Vitouska del Carso [Variedad de Uva]
+   Estado: ✓ ÉXITO (169.4s)
+   📊 Tokens LM Studio : 4,116 tokens (Prompt: 386 | Gen: 3,730 | Razonamiento: 3,323)
+   📈 Acumulado sesión : 168,577 tokens locales | Fichas nuevas: 46
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1430/1450] Araux [Variedad de Uva]
+   Estado: ✓ ÉXITO (164.3s)
+   📊 Tokens LM Studio : 4,000 tokens (Prompt: 380 | Gen: 3,620 | Razonamiento: 3,268)
+   📈 Acumulado sesión : 172,577 tokens locales | Fichas nuevas: 47
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1431/1450] Aramon Noir [Variedad de Uva]
+   Estado: ✓ ÉXITO (146.5s)
+   📊 Tokens LM Studio : 3,615 tokens (Prompt: 382 | Gen: 3,233 | Razonamiento: 2,832)
+   📈 Acumulado sesión : 176,192 tokens locales | Fichas nuevas: 48
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1432/1450] Arbois (Menu Pineau) [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (225.9s)
+   📊 Tokens LM Studio : 5,389 tokens (Prompt: 389 | Gen: 5,000 | Razonamiento: 4,873)
+   📈 Acumulado sesión : 181,581 tokens locales | Fichas nuevas: 48
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1433/1450] Aubun [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.0s)
+   📊 Tokens LM Studio : 3,159 tokens (Prompt: 380 | Gen: 2,779 | Razonamiento: 2,393)
+   📈 Acumulado sesión : 184,740 tokens locales | Fichas nuevas: 49
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1434/1450] Auxerrois Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (105.2s)
+   📊 Tokens LM Studio : 2,690 tokens (Prompt: 382 | Gen: 2,308 | Razonamiento: 1,946)
+   📈 Acumulado sesión : 187,430 tokens locales | Fichas nuevas: 50
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1435/1450] Baco Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (210.1s)
+   📊 Tokens LM Studio : 4,802 tokens (Prompt: 380 | Gen: 4,422 | Razonamiento: 4,036)
+   📈 Acumulado sesión : 192,232 tokens locales | Fichas nuevas: 51
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1436/1450] Bébian [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.0s)
+   📊 Tokens LM Studio : 3,040 tokens (Prompt: 380 | Gen: 2,660 | Razonamiento: 2,286)
+   📈 Acumulado sesión : 195,272 tokens locales | Fichas nuevas: 52
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1437/1450] Béquignol [Variedad de Uva]
+   Estado: ✓ ÉXITO (75.8s)
+   📊 Tokens LM Studio : 1,988 tokens (Prompt: 382 | Gen: 1,606 | Razonamiento: 1,271)
+   📈 Acumulado sesión : 197,260 tokens locales | Fichas nuevas: 53
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1438/1450] Blanc Dame [Variedad de Uva]
+   Estado: ✓ ÉXITO (216.7s)
+   📊 Tokens LM Studio : 5,072 tokens (Prompt: 380 | Gen: 4,692 | Razonamiento: 4,306)
+   📈 Acumulado sesión : 202,332 tokens locales | Fichas nuevas: 54
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1439/1450] Bouchalès [Variedad de Uva]
+   Estado: ✓ ÉXITO (95.6s)
+   📊 Tokens LM Studio : 2,430 tokens (Prompt: 382 | Gen: 2,048 | Razonamiento: 1,656)
+   📈 Acumulado sesión : 204,762 tokens locales | Fichas nuevas: 55
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1440/1450] Bouysselet [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (231.6s)
+   📊 Tokens LM Studio : 5,384 tokens (Prompt: 384 | Gen: 5,000 | Razonamiento: 4,877)
+   📈 Acumulado sesión : 210,146 tokens locales | Fichas nuevas: 55
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1441/1450] Brun Argenté [Variedad de Uva]
+   Estado: ✓ ÉXITO (133.4s)
+   📊 Tokens LM Studio : 3,176 tokens (Prompt: 380 | Gen: 2,796 | Razonamiento: 2,431)
+   📈 Acumulado sesión : 213,322 tokens locales | Fichas nuevas: 56
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1442/1450] Camaralet de Lasseube [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.5s)
+   📊 Tokens LM Studio : 3,544 tokens (Prompt: 388 | Gen: 3,156 | Razonamiento: 2,731)
+   📈 Acumulado sesión : 216,866 tokens locales | Fichas nuevas: 57
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1443/1450] Castets de Bordeaux [Variedad de Uva]
+   Estado: ✓ ÉXITO (132.5s)
+   📊 Tokens LM Studio : 3,220 tokens (Prompt: 382 | Gen: 2,838 | Razonamiento: 2,467)
+   📈 Acumulado sesión : 220,086 tokens locales | Fichas nuevas: 58
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1444/1450] Chasan [Variedad de Uva]
+   Estado: ✓ ÉXITO (140.6s)
+   📊 Tokens LM Studio : 3,370 tokens (Prompt: 378 | Gen: 2,992 | Razonamiento: 2,604)
+   📈 Acumulado sesión : 223,456 tokens locales | Fichas nuevas: 59
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1445/1450] Chenanson [Variedad de Uva]
+   Estado: ✓ ÉXITO (124.3s)
+   📊 Tokens LM Studio : 3,012 tokens (Prompt: 380 | Gen: 2,632 | Razonamiento: 2,262)
+   📈 Acumulado sesión : 226,468 tokens locales | Fichas nuevas: 60
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1446/1450] Clairette Blanche [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.8s)
+   📊 Tokens LM Studio : 3,408 tokens (Prompt: 384 | Gen: 3,024 | Razonamiento: 2,640)
+   📈 Acumulado sesión : 229,876 tokens locales | Fichas nuevas: 61
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1447/1450] Clairette Rose [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (240.8s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,878)
+   📈 Acumulado sesión : 235,258 tokens locales | Fichas nuevas: 61
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1448/1450] Claverie [Variedad de Uva]
+   Estado: ✓ ÉXITO (125.3s)
+   📊 Tokens LM Studio : 2,993 tokens (Prompt: 380 | Gen: 2,613 | Razonamiento: 2,241)
+   📈 Acumulado sesión : 238,251 tokens locales | Fichas nuevas: 62
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1449/1450] Corbeau (Douce Noire) [Variedad de Uva]
+   Estado: ✓ ÉXITO (151.0s)
+   📊 Tokens LM Studio : 3,585 tokens (Prompt: 389 | Gen: 3,196 | Razonamiento: 2,778)
+   📈 Acumulado sesión : 241,836 tokens locales | Fichas nuevas: 63
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1450/1450] Courbu Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.2s)
+   📊 Tokens LM Studio : 3,124 tokens (Prompt: 380 | Gen: 2,744 | Razonamiento: 2,393)
+   📈 Acumulado sesión : 244,960 tokens locales | Fichas nuevas: 64
+──────────────────────────────────────────────────────────────────────────────
+
+
+==============================================================================
+🎉 GENERACIÓN NOCTURNA COMPLETADA CON ÉXITO
+==============================================================================
+⏰ HORA DE FINALIZACIÓN       : 2026-11-25 22:41:31
+⏱️ TIEMPO TOTAL TRANSCURRIDO  : 3:07:52
+📋 FICHAS NUEVAS GENERADAS     : 64
+   ├─ Artículos WINEp3dIA      : 403 acumulados
+   ├─ Flashcards de Estudio    : 564 acumuladas
+   └─ Perfiles de Uva          : 460 acumulados
+📊 TOKENS LM STUDIO INVERTIDOS : 244,960 tokens locales
+   ├─ Prompt tokens            : 27,194
+   ├─ Generation tokens        : 217,766
+   └─ Reasoning (Pensamiento)  : 192,268
+💰 GASTO EN LA NUBE            : 0€ (0 tokens externos consumidos)
+==============================================================================
+
+[2026-11-25 22:41:31] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+⚡ Compilando automáticamente en los ficheros de producción de WINE³ai...
+Compiling overnight generated content into production files safely...
+Winepedia: Merged 0 new articles (Total: 427).
+Study Cards: Merged 0 new cards (Total: 587).
+Grape Varieties: Enriched 241 varieties.
+Done!
+✓ Compilación a ficheros de producción completada con éxito.
