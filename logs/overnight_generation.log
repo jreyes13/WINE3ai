@@ -5616,3 +5616,1855 @@ NameError: name 'os' is not defined
    📈 Acumulado sesión : 8,786 tokens locales | Fichas nuevas: 3
 ──────────────────────────────────────────────────────────────────────────────
 
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #824/1450] Diferenciación a ciegas: Albariño de Rías Baixas (salinidad, flor blanca y hueso) vs Viognier de Condrieu (oleosidad baja acidez) [CMS Exam]
+   Estado: ✓ ÉXITO (139.3s)
+   📊 Tokens LM Studio : 2,978 tokens (Prompt: 375 | Gen: 2,603 | Razonamiento: 2,144)
+   📈 Acumulado sesión : 11,764 tokens locales | Fichas nuevas: 4
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #825/1450] Diferenciación a ciegas: Grüner Veltliner de Wachau (pimienta blanca, rábano) vs Pinot Gris de Alsacia (cuerpo denso, ahumado) [CMS Exam]
+   Estado: ✓ ÉXITO (154.2s)
+   📊 Tokens LM Studio : 3,348 tokens (Prompt: 377 | Gen: 2,971 | Razonamiento: 2,540)
+   📈 Acumulado sesión : 15,112 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #826/1450] Diferenciación a ciegas: Hunter Valley Semillon madurado en botella (cera, tostada sin madera) vs Graves Blanc con crianza [CMS Exam]
+   Estado: ✓ ÉXITO (117.6s)
+   📊 Tokens LM Studio : 2,653 tokens (Prompt: 364 | Gen: 2,289 | Razonamiento: 1,856)
+   📈 Acumulado sesión : 17,765 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #827/1450] Diferenciación a ciegas: Chenin Blanc de Vouvray Sec (membrillo, lanolina, acidez cortante) vs dry Furmint de Tokaj [CMS Exam]
+   Estado: ✓ ÉXITO (136.6s)
+   📊 Tokens LM Studio : 2,992 tokens (Prompt: 369 | Gen: 2,623 | Razonamiento: 2,026)
+   📈 Acumulado sesión : 20,757 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #828/1450] Diferenciación a ciegas: Soave Classico (Garganega, almendra amarga) vs Gavi di Gavi (Cortese, manzana y acidez cítrica) [CMS Exam]
+   Estado: ✓ ÉXITO (99.3s)
+   📊 Tokens LM Studio : 2,267 tokens (Prompt: 374 | Gen: 1,893 | Razonamiento: 1,457)
+   📈 Acumulado sesión : 23,024 tokens locales | Fichas nuevas: 8
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #829/1450] Diferenciación a ciegas: Verdicchio dei Castelli di Jesi (hierbas amargas, salitre) vs Pinot Grigio del Friuli [CMS Exam]
+   Estado: ✓ ÉXITO (134.1s)
+   📊 Tokens LM Studio : 2,856 tokens (Prompt: 367 | Gen: 2,489 | Razonamiento: 2,013)
+   📈 Acumulado sesión : 25,880 tokens locales | Fichas nuevas: 9
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #830/1450] Diferenciación a ciegas: Assyrtiko de Santorini (acidez volcánica volcánica, salmuera, pomelo) vs Chablis [CMS Exam]
+   Estado: ✓ ÉXITO (94.3s)
+   📊 Tokens LM Studio : 2,110 tokens (Prompt: 369 | Gen: 1,741 | Razonamiento: 1,222)
+   📈 Acumulado sesión : 27,990 tokens locales | Fichas nuevas: 10
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #831/1450] Diferenciación a ciegas: Borgoña Pinot Noir (Côte de Nuits) vs Oregon Willamette Valley Pinot Noir [CMS Exam]
+   Estado: ✓ ÉXITO (139.3s)
+   📊 Tokens LM Studio : 3,232 tokens (Prompt: 362 | Gen: 2,870 | Razonamiento: 2,275)
+   📈 Acumulado sesión : 31,222 tokens locales | Fichas nuevas: 11
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #832/1450] Diferenciación a ciegas: Barolo (Nebbiolo: color claro, tanino masivo, rosa y alquitrán) vs Brunello di Montalcino (Sangiovese: cereza ácida y cuero) [CMS Exam]
+   Estado: ✓ ÉXITO (116.2s)
+   📊 Tokens LM Studio : 2,926 tokens (Prompt: 384 | Gen: 2,542 | Razonamiento: 1,836)
+   📈 Acumulado sesión : 34,148 tokens locales | Fichas nuevas: 12
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #833/1450] Diferenciación a ciegas: Burdeos Margaux (Cabernet Sauvignon estructurado, cedro) vs Napa Valley Cabernet Sauvignon [CMS Exam]
+   Estado: ✓ ÉXITO (93.0s)
+   📊 Tokens LM Studio : 2,398 tokens (Prompt: 364 | Gen: 2,034 | Razonamiento: 1,491)
+   📈 Acumulado sesión : 36,546 tokens locales | Fichas nuevas: 13
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #834/1450] Diferenciación a ciegas: Ródano Norte Syrah (pimienta negra, aceituna verde, caza) vs Barossa Valley Shiraz (mora, eucalipto, vainilla) [CMS Exam]
+   Estado: ✓ ÉXITO (118.3s)
+   📊 Tokens LM Studio : 2,972 tokens (Prompt: 378 | Gen: 2,594 | Razonamiento: 2,083)
+   📈 Acumulado sesión : 39,518 tokens locales | Fichas nuevas: 14
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #835/1450] Diferenciación a ciegas: Rioja Gran Reserva (Tempranillo evolucionado, coco, cuero, eneldo) vs Chianti Classico Riserva [CMS Exam]
+   Estado: ✓ ÉXITO (78.2s)
+   📊 Tokens LM Studio : 2,062 tokens (Prompt: 367 | Gen: 1,695 | Razonamiento: 1,135)
+   📈 Acumulado sesión : 41,580 tokens locales | Fichas nuevas: 15
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #836/1450] Diferenciación a ciegas: Mendoza Malbec de altura (violeta, ciruela, tanino dulce) vs Cahors Malbec francés (rústico, tanino terroso) [CMS Exam]
+   Estado: ✓ ÉXITO (160.4s)
+   📊 Tokens LM Studio : 3,889 tokens (Prompt: 373 | Gen: 3,516 | Razonamiento: 3,057)
+   📈 Acumulado sesión : 45,469 tokens locales | Fichas nuevas: 16
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #837/1450] Diferenciación a ciegas: Chinon (Cabernet Franc: pimiento verde asado, frambuesa silvestre) vs Carmenère chileno [CMS Exam]
+   Estado: ✓ ÉXITO (120.5s)
+   📊 Tokens LM Studio : 2,996 tokens (Prompt: 366 | Gen: 2,630 | Razonamiento: 2,102)
+   📈 Acumulado sesión : 48,465 tokens locales | Fichas nuevas: 17
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #838/1450] Diferenciación a ciegas: Priorat Llicorella (Garnacha/Cariñena alcohólica y mineral) vs Châteauneuf-du-Pape [CMS Exam]
+   Estado: ✓ ÉXITO (97.0s)
+   📊 Tokens LM Studio : 2,478 tokens (Prompt: 370 | Gen: 2,108 | Razonamiento: 1,576)
+   📈 Acumulado sesión : 50,943 tokens locales | Fichas nuevas: 18
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #839/1450] Diferenciación a ciegas: Ribera del Duero (Tinto Fino denso, zarzamora, tanino firme) vs Toro (Tinta de Toro hiperconcentrada) [CMS Exam]
+   Estado: ✓ ÉXITO (136.6s)
+   📊 Tokens LM Studio : 3,363 tokens (Prompt: 372 | Gen: 2,991 | Razonamiento: 2,445)
+   📈 Acumulado sesión : 54,306 tokens locales | Fichas nuevas: 19
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #840/1450] Diferenciación a ciegas: Pinotage sudafricano (notas ahumadas, plátano tostado, zarzamora) vs Syrah de clima cálido [CMS Exam]
+   Estado: ✓ ÉXITO (136.7s)
+   📊 Tokens LM Studio : 3,371 tokens (Prompt: 372 | Gen: 2,999 | Razonamiento: 2,549)
+   📈 Acumulado sesión : 57,677 tokens locales | Fichas nuevas: 20
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #841/1450] TCA (2,4,6-tricloroanisol): umbral de detección humano (1-2 ng/L) y diferenciación de moho ambiental o humedad de bodega [CMS Exam]
+   Estado: ✓ ÉXITO (108.7s)
+   📊 Tokens LM Studio : 2,730 tokens (Prompt: 357 | Gen: 2,373 | Razonamiento: 1,946)
+   📈 Acumulado sesión : 60,407 tokens locales | Fichas nuevas: 21
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #842/1450] Brettanomyces bruxellensis: síntesis de 4-etilfenol (sudor de caballo, establo) y 4-etilguayacol (ahumado medicinal) [CMS Exam]
+   Estado: ✓ ÉXITO (102.0s)
+   📊 Tokens LM Studio : 2,589 tokens (Prompt: 357 | Gen: 2,232 | Razonamiento: 1,620)
+   📈 Acumulado sesión : 62,996 tokens locales | Fichas nuevas: 22
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #843/1450] Picado acético: combinación de ácido acético (vinagre) y acetato de etilo (pegamento/quitaesmalte) por Acetobacter [CMS Exam]
+   Estado: ✓ ÉXITO (117.2s)
+   📊 Tokens LM Studio : 2,912 tokens (Prompt: 351 | Gen: 2,561 | Razonamiento: 2,095)
+   📈 Acumulado sesión : 65,908 tokens locales | Fichas nuevas: 23
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #844/1450] Acetaldehído: aroma a manzana oxidada y frutos secos en vinos que no han sido intencionadamente criados bajo velo [CMS Exam]
+   Estado: ✓ ÉXITO (103.2s)
+   📊 Tokens LM Studio : 2,601 tokens (Prompt: 346 | Gen: 2,255 | Razonamiento: 1,741)
+   📈 Acumulado sesión : 68,509 tokens locales | Fichas nuevas: 24
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #845/1450] Enfermedad de la luz (lightstruck flavor): fotólisis de riboflavina y producción de dimetildisulfuro en botellas transparentes [CMS Exam]
+   Estado: ✓ ÉXITO (86.9s)
+   📊 Tokens LM Studio : 2,242 tokens (Prompt: 351 | Gen: 1,891 | Razonamiento: 1,442)
+   📈 Acumulado sesión : 70,751 tokens locales | Fichas nuevas: 25
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #846/1450] Gusto a ratón (mousiness): 2-acetilpirrolina y 2-etil-tetrahidropiridina activadas por el pH neutro de la saliva retronasal [CMS Exam]
+   Estado: ✓ ÉXITO (135.7s)
+   📊 Tokens LM Studio : 3,356 tokens (Prompt: 359 | Gen: 2,997 | Razonamiento: 2,594)
+   📈 Acumulado sesión : 74,107 tokens locales | Fichas nuevas: 26
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #847/1450] Defecto de corcho por tribromoanisol (TBA): contaminación por biocidas bromados en palets de almacenamiento [CMS Exam]
+   Estado: ✓ ÉXITO (169.7s)
+   📊 Tokens LM Studio : 3,974 tokens (Prompt: 343 | Gen: 3,631 | Razonamiento: 3,039)
+   📈 Acumulado sesión : 78,081 tokens locales | Fichas nuevas: 27
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #848/1450] Geosmina: olor a tierra húmeda o remolacha infectada por Penicillium expansum en vendimias con podredumbre gris [CMS Exam]
+   Estado: ✓ ÉXITO (126.2s)
+   📊 Tokens LM Studio : 3,128 tokens (Prompt: 349 | Gen: 2,779 | Razonamiento: 2,235)
+   📈 Acumulado sesión : 81,209 tokens locales | Fichas nuevas: 28
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #849/1450] Aroma a geranio: reducción del sorbato de potasio por bacterias lácticas en presencia de anhídrido sulfuroso insuficiente [CMS Exam]
+   Estado: ✓ ÉXITO (137.6s)
+   📊 Tokens LM Studio : 3,345 tokens (Prompt: 347 | Gen: 2,998 | Razonamiento: 2,375)
+   📈 Acumulado sesión : 84,554 tokens locales | Fichas nuevas: 29
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #850/1450] Oxidación prematura en vinos blancos secos (Premox): degradación de glutatión y cierre defectuoso con entrada de O2 [CMS Exam]
+   Estado: ✓ ÉXITO (104.8s)
+   📊 Tokens LM Studio : 2,605 tokens (Prompt: 348 | Gen: 2,257 | Razonamiento: 1,843)
+   📈 Acumulado sesión : 87,159 tokens locales | Fichas nuevas: 30
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #851/1450] Protocolo de apertura de vino espumoso frente a mesa de comensales: ángulo de 45 grados, rotación de base y descorche silencioso [CMS Exam]
+   Estado: ✓ ÉXITO (93.1s)
+   📊 Tokens LM Studio : 2,373 tokens (Prompt: 360 | Gen: 2,013 | Razonamiento: 1,649)
+   📈 Acumulado sesión : 89,532 tokens locales | Fichas nuevas: 31
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #852/1450] Decantación de vino tinto viejo con vela: posición del hombro de la botella, flujo continuo y detención precisa del sedimento [CMS Exam]
+   Estado: ✓ ÉXITO (97.1s)
+   📊 Tokens LM Studio : 2,424 tokens (Prompt: 354 | Gen: 2,070 | Razonamiento: 1,675)
+   📈 Acumulado sesión : 91,956 tokens locales | Fichas nuevas: 32
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #853/1450] Servicio de cata inicial al anfitrión (host tasting): dosis de 30 ml, espera de confirmación y servicio ordenado en sentido horario [CMS Exam]
+   Estado: ✓ ÉXITO (161.2s)
+   📊 Tokens LM Studio : 3,703 tokens (Prompt: 355 | Gen: 3,348 | Razonamiento: 2,962)
+   📈 Acumulado sesión : 95,659 tokens locales | Fichas nuevas: 33
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #854/1450] Temperatura de servicio óptima por estilo: espumosos (6-8°C), blancos ligeros (8-10°C), tintos de guarda (16-18°C) [CMS Exam]
+   Estado: ✓ ÉXITO (145.8s)
+   📊 Tokens LM Studio : 3,555 tokens (Prompt: 365 | Gen: 3,190 | Razonamiento: 2,674)
+   📈 Acumulado sesión : 99,214 tokens locales | Fichas nuevas: 34
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #855/1450] Uso de las tenazas de Oporto (Port tongs): calentamiento al fuego, choque térmico con agua helada y corte limpio del vidrio [CMS Exam]
+   Estado: ✓ ÉXITO (141.0s)
+   📊 Tokens LM Studio : 3,472 tokens (Prompt: 357 | Gen: 3,115 | Razonamiento: 2,539)
+   📈 Acumulado sesión : 102,686 tokens locales | Fichas nuevas: 35
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #856/1450] Procedimiento ante una queja de cliente sobre temperatura de vino tinto elevada (chilling bucket con agua, hielo y sal) [CMS Exam]
+   Estado: ✓ ÉXITO (167.1s)
+   📊 Tokens LM Studio : 4,041 tokens (Prompt: 350 | Gen: 3,691 | Razonamiento: 3,281)
+   📈 Acumulado sesión : 106,727 tokens locales | Fichas nuevas: 36
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #857/1450] Manejo de cristalería: selección de copas (Bordeaux vs Burgundy vs Zalto Universal) y pulido sin residuos de detergente [CMS Exam]
+   Estado: ✓ ÉXITO (114.3s)
+   📊 Tokens LM Studio : 2,879 tokens (Prompt: 356 | Gen: 2,523 | Razonamiento: 2,048)
+   📈 Acumulado sesión : 109,606 tokens locales | Fichas nuevas: 37
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #858/1450] Protocolo de servicio de cigarrillos y puros puros habanos: encendido con astilla de cedro y corte con guillotina de doble hoja [CMS Exam]
+   Estado: ✓ ÉXITO (82.9s)
+   📊 Tokens LM Studio : 2,177 tokens (Prompt: 358 | Gen: 1,819 | Razonamiento: 1,363)
+   📈 Acumulado sesión : 111,783 tokens locales | Fichas nuevas: 38
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #859/1450] Presentación de la etiqueta de la botella al comensal: posición del lito en la mano izquierda y orientación visible [CMS Exam]
+   Estado: ✓ ÉXITO (152.5s)
+   📊 Tokens LM Studio : 3,758 tokens (Prompt: 350 | Gen: 3,408 | Razonamiento: 2,975)
+   📈 Acumulado sesión : 115,541 tokens locales | Fichas nuevas: 39
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #860/1450] Orden de prioridad de servicio en mesa según protocolo clásico: dama anfitriona, comensales de mayor edad, anfitrión [CMS Exam]
+   Estado: ✓ ÉXITO (86.5s)
+   📊 Tokens LM Studio : 2,267 tokens (Prompt: 352 | Gen: 1,915 | Razonamiento: 1,531)
+   📈 Acumulado sesión : 117,808 tokens locales | Fichas nuevas: 40
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #861/1450] Scotch Whisky: diferencias de destilación y perfil entre Islay (humo de turba, fenoles marinos) y Speyside (fruta y miel) [CMS Exam]
+   Estado: ✓ ÉXITO (147.0s)
+   📊 Tokens LM Studio : 3,652 tokens (Prompt: 363 | Gen: 3,289 | Razonamiento: 2,783)
+   📈 Acumulado sesión : 121,460 tokens locales | Fichas nuevas: 41
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #862/1450] Cognac vs Armagnac: destilación en alambique charentais doble vs alambique de columna continua armagnaçais [CMS Exam]
+   Estado: ✓ ÉXITO (92.5s)
+   📊 Tokens LM Studio : 2,405 tokens (Prompt: 355 | Gen: 2,050 | Razonamiento: 1,495)
+   📈 Acumulado sesión : 123,865 tokens locales | Fichas nuevas: 42
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #863/1450] Mezcal artesanal versus Tequila 100% de agave: hornos cónicos de tierra bajo leña vs autoclaves industriales de vapor [CMS Exam]
+   Estado: ✓ ÉXITO (107.0s)
+   📊 Tokens LM Studio : 2,747 tokens (Prompt: 360 | Gen: 2,387 | Razonamiento: 1,831)
+   📈 Acumulado sesión : 126,612 tokens locales | Fichas nuevas: 43
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #864/1450] Sake japonés: ratio de pulido de arroz (Seimaibuai) en Ginjo (<=60%) vs Daiginjo (<=50%) y adición de alcohol (Junmai) [CMS Exam]
+   Estado: ✓ ÉXITO (139.7s)
+   📊 Tokens LM Studio : 3,480 tokens (Prompt: 371 | Gen: 3,109 | Razonamiento: 2,544)
+   📈 Acumulado sesión : 130,092 tokens locales | Fichas nuevas: 44
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #865/1450] Cerveza: diferencias de fermentación entre Ale (Saccharomyces cerevisiae, fermentación alta) y Lager (S. pastorianus, baja) [CMS Exam]
+   Estado: ✓ ÉXITO (109.4s)
+   📊 Tokens LM Studio : 2,793 tokens (Prompt: 362 | Gen: 2,431 | Razonamiento: 1,831)
+   📈 Acumulado sesión : 132,885 tokens locales | Fichas nuevas: 45
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #866/1450] Prueba de corrección de carta de vinos con errores tramposos en añadas ficticias, DOs inexistentes y productores inventados [ASI Exam]
+   Estado: ✓ ÉXITO (117.1s)
+   📊 Tokens LM Studio : 2,942 tokens (Prompt: 345 | Gen: 2,597 | Razonamiento: 2,119)
+   📈 Acumulado sesión : 135,827 tokens locales | Fichas nuevas: 46
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #867/1450] Servicio simultáneo y cronometrado de un Magnum de Champagne en 15 copas idénticas sin retorno a ninguna de ellas [ASI Exam]
+   Estado: ✓ ÉXITO (126.5s)
+   📊 Tokens LM Studio : 3,137 tokens (Prompt: 344 | Gen: 2,793 | Razonamiento: 2,216)
+   📈 Acumulado sesión : 138,964 tokens locales | Fichas nuevas: 47
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #868/1450] Identificación de 5 destilados mundiales a ciegas en copa negra en menos de 3 minutos: origen, materia prima y alcohol [ASI Exam]
+   Estado: ✓ ÉXITO (166.1s)
+   📊 Tokens LM Studio : 4,058 tokens (Prompt: 347 | Gen: 3,711 | Razonamiento: 3,149)
+   📈 Acumulado sesión : 143,022 tokens locales | Fichas nuevas: 48
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #869/1450] Presentación oral en segundo idioma (inglés/francés/español) de un maridaje de menú de 5 tiempos con justificación física [ASI Exam]
+   Estado: ✓ ÉXITO (117.8s)
+   📊 Tokens LM Studio : 2,968 tokens (Prompt: 347 | Gen: 2,621 | Razonamiento: 2,161)
+   📈 Acumulado sesión : 145,990 tokens locales | Fichas nuevas: 49
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #870/1450] Resolución de crisis en escenario: cliente VIP que insiste en que un vino de 50 años está en mal estado por falta de fruta primaria [ASI Exam]
+   Estado: ✓ ÉXITO (102.2s)
+   📊 Tokens LM Studio : 2,623 tokens (Prompt: 345 | Gen: 2,278 | Razonamiento: 1,757)
+   📈 Acumulado sesión : 148,613 tokens locales | Fichas nuevas: 50
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #871/1450] Gestión de comensales con alergias graves a sulfitos o proteína de huevo: filtración tangencial y selección de vinos naturales [ASI Exam]
+   Estado: ✓ ÉXITO (115.5s)
+   📊 Tokens LM Studio : 2,915 tokens (Prompt: 344 | Gen: 2,571 | Razonamiento: 2,066)
+   📈 Acumulado sesión : 151,528 tokens locales | Fichas nuevas: 51
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #872/1450] Venta sugerida de vinos de alta gama (upselling) respetando escrupulosamente el perfil gustativo solicitado por la mesa [ASI Exam]
+   Estado: ✓ ÉXITO (91.4s)
+   📊 Tokens LM Studio : 2,373 tokens (Prompt: 343 | Gen: 2,030 | Razonamiento: 1,618)
+   📈 Acumulado sesión : 153,901 tokens locales | Fichas nuevas: 52
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #873/1450] Descripción organoléptica canónica en 90 segundos con conclusión clara: variedad, país, región, subzona, añada y calidad [ASI Exam]
+   Estado: ✓ ÉXITO (170.9s)
+   📊 Tokens LM Studio : 4,161 tokens (Prompt: 345 | Gen: 3,816 | Razonamiento: 3,287)
+   📈 Acumulado sesión : 158,062 tokens locales | Fichas nuevas: 53
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #874/1450] Cálculo en vivo de márgenes de beneficio (cost of sales, pour cost) y fijación de precios en carta de alta gastronomía [ASI Exam]
+   Estado: ✓ ÉXITO (126.8s)
+   📊 Tokens LM Studio : 3,157 tokens (Prompt: 347 | Gen: 2,810 | Razonamiento: 2,309)
+   📈 Acumulado sesión : 161,219 tokens locales | Fichas nuevas: 54
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #875/1450] Protocolo de cata de aguas minerales premium: residuo seco a 180°C, balance bicarbonato-calcio y carbonatación natural [ASI Exam]
+   Estado: ✓ ÉXITO (111.1s)
+   📊 Tokens LM Studio : 2,819 tokens (Prompt: 348 | Gen: 2,471 | Razonamiento: 2,031)
+   📈 Acumulado sesión : 164,038 tokens locales | Fichas nuevas: 55
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #876/1450] Afinidad de compuestos volátiles: maridaje por pirazinas entre Sauvignon Blanc y espárragos trigueros a la brasa [ASI Exam]
+   Estado: ✓ ÉXITO (84.5s)
+   📊 Tokens LM Studio : 2,228 tokens (Prompt: 357 | Gen: 1,871 | Razonamiento: 1,235)
+   📈 Acumulado sesión : 166,266 tokens locales | Fichas nuevas: 56
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #877/1450] Contraste de grasas saturadas: interacción entre la astringencia de taninos de Nebbiolo y las proteínas de un ossobuco [ASI Exam]
+   Estado: ✓ ÉXITO (94.5s)
+   📊 Tokens LM Studio : 2,455 tokens (Prompt: 356 | Gen: 2,099 | Razonamiento: 1,513)
+   📈 Acumulado sesión : 168,721 tokens locales | Fichas nuevas: 57
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #878/1450] El desafío del umami: maridaje de quesos curados (Parmesano/Manchego viejo) con vinos oxidativos de Jerez (Palo Cortado) [ASI Exam]
+   Estado: ✓ ÉXITO (108.3s)
+   📊 Tokens LM Studio : 2,759 tokens (Prompt: 362 | Gen: 2,397 | Razonamiento: 1,814)
+   📈 Acumulado sesión : 171,480 tokens locales | Fichas nuevas: 58
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #879/1450] Maridaje de comidas picantes (capsaicina en cocina tailandesa/mexicana): evitar taninos y optar por acidez, dulzor residual y bajo alcohol [ASI Exam]
+   Estado: ✓ ÉXITO (152.8s)
+   📊 Tokens LM Studio : 3,759 tokens (Prompt: 361 | Gen: 3,398 | Razonamiento: 2,963)
+   📈 Acumulado sesión : 175,239 tokens locales | Fichas nuevas: 59
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #880/1450] Maridaje de postres con chocolate amargo (>70% cacao): armonía por taninos y frutos secos con Oporto Vintage o Banyuls [ASI Exam]
+   Estado: ✓ ÉXITO (166.8s)
+   📊 Tokens LM Studio : 4,068 tokens (Prompt: 358 | Gen: 3,710 | Razonamiento: 3,173)
+   📈 Acumulado sesión : 179,307 tokens locales | Fichas nuevas: 60
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #881/1450] Armonía salina y yodada: ostras frescas y Manzanilla Pasada o Muscadet Sèvre et Maine sobre lías [ASI Exam]
+   Estado: ✓ ÉXITO (127.9s)
+   📊 Tokens LM Studio : 3,186 tokens (Prompt: 357 | Gen: 2,829 | Razonamiento: 2,353)
+   📈 Acumulado sesión : 182,493 tokens locales | Fichas nuevas: 61
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #882/1450] Maridaje por afinidad con alcachofas (cinarina): elección de espumosos método tradicional o vinos fortificados secos [ASI Exam]
+   Estado: ✓ ÉXITO (141.9s)
+   📊 Tokens LM Studio : 3,513 tokens (Prompt: 355 | Gen: 3,158 | Razonamiento: 2,676)
+   📈 Acumulado sesión : 186,006 tokens locales | Fichas nuevas: 62
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #883/1450] Maridaje de caza de pelo (ciervo, jabalí) y salsas reducidas: tintos maduros de Ródano Norte (Cornas) o Barolo Riserva [ASI Exam]
+   Estado: ✓ ÉXITO (130.9s)
+   📊 Tokens LM Studio : 3,272 tokens (Prompt: 367 | Gen: 2,905 | Razonamiento: 2,477)
+   📈 Acumulado sesión : 189,278 tokens locales | Fichas nuevas: 63
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #884/1450] Armonía de contraste ácido: ceviche clásico peruano de corvina y Riesling Trocken o Albariño en lías [ASI Exam]
+   Estado: ✓ ÉXITO (92.2s)
+   📊 Tokens LM Studio : 2,396 tokens (Prompt: 354 | Gen: 2,042 | Razonamiento: 1,443)
+   📈 Acumulado sesión : 191,674 tokens locales | Fichas nuevas: 64
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #885/1450] Maridaje de foie gras micuit: equilibrio de dulzor y acidez entre Sauternes botritizado o Tokaji Aszú 5 Puttonyos [ASI Exam]
+   Estado: ✓ ÉXITO (130.5s)
+   📊 Tokens LM Studio : 3,225 tokens (Prompt: 362 | Gen: 2,863 | Razonamiento: 2,349)
+   📈 Acumulado sesión : 194,899 tokens locales | Fichas nuevas: 65
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #886/1450] Condiciones climáticas de guarda a largo plazo: 12-14°C constantes, humedad 70-75%, oscuridad y ausencia total de vibraciones [ASI Exam]
+   Estado: ✓ ÉXITO (105.9s)
+   📊 Tokens LM Studio : 2,691 tokens (Prompt: 361 | Gen: 2,330 | Razonamiento: 1,925)
+   📈 Acumulado sesión : 197,590 tokens locales | Fichas nuevas: 66
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #887/1450] Sistemas de rotación de stock FIFO (First In, First Out) y seguimiento de añadas con curvas de ventana óptima de consumo [ASI Exam]
+   Estado: ✓ ÉXITO (121.2s)
+   📊 Tokens LM Studio : 3,063 tokens (Prompt: 355 | Gen: 2,708 | Razonamiento: 2,282)
+   📈 Acumulado sesión : 200,653 tokens locales | Fichas nuevas: 67
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #888/1450] Almacenamiento de vinos espumosos: conservación horizontal versus vertical y tasa de intercambio gaseoso a través del corcho [ASI Exam]
+   Estado: ✓ ÉXITO (147.7s)
+   📊 Tokens LM Studio : 3,628 tokens (Prompt: 351 | Gen: 3,277 | Razonamiento: 2,897)
+   📈 Acumulado sesión : 204,281 tokens locales | Fichas nuevas: 68
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #889/1450] Prevención de choques térmicos durante el transporte logístico internacional (uso de contenedores refrigerados reefer) [ASI Exam]
+   Estado: ✓ ÉXITO (132.9s)
+   📊 Tokens LM Studio : 3,316 tokens (Prompt: 351 | Gen: 2,965 | Razonamiento: 2,421)
+   📈 Acumulado sesión : 207,597 tokens locales | Fichas nuevas: 69
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #890/1450] Pérdida por merma (ullage): niveles de cuello de botella aceptables en botellas de Burdeos y Borgoña según su antigüedad [ASI Exam]
+   Estado: ✓ ÉXITO (124.8s)
+   📊 Tokens LM Studio : 3,114 tokens (Prompt: 358 | Gen: 2,756 | Razonamiento: 2,125)
+   📈 Acumulado sesión : 210,711 tokens locales | Fichas nuevas: 70
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #891/1450] Protocolo de reencorchado de vinos centenarios en bodega (château recorking) con reposición de volumen y gas inerte [ASI Exam]
+   Estado: ✓ ÉXITO (78.1s)
+   📊 Tokens LM Studio : 2,070 tokens (Prompt: 356 | Gen: 1,714 | Razonamiento: 1,261)
+   📈 Acumulado sesión : 212,781 tokens locales | Fichas nuevas: 71
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #892/1450] Diseño de cavas climatizadas visibles en sala: cálculo de carga térmica, iluminación LED libre de UV y aislamiento acústico [ASI Exam]
+   Estado: ✓ ÉXITO (145.6s)
+   📊 Tokens LM Studio : 3,579 tokens (Prompt: 353 | Gen: 3,226 | Razonamiento: 2,711)
+   📈 Acumulado sesión : 216,360 tokens locales | Fichas nuevas: 72
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #893/1450] Auditoría de autenticidad en subastas de vinos raros: análisis de micrograbado de etiquetas, cápsulas y sellos Prooftag [ASI Exam]
+   Estado: ✓ ÉXITO (94.8s)
+   📊 Tokens LM Studio : 2,441 tokens (Prompt: 357 | Gen: 2,084 | Razonamiento: 1,581)
+   📈 Acumulado sesión : 218,801 tokens locales | Fichas nuevas: 73
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #894/1450] Seguro de bodega y valoración patrimonial de añadas míticas ante siniestros de inundación o rotura de compresores [ASI Exam]
+   Estado: ✓ ÉXITO (93.7s)
+   📊 Tokens LM Studio : 2,424 tokens (Prompt: 354 | Gen: 2,070 | Razonamiento: 1,575)
+   📈 Acumulado sesión : 221,225 tokens locales | Fichas nuevas: 74
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #895/1450] Gestión del sistema Coravin: reemplazo de cápsulas de argón puro al 99.99% y cuidado de la aguja con teflón [ASI Exam]
+   Estado: ✓ ÉXITO (165.0s)
+   📊 Tokens LM Studio : 4,019 tokens (Prompt: 362 | Gen: 3,657 | Razonamiento: 3,101)
+   📈 Acumulado sesión : 225,244 tokens locales | Fichas nuevas: 75
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #896/1450] Servicio ceremonial del té: diferencias de infusión y agua entre té blanco (Baihao Yinzhen) y té verde Matcha [ASI Exam]
+   Estado: ✓ ÉXITO (138.0s)
+   📊 Tokens LM Studio : 3,406 tokens (Prompt: 358 | Gen: 3,048 | Razonamiento: 2,578)
+   📈 Acumulado sesión : 228,650 tokens locales | Fichas nuevas: 76
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #897/1450] Té negro fermentado Pu-erh: maduración microbiológica en cuevas de Yunnan y armonía con platos de pato asado [ASI Exam]
+   Estado: ✓ ÉXITO (110.1s)
+   📊 Tokens LM Studio : 2,799 tokens (Prompt: 361 | Gen: 2,438 | Razonamiento: 1,930)
+   📈 Acumulado sesión : 231,449 tokens locales | Fichas nuevas: 77
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #898/1450] El café de especialidad en el restaurante con estrella Michelin: ratio de extracción (brew ratio) y tostado ligero varietal [ASI Exam]
+   Estado: ✓ ÉXITO (173.7s)
+   📊 Tokens LM Studio : 4,218 tokens (Prompt: 358 | Gen: 3,860 | Razonamiento: 3,359)
+   📈 Acumulado sesión : 235,667 tokens locales | Fichas nuevas: 78
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #899/1450] Cata de aceites de oliva virgen extra (AOVE): amargor, picor y frutado en vaso oficial azul cobalto a 28°C [ASI Exam]
+   Estado: ✓ ÉXITO (137.4s)
+   📊 Tokens LM Studio : 3,436 tokens (Prompt: 363 | Gen: 3,073 | Razonamiento: 2,676)
+   📈 Acumulado sesión : 239,103 tokens locales | Fichas nuevas: 79
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #900/1450] Destilación de ginebra botánica: maceración de enebro, cardamomo y cítricos en alambique de cobre al vacío (Rotovap) [ASI Exam]
+   Estado: ✓ ÉXITO (125.0s)
+   📊 Tokens LM Studio : 3,142 tokens (Prompt: 365 | Gen: 2,777 | Razonamiento: 2,336)
+   📈 Acumulado sesión : 242,245 tokens locales | Fichas nuevas: 80
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #901/1450] Vermouth tradicional de Reus y Torino: adición de ajenjo (Artemisia absinthium), díctamo y azúcar caramelizado [ASI Exam]
+   Estado: ✓ ÉXITO (102.7s)
+   📊 Tokens LM Studio : 2,642 tokens (Prompt: 361 | Gen: 2,281 | Razonamiento: 1,859)
+   📈 Acumulado sesión : 244,887 tokens locales | Fichas nuevas: 81
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #902/1450] Ron agrícola de Martinica (AOC Rhum Agricole): destilación directa de jugo puro de caña (vesou) vs melaza [ASI Exam]
+   Estado: ✓ ÉXITO (113.6s)
+   📊 Tokens LM Studio : 2,918 tokens (Prompt: 362 | Gen: 2,556 | Razonamiento: 2,074)
+   📈 Acumulado sesión : 247,805 tokens locales | Fichas nuevas: 82
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #903/1450] Calvados del Pays d'Auge: doble destilación en alambique de cobre de sidra de manzanas ácidas y amargas [ASI Exam]
+   Estado: ✓ ÉXITO (113.0s)
+   📊 Tokens LM Studio : 2,869 tokens (Prompt: 361 | Gen: 2,508 | Razonamiento: 2,024)
+   📈 Acumulado sesión : 250,674 tokens locales | Fichas nuevas: 83
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #904/1450] Grappa monovarietal de orujos frescos: alambique discontinuo al baño maría para destilación de uvas Moscato o Nebbiolo [ASI Exam]
+   Estado: ✓ ÉXITO (107.8s)
+   📊 Tokens LM Studio : 2,759 tokens (Prompt: 365 | Gen: 2,394 | Razonamiento: 1,887)
+   📈 Acumulado sesión : 253,433 tokens locales | Fichas nuevas: 84
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #905/1450] Elaboración de cócteles clásicos en mesa de comensal: Dry Martini perfecto, balance 5:1 con vermouth dry y aceituna o twist [ASI Exam]
+   Estado: ✓ ÉXITO (134.6s)
+   📊 Tokens LM Studio : 3,357 tokens (Prompt: 365 | Gen: 2,992 | Razonamiento: 2,464)
+   📈 Acumulado sesión : 256,790 tokens locales | Fichas nuevas: 85
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #906/1450] Viticultura en el Cáucaso: Georgia y el método ancestral de vinificación en tinajas Qvevri enterradas en tierra [ASI Exam]
+   Estado: ✓ ÉXITO (114.7s)
+   📊 Tokens LM Studio : 2,911 tokens (Prompt: 356 | Gen: 2,555 | Razonamiento: 2,144)
+   📈 Acumulado sesión : 259,701 tokens locales | Fichas nuevas: 86
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #907/1450] El impacto del cambio climático en las regiones septentrionales: emergencia de espumosos ingleses en Sussex y Kent [ASI Exam]
+   Estado: ✓ ÉXITO (61.2s)
+   📊 Tokens LM Studio : 1,696 tokens (Prompt: 351 | Gen: 1,345 | Razonamiento: 800)
+   📈 Acumulado sesión : 261,397 tokens locales | Fichas nuevas: 87
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #908/1450] Historia y evolución de las clasificaciones vinícolas: la Clasificación Oficial de Burdeos de 1855 [ASI Exam]
+   Estado: ✓ ÉXITO (139.7s)
+   📊 Tokens LM Studio : 3,423 tokens (Prompt: 351 | Gen: 3,072 | Razonamiento: 2,606)
+   📈 Acumulado sesión : 264,820 tokens locales | Fichas nuevas: 88
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #909/1450] Evolución de la viticultura en China: Ningxia Helan Mountain y el desarrollo de vinos de alta gama en climas desérticos [ASI Exam]
+   Estado: ✓ ÉXITO (149.1s)
+   📊 Tokens LM Studio : 3,704 tokens (Prompt: 356 | Gen: 3,348 | Razonamiento: 2,870)
+   📈 Acumulado sesión : 268,524 tokens locales | Fichas nuevas: 89
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #910/1450] El renacimiento de los vinos de tinaja de barro en el Alentejo portugués: Vinho de Talha certificado [ASI Exam]
+   Estado: ✓ ÉXITO (120.1s)
+   📊 Tokens LM Studio : 3,028 tokens (Prompt: 353 | Gen: 2,675 | Razonamiento: 2,224)
+   📈 Acumulado sesión : 271,552 tokens locales | Fichas nuevas: 90
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #911/1450] Sistemas tradicionales de conducción en el mundo: alberello en Pantelleria (patrimonio UNESCO) vs pergola trentina [ASI Exam]
+   Estado: ✓ ÉXITO (184.0s)
+   📊 Tokens LM Studio : 4,452 tokens (Prompt: 352 | Gen: 4,100 | Razonamiento: 3,567)
+   📈 Acumulado sesión : 276,004 tokens locales | Fichas nuevas: 91
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #912/1450] La crisis filoxérica del siglo XIX: origen del insecto Daktulosphaira vitifoliae y salvación por injerto americano [ASI Exam]
+   Estado: ✓ ÉXITO (95.0s)
+   📊 Tokens LM Studio : 2,455 tokens (Prompt: 357 | Gen: 2,098 | Razonamiento: 1,730)
+   📈 Acumulado sesión : 278,459 tokens locales | Fichas nuevas: 92
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #913/1450] Vinos de viñedos en pie franco (ungrafted): zonas arenosas de Colares (Portugal), Valle del Loira y Toro [ASI Exam]
+   Estado: ✓ ÉXITO (115.3s)
+   📊 Tokens LM Studio : 2,927 tokens (Prompt: 359 | Gen: 2,568 | Razonamiento: 2,076)
+   📈 Acumulado sesión : 281,386 tokens locales | Fichas nuevas: 93
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #914/1450] La Juicio de París de 1976: cata a ciegas que posicionó a los vinos de California frente a los primeros crus de Burdeos y Borgoña [ASI Exam]
+   Estado: ✓ ÉXITO (137.0s)
+   📊 Tokens LM Studio : 3,386 tokens (Prompt: 364 | Gen: 3,022 | Razonamiento: 2,528)
+   📈 Acumulado sesión : 284,772 tokens locales | Fichas nuevas: 94
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #915/1450] El renacimiento de los Vins Liquoreux de Constantia en Sudáfrica: historia del Vin de Constance desde el siglo XVIII [ASI Exam]
+   Estado: ✓ ÉXITO (156.9s)
+   📊 Tokens LM Studio : 3,834 tokens (Prompt: 356 | Gen: 3,478 | Razonamiento: 2,924)
+   📈 Acumulado sesión : 288,606 tokens locales | Fichas nuevas: 95
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #916/1450] Storytelling enológico: narración precisa de la historia del productor sin caer en clichés comerciales [ASI Exam]
+   Estado: ✓ ÉXITO (101.5s)
+   📊 Tokens LM Studio : 2,570 tokens (Prompt: 344 | Gen: 2,226 | Razonamiento: 1,842)
+   📈 Acumulado sesión : 291,176 tokens locales | Fichas nuevas: 96
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #917/1450] Lectura de lenguaje corporal del cliente: cuándo intervenir en la mesa y cuándo garantizar privacidad absoluta [ASI Exam]
+   Estado: ✓ ÉXITO (144.6s)
+   📊 Tokens LM Studio : 3,483 tokens (Prompt: 342 | Gen: 3,141 | Razonamiento: 2,644)
+   📈 Acumulado sesión : 294,659 tokens locales | Fichas nuevas: 97
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #918/1450] Manejo de tiempos entre cocina y sala: sincronización de descorches con la llegada del plato a mesa [ASI Exam]
+   Estado: ✓ ÉXITO (124.7s)
+   📊 Tokens LM Studio : 3,088 tokens (Prompt: 346 | Gen: 2,742 | Razonamiento: 2,246)
+   📈 Acumulado sesión : 297,747 tokens locales | Fichas nuevas: 98
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #919/1450] Protocolo de cata para jurados de concursos internacionales: eliminación de sesgos y calibración de panel [ASI Exam]
+   Estado: ✓ ÉXITO (100.2s)
+   📊 Tokens LM Studio : 2,553 tokens (Prompt: 346 | Gen: 2,207 | Razonamiento: 1,818)
+   📈 Acumulado sesión : 300,300 tokens locales | Fichas nuevas: 99
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #920/1450] Diseño tipográfico y estructura ergonómica de una carta de vinos física y digital (organización por peso o geografía) [ASI Exam]
+   Estado: ✓ ÉXITO (92.1s)
+   📊 Tokens LM Studio : 2,367 tokens (Prompt: 348 | Gen: 2,019 | Razonamiento: 1,634)
+   📈 Acumulado sesión : 302,667 tokens locales | Fichas nuevas: 100
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #921/1450] Manejo de podas de regeneración (Guyot-Poussard) para prevenir enfermedades de la madera de la vid (Yesca, Eutipiosis) [WSET3 Exam]
+   Estado: ✓ ÉXITO (122.8s)
+   📊 Tokens LM Studio : 3,069 tokens (Prompt: 363 | Gen: 2,706 | Razonamiento: 2,186)
+   📈 Acumulado sesión : 305,736 tokens locales | Fichas nuevas: 101
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #922/1450] El papel del boro y zinc en el cuajado floral: prevención del corrimiento (coulure) y millerandage [WSET3 Exam]
+   Estado: ✓ ÉXITO (113.9s)
+   📊 Tokens LM Studio : 2,876 tokens (Prompt: 360 | Gen: 2,516 | Razonamiento: 2,063)
+   📈 Acumulado sesión : 308,612 tokens locales | Fichas nuevas: 102
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #923/1450] Monitoreo del potencial hídrico foliar antes del amanecer (cámara de presión Scholander) para optimizar riego deficitario [WSET3 Exam]
+   Estado: ✓ ÉXITO (133.8s)
+   📊 Tokens LM Studio : 3,320 tokens (Prompt: 361 | Gen: 2,959 | Razonamiento: 2,413)
+   📈 Acumulado sesión : 311,932 tokens locales | Fichas nuevas: 103
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #924/1450] Compostaje en viñedo y biochar: fijación de carbono estable y mejora de la capacidad de intercambio catiónico (CIC) [WSET3 Exam]
+   Estado: ✓ ÉXITO (123.9s)
+   📊 Tokens LM Studio : 3,099 tokens (Prompt: 360 | Gen: 2,739 | Razonamiento: 2,273)
+   📈 Acumulado sesión : 315,031 tokens locales | Fichas nuevas: 104
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #925/1450] Selección masal versus clonal: conservación de variabilidad intra-varietal y resiliencia climática [WSET3 Exam]
+   Estado: ✓ ÉXITO (97.0s)
+   📊 Tokens LM Studio : 2,494 tokens (Prompt: 352 | Gen: 2,142 | Razonamiento: 1,577)
+   📈 Acumulado sesión : 317,525 tokens locales | Fichas nuevas: 105
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #926/1450] Química de las pirazinas (3-isobutil-2-metoxipirazina): degradación lumínica y umbral sensorial en partes por trillón [WSET3 Exam]
+   Estado: ✓ ÉXITO (121.2s)
+   📊 Tokens LM Studio : 3,062 tokens (Prompt: 364 | Gen: 2,698 | Razonamiento: 2,279)
+   📈 Acumulado sesión : 320,587 tokens locales | Fichas nuevas: 106
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #927/1450] Oxigenación durante la fermentación alcohólica: síntesis de esteroles y ácidos grasos insaturados por Saccharomyces [WSET3 Exam]
+   Estado: ✓ ÉXITO (87.3s)
+   📊 Tokens LM Studio : 2,299 tokens (Prompt: 358 | Gen: 1,941 | Razonamiento: 1,433)
+   📈 Acumulado sesión : 322,886 tokens locales | Fichas nuevas: 107
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #928/1450] Adición de enzimas pectolíticas: clarificación de mostos blancos y aumento del rendimiento en prensado suave [WSET3 Exam]
+   Estado: ✓ ÉXITO (65.0s)
+   📊 Tokens LM Studio : 1,788 tokens (Prompt: 353 | Gen: 1,435 | Razonamiento: 912)
+   📈 Acumulado sesión : 324,674 tokens locales | Fichas nuevas: 108
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #929/1450] Cinética de liberación de lactonas y elagitaninos durante los primeros 12 meses de crianza en barrica nueva [WSET3 Exam]
+   Estado: ✓ ÉXITO (69.1s)
+   📊 Tokens LM Studio : 1,880 tokens (Prompt: 355 | Gen: 1,525 | Razonamiento: 1,012)
+   📈 Acumulado sesión : 326,554 tokens locales | Fichas nuevas: 109
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #930/1450] Estabilización de proteínas en vinos blancos: uso óptimo de bentonita cálcica vs sódica para evitar pérdidas aromáticas [WSET3 Exam]
+   Estado: ✓ ÉXITO (103.2s)
+   📊 Tokens LM Studio : 2,641 tokens (Prompt: 358 | Gen: 2,283 | Razonamiento: 1,742)
+   📈 Acumulado sesión : 329,195 tokens locales | Fichas nuevas: 110
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #931/1450] Deducción de crianza oxidativa: nueces tostadas, avellanas, piel de naranja confitada y toffee en Madeiras y Olorosos [CMS Exam]
+   Estado: ✓ ÉXITO (109.9s)
+   📊 Tokens LM Studio : 2,815 tokens (Prompt: 364 | Gen: 2,451 | Razonamiento: 1,847)
+   📈 Acumulado sesión : 332,010 tokens locales | Fichas nuevas: 111
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #932/1450] Deducción de maceración con hollejos en vinos blancos (Orange Wines): té negro bergamota, albaricoque seco y tanino táctil [CMS Exam]
+   Estado: ✓ ÉXITO (105.7s)
+   📊 Tokens LM Studio : 2,733 tokens (Prompt: 368 | Gen: 2,365 | Razonamiento: 1,921)
+   📈 Acumulado sesión : 334,743 tokens locales | Fichas nuevas: 112
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #933/1450] Identificación de acidez volátil beneficiosa (lifted acidity) vs picado irreversible en vinos tradicionales [CMS Exam]
+   Estado: ✓ ÉXITO (106.6s)
+   📊 Tokens LM Studio : 2,728 tokens (Prompt: 350 | Gen: 2,378 | Razonamiento: 1,900)
+   📈 Acumulado sesión : 337,471 tokens locales | Fichas nuevas: 113
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #934/1450] Diferenciación táctil entre taninos astringentes desecantes y taninos calcáreos salinos de suelos de tiza o caliza [CMS Exam]
+   Estado: ✓ ÉXITO (132.9s)
+   📊 Tokens LM Studio : 3,332 tokens (Prompt: 362 | Gen: 2,970 | Razonamiento: 2,335)
+   📈 Acumulado sesión : 340,803 tokens locales | Fichas nuevas: 114
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #935/1450] Diferenciación a ciegas: Carmenère del Valle de Colchagua (pimiento rojo dulce, páprika, cacao) vs Merlot de Pomerol [CMS Exam]
+   Estado: ✓ ÉXITO (130.3s)
+   📊 Tokens LM Studio : 3,284 tokens (Prompt: 368 | Gen: 2,916 | Razonamiento: 2,254)
+   📈 Acumulado sesión : 344,087 tokens locales | Fichas nuevas: 115
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #936/1450] Diferenciación a ciegas: Amarone della Valpolicella (fruta pasa, alcohol 15.5%, chocolate) vs Ripasso della Valpolicella [CMS Exam]
+   Estado: ✓ ÉXITO (141.9s)
+   📊 Tokens LM Studio : 3,541 tokens (Prompt: 369 | Gen: 3,172 | Razonamiento: 2,587)
+   📈 Acumulado sesión : 347,628 tokens locales | Fichas nuevas: 116
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #937/1450] Diferenciación a ciegas: Bandol Mourvèdre (cuero, carne curada, mora silvestre) vs Madiran Tannat [CMS Exam]
+   Estado: ✓ ÉXITO (139.5s)
+   📊 Tokens LM Studio : 3,488 tokens (Prompt: 366 | Gen: 3,122 | Razonamiento: 2,731)
+   📈 Acumulado sesión : 351,116 tokens locales | Fichas nuevas: 117
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #938/1450] Detección de mercaptanos pesados (disulfuro de dietilo, sulfuro de dimetilo) y su dificultad de reversión por aireación [CMS Exam]
+   Estado: ✓ ÉXITO (153.2s)
+   📊 Tokens LM Studio : 3,768 tokens (Prompt: 350 | Gen: 3,418 | Razonamiento: 2,901)
+   📈 Acumulado sesión : 354,884 tokens locales | Fichas nuevas: 118
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #939/1450] Manejo de botellas con corcho degradado o partido: extracción con descorchador de láminas The Durand y doble filtrado [CMS Exam]
+   Estado: ✓ ÉXITO (170.4s)
+   📊 Tokens LM Studio : 4,155 tokens (Prompt: 356 | Gen: 3,799 | Razonamiento: 3,277)
+   📈 Acumulado sesión : 359,039 tokens locales | Fichas nuevas: 119
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #940/1450] Servicio de vino dulce en copas tipo digestif (copa bordelesa pequeña o Riedel Vinum Sauternes) a 10-12°C [CMS Exam]
+   Estado: ✓ ÉXITO (102.2s)
+   📊 Tokens LM Studio : 2,626 tokens (Prompt: 359 | Gen: 2,267 | Razonamiento: 1,850)
+   📈 Acumulado sesión : 361,665 tokens locales | Fichas nuevas: 120
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #941/1450] Prueba de maridaje inverso: dado un vino específico y complejo (ej. Château Chalon 2012), diseñar un plato de alta cocina [ASI Exam]
+   Estado: ✓ ÉXITO (122.0s)
+   📊 Tokens LM Studio : 3,075 tokens (Prompt: 351 | Gen: 2,724 | Razonamiento: 2,231)
+   📈 Acumulado sesión : 364,740 tokens locales | Fichas nuevas: 121
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #942/1450] Servicio de sala bajo presión: gestión de un decantador roto accidentalmente y atención prioritaria al invitado afectado [ASI Exam]
+   Estado: ✓ ÉXITO (119.7s)
+   📊 Tokens LM Studio : 3,021 tokens (Prompt: 342 | Gen: 2,679 | Razonamiento: 2,229)
+   📈 Acumulado sesión : 367,761 tokens locales | Fichas nuevas: 122
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #943/1450] Maridaje por contraste térmico: helado de queso azul con reducción de Pedro Ximénez de 30 años [ASI Exam]
+   Estado: ✓ ÉXITO (97.0s)
+   📊 Tokens LM Studio : 2,498 tokens (Prompt: 352 | Gen: 2,146 | Razonamiento: 1,758)
+   📈 Acumulado sesión : 370,259 tokens locales | Fichas nuevas: 123
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #944/1450] Armonía con platos ahumados (salmón o anguila ahumada): Fino en rama bien frío o Whisky de Islay con turbas suaves [ASI Exam]
+   Estado: ✓ ÉXITO (120.2s)
+   📊 Tokens LM Studio : 3,026 tokens (Prompt: 363 | Gen: 2,663 | Razonamiento: 2,234)
+   📈 Acumulado sesión : 373,285 tokens locales | Fichas nuevas: 124
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #945/1450] Plan de contingencia ante fallos del sistema HVAC en cavas subterráneas y protocolos de ventilación mecánica forzada [ASI Exam]
+   Estado: ✓ ÉXITO (96.3s)
+   📊 Tokens LM Studio : 2,490 tokens (Prompt: 352 | Gen: 2,138 | Razonamiento: 1,665)
+   📈 Acumulado sesión : 375,775 tokens locales | Fichas nuevas: 125
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #946/1450] Sistemas de iluminación fría en bodegas históricas: protección de fotodegradación mediante filtros ámbar de 400-500 nm [ASI Exam]
+   Estado: ✓ ÉXITO (110.0s)
+   📊 Tokens LM Studio : 2,812 tokens (Prompt: 358 | Gen: 2,454 | Razonamiento: 2,040)
+   📈 Acumulado sesión : 378,587 tokens locales | Fichas nuevas: 126
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #947/1450] Cata y servicio de hidromiel (mead): estilos secos versus melomel frutal y temperaturas idóneas de cata [ASI Exam]
+   Estado: ✓ ÉXITO (83.0s)
+   📊 Tokens LM Studio : 2,195 tokens (Prompt: 359 | Gen: 1,836 | Razonamiento: 1,428)
+   📈 Acumulado sesión : 380,782 tokens locales | Fichas nuevas: 127
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #948/1450] Sidra de hielo (cidre de glace) de Quebec: crioextracción crioconcentrada natural a -15°C y maridaje con quesos de corteza lavada [ASI Exam]
+   Estado: ✓ ÉXITO (110.8s)
+   📊 Tokens LM Studio : 2,825 tokens (Prompt: 371 | Gen: 2,454 | Razonamiento: 1,978)
+   📈 Acumulado sesión : 383,607 tokens locales | Fichas nuevas: 128
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #949/1450] La viticultura en zonas desérticas extremas: el desierto del Néguev en Israel y riego por goteo computarizado [ASI Exam]
+   Estado: ✓ ÉXITO (116.8s)
+   📊 Tokens LM Studio : 2,951 tokens (Prompt: 359 | Gen: 2,592 | Razonamiento: 2,101)
+   📈 Acumulado sesión : 386,558 tokens locales | Fichas nuevas: 129
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #950/1450] Viticultura submarina: envejecimiento de botellas en jaulas sumergidas a 20-30 metros de profundidad en el Atlántico y Mediterráneo [ASI Exam]
+   Estado: ✓ ÉXITO (96.0s)
+   📊 Tokens LM Studio : 2,503 tokens (Prompt: 365 | Gen: 2,138 | Razonamiento: 1,474)
+   📈 Acumulado sesión : 389,061 tokens locales | Fichas nuevas: 130
+──────────────────────────────────────────────────────────────────────────────
+
+
+▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1037/1450] Planta Fina [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (225.2s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,898)
+   📈 Acumulado sesión : 394,443 tokens locales | Fichas nuevas: 130
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1052/1450] Touriga Franca [Variedad de Uva]
+   Estado: ✓ ÉXITO (124.8s)
+   📊 Tokens LM Studio : 3,140 tokens (Prompt: 382 | Gen: 2,758 | Razonamiento: 2,383)
+   📈 Acumulado sesión : 397,583 tokens locales | Fichas nuevas: 131
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1061/1450] Nero d Avola [Variedad de Uva]
+   Estado: ✓ ÉXITO (121.1s)
+   📊 Tokens LM Studio : 3,087 tokens (Prompt: 384 | Gen: 2,703 | Razonamiento: 2,288)
+   📈 Acumulado sesión : 400,670 tokens locales | Fichas nuevas: 132
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1072/1450] Molinara [Variedad de Uva]
+   Estado: ✓ ÉXITO (93.9s)
+   📊 Tokens LM Studio : 2,462 tokens (Prompt: 380 | Gen: 2,082 | Razonamiento: 1,726)
+   📈 Acumulado sesión : 403,132 tokens locales | Fichas nuevas: 133
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1073/1450] Montepulciano [Variedad de Uva]
+   Estado: ✓ ÉXITO (138.6s)
+   📊 Tokens LM Studio : 3,476 tokens (Prompt: 382 | Gen: 3,094 | Razonamiento: 2,693)
+   📈 Acumulado sesión : 406,608 tokens locales | Fichas nuevas: 134
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1074/1450] Corvinone [Variedad de Uva]
+   Estado: ✓ ÉXITO (90.4s)
+   📊 Tokens LM Studio : 2,387 tokens (Prompt: 380 | Gen: 2,007 | Razonamiento: 1,606)
+   📈 Acumulado sesión : 408,995 tokens locales | Fichas nuevas: 135
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1075/1450] Sagrantino [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.2s)
+   📊 Tokens LM Studio : 2,842 tokens (Prompt: 380 | Gen: 2,462 | Razonamiento: 2,099)
+   📈 Acumulado sesión : 411,837 tokens locales | Fichas nuevas: 136
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1076/1450] Tinta Roriz [Variedad de Uva]
+   Estado: ✓ ÉXITO (147.1s)
+   📊 Tokens LM Studio : 3,660 tokens (Prompt: 384 | Gen: 3,276 | Razonamiento: 2,867)
+   📈 Acumulado sesión : 415,497 tokens locales | Fichas nuevas: 137
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1077/1450] Tinta Barroca [Variedad de Uva]
+   Estado: ✓ ÉXITO (98.5s)
+   📊 Tokens LM Studio : 2,573 tokens (Prompt: 384 | Gen: 2,189 | Razonamiento: 1,797)
+   📈 Acumulado sesión : 418,070 tokens locales | Fichas nuevas: 138
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1078/1450] Trincadeira [Variedad de Uva]
+   Estado: ✓ ÉXITO (122.1s)
+   📊 Tokens LM Studio : 3,103 tokens (Prompt: 380 | Gen: 2,723 | Razonamiento: 2,371)
+   📈 Acumulado sesión : 421,173 tokens locales | Fichas nuevas: 139
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1079/1450] Castelao [Variedad de Uva]
+   Estado: ✓ ÉXITO (101.0s)
+   📊 Tokens LM Studio : 2,627 tokens (Prompt: 380 | Gen: 2,247 | Razonamiento: 1,889)
+   📈 Acumulado sesión : 423,800 tokens locales | Fichas nuevas: 140
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1080/1450] Cinsault [Variedad de Uva]
+   Estado: ✓ ÉXITO (156.6s)
+   📊 Tokens LM Studio : 3,889 tokens (Prompt: 380 | Gen: 3,509 | Razonamiento: 3,080)
+   📈 Acumulado sesión : 427,689 tokens locales | Fichas nuevas: 141
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1081/1450] Counoise [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.7s)
+   📊 Tokens LM Studio : 2,482 tokens (Prompt: 380 | Gen: 2,102 | Razonamiento: 1,730)
+   📈 Acumulado sesión : 430,171 tokens locales | Fichas nuevas: 142
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1082/1450] Teroldego [Variedad de Uva]
+   Estado: ✓ ÉXITO (142.1s)
+   📊 Tokens LM Studio : 3,561 tokens (Prompt: 382 | Gen: 3,179 | Razonamiento: 2,797)
+   📈 Acumulado sesión : 433,732 tokens locales | Fichas nuevas: 143
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1083/1450] Lagrein [Variedad de Uva]
+   Estado: ✓ ÉXITO (134.5s)
+   📊 Tokens LM Studio : 3,387 tokens (Prompt: 380 | Gen: 3,007 | Razonamiento: 2,587)
+   📈 Acumulado sesión : 437,119 tokens locales | Fichas nuevas: 144
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1084/1450] St Laurent [Variedad de Uva]
+   Estado: ✓ ÉXITO (89.5s)
+   📊 Tokens LM Studio : 2,366 tokens (Prompt: 378 | Gen: 1,988 | Razonamiento: 1,611)
+   📈 Acumulado sesión : 439,485 tokens locales | Fichas nuevas: 145
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1085/1450] Plavac Mali [Variedad de Uva]
+   Estado: ✓ ÉXITO (133.5s)
+   📊 Tokens LM Studio : 3,364 tokens (Prompt: 382 | Gen: 2,982 | Razonamiento: 2,602)
+   📈 Acumulado sesión : 442,849 tokens locales | Fichas nuevas: 146
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1088/1450] Riesling [Variedad de Uva]
+   Estado: ✓ ÉXITO (128.3s)
+   📊 Tokens LM Studio : 3,232 tokens (Prompt: 380 | Gen: 2,852 | Razonamiento: 2,451)
+   📈 Acumulado sesión : 446,081 tokens locales | Fichas nuevas: 147
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1089/1450] Chenin Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (105.9s)
+   📊 Tokens LM Studio : 2,733 tokens (Prompt: 380 | Gen: 2,353 | Razonamiento: 1,961)
+   📈 Acumulado sesión : 448,814 tokens locales | Fichas nuevas: 148
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1091/1450] Semillon [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.7s)
+   📊 Tokens LM Studio : 3,140 tokens (Prompt: 378 | Gen: 2,762 | Razonamiento: 2,359)
+   📈 Acumulado sesión : 451,954 tokens locales | Fichas nuevas: 149
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1092/1450] Gewurztraminer [Variedad de Uva]
+   Estado: ✓ ÉXITO (123.5s)
+   📊 Tokens LM Studio : 3,137 tokens (Prompt: 382 | Gen: 2,755 | Razonamiento: 2,317)
+   📈 Acumulado sesión : 455,091 tokens locales | Fichas nuevas: 150
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1094/1450] Gruner Veltliner [Variedad de Uva]
+   Estado: ✓ ÉXITO (114.2s)
+   📊 Tokens LM Studio : 2,918 tokens (Prompt: 386 | Gen: 2,532 | Razonamiento: 2,148)
+   📈 Acumulado sesión : 458,009 tokens locales | Fichas nuevas: 151
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1095/1450] Assyrtiko [Variedad de Uva]
+   Estado: ✓ ÉXITO (138.2s)
+   📊 Tokens LM Studio : 3,448 tokens (Prompt: 382 | Gen: 3,066 | Razonamiento: 2,638)
+   📈 Acumulado sesión : 461,457 tokens locales | Fichas nuevas: 152
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1096/1450] Furmint [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.9s)
+   📊 Tokens LM Studio : 3,487 tokens (Prompt: 380 | Gen: 3,107 | Razonamiento: 2,698)
+   📈 Acumulado sesión : 464,944 tokens locales | Fichas nuevas: 153
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1098/1450] Marsanne [Variedad de Uva]
+   Estado: ✓ ÉXITO (101.4s)
+   📊 Tokens LM Studio : 2,652 tokens (Prompt: 380 | Gen: 2,272 | Razonamiento: 1,877)
+   📈 Acumulado sesión : 467,596 tokens locales | Fichas nuevas: 154
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1099/1450] Roussanne [Variedad de Uva]
+   Estado: ✓ ÉXITO (133.6s)
+   📊 Tokens LM Studio : 3,349 tokens (Prompt: 382 | Gen: 2,967 | Razonamiento: 2,595)
+   📈 Acumulado sesión : 470,945 tokens locales | Fichas nuevas: 155
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1100/1450] Melon de Bourgogne [Variedad de Uva]
+   Estado: ✓ ÉXITO (148.1s)
+   📊 Tokens LM Studio : 3,682 tokens (Prompt: 384 | Gen: 3,298 | Razonamiento: 2,895)
+   📈 Acumulado sesión : 474,627 tokens locales | Fichas nuevas: 156
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1101/1450] Savagnin [Variedad de Uva]
+   Estado: ✓ ÉXITO (115.6s)
+   📊 Tokens LM Studio : 2,950 tokens (Prompt: 382 | Gen: 2,568 | Razonamiento: 2,182)
+   📈 Acumulado sesión : 477,577 tokens locales | Fichas nuevas: 157
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1102/1450] Aligote [Variedad de Uva]
+   Estado: ✓ ÉXITO (139.2s)
+   📊 Tokens LM Studio : 3,474 tokens (Prompt: 380 | Gen: 3,094 | Razonamiento: 2,736)
+   📈 Acumulado sesión : 481,051 tokens locales | Fichas nuevas: 158
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1103/1450] Garganega [Variedad de Uva]
+   Estado: ✓ ÉXITO (184.6s)
+   📊 Tokens LM Studio : 4,484 tokens (Prompt: 382 | Gen: 4,102 | Razonamiento: 3,691)
+   📈 Acumulado sesión : 485,535 tokens locales | Fichas nuevas: 159
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1104/1450] Cortese [Variedad de Uva]
+   Estado: ✓ ÉXITO (110.8s)
+   📊 Tokens LM Studio : 2,826 tokens (Prompt: 380 | Gen: 2,446 | Razonamiento: 2,068)
+   📈 Acumulado sesión : 488,361 tokens locales | Fichas nuevas: 160
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1105/1450] Verdicchio [Variedad de Uva]
+   Estado: ✓ ÉXITO (132.8s)
+   📊 Tokens LM Studio : 3,339 tokens (Prompt: 380 | Gen: 2,959 | Razonamiento: 2,562)
+   📈 Acumulado sesión : 491,700 tokens locales | Fichas nuevas: 161
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1106/1450] Fiano [Variedad de Uva]
+   Estado: ✓ ÉXITO (72.0s)
+   📊 Tokens LM Studio : 1,968 tokens (Prompt: 378 | Gen: 1,590 | Razonamiento: 1,248)
+   📈 Acumulado sesión : 493,668 tokens locales | Fichas nuevas: 162
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1107/1450] Greco di Tufo [Variedad de Uva]
+   Estado: ✓ ÉXITO (70.2s)
+   📊 Tokens LM Studio : 1,948 tokens (Prompt: 384 | Gen: 1,564 | Razonamiento: 1,220)
+   📈 Acumulado sesión : 495,616 tokens locales | Fichas nuevas: 163
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1108/1450] Vermentino [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.4s)
+   📊 Tokens LM Studio : 2,895 tokens (Prompt: 380 | Gen: 2,515 | Razonamiento: 2,133)
+   📈 Acumulado sesión : 498,511 tokens locales | Fichas nuevas: 164
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1109/1450] Carricante [Variedad de Uva]
+   Estado: ✓ ÉXITO (61.7s)
+   📊 Tokens LM Studio : 1,739 tokens (Prompt: 380 | Gen: 1,359 | Razonamiento: 955)
+   📈 Acumulado sesión : 500,250 tokens locales | Fichas nuevas: 165
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1110/1450] Moschofilero [Variedad de Uva]
+   Estado: ✓ ÉXITO (88.3s)
+   📊 Tokens LM Studio : 2,351 tokens (Prompt: 382 | Gen: 1,969 | Razonamiento: 1,605)
+   📈 Acumulado sesión : 502,601 tokens locales | Fichas nuevas: 166
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1111/1450] Harlevelu [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (223.4s)
+   📊 Tokens LM Studio : 5,380 tokens (Prompt: 380 | Gen: 5,000 | Razonamiento: 4,683)
+   📈 Acumulado sesión : 507,981 tokens locales | Fichas nuevas: 166
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1112/1450] Torrontes Riojano [Variedad de Uva]
+   Estado: ✓ ÉXITO (151.9s)
+   📊 Tokens LM Studio : 3,750 tokens (Prompt: 386 | Gen: 3,364 | Razonamiento: 3,024)
+   📈 Acumulado sesión : 511,731 tokens locales | Fichas nuevas: 167
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1113/1450] Pinot Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (91.9s)
+   📊 Tokens LM Studio : 2,439 tokens (Prompt: 380 | Gen: 2,059 | Razonamiento: 1,690)
+   📈 Acumulado sesión : 514,170 tokens locales | Fichas nuevas: 168
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1114/1450] Silvaner [Variedad de Uva]
+   Estado: ✓ ÉXITO (92.1s)
+   📊 Tokens LM Studio : 2,434 tokens (Prompt: 380 | Gen: 2,054 | Razonamiento: 1,694)
+   📈 Acumulado sesión : 516,604 tokens locales | Fichas nuevas: 169
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1115/1450] Muller-Thurgau [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.8s)
+   📊 Tokens LM Studio : 3,241 tokens (Prompt: 386 | Gen: 2,855 | Razonamiento: 2,466)
+   📈 Acumulado sesión : 519,845 tokens locales | Fichas nuevas: 170
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1116/1450] Clairette [Variedad de Uva]
+   Estado: ✓ ÉXITO (136.6s)
+   📊 Tokens LM Studio : 3,424 tokens (Prompt: 380 | Gen: 3,044 | Razonamiento: 2,658)
+   📈 Acumulado sesión : 523,269 tokens locales | Fichas nuevas: 171
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1117/1450] Grenache Blanc [Variedad de Uva]
+   Estado: ✓ ÉXITO (209.2s)
+   📊 Tokens LM Studio : 5,056 tokens (Prompt: 382 | Gen: 4,674 | Razonamiento: 4,205)
+   📈 Acumulado sesión : 528,325 tokens locales | Fichas nuevas: 172
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1118/1450] Picpoul de Pinet [Variedad de Uva]
+   Estado: ✓ ÉXITO (72.4s)
+   📊 Tokens LM Studio : 1,989 tokens (Prompt: 386 | Gen: 1,603 | Razonamiento: 1,269)
+   📈 Acumulado sesión : 530,314 tokens locales | Fichas nuevas: 173
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1119/1450] Bourboulenc [Variedad de Uva]
+   Estado: ✓ ÉXITO (143.5s)
+   📊 Tokens LM Studio : 3,608 tokens (Prompt: 384 | Gen: 3,224 | Razonamiento: 2,853)
+   📈 Acumulado sesión : 533,922 tokens locales | Fichas nuevas: 174
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1120/1450] Mauzac [Variedad de Uva]
+   Estado: ✓ ÉXITO (122.1s)
+   📊 Tokens LM Studio : 3,095 tokens (Prompt: 380 | Gen: 2,715 | Razonamiento: 2,343)
+   📈 Acumulado sesión : 537,017 tokens locales | Fichas nuevas: 175
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1121/1450] Len de l El [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (224.0s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,867)
+   📈 Acumulado sesión : 542,399 tokens locales | Fichas nuevas: 175
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1122/1450] Petit Manseng [Variedad de Uva]
+   Estado: ✓ ÉXITO (135.5s)
+   📊 Tokens LM Studio : 3,424 tokens (Prompt: 382 | Gen: 3,042 | Razonamiento: 2,647)
+   📈 Acumulado sesión : 545,823 tokens locales | Fichas nuevas: 176
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1123/1450] Gros Manseng [Variedad de Uva]
+   Estado: ✓ ÉXITO (111.8s)
+   📊 Tokens LM Studio : 2,864 tokens (Prompt: 382 | Gen: 2,482 | Razonamiento: 2,132)
+   📈 Acumulado sesión : 548,687 tokens locales | Fichas nuevas: 177
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1124/1450] Arneis [Variedad de Uva]
+   Estado: ✓ ÉXITO (120.6s)
+   📊 Tokens LM Studio : 3,050 tokens (Prompt: 380 | Gen: 2,670 | Razonamiento: 2,285)
+   📈 Acumulado sesión : 551,737 tokens locales | Fichas nuevas: 178
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1125/1450] Pecorino [Variedad de Uva]
+   Estado: ✓ ÉXITO (100.3s)
+   📊 Tokens LM Studio : 2,603 tokens (Prompt: 382 | Gen: 2,221 | Razonamiento: 1,856)
+   📈 Acumulado sesión : 554,340 tokens locales | Fichas nuevas: 179
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1126/1450] Ribolla Gialla [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.7s)
+   📊 Tokens LM Studio : 2,484 tokens (Prompt: 384 | Gen: 2,100 | Razonamiento: 1,682)
+   📈 Acumulado sesión : 556,824 tokens locales | Fichas nuevas: 180
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1127/1450] Friulano [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.9s)
+   📊 Tokens LM Studio : 3,048 tokens (Prompt: 380 | Gen: 2,668 | Razonamiento: 2,272)
+   📈 Acumulado sesión : 559,872 tokens locales | Fichas nuevas: 181
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1128/1450] Trebbiano Toscano [Variedad de Uva]
+   Estado: ✓ ÉXITO (128.8s)
+   📊 Tokens LM Studio : 3,250 tokens (Prompt: 384 | Gen: 2,866 | Razonamiento: 2,451)
+   📈 Acumulado sesión : 563,122 tokens locales | Fichas nuevas: 182
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1129/1450] Catarratto [Variedad de Uva]
+   Estado: ✓ ÉXITO (107.9s)
+   📊 Tokens LM Studio : 2,774 tokens (Prompt: 380 | Gen: 2,394 | Razonamiento: 2,007)
+   📈 Acumulado sesión : 565,896 tokens locales | Fichas nuevas: 183
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1130/1450] Inzolia [Variedad de Uva]
+   Estado: ✓ ÉXITO (151.1s)
+   📊 Tokens LM Studio : 3,746 tokens (Prompt: 380 | Gen: 3,366 | Razonamiento: 2,988)
+   📈 Acumulado sesión : 569,642 tokens locales | Fichas nuevas: 184
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1131/1450] Maturana Blanca [Variedad de Uva]
+   Estado: ✓ ÉXITO (92.7s)
+   📊 Tokens LM Studio : 2,431 tokens (Prompt: 382 | Gen: 2,049 | Razonamiento: 1,683)
+   📈 Acumulado sesión : 572,073 tokens locales | Fichas nuevas: 185
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1134/1450] Albarín Negro [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (224.2s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,901)
+   📈 Acumulado sesión : 577,455 tokens locales | Fichas nuevas: 185
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1135/1450] Moravia Dulce [Variedad de Uva]
+   Estado: ✓ ÉXITO (215.7s)
+   📊 Tokens LM Studio : 5,211 tokens (Prompt: 382 | Gen: 4,829 | Razonamiento: 4,366)
+   📈 Acumulado sesión : 582,666 tokens locales | Fichas nuevas: 186
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1138/1450] Tortosí [Variedad de Uva]
+   Estado: ✓ ÉXITO (101.7s)
+   📊 Tokens LM Studio : 2,659 tokens (Prompt: 382 | Gen: 2,277 | Razonamiento: 1,897)
+   📈 Acumulado sesión : 585,325 tokens locales | Fichas nuevas: 187
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1139/1450] Escanyavella [Variedad de Uva]
+   Estado: ✓ ÉXITO (162.7s)
+   📊 Tokens LM Studio : 4,039 tokens (Prompt: 382 | Gen: 3,657 | Razonamiento: 3,241)
+   📈 Acumulado sesión : 589,364 tokens locales | Fichas nuevas: 188
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1140/1450] Malvasía de Sitges [Variedad de Uva]
+   Estado: ✓ ÉXITO (124.6s)
+   📊 Tokens LM Studio : 3,175 tokens (Prompt: 386 | Gen: 2,789 | Razonamiento: 2,405)
+   📈 Acumulado sesión : 592,539 tokens locales | Fichas nuevas: 189
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1145/1450] Sabro [Variedad de Uva]
+   Estado: ✓ ÉXITO (116.7s)
+   📊 Tokens LM Studio : 2,964 tokens (Prompt: 378 | Gen: 2,586 | Razonamiento: 2,237)
+   📈 Acumulado sesión : 595,503 tokens locales | Fichas nuevas: 190
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1146/1450] Baboso Blanco [Variedad de Uva]
+   Estado: ✓ ÉXITO (116.3s)
+   📊 Tokens LM Studio : 2,975 tokens (Prompt: 382 | Gen: 2,593 | Razonamiento: 2,239)
+   📈 Acumulado sesión : 598,478 tokens locales | Fichas nuevas: 191
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1147/1450] Gual [Variedad de Uva]
+   Estado: ✓ ÉXITO (75.6s)
+   📊 Tokens LM Studio : 2,041 tokens (Prompt: 378 | Gen: 1,663 | Razonamiento: 1,269)
+   📈 Acumulado sesión : 600,519 tokens locales | Fichas nuevas: 192
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1148/1450] Verdello [Variedad de Uva]
+   Estado: ✓ ÉXITO (92.3s)
+   📊 Tokens LM Studio : 2,437 tokens (Prompt: 380 | Gen: 2,057 | Razonamiento: 1,687)
+   📈 Acumulado sesión : 602,956 tokens locales | Fichas nuevas: 193
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1149/1450] Albillo Criollo [Variedad de Uva]
+   Estado: ✓ ÉXITO (118.2s)
+   📊 Tokens LM Studio : 3,029 tokens (Prompt: 384 | Gen: 2,645 | Razonamiento: 2,264)
+   📈 Acumulado sesión : 605,985 tokens locales | Fichas nuevas: 194
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1150/1450] Forastera Gomera [Variedad de Uva]
+   Estado: ✓ ÉXITO (113.9s)
+   📊 Tokens LM Studio : 2,925 tokens (Prompt: 384 | Gen: 2,541 | Razonamiento: 2,207)
+   📈 Acumulado sesión : 608,910 tokens locales | Fichas nuevas: 195
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1151/1450] Juan García [Variedad de Uva]
+   Estado: ✓ ÉXITO (169.2s)
+   📊 Tokens LM Studio : 4,179 tokens (Prompt: 378 | Gen: 3,801 | Razonamiento: 3,412)
+   📈 Acumulado sesión : 613,089 tokens locales | Fichas nuevas: 196
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1152/1450] Carrasquín [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.4s)
+   📊 Tokens LM Studio : 3,001 tokens (Prompt: 384 | Gen: 2,617 | Razonamiento: 2,162)
+   📈 Acumulado sesión : 616,090 tokens locales | Fichas nuevas: 197
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1153/1450] Merenzao [Variedad de Uva]
+   Estado: ✓ ÉXITO (154.0s)
+   📊 Tokens LM Studio : 3,827 tokens (Prompt: 380 | Gen: 3,447 | Razonamiento: 3,068)
+   📈 Acumulado sesión : 619,917 tokens locales | Fichas nuevas: 198
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1154/1450] Ferrón [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.7s)
+   📊 Tokens LM Studio : 3,230 tokens (Prompt: 378 | Gen: 2,852 | Razonamiento: 2,497)
+   📈 Acumulado sesión : 623,147 tokens locales | Fichas nuevas: 199
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1155/1450] Doña Blanca [Variedad de Uva]
+   Estado: ✓ ÉXITO (83.6s)
+   📊 Tokens LM Studio : 2,224 tokens (Prompt: 380 | Gen: 1,844 | Razonamiento: 1,507)
+   📈 Acumulado sesión : 625,371 tokens locales | Fichas nuevas: 200
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1157/1450] Castañal [Variedad de Uva]
+   Estado: ✓ ÉXITO (127.5s)
+   📊 Tokens LM Studio : 3,102 tokens (Prompt: 382 | Gen: 2,720 | Razonamiento: 2,352)
+   📈 Acumulado sesión : 628,473 tokens locales | Fichas nuevas: 201
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1158/1450] Pedral [Variedad de Uva]
+   Estado: ✓ ÉXITO (178.2s)
+   📊 Tokens LM Studio : 4,244 tokens (Prompt: 378 | Gen: 3,866 | Razonamiento: 3,419)
+   📈 Acumulado sesión : 632,717 tokens locales | Fichas nuevas: 202
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1159/1450] Sousón [Variedad de Uva]
+   Estado: ✓ ÉXITO (112.0s)
+   📊 Tokens LM Studio : 2,814 tokens (Prompt: 380 | Gen: 2,434 | Razonamiento: 2,044)
+   📈 Acumulado sesión : 635,531 tokens locales | Fichas nuevas: 203
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1160/1450] Caíño da Terra [Variedad de Uva]
+   Estado: ✓ ÉXITO (118.6s)
+   📊 Tokens LM Studio : 2,965 tokens (Prompt: 384 | Gen: 2,581 | Razonamiento: 2,173)
+   📈 Acumulado sesión : 638,496 tokens locales | Fichas nuevas: 204
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1161/1450] Planta Fina [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (230.1s)
+   📊 Tokens LM Studio : 5,382 tokens (Prompt: 382 | Gen: 5,000 | Razonamiento: 4,891)
+   📈 Acumulado sesión : 643,878 tokens locales | Fichas nuevas: 204
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1166/1450] Mandó [Variedad de Uva]
+   Estado: ✓ ÉXITO (121.5s)
+   📊 Tokens LM Studio : 3,025 tokens (Prompt: 380 | Gen: 2,645 | Razonamiento: 2,243)
+   📈 Acumulado sesión : 646,903 tokens locales | Fichas nuevas: 205
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1167/1450] Monastrell de Alicante [Variedad de Uva]
+   Estado: ✓ ÉXITO (112.2s)
+   📊 Tokens LM Studio : 2,888 tokens (Prompt: 384 | Gen: 2,504 | Razonamiento: 2,089)
+   📈 Acumulado sesión : 649,791 tokens locales | Fichas nuevas: 206
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1168/1450] Albarín Blanco [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.1s)
+   📊 Tokens LM Studio : 2,477 tokens (Prompt: 382 | Gen: 2,095 | Razonamiento: 1,738)
+   📈 Acumulado sesión : 652,268 tokens locales | Fichas nuevas: 207
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1169/1450] Airén de la Mancha [Variedad de Uva]
+   Estado: ✓ ÉXITO (106.1s)
+   📊 Tokens LM Studio : 2,755 tokens (Prompt: 384 | Gen: 2,371 | Razonamiento: 2,004)
+   📈 Acumulado sesión : 655,023 tokens locales | Fichas nuevas: 208
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1171/1450] Schiava [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.6s)
+   📊 Tokens LM Studio : 3,059 tokens (Prompt: 380 | Gen: 2,679 | Razonamiento: 2,261)
+   📈 Acumulado sesión : 658,082 tokens locales | Fichas nuevas: 209
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1174/1450] Marzemino [Variedad de Uva]
+   Estado: ✓ ÉXITO (81.6s)
+   📊 Tokens LM Studio : 2,190 tokens (Prompt: 380 | Gen: 1,810 | Razonamiento: 1,435)
+   📈 Acumulado sesión : 660,272 tokens locales | Fichas nuevas: 210
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1175/1450] Refosco dal Peduncolo Rosso [Variedad de Uva]
+   Estado: ✓ ÉXITO (137.1s)
+   📊 Tokens LM Studio : 3,456 tokens (Prompt: 390 | Gen: 3,066 | Razonamiento: 2,656)
+   📈 Acumulado sesión : 663,728 tokens locales | Fichas nuevas: 211
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1176/1450] Picolit [Variedad de Uva]
+   Estado: ✓ ÉXITO (95.7s)
+   📊 Tokens LM Studio : 2,519 tokens (Prompt: 380 | Gen: 2,139 | Razonamiento: 1,791)
+   📈 Acumulado sesión : 666,247 tokens locales | Fichas nuevas: 212
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1178/1450] Schiopettino [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.1s)
+   📊 Tokens LM Studio : 2,989 tokens (Prompt: 382 | Gen: 2,607 | Razonamiento: 2,259)
+   📈 Acumulado sesión : 669,236 tokens locales | Fichas nuevas: 213
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1180/1450] Timorasso [Variedad de Uva]
+   Estado: ✓ ÉXITO (129.6s)
+   📊 Tokens LM Studio : 3,277 tokens (Prompt: 380 | Gen: 2,897 | Razonamiento: 2,526)
+   📈 Acumulado sesión : 672,513 tokens locales | Fichas nuevas: 214
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1181/1450] Nascetta [Variedad de Uva]
+   Estado: ✓ ÉXITO (94.7s)
+   📊 Tokens LM Studio : 2,484 tokens (Prompt: 380 | Gen: 2,104 | Razonamiento: 1,751)
+   📈 Acumulado sesión : 674,997 tokens locales | Fichas nuevas: 215
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1182/1450] Freisa [Variedad de Uva]
+   Estado: ✓ ÉXITO (92.3s)
+   📊 Tokens LM Studio : 2,396 tokens (Prompt: 378 | Gen: 2,018 | Razonamiento: 1,636)
+   📈 Acumulado sesión : 677,393 tokens locales | Fichas nuevas: 216
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1183/1450] Grignolino [Variedad de Uva]
+   Estado: ✓ ÉXITO (117.6s)
+   📊 Tokens LM Studio : 2,661 tokens (Prompt: 380 | Gen: 2,281 | Razonamiento: 1,856)
+   📈 Acumulado sesión : 680,054 tokens locales | Fichas nuevas: 217
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1184/1450] Ruché [Variedad de Uva]
+   Estado: ✓ ÉXITO (136.3s)
+   📊 Tokens LM Studio : 2,855 tokens (Prompt: 380 | Gen: 2,475 | Razonamiento: 2,098)
+   📈 Acumulado sesión : 682,909 tokens locales | Fichas nuevas: 218
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1185/1450] Pelaverga [Variedad de Uva]
+   Estado: ✓ ÉXITO (156.7s)
+   📊 Tokens LM Studio : 3,216 tokens (Prompt: 382 | Gen: 2,834 | Razonamiento: 2,437)
+   📈 Acumulado sesión : 686,125 tokens locales | Fichas nuevas: 219
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1186/1450] Erbaluce [Variedad de Uva]
+   Estado: ✓ ÉXITO (177.3s)
+   📊 Tokens LM Studio : 3,539 tokens (Prompt: 382 | Gen: 3,157 | Razonamiento: 2,750)
+   📈 Acumulado sesión : 689,664 tokens locales | Fichas nuevas: 220
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1187/1450] Pigato [Variedad de Uva]
+   Estado: ✓ ÉXITO (165.2s)
+   📊 Tokens LM Studio : 3,265 tokens (Prompt: 380 | Gen: 2,885 | Razonamiento: 2,414)
+   📈 Acumulado sesión : 692,929 tokens locales | Fichas nuevas: 221
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1188/1450] Rossese [Variedad de Uva]
+   Estado: ✓ ÉXITO (156.9s)
+   📊 Tokens LM Studio : 3,076 tokens (Prompt: 378 | Gen: 2,698 | Razonamiento: 2,313)
+   📈 Acumulado sesión : 696,005 tokens locales | Fichas nuevas: 222
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1189/1450] Nerello Cappuccio [Variedad de Uva]
+   Estado: ✓ ÉXITO (175.9s)
+   📊 Tokens LM Studio : 3,634 tokens (Prompt: 384 | Gen: 3,250 | Razonamiento: 2,826)
+   📈 Acumulado sesión : 699,639 tokens locales | Fichas nuevas: 223
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1190/1450] Nocera [Variedad de Uva]
+   Estado: ✓ ÉXITO (119.5s)
+   📊 Tokens LM Studio : 3,041 tokens (Prompt: 380 | Gen: 2,661 | Razonamiento: 2,277)
+   📈 Acumulado sesión : 702,680 tokens locales | Fichas nuevas: 224
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1191/1450] Frappato [Variedad de Uva]
+   Estado: ✓ ÉXITO (90.6s)
+   📊 Tokens LM Studio : 2,390 tokens (Prompt: 380 | Gen: 2,010 | Razonamiento: 1,642)
+   📈 Acumulado sesión : 705,070 tokens locales | Fichas nuevas: 225
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1192/1450] Gaglioppo [Variedad de Uva]
+   Estado: ✓ ÉXITO (116.2s)
+   📊 Tokens LM Studio : 2,972 tokens (Prompt: 382 | Gen: 2,590 | Razonamiento: 2,195)
+   📈 Acumulado sesión : 708,042 tokens locales | Fichas nuevas: 226
+──────────────────────────────────────────────────────────────────────────────
+
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-25 09:09:06
+🛑 FINALIZACIÓN PROGRAMADA : 2026-11-25 16:15:00 (Duración: 7:05:53.071121)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-25 09:09:06] Worker running. Scheduled end: 2026-11-25 16:15:00. Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
