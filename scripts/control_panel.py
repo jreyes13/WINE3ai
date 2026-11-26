@@ -2,7 +2,7 @@
 """
 WINE³ai — Local Web Control Panel & Multi-Script Manager
 ========================================================
-Lightweight administrative dashboard running on http://localhost:5050.
+Lightweight administrative dashboard running on http://localhost:3169.
 Zero dependencies (uses standard library http.server).
 
 Features:
@@ -24,7 +24,7 @@ from datetime import datetime
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse
 
-PORT = 5050
+PORT = 3169
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "overnight_generation.log")
 LOG_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.log")
@@ -106,7 +106,8 @@ def get_stats():
     if os.path.exists(findings_file):
         try:
             with open(findings_file, "r", encoding="utf-8") as f:
-                audit_findings_count = len(json.load(f))
+                fdata = json.load(f)
+                audit_findings_count = fdata.get("summary", {}).get("total_issues", len(fdata.get("issues_by_region", {})))
         except Exception:
             pass
 
@@ -206,6 +207,17 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     self._send_json({"ok": True, "content": f.read()})
             else:
                 self._send_json({"ok": False, "content": "# Aún no se ha generado el informe de auditoría."})
+        elif url.path == "/api/audit/findings":
+            findings_file = os.path.join(REPORTS_DIR, "audit_findings.json")
+            if os.path.exists(findings_file):
+                try:
+                    with open(findings_file, "r", encoding="utf-8") as f:
+                        fdata = json.load(f)
+                        self._send_json({"ok": True, "data": fdata})
+                except Exception as e:
+                    self._send_json({"ok": False, "error": str(e)})
+            else:
+                self._send_json({"ok": False, "error": "Archivo no encontrado"})
         else:
             self.send_error(404, "Not Found")
 
@@ -611,6 +623,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <button onclick="viewMarkdownReport()" class="text-xs font-mono text-amber-300 hover:text-amber-200 px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/30">
             📄 Ver Informe Auditoría
           </button>
+          <button onclick="viewFindingsModal()" class="text-xs font-mono text-emerald-300 hover:text-emerald-200 px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 font-bold">
+            🔍 Explorar 1.069 Hallazgos
+          </button>
         </div>
       </div>
 
@@ -628,6 +643,37 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </div>
       <div class="overflow-y-auto flex-1 text-xs font-mono text-slate-300 whitespace-pre-wrap leading-relaxed bg-black/40 p-4 rounded-2xl border border-white/5" id="report-content">
         Cargando informe...
+      </div>
+    </div>
+  </div>
+
+  <!-- Audit Findings Explorer Modal -->
+  <div id="findings-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-[#12141c] border border-white/15 rounded-3xl max-w-5xl w-full max-h-[88vh] flex flex-col p-6 shadow-2xl relative">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+        <div>
+          <h3 class="text-lg font-bold font-serif-wine text-white">🔍 Explorador de Hallazgos de Auditoría (1.069 Incidencias)</h3>
+          <p class="text-xs text-slate-400 font-mono">Filtra y revisa regiones con pliegos ausentes o geometrías simplificadas.</p>
+        </div>
+        <button onclick="closeFindingsModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-sm">✕</button>
+      </div>
+
+      <!-- Controls: Filters & Search -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4 text-xs font-mono">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="filterFindings('all')" id="btn-flt-all" class="px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold">Todos (<span id="cnt-all">0</span>)</button>
+          <button onclick="filterFindings('missing_pliego')" id="btn-flt-pliego" class="px-3 py-1.5 rounded-xl bg-white/5 text-rose-300 hover:bg-rose-950/40 border border-white/10">🔴 Pliegos Faltantes (<span id="cnt-pliego">0</span>)</button>
+          <button onclick="filterFindings('rough_box')" id="btn-flt-rough" class="px-3 py-1.5 rounded-xl bg-white/5 text-amber-300 hover:bg-amber-950/40 border border-white/10">📐 Geometrías Toscas (<span id="cnt-rough">0</span>)</button>
+          <button onclick="filterFindings('spain')" id="btn-flt-spain" class="px-3 py-1.5 rounded-xl bg-white/5 text-emerald-300 hover:bg-emerald-950/40 border border-white/10">🇪🇸 España (<span id="cnt-spain">0</span>)</button>
+        </div>
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <input type="text" id="findings-search" oninput="renderFindings()" placeholder="Buscar región o DO..." class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/15 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-amber-400 w-full sm:w-60">
+        </div>
+      </div>
+
+      <!-- Table / List of Findings -->
+      <div class="overflow-y-auto flex-1 bg-black/40 p-3 rounded-2xl border border-white/5 space-y-2 text-xs font-mono" id="findings-list">
+        Cargando hallazgos...
       </div>
     </div>
   </div>
@@ -869,6 +915,123 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function closeReportModal() {
       document.getElementById('report-modal').classList.add('hidden');
+    }
+
+    let allFindingsData = null;
+    let activeFindingFilter = 'all';
+
+    async function viewFindingsModal() {
+      const modal = document.getElementById('findings-modal');
+      modal.classList.remove('hidden');
+      if (!allFindingsData) {
+        try {
+          const res = await fetch('/api/audit/findings');
+          const json = await res.json();
+          if (json.ok && json.data) {
+            allFindingsData = json.data.issues_by_region || {};
+            computeFindingCounts();
+          }
+        } catch (e) {
+          document.getElementById('findings-list').innerHTML = `<div class="p-4 text-rose-400">Error cargando hallazgos: ${e}</div>`;
+          return;
+        }
+      }
+      renderFindings();
+    }
+
+    function closeFindingsModal() {
+      document.getElementById('findings-modal').classList.add('hidden');
+    }
+
+    function computeFindingCounts() {
+      if (!allFindingsData) return;
+      let total = 0, pliego = 0, rough = 0, spain = 0;
+      for (const [id, r] of Object.entries(allFindingsData)) {
+        total++;
+        if (r.pliego_status === 'missing') pliego++;
+        if (r.geometry_precision === 'rough_box') rough++;
+        if ((r.country || '').toLowerCase().includes('españa') || (r.country || '').toLowerCase().includes('spain')) spain++;
+      }
+      document.getElementById('cnt-all').textContent = total;
+      document.getElementById('cnt-pliego').textContent = pliego;
+      document.getElementById('cnt-rough').textContent = rough;
+      document.getElementById('cnt-spain').textContent = spain;
+    }
+
+    function filterFindings(flt) {
+      activeFindingFilter = flt;
+      const btns = {
+        'all': 'btn-flt-all',
+        'missing_pliego': 'btn-flt-pliego',
+        'rough_box': 'btn-flt-rough',
+        'spain': 'btn-flt-spain'
+      };
+      for (const [k, id] of Object.entries(btns)) {
+        const el = document.getElementById(id);
+        if (el) {
+          if (k === flt) {
+            el.className = "px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold";
+          } else {
+            el.className = "px-3 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10";
+          }
+        }
+      }
+      renderFindings();
+    }
+
+    function renderFindings() {
+      if (!allFindingsData) return;
+      const query = (document.getElementById('findings-search').value || '').toLowerCase().trim();
+      const listEl = document.getElementById('findings-list');
+      
+      let html = '';
+      let matchCount = 0;
+
+      for (const [regId, r] of Object.entries(allFindingsData)) {
+        const name = r.name || regId;
+        const country = r.country || '';
+        const isPliegoMissing = r.pliego_status === 'missing';
+        const isRough = r.geometry_precision === 'rough_box';
+        const isSpain = country.toLowerCase().includes('españa') || country.toLowerCase().includes('spain');
+
+        if (activeFindingFilter === 'missing_pliego' && !isPliegoMissing) continue;
+        if (activeFindingFilter === 'rough_box' && !isRough) continue;
+        if (activeFindingFilter === 'spain' && !isSpain) continue;
+
+        if (query && !name.toLowerCase().includes(query) && !country.toLowerCase().includes(query) && !regId.toLowerCase().includes(query)) {
+          continue;
+        }
+
+        matchCount++;
+        const issuesList = (r.issues || []).map(iss => `<li class="text-slate-300">• ${iss}</li>`).join('');
+
+        html += `
+          <div class="p-3 rounded-xl bg-[#12141c] border border-white/10 hover:border-white/20 transition-all flex flex-col md:flex-row md:items-start justify-between gap-3">
+            <div class="flex-1 space-y-1">
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-white text-sm">${name}</span>
+                <span class="text-[10px] text-slate-500 font-mono px-1.5 py-0.5 rounded bg-black/40 border border-white/5">${regId}</span>
+                <span class="text-xs text-amber-400 font-mono">${country}</span>
+              </div>
+              <ul class="text-[11px] font-mono space-y-0.5 pl-1 pt-1">${issuesList}</ul>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0 text-[10px] font-mono">
+              <span class="px-2 py-1 rounded-lg border ${isPliegoMissing ? 'bg-rose-950/40 text-rose-300 border-rose-800/40' : 'bg-emerald-950/40 text-emerald-300 border-emerald-800/40'}">
+                ${isPliegoMissing ? '🔴 Pliego Faltante' : '🟢 Pliego OK'}
+              </span>
+              <span class="px-2 py-1 rounded-lg border ${isRough ? 'bg-amber-950/40 text-amber-300 border-amber-800/40' : 'bg-emerald-950/40 text-emerald-300 border-emerald-800/40'}">
+                ${isRough ? '📐 Bounding Box' : '🟢 Polígono OK'}
+              </span>
+            </div>
+          </div>
+        `;
+      }
+
+      if (matchCount === 0) {
+        html = '<div class="p-6 text-center text-slate-500 font-mono">No se encontraron regiones con los criterios seleccionados.</div>';
+      }
+
+      listEl.innerHTML = html;
     }
 
     // Polling intervals
