@@ -13,7 +13,10 @@
 __pycache__/
 *.py[cod]
 
-# Temporary downloads or zips if needed
+# Logs
+*.log
+logs/
+
 *.tmp
 *.zip
 DOWNs/FRANCE/inao_shapefile/
