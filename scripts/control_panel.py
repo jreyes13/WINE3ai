@@ -39,6 +39,26 @@ REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
 LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
 
+FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#0b0d13"/>
+  <rect x="2" y="2" width="28" height="28" rx="6" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.8"/>
+  <path d="M16 6 L25 11 L25 21 L16 26 L7 21 L7 11 Z" fill="none" stroke="url(#g)" stroke-width="1.8"/>
+  <circle cx="16" cy="16" r="3.2" fill="url(#g)"/>
+  <line x1="16" y1="6" x2="16" y2="12.8" stroke="#8b5cf6" stroke-width="1.2"/>
+  <line x1="25" y1="11" x2="18.8" y2="14.6" stroke="#ec4899" stroke-width="1.2"/>
+  <line x1="25" y1="21" x2="18.8" y2="17.4" stroke="#ec4899" stroke-width="1.2"/>
+  <line x1="16" y1="26" x2="16" y2="19.2" stroke="#06b6d4" stroke-width="1.2"/>
+  <line x1="7" y1="21" x2="13.2" y2="17.4" stroke="#06b6d4" stroke-width="1.2"/>
+  <line x1="7" y1="11" x2="13.2" y2="14.6" stroke="#8b5cf6" stroke-width="1.2"/>
+</svg>"""
+
 os.makedirs(os.path.join(ROOT_DIR, "logs"), exist_ok=True)
 os.makedirs(REPORTS_DIR, exist_ok=True)
 os.makedirs(GEN_DIR, exist_ok=True)
@@ -75,6 +95,31 @@ def check_lm_studio_health():
             return True, active, models
     except Exception as e:
         return False, None, []
+
+def query_lm_studio(prompt, system_prompt=None, max_tokens=1500):
+    try:
+        messages = []
+        if system_prompt:
+            messages.append({"role": "system", "content": system_prompt})
+        messages.append({"role": "user", "content": prompt})
+
+        payload = json.dumps({
+            "messages": messages,
+            "temperature": 0.2,
+            "max_tokens": max_tokens
+        }).encode("utf-8")
+
+        req = urllib.request.Request(
+            f"{LM_STUDIO_URL}/chat/completions",
+            data=payload,
+            headers={"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            choice = data["choices"][0]["message"]
+            return True, choice.get("content", "").strip()
+    except Exception as e:
+        return False, f"Error conectando con LM Studio ({LM_STUDIO_HOST}): {e}"
 
 def get_stats():
     articles_count = 0
@@ -198,13 +243,31 @@ class DashboardHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_HEAD(self):
-        self.send_response(200)
-        self.send_header("Content-Type", "text/html; charset=utf-8")
-        self.end_headers()
+        url = urlparse(self.path)
+        if url.path == "/favicon.ico" or url.path == "/favicon.svg":
+            body = FAVICON_SVG.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "image/svg+xml")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.end_headers()
+        else:
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
 
     def do_GET(self):
         url = urlparse(self.path)
-        if url.path == "/" or url.path == "/index.html":
+        if url.path == "/favicon.ico" or url.path == "/favicon.svg":
+            body = FAVICON_SVG.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "image/svg+xml")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        elif url.path == "/" or url.path == "/index.html":
             self._send_html(HTML_TEMPLATE)
         elif url.path == "/api/status":
             worker_running, worker_pid = check_process_alive(PID_FILE_WORKER)
@@ -448,6 +511,45 @@ class DashboardHandler(BaseHTTPRequestHandler):
             except Exception as e:
                 self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
 
+        # ---------------- CLUSTER & LM STUDIO HOST CONTROL ----------------
+        elif url.path == "/api/cluster/set_host":
+            global LM_STUDIO_HOST, LM_STUDIO_URL
+            new_host = data.get("host", "").strip()
+            if new_host:
+                LM_STUDIO_HOST = new_host
+                LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
+                ok, active, models = check_lm_studio_health()
+                self._send_json({
+                    "ok": True,
+                    "msg": f"Host LM Studio cambiado a {LM_STUDIO_HOST} ({'Conectado' if ok else 'Desconectado'}).",
+                    "lm_studio": {"ok": ok, "active_model": active, "models": models, "host": LM_STUDIO_HOST}
+                })
+            else:
+                self._send_json({"ok": False, "msg": "Host no válido."})
+
+        # ---------------- ST3LLA & TRISAT ORCHESTRATION ----------------
+        elif url.path == "/api/stella/analyze":
+            prompt = data.get("prompt", "")
+            system_prompt = (
+                "Eres el subsistema analítico de ST3LLA (Copernicus Sentinel-2 L2A & PNOA 0.25m). "
+                "Especializado en teledetección multiespectral, índices NDVI/NDRE/NDWI/SAVI, "
+                "desmezclado sub-píxel y monitorización agronómica de viñedos en Ribera del Duero (Fuentecén). "
+                "Responde en español de forma técnica, estructurada, con viñetas y Markdown profesional."
+            )
+            ok, result = query_lm_studio(prompt, system_prompt=system_prompt, max_tokens=1500)
+            self._send_json({"ok": ok, "result": result})
+
+        elif url.path == "/api/trisat/analyze":
+            prompt = data.get("prompt", "")
+            system_prompt = (
+                "Eres el subsistema criptográfico y de telemetría de TRISAT (Galileo OSNMA / E6 HAS). "
+                "Especializado en análisis de pseudoranges, C/N0 SNR, autenticación de mensajes de navegación "
+                "mediante cadenas TESLA / Root ECDSA y detección temprana de spoofing/jamming GNSS. "
+                "Responde en español con rigor técnico, estructurado en secciones y formato Markdown."
+            )
+            ok, result = query_lm_studio(prompt, system_prompt=system_prompt, max_tokens=1500)
+            self._send_json({"ok": ok, "result": result})
+
         # ---------------- SYNC TOTAL (COMPILE + GIT + IONOS) ----------------
         elif url.path == "/api/sync_all":
             results = []
@@ -518,7 +620,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WINE³ai — Panel de Control y Orquestador Local</title>
+  <title>LM Studio Orchestrator — WINE³ai · ST3LLA · TRISAT</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -532,34 +635,94 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <div class="max-w-6xl w-full space-y-6">
     
-    <!-- Top Bar with Brand and Dual Readiness Indicators -->
-    <header class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-xl">
-      <div class="flex items-center gap-4">
-        <span class="text-3xl">🍷</span>
+    <!-- Top Bar with Global LM Studio Hub Branding -->
+    <header class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-xl relative overflow-hidden">
+      <!-- Glow ambient accent -->
+      <div class="absolute -top-24 -left-24 w-64 h-64 bg-purple-600/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="flex items-center gap-4 relative z-10">
+        <!-- Glowing Neural Icon -->
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500/20 via-pink-500/20 to-cyan-500/20 border border-white/15 flex items-center justify-center p-2 shadow-inner shrink-0">
+          <svg class="w-full h-full" viewBox="0 0 32 32">
+            <defs>
+              <linearGradient id="hdr_g" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#a855f7"/>
+                <stop offset="50%" stop-color="#ec4899"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <path d="M16 6 L25 11 L25 21 L16 26 L7 21 L7 11 Z" fill="none" stroke="url(#hdr_g)" stroke-width="2"/>
+            <circle cx="16" cy="16" r="3.2" fill="url(#hdr_g)"/>
+            <line x1="16" y1="6" x2="16" y2="12.8" stroke="#a855f7" stroke-width="1.4"/>
+            <line x1="25" y1="11" x2="18.8" y2="14.6" stroke="#ec4899" stroke-width="1.4"/>
+            <line x1="25" y1="21" x2="18.8" y2="17.4" stroke="#ec4899" stroke-width="1.4"/>
+            <line x1="16" y1="26" x2="16" y2="19.2" stroke="#06b6d4" stroke-width="1.4"/>
+            <line x1="7" y1="21" x2="13.2" y2="17.4" stroke="#06b6d4" stroke-width="1.4"/>
+            <line x1="7" y1="11" x2="13.2" y2="14.6" stroke="#a855f7" stroke-width="1.4"/>
+          </svg>
+        </div>
         <div>
-          <h1 class="text-2xl font-bold font-serif-wine text-white tracking-wide">
-            WINE<span class="text-amber-400">³</span>ai — Panel de Control
-          </h1>
+          <div class="flex items-center gap-2">
+            <h1 class="text-2xl font-bold font-mono tracking-tight text-white">
+              LM STUDIO <span class="bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent font-black">ORCHESTRATOR</span>
+            </h1>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-white/10 text-slate-300 border border-white/10">v2.5 Multi-Project</span>
+          </div>
           <p class="text-xs text-slate-400 font-mono mt-0.5">
-            Orquestador Local · LM Studio Inferencia Offline · Auditoría de Mapas · Sincronización
+            Clúster Central de Inferencia Offline · <span class="text-amber-300 font-semibold">WINE³ai</span> · <span class="text-purple-300 font-semibold">ST3LLA</span> · <span class="text-cyan-300 font-semibold">TRISAT</span>
           </p>
         </div>
       </div>
 
       <!-- Live Readiness Badges -->
-      <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
+      <div class="flex flex-wrap items-center gap-3 text-xs font-mono relative z-10">
+        <!-- Active Host Badge -->
+        <div id="host-badge" onclick="switchProject('cluster')" class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-colors" title="Clic para cambiar nodo de cálculo">
+          <span class="text-slate-400">Host:</span>
+          <span id="host-text" class="text-cyan-300 font-bold">127.0.0.1:1234</span>
+        </div>
+
         <!-- LM Studio Ready Badge -->
-        <div id="lm-studio-badge" class="flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/5 border border-white/10 transition-colors">
+        <div id="lm-studio-badge" class="flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-white/5 border border-white/10 transition-colors">
           <span class="w-2.5 h-2.5 rounded-full bg-slate-500" id="lm-dot"></span>
           <span id="lm-text" class="text-slate-300">Verificando LM Studio...</span>
         </div>
 
         <!-- System Clock -->
-        <div class="px-3.5 py-2 rounded-2xl bg-white/5 border border-white/10 text-slate-400 hidden sm:block" id="system-clock">
+        <div class="px-3 py-1.5 rounded-2xl bg-white/5 border border-white/10 text-slate-400 hidden sm:block" id="system-clock">
           --:--:--
         </div>
       </div>
     </header>
+
+    <!-- Multi-Project Segmented Navigation Bar -->
+    <nav class="flex flex-wrap items-center justify-between gap-3 p-2 rounded-2xl bg-[#12141c] border border-white/10 shadow-lg">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+        <button onclick="switchProject('wine3ai')" id="nav-btn-wine3ai" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all shadow-sm">
+          <span>🍷</span> WINE³ai
+        </button>
+        <button onclick="switchProject('stella')" id="nav-btn-stella" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+          <span>🛰️</span> ST3LLA
+        </button>
+        <button onclick="switchProject('trisat')" id="nav-btn-trisat" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+          <span>🌐</span> TRISAT
+        </button>
+        <button onclick="switchProject('cluster')" id="nav-btn-cluster" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+          <span>⚙️</span> Clúster LM Studio
+        </button>
+      </div>
+
+      <div class="flex items-center gap-2 text-[11px] font-mono text-slate-400 px-3 py-1 rounded-xl bg-black/40 border border-white/5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Puerto: <strong class="text-white">3169</strong></span>
+      </div>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- VIEW 1: WINE³ai (Vitivinicultura, Mapas, Ampelografía y Fichas)       -->
+    <!-- ===================================================================== -->
+    <div id="view-wine3ai" class="space-y-6">
 
     <!-- Progress & Queue Overview Banner -->
     <div class="p-5 rounded-2xl bg-gradient-to-r from-[#171a26] via-[#1a121e] to-[#12141c] border border-white/10 shadow-lg">
@@ -869,6 +1032,322 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   </div>
 
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: ST3LLA (Copernicus Sentinel-2 & PNOA Multi-spectral)         -->
+  <!-- ===================================================================== -->
+  <div id="view-stella" class="hidden space-y-6">
+    <div class="p-6 rounded-3xl bg-gradient-to-r from-emerald-950/40 via-[#131b18] to-[#12141c] border border-emerald-500/30 shadow-xl space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-2xl shadow-inner">
+            🛰️
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-xl font-bold font-mono text-white tracking-wide">
+                ST3LLA — Earth Observation & Sentinel-2 L2A
+              </h2>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Copernicus Hub</span>
+            </div>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">
+              Teledetección multiespectral 10m/20m · Desmezclado sub-píxel calibrado con ortofoto PNOA 0.25m
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-mono">
+          <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/10 text-emerald-300">
+            📍 Fuentecén (Ribera del Duero) · 41°37'N 3°52'W
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Stats Grid ST3LLA -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">CONSTELACIÓN</div>
+        <div class="text-lg font-bold text-white">Sentinel-2A / 2B</div>
+        <div class="text-[10px] text-emerald-400 mt-1">MSI 13 Bandas (VNIR/SWIR)</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">GROUND TRUTH</div>
+        <div class="text-lg font-bold text-emerald-300">PNOA 0.25m</div>
+        <div class="text-[10px] text-slate-400 mt-1">IGN España Ortofotografía</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">ÍNDICES ESPECTRALES</div>
+        <div class="text-lg font-bold text-cyan-300">NDVI · NDRE · NDWI</div>
+        <div class="text-[10px] text-slate-400 mt-1">Vigor, clorofila y estrés</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">MOTOR IA LOCAL</div>
+        <div class="text-lg font-bold text-purple-300">LM Studio Qwen</div>
+        <div class="text-[10px] text-purple-400 mt-1">Inferencia offline 0 €</div>
+      </div>
+    </div>
+
+    <!-- Interactive Inference Tool ST3LLA -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">🌿</span>
+            <h3 class="text-base font-bold text-white font-mono">Diagnóstico Vegetativo & Estrés Hídrico</h3>
+          </div>
+          <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-emerald-950/60 text-emerald-300 border border-emerald-800/40">Inferencia Offline</span>
+        </div>
+
+        <div class="space-y-3 text-xs font-mono">
+          <div>
+            <label class="block text-slate-400 mb-1.5">Sector / Viñedo de Referencia:</label>
+            <select id="stella-parcel" class="w-full px-3.5 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
+              <option value="Fuentecén (Burgos) - Parcela Pago Valderrobles - Tempranillo 45 años, suelo franco-arcilloso con caliza activa, altitud 830m">🍇 Fuentecén — Parcela Pago Valderrobles (Tempranillo 45a)</option>
+              <option value="Roa de Duero - Terraza Cuaternaria del Duero - Tinta del País, suelo cascajoso drenante, altitud 800m">🍇 Roa de Duero — Terraza Cuaternaria (Cascajo aluvial)</option>
+              <option value="Pesquera de Duero - Ladera Norte - Tinto Fino, ladera calcárea 850m con exposición solana">🍇 Pesquera de Duero — Ladera Norte Calcárea</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-slate-400 mb-1.5">Valores Teledetección:</label>
+              <input type="text" id="stella-indices" value="NDVI: 0.68, NDRE: 0.42, NDWI: -0.15, SAVI: 0.54" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-emerald-300 focus:outline-none focus:border-emerald-400 text-xs font-mono">
+            </div>
+            <div>
+              <label class="block text-slate-400 mb-1.5">Fecha Gránulo Sentinel-2:</label>
+              <select id="stella-granule" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
+                <option value="S2A_MSIL2A_20240915T105621_N0511_R094 (Víspera de Vendimia)">2024-09-15 (Maduración final)</option>
+                <option value="S2B_MSIL2A_20240722T105829_N0511_R094 (Envero)">2024-07-22 (Envero / Canopia pico)</option>
+                <option value="S2A_MSIL2A_20240610T105031_N0511_R094 (Floración)">2024-06-10 (Crecimiento vegetativo)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-slate-400 mb-1.5">Instrucción / Enfoque del Diagnóstico:</label>
+            <textarea id="stella-custom-prompt" rows="3" class="w-full p-3 rounded-xl bg-black/50 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 text-xs font-mono" placeholder="Evaluar el estado del dosel foliar, equilibrio hídrico y riesgo de estrés hídrico moderado frente a estrés severo antes de la vendimia...">Evalúa el vigor del canopeo, equilibrio de nitrógeno (NDRE vs NDVI), suficiencia hídrica (NDWI) y recomienda intervenciones vitícolas antes del despalillado o riego deficitario controlado.</textarea>
+          </div>
+
+          <button id="btn-stella-run" onclick="runStellaAnalysis()" class="w-full py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+            <span>▶</span> Ejecutar Diagnóstico Espectral con LM Studio
+          </button>
+        </div>
+      </div>
+
+      <!-- Output Window -->
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-3 flex flex-col">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <h3 class="text-sm font-bold text-white font-mono flex items-center gap-2">
+            <span>📋</span> Dictamen Agronómico y Espectral
+          </h3>
+          <span id="stella-status" class="text-xs font-mono text-slate-400">Listo</span>
+        </div>
+        <div id="stella-output" class="flex-1 min-h-[220px] max-h-[380px] overflow-y-auto p-4 rounded-2xl bg-black/70 border border-white/10 text-xs font-mono text-slate-300 leading-relaxed whitespace-pre-wrap">Selecciona los parámetros y pulsa "Ejecutar Diagnóstico Espectral" para que el modelo local de LM Studio analice las bandas multiespectrales y genere el dictamen técnico agronómico.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: TRISAT (Galileo OSNMA / E6 HAS Cryptographic Satellites)      -->
+  <!-- ===================================================================== -->
+  <div id="view-trisat" class="hidden space-y-6">
+    <div class="p-6 rounded-3xl bg-gradient-to-r from-cyan-950/40 via-[#121824] to-[#12141c] border border-cyan-500/30 shadow-xl space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-2xl shadow-inner">
+            🌐
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-xl font-bold font-mono text-white tracking-wide">
+                TRISAT — Galileo OSNMA & Anti-Spoofing Telemetry
+              </h2>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">EUSPA Space Security</span>
+            </div>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">
+              Navegación por satélite autenticada criptográficamente (TESLA / Root ECDSA) · Tri-banda E1B / E5b / E6 HAS
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-mono">
+          <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/10 text-cyan-300">
+            🛡️ Terminal Criptográfico GNSS Multiplataforma
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Stats Grid TRISAT -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">SISTEMA GNSS</div>
+        <div class="text-lg font-bold text-white">Galileo E1 / E5 / E6</div>
+        <div class="text-[10px] text-cyan-400 mt-1">E6 HAS (Alta Precisión 20cm)</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">CRIPTOGRAFÍA</div>
+        <div class="text-lg font-bold text-cyan-300">OSNMA TESLA</div>
+        <div class="text-[10px] text-slate-400 mt-1">Cadenas HMAC SHA-256</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">PROTECCIÓN</div>
+        <div class="text-lg font-bold text-amber-300">Anti-Spoofing / Jamming</div>
+        <div class="text-[10px] text-slate-400 mt-1">Análisis de pseudoranges</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="text-[10px] text-slate-400 mb-1">CLIENTES SDR</div>
+        <div class="text-lg font-bold text-purple-300">macOS / Linux / Win / Mobile</div>
+        <div class="text-[10px] text-purple-400 mt-1">Kotlin Multiplatform + C++</div>
+      </div>
+    </div>
+
+    <!-- Interactive Inference Tool TRISAT -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">🛰️</span>
+            <h3 class="text-base font-bold text-white font-mono">Auditor de Telemetría & Detección de Amenazas</h3>
+          </div>
+          <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-cyan-950/60 text-cyan-300 border border-cyan-800/40">Inferencia Offline</span>
+        </div>
+
+        <div class="space-y-3 text-xs font-mono">
+          <div>
+            <label class="block text-slate-400 mb-1.5">Escenario de Ataque / Condición Satelital:</label>
+            <select id="trisat-scenario" class="w-full px-3.5 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-cyan-400">
+              <option value="Inyección de Pseudorange falso en E1B (Delta PR > 120m, C/N0 48 dB-Hz anómalo) con fallo de autenticación de tag MAC OSNMA">🚨 Ataque Meaconing / Spoofing selectivo en Galileo E1B</option>
+              <option value="Interferencia de banda ancha (Jamming) en L1/E1, caída abrupta de SNR a < 24 dB-Hz con pérdida de fijación RTK">⚠️ Jamming RF en banda E1 / L1 (Caída severa de SNR)</option>
+              <option value="Condiciones nominales: 8 satélites Galileo en seguimiento, OSNMA autenticado al 100%, correcciones E6 HAS convergidas">✅ Telemetría Nominal Óptima (OSNMA Verificado + E6 HAS)</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-slate-400 mb-1.5">PRN Satélites Activos:</label>
+              <input type="text" id="trisat-prns" value="E01, E03, E08, E12, E24, E26, E31" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-cyan-300 focus:outline-none focus:border-cyan-400 text-xs font-mono">
+            </div>
+            <div>
+              <label class="block text-slate-400 mb-1.5">C/N0 Umbral (dB-Hz):</label>
+              <input type="text" id="trisat-cn0" value="34.5 dB-Hz (Nominal: 42-46 dB-Hz)" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-cyan-300 focus:outline-none focus:border-cyan-400 text-xs font-mono">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-slate-400 mb-1.5">Directiva de Análisis Criptográfico:</label>
+            <textarea id="trisat-custom-prompt" rows="3" class="w-full p-3 rounded-xl bg-black/50 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 text-xs font-mono" placeholder="Analizar las anomalías de fase de portadora, consistencia temporal de la raíz TESLA y determinar si la posición reportada es legítima o comprometida...">Analiza la telemetría de pseudorange y autenticación OSNMA. Evalúa el riesgo de falsificación de posición (spoofing), estado de las claves criptográficas TESLA y determina contramedidas inmediatas para la terminal receptora.</textarea>
+          </div>
+
+          <button id="btn-trisat-run" onclick="runTrisatAnalysis()" class="w-full py-3 px-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+            <span>▶</span> Ejecutar Diagnóstico de Seguridad GNSS con LM Studio
+          </button>
+        </div>
+      </div>
+
+      <!-- Output Window -->
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-3 flex flex-col">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <h3 class="text-sm font-bold text-white font-mono flex items-center gap-2">
+            <span>🛡️</span> Informe de Seguridad y Criptografía Espacial
+          </h3>
+          <span id="trisat-status" class="text-xs font-mono text-slate-400">Listo</span>
+        </div>
+        <div id="trisat-output" class="flex-1 min-h-[220px] max-h-[380px] overflow-y-auto p-4 rounded-2xl bg-black/70 border border-white/10 text-xs font-mono text-slate-300 leading-relaxed whitespace-pre-wrap">Configura el escenario de telemetría y pulsa "Ejecutar Diagnóstico de Seguridad GNSS" para que el modelo local de LM Studio evalúe las firmas criptográficas y dictamine sobre la integridad de las señales satelitales.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 4: CLÚSTER LM STUDIO (Conmutación Berners / Osborne / LAN)       -->
+  <!-- ===================================================================== -->
+  <div id="view-cluster" class="hidden space-y-6">
+    <div class="p-6 rounded-3xl bg-gradient-to-r from-purple-950/40 via-[#1b1424] to-[#12141c] border border-purple-500/30 shadow-xl space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-2xl shadow-inner">
+            ⚙️
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-xl font-bold font-mono text-white tracking-wide">
+                Clúster Central de Inferencia LM Studio
+              </h2>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">Offline Inference</span>
+            </div>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">
+              Conmuta en caliente el nodo de cálculo entre el portátil local y la torre remota por red de área local (LAN).
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-mono">
+          <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/10 text-purple-300">
+            0 € Coste Cloud · 100% Soberanía Local
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Node Presets -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono">
+      <!-- Node 1: Berners -->
+      <div class="p-5 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/40 transition-all flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white text-sm flex items-center gap-2">
+              <span>💻</span> Berners (Portátil)
+            </span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-950/60 text-emerald-300 border border-emerald-800/40">Localhost</span>
+          </div>
+          <p class="text-xs text-slate-400">MacBook con Apple Silicon / Metal. Ideal para trabajo en movilidad y validaciones rápidas.</p>
+          <div class="text-[11px] text-cyan-300 font-bold bg-black/40 px-3 py-1.5 rounded-lg border border-white/5">
+            127.0.0.1:1234
+          </div>
+        </div>
+        <button onclick="setClusterHost('127.0.0.1:1234')" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-amber-500/20 text-slate-300 hover:text-amber-300 border border-white/10 hover:border-amber-500/40 text-xs font-bold transition-all">
+          Conectar a Berners
+        </button>
+      </div>
+
+      <!-- Node 2: Osborne -->
+      <div class="p-5 rounded-2xl bg-[#12141c] border border-white/10 hover:border-purple-500/40 transition-all flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white text-sm flex items-center gap-2">
+              <span>🖥️</span> Osborne (Torre GPU)
+            </span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-purple-950/60 text-purple-300 border border-purple-800/40">LAN GPU</span>
+          </div>
+          <p class="text-xs text-slate-400">Torre de sobremesa con GPU NVIDIA dedicada (CUDA). Ideal para tandas masivas y overnight intensivo.</p>
+          <div class="text-[11px] text-purple-300 font-bold bg-black/40 px-3 py-1.5 rounded-lg border border-white/5">
+            192.168.1.50:1234 (o IP de red)
+          </div>
+        </div>
+        <button onclick="setClusterHost('192.168.1.50:1234')" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-purple-500/20 text-slate-300 hover:text-purple-300 border border-white/10 hover:border-purple-500/40 text-xs font-bold transition-all">
+          Conectar a Osborne
+        </button>
+      </div>
+
+      <!-- Node 3: Custom Node -->
+      <div class="p-5 rounded-2xl bg-[#12141c] border border-white/10 hover:border-cyan-500/40 transition-all flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white text-sm flex items-center gap-2">
+              <span>🌐</span> Nodo Personalizado / LAN
+            </span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-950/60 text-cyan-300 border border-cyan-800/40">Custom IP</span>
+          </div>
+          <p class="text-xs text-slate-400">Cualquier equipo con LM Studio Server activo en la red local (ej. Mac permanente conectado).</p>
+          <input type="text" id="custom-cluster-input" placeholder="ej. 192.168.1.100:1234" class="w-full px-3 py-1.5 rounded-lg bg-black/50 border border-white/15 text-cyan-300 text-xs font-mono focus:outline-none focus:border-cyan-400">
+        </div>
+        <button onclick="applyCustomClusterHost()" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-cyan-500/20 text-slate-300 hover:text-cyan-300 border border-white/10 hover:border-cyan-500/40 text-xs font-bold transition-all">
+          Probar y Conectar
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Diagnostics Banner -->
+    <div id="cluster-feedback" class="hidden p-4 rounded-2xl bg-black/60 border border-white/10 text-xs font-mono text-purple-300"></div>
+  </div>
+
   <!-- Markdown Report Modal -->
   <div id="report-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
     <div class="bg-[#12141c] border border-white/15 rounded-3xl max-w-4xl w-full max-h-[88vh] flex flex-col p-6 shadow-2xl relative">
@@ -915,6 +1394,152 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <script>
     let currentLogTab = 'worker';
+
+    // ---------------- PROJECT SWITCHING LOGIC ----------------
+    function switchProject(projectKey) {
+      const views = {
+        'wine3ai': 'view-wine3ai',
+        'stella': 'view-stella',
+        'trisat': 'view-trisat',
+        'cluster': 'view-cluster'
+      };
+      const buttons = {
+        'wine3ai': { id: 'nav-btn-wine3ai', color: 'amber' },
+        'stella': { id: 'nav-btn-stella', color: 'emerald' },
+        'trisat': { id: 'nav-btn-trisat', color: 'cyan' },
+        'cluster': { id: 'nav-btn-cluster', color: 'purple' }
+      };
+
+      for (const [k, vId] of Object.entries(views)) {
+        const vEl = document.getElementById(vId);
+        if (vEl) {
+          if (k === projectKey) {
+            vEl.classList.remove('hidden');
+          } else {
+            vEl.classList.add('hidden');
+          }
+        }
+      }
+
+      for (const [k, b] of Object.entries(buttons)) {
+        const bEl = document.getElementById(b.id);
+        if (bEl) {
+          if (k === projectKey) {
+            bEl.className = `flex items-center gap-2 px-4 py-2 rounded-xl bg-${b.color}-500/20 text-${b.color}-300 border border-${b.color}-500/40 font-bold transition-all shadow-sm`;
+          } else {
+            bEl.className = "flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all";
+          }
+        }
+      }
+
+      try {
+        localStorage.setItem('active_project_view', projectKey);
+      } catch (e) {}
+    }
+
+    // ---------------- CLUSTER HOST MANAGEMENT ----------------
+    async function setClusterHost(newHost) {
+      const fb = document.getElementById('cluster-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = `Conectando con nodo ${newHost}...`;
+      try {
+        const res = await fetch('/api/cluster/set_host', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ host: newHost })
+        });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        const hostEl = document.getElementById('host-text');
+        if (hostEl) hostEl.textContent = newHost;
+        fetchStatus();
+      } catch (e) {
+        fb.textContent = "Error al conectar con el nodo: " + e;
+      }
+    }
+
+    function applyCustomClusterHost() {
+      const val = document.getElementById('custom-cluster-input').value.trim();
+      if (!val) {
+        alert('Por favor introduce una dirección válida IP:PUERTO (ej. 192.168.1.50:1234)');
+        return;
+      }
+      setClusterHost(val);
+    }
+
+    // ---------------- ST3LLA INFERENCE RUNNER ----------------
+    async function runStellaAnalysis() {
+      const parcel = document.getElementById('stella-parcel').value;
+      const indices = document.getElementById('stella-indices').value;
+      const granule = document.getElementById('stella-granule').value;
+      const promptText = document.getElementById('stella-custom-prompt').value;
+      const outEl = document.getElementById('stella-output');
+      const stEl = document.getElementById('stella-status');
+      const btn = document.getElementById('btn-stella-run');
+
+      stEl.textContent = 'Procesando en LM Studio...';
+      stEl.className = 'text-xs font-mono text-emerald-400 font-bold animate-pulse';
+      btn.disabled = true;
+      btn.classList.add('opacity-50');
+      outEl.textContent = 'Conectando con el clúster local de LM Studio para inferencia espectral...\n(El modelo local está analizando las bandas multiespectrales de Sentinel-2 L2A y PNOA)...';
+
+      const fullPrompt = `DIAGNÓSTICO ESPECTRAL SENTINEL-2 L2A / PNOA:\n\n- Parcela y Terroir: ${parcel}\n- Gránulo Sentinel-2: ${granule}\n- Índices multiespectrales medidos: ${indices}\n\nObjetivo: ${promptText}`;
+
+      try {
+        const res = await fetch('/api/stella/analyze', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ prompt: fullPrompt })
+        });
+        const data = await res.json();
+        outEl.textContent = data.result || 'Sin respuesta del modelo.';
+        stEl.textContent = data.ok ? '✓ Completado' : '⚠️ Error';
+        stEl.className = data.ok ? 'text-xs font-mono text-emerald-300 font-bold' : 'text-xs font-mono text-rose-400 font-bold';
+      } catch (e) {
+        outEl.textContent = 'Error durante la inferencia: ' + e;
+        stEl.textContent = '⚠️ Error';
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('opacity-50');
+      }
+    }
+
+    // ---------------- TRISAT INFERENCE RUNNER ----------------
+    async function runTrisatAnalysis() {
+      const scenario = document.getElementById('trisat-scenario').value;
+      const prns = document.getElementById('trisat-prns').value;
+      const cn0 = document.getElementById('trisat-cn0').value;
+      const promptText = document.getElementById('trisat-custom-prompt').value;
+      const outEl = document.getElementById('trisat-output');
+      const stEl = document.getElementById('trisat-status');
+      const btn = document.getElementById('btn-trisat-run');
+
+      stEl.textContent = 'Procesando en LM Studio...';
+      stEl.className = 'text-xs font-mono text-cyan-400 font-bold animate-pulse';
+      btn.disabled = true;
+      btn.classList.add('opacity-50');
+      outEl.textContent = 'Conectando con el clúster local de LM Studio para análisis de criptografía y telemetría GNSS...\n(El modelo local está auditando las firmas OSNMA y pseudoranges)...';
+
+      const fullPrompt = `AUDITORÍA CRIPTOGRÁFICA Y DE TELEMETRÍA GALILEO OSNMA:\n\n- Escenario registrado: ${scenario}\n- Satélites en tracking: ${prns}\n- Calidad señal C/N0: ${cn0}\n\nDirectiva: ${promptText}`;
+
+      try {
+        const res = await fetch('/api/trisat/analyze', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ prompt: fullPrompt })
+        });
+        const data = await res.json();
+        outEl.textContent = data.result || 'Sin respuesta del modelo.';
+        stEl.textContent = data.ok ? '✓ Completado' : '⚠️ Error';
+        stEl.className = data.ok ? 'text-xs font-mono text-cyan-300 font-bold' : 'text-xs font-mono text-rose-400 font-bold';
+      } catch (e) {
+        outEl.textContent = 'Error durante la inferencia: ' + e;
+        stEl.textContent = '⚠️ Error';
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('opacity-50');
+      }
+    }
 
     function toggleCustomTime() {
       const preset = document.getElementById('worker-preset').value;
@@ -999,6 +1624,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         const lmDot = document.getElementById('lm-dot');
         const lmText = document.getElementById('lm-text');
         const lmAlert = document.getElementById('lm-alert-banner');
+
+        if (data.lm_studio && data.lm_studio.host) {
+          const hostEl = document.getElementById('host-text');
+          if (hostEl) hostEl.textContent = data.lm_studio.host;
+        }
 
         if (data.lm_studio.ok) {
           lmDot.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]";
@@ -1089,11 +1719,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           btnCStart.classList.remove('opacity-40');
           btnCStop.disabled = true;
         }
-
-      } catch (err) {
-        console.error('Error fetching status:', err);
-      }
-    }
 
       } catch (err) {
         console.error('Error fetching status:', err);
@@ -1408,6 +2033,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
       listEl.innerHTML = html;
     }
+
+    // Restore active project view from localStorage if set
+    try {
+      const savedProject = localStorage.getItem('active_project_view');
+      if (savedProject && ['wine3ai', 'stella', 'trisat', 'cluster'].includes(savedProject)) {
+        switchProject(savedProject);
+      }
+    } catch (e) {}
 
     // Polling intervals
     fetchStatus();
