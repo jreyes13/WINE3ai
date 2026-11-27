@@ -23,7 +23,7 @@ import signal
 import subprocess
 import urllib.request
 from datetime import datetime
-from http.server import HTTPServer, BaseHTTPRequestHandler
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse
 
 for _stream in (sys.stdout, sys.stderr):
@@ -163,7 +163,7 @@ def check_process_alive(pid_path, script_pattern=None):
 def check_lm_studio_health():
     try:
         req = urllib.request.Request(f"{LM_STUDIO_URL}/models", headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=2.5) as resp:
+        with urllib.request.urlopen(req, timeout=5.0) as resp:
             data = json.loads(resp.read().decode("utf-8"))
             models = [m.get("id") for m in data.get("data", [])]
             active = models[0] if models else "Desconocido"
@@ -1720,7 +1720,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       stEl.className = 'text-xs font-mono text-emerald-400 font-bold animate-pulse';
       btn.disabled = true;
       btn.classList.add('opacity-50');
-      outEl.textContent = 'Conectando con el clúster local de LM Studio para inferencia espectral...\n(El modelo local está analizando las bandas multiespectrales de Sentinel-2 L2A y PNOA)...';
+      outEl.textContent = 'Conectando con el clúster local de LM Studio para inferencia espectral...\\n(El modelo local está analizando las bandas multiespectrales de Sentinel-2 L2A y PNOA)...';
 
       const fullPrompt = `DIAGNÓSTICO ESPECTRAL SENTINEL-2 L2A / PNOA:\n\n- Parcela y Terroir: ${parcel}\n- Gránulo Sentinel-2: ${granule}\n- Índices multiespectrales medidos: ${indices}\n\nObjetivo: ${promptText}`;
 
@@ -1757,7 +1757,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       stEl.className = 'text-xs font-mono text-cyan-400 font-bold animate-pulse';
       btn.disabled = true;
       btn.classList.add('opacity-50');
-      outEl.textContent = 'Conectando con el clúster local de LM Studio para análisis de criptografía y telemetría GNSS...\n(El modelo local está auditando las firmas OSNMA y pseudoranges)...';
+      outEl.textContent = 'Conectando con el clúster local de LM Studio para análisis de criptografía y telemetría GNSS...\\n(El modelo local está auditando las firmas OSNMA y pseudoranges)...';
 
       const fullPrompt = `AUDITORÍA CRIPTOGRÁFICA Y DE TELEMETRÍA GALILEO OSNMA:\n\n- Escenario registrado: ${scenario}\n- Satélites en tracking: ${prns}\n- Calidad señal C/N0: ${cn0}\n\nDirectiva: ${promptText}`;
 
@@ -2354,7 +2354,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 def main():
     server_address = ("127.0.0.1", PORT)
-    httpd = HTTPServer(server_address, DashboardHandler)
+    httpd = ThreadingHTTPServer(server_address, DashboardHandler)
     print(f"\n==========================================================")
     print(f"🍷 WINE³ai — Panel de Control y Orquestador Local Activo")
     print(f"👉 Abre en tu navegador: http://localhost:{PORT}")
