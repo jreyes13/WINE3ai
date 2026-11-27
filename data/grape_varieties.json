@@ -82634,41 +82634,41 @@
       "blend_pct": 100.0
     },
     "organoleptic_profile": {
-      "acidity": "Media-Alta",
+      "acidity": "Media",
       "tannin": "Medio-Alto",
-      "alcohol": "Alto (14-15%)",
+      "alcohol": "Alto (14-15%+)",
       "body": "Completo",
       "aromas_primary": [
-        "Cereza",
-        "Fresa negra",
-        "Ciruela",
-        "Flor de lavanda"
+        "Frutos rojos",
+        "Cereza negra",
+        "Frambuesa",
+        "Flor"
       ],
       "aromas_secondary": [
         "Especias cálidas",
         "Vainilla",
         "Albahaca",
-        "Pimienta"
+        "Tomate seco"
       ],
       "aromas_tertiary": [
         "Cuero",
         "Tabaco",
-        "Fruta desecada",
-        "Balsámico"
+        "Trufa",
+        "Madera tostada"
       ],
       "benchmark_appellations": [
-        "DOC Sicilia (Italia)",
-        "DO Cerasuolo di Vittoria (Sicilia)",
-        "IGT Sicilia (Italia)"
+        "Sicilia DOC (Italia)",
+        "Cerasuolo di Vittoria DOCG (Italia)",
+        "Etna Rosso DOC (Italia)"
       ],
       "ideal_food_pairings": [
-        "Carne roja a la parrilla",
-        "Cazuela de caza",
-        "Quesos curados"
+        "Carne roja a la brasa",
+        "Quesos curados pecorino",
+        "Pasta con salsas fuertes"
       ]
     },
-    "sommelier_note_es": "Nero d'Avola presenta una estructura robusta con taninos firmes y acidez vibrante que equilibra su dulzura frutal. Notas primarias de frutos rojos maduros se integran con especias y maderas si el envejecimiento es prolongado.",
-    "sommelier_note_en": "Nero d'Avola displays a robust structure with firm tannins and vibrant acidity balancing its ripe fruit sweetness. Primary notes of red berries integrate well with spices and oak if aging is prolonged."
+    "sommelier_note_es": "Variedad autóctona siciliana de cuerpo completo y carácter frutal intenso, con notas de frutos rojos y especias que evolucionan hacia tonos terrosos en añejamiento. Requiere madurez completa para expresar su potencial alcohólico y tánico equilibrado.",
+    "sommelier_note_en": "Sicilian autochthonous variety with full body and intense fruity character, featuring red fruit and spice notes evolving into earthy tones upon aging. Requires full ripeness to express its balanced alcoholic and tannic potential."
   },
   {
     "id": "nerello-mascalese",
@@ -88404,7 +88404,41 @@
       "blend": 2,
       "monovarietal_pct": 0.0,
       "blend_pct": 100.0
-    }
+    },
+    "organoleptic_profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Floral",
+        "Piedra",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel",
+        "Fruta blanca madura"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Hierbas secas",
+        "Salado"
+      ],
+      "benchmark_appellations": [
+        "Priorat (España)",
+        "Cava (España)",
+        "Terra Alta (España)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos de cabra",
+        "Platos de pescado blanco"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca catalana con alta acidez y notas florales intensas, ideal para vinos jóvenes o crianza oxidativa que evocan mineralidad y fruta cítrica fresca.",
+    "sommelier_note_en": "Catalan white variety with high acidity and intense floral notes, ideal for young wines or oxidative aging evoking minerality and fresh citrus fruit."
   },
   {
     "id": "tsitska",

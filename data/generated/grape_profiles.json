@@ -16960,5 +16960,300 @@
     },
     "sommelier_note_es": "Variedad antigua del Languedoc con acidez vibrante y notas florales sutiles, ideal para vinos frescos o envejecidos oxidativamente.",
     "sommelier_note_en": "An ancient Languedoc variety with vibrant acidity and subtle floral notes, ideal for fresh wines or oxidative aging."
+  },
+  {
+    "grape": "Nero d'Avola",
+    "profile": {
+      "acidity": "Media",
+      "tannin": "Medio-Alto",
+      "alcohol": "Alto (14-15%+)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza negra",
+        "Frambuesa",
+        "Flor"
+      ],
+      "aromas_secondary": [
+        "Especias cálidas",
+        "Vainilla",
+        "Albahaca",
+        "Tomate seco"
+      ],
+      "aromas_tertiary": [
+        "Cuero",
+        "Tabaco",
+        "Trufa",
+        "Madera tostada"
+      ],
+      "benchmark_appellations": [
+        "Sicilia DOC (Italia)",
+        "Cerasuolo di Vittoria DOCG (Italia)",
+        "Etna Rosso DOC (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Carne roja a la brasa",
+        "Quesos curados pecorino",
+        "Pasta con salsas fuertes"
+      ]
+    },
+    "sommelier_note_es": "Variedad autóctona siciliana de cuerpo completo y carácter frutal intenso, con notas de frutos rojos y especias que evolucionan hacia tonos terrosos en añejamiento. Requiere madurez completa para expresar su potencial alcohólico y tánico equilibrado.",
+    "sommelier_note_en": "Sicilian autochthonous variety with full body and intense fruity character, featuring red fruit and spice notes evolving into earthy tones upon aging. Requires full ripeness to express its balanced alcoholic and tannic potential."
+  },
+  {
+    "grape": "Len de l El",
+    "profile": {
+      "acidity": "Alta",
+      "tannin": "Medio-Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándano",
+        "Violeta"
+      ],
+      "aromas_secondary": [
+        "Especias",
+        "Vainilla",
+        "Yerba mate"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Tierra",
+        "Cuero"
+      ],
+      "benchmark_appellations": [
+        "Languedoc IGP (Francia)",
+        "Ariège IGP (Francia)",
+        "Roussillon AOC (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas a la brasa",
+        "Caza de montaña",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad rara del Pirineo, frecuentemente asociada al Carignan. Presenta acidez vibrante y taninos estructurales que evolucionan hacia notas terrosas con el envejecimiento.",
+    "sommelier_note_en": "Rare Pyrenean variety often associated with Carignan. Features vibrant acidity and structural tannins that evolve into earthy notes with aging."
+  },
+  {
+    "grape": "Borba",
+    "profile": {
+      "acidity": "Media",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Fresa",
+        "Flor de lavanda"
+      ],
+      "aromas_secondary": [
+        "Pan tostado",
+        "Especias suaves"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Tierra",
+        "Cuero"
+      ],
+      "benchmark_appellations": [
+        "Alentejo (Portugal)",
+        "Beira Interior (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Carne roja a la parrilla",
+        "Quesos curados portugueses",
+        "Embutidos tradicionales"
+      ]
+    },
+    "sommelier_note_es": "La Borba es una variedad tinta autóctona del Alentejo, con cuerpo medio y notas frutales de cereza y tierra. Requiere maduración para desarrollar complejidad en el paladar.",
+    "sommelier_note_en": "A native red variety from Alentejo with medium body and cherry/earthy notes. Needs maturity to develop palate complexity."
+  },
+  {
+    "grape": "Verdelho Tinto",
+    "profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Ligero a Medio",
+      "aromas_primary": [
+        "Limón",
+        "Fresa blanca",
+        "Flor de acacia",
+        "Maracuyá"
+      ],
+      "aromas_secondary": [
+        "Levadura fresca",
+        "Madera fina"
+      ],
+      "aromas_tertiary": [
+        "Huevo duro",
+        "Sal marina",
+        "Caramelo tostado"
+      ],
+      "benchmark_appellations": [
+        "Madeira (Portugal)",
+        "Azores (Portugal)",
+        "Vinho Verde (Portugal)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Mariscos frescos",
+        "Quesos frescos"
+      ]
+    },
+    "sommelier_note_es": "Nota: Verdelho es típicamente una variedad blanca. Perfil de acidez alta y taninos mínimos, aromas cítricos y florales. Ideal para vinos jóvenes o con madera fina.",
+    "sommelier_note_en": "Note: Verdelho is typically a white variety. High acidity and minimal tannins, with citrus and floral aromas. Ideal for young wines or those aged in fine wood."
+  },
+  {
+    "grape": "Incrocio Manzoni 6.0.13",
+    "profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio-Cuerpo Completo",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cerezas negras",
+        "Violeta",
+        "Fresa"
+      ],
+      "aromas_secondary": [
+        "Notas de madera",
+        "Especias tostadas",
+        "Chocolate suave"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Cuero",
+        "Tierra"
+      ],
+      "benchmark_appellations": [
+        "Trentino DOC (Italia)",
+        "Alto Adige DOC (Italia)",
+        "Valpolicella Classico (Italia)"
+      ],
+      "ideal_food_pairings": [
+        "Pasta con carne roja",
+        "Carne a la brasa",
+        "Quesos curados"
+      ]
+    },
+    "sommelier_note_es": "Variedad híbrida robusta que combina la estructura del Cabernet con la suavidad del Merlot, ofreciendo acidez vibrante y notas frutales complejas.",
+    "sommelier_note_en": "Robust hybrid combining Cabernet structure with Merlot softness, offering vibrant acidity and complex fruity notes."
+  },
+  {
+    "grape": "Uva Rara",
+    "profile": {
+      "acidity": "Alta",
+      "tannin": "Bajo",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Cítrico",
+        "Floral",
+        "Piedra",
+        "Mineral"
+      ],
+      "aromas_secondary": [
+        "Levadura",
+        "Miel",
+        "Fruta blanca madura"
+      ],
+      "aromas_tertiary": [
+        "Nuez",
+        "Hierbas secas",
+        "Salado"
+      ],
+      "benchmark_appellations": [
+        "Priorat (España)",
+        "Cava (España)",
+        "Terra Alta (España)"
+      ],
+      "ideal_food_pairings": [
+        "Mariscos frescos",
+        "Quesos de cabra",
+        "Platos de pescado blanco"
+      ]
+    },
+    "sommelier_note_es": "Variedad blanca catalana con alta acidez y notas florales intensas, ideal para vinos jóvenes o crianza oxidativa que evocan mineralidad y fruta cítrica fresca.",
+    "sommelier_note_en": "Catalan white variety with high acidity and intense floral notes, ideal for young wines or oxidative aging evoking minerality and fresh citrus fruit."
+  },
+  {
+    "grape": "Bouysselet",
+    "profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio",
+      "alcohol": "Medio (13-14%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Frutos rojos",
+        "Cereza",
+        "Arándano",
+        "Fresa"
+      ],
+      "aromas_secondary": [
+        "Vainilla",
+        "Especias cálidas",
+        "Miel tostada"
+      ],
+      "aromas_tertiary": [
+        "Tabaco",
+        "Tierra húmeda",
+        "Cuero suave"
+      ],
+      "benchmark_appellations": [
+        "Languedoc (Francia)",
+        "Roussillon (Francia)",
+        "Corbières (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Carnes rojas a la parrilla",
+        "Quesos curados de oveja",
+        "Estofados de caza"
+      ]
+    },
+    "sommelier_note_es": "Variedad local francesa de perfil medio, con notas frutales frescas y toques herbáceos sutiles. Requiere maduración para desarrollar complejidad terciaria sin perder acidez.",
+    "sommelier_note_en": "Obscure French local variety with a medium profile, featuring fresh fruity notes and subtle herbal undertones. Requires maturity to develop tertiary complexity without losing acidity."
+  },
+  {
+    "grape": "Clairette Rose",
+    "profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Bajo (Piel rosada)",
+      "alcohol": "Medio (12-13%)",
+      "body": "Ligero-Medio",
+      "aromas_primary": [
+        "Cítricos blancos",
+        "Floral",
+        "Pera blanca",
+        "Lima"
+      ],
+      "aromas_secondary": [
+        "Huevos de codorniz",
+        "Miel",
+        "Levadura"
+      ],
+      "aromas_tertiary": [
+        "Mineral",
+        "Flor seca",
+        "Almendra tostada"
+      ],
+      "benchmark_appellations": [
+        "Languedoc-Roussillon (Francia)",
+        "Rhône Valley (Francia)",
+        "Provence (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Pescado blanco",
+        "Queso de cabra fresco",
+        "Ensaladas con aceite de oliva"
+      ]
+    },
+    "sommelier_note_es": "La Clairette Rose es una mutación de piel rosada de la Clairette Blanc, aportando frescura cítrica y notas florales delicadas. Ideal para vinos rosados ligeros o blancos con estructura fina.",
+    "sommelier_note_en": "Clairette Rose is a pink-skinned mutation of Clairette Blanc, contributing fresh citrus and delicate floral notes. Ideal for light rosés or whites with fine structure."
   }
 ]

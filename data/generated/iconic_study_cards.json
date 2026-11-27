@@ -1,0 +1,20 @@
+[
+  {
+    "question": "¿Qué denominación específica recibe el viñedo donde se elabora la cuvée 'Único' y qué porcentaje de Tinto Fino contiene?",
+    "answer": "Es un Pago Único dentro del DO Ribera del Duero y contiene 100% Tinto Fino (Tempranillo local).",
+    "category": "iconic_producers",
+    "difficulty": "advanced",
+    "producer_id": "vega_sicilia",
+    "producer_name": "Bodegas Vega Sicilia",
+    "created_at": "2026-11-27T09:11:09.683102"
+  },
+  {
+    "question": "¿Cuál es la diferencia varietal fundamental entre las dos cuvées insignia 'Único' y 'Álvaro'?",
+    "answer": "'Único' es 100% Tinto Fino (Tempranillo) y 'Álvaro' es 100% Albillo Mayor.",
+    "category": "iconic_producers",
+    "difficulty": "master",
+    "producer_id": "vega_sicilia",
+    "producer_name": "Bodegas Vega Sicilia",
+    "created_at": "2026-11-27T09:11:09.683107"
+  }
+]

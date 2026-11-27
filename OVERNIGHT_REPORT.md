@@ -1,11 +1,11 @@
 # 🍷 WINE³ai — Informe de Generación Nocturna (LM Studio)
 
-- **Fecha y hora de finalización:** 2026-11-25 22:41:31
+- **Fecha y hora de finalización:** 2026-11-27 00:58:56
 - **Consumo de tokens en la nube:** **0 tokens** (100% inferencia local GPU en Apple Silicon)
-- **Total tokens procesados localmente:** **244,960 tokens**
+- **Total tokens procesados localmente:** **35,934 tokens**
 - **Total artículos técnicos generados:** 403
 - **Total fichas de examen generadas:** 564
-- **Total perfiles de uvas generados:** 460
+- **Total perfiles de uvas generados:** 468
 
 ## 1. Artículos Nuevos de WINEp3dIA
 
@@ -1442,3 +1442,11 @@
 - **Claverie**: Acidez: Media | Tanino: Bajo / Medio | Maridaje: Pollo asado, Setas a la plancha, Queso de cabra suave
 - **Corbeau (Douce Noire)**: Acidez: Media-Alta | Tanino: Bajo-Medio | Maridaje: Pollo a la plancha, Quesos de cabra suaves, Carpaccio de ternera
 - **Courbu Blanc**: Acidez: Media-Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Aves a la plancha
+- **Nero d'Avola**: Acidez: Media | Tanino: Medio-Alto | Maridaje: Carne roja a la brasa, Quesos curados pecorino, Pasta con salsas fuertes
+- **Len de l El**: Acidez: Alta | Tanino: Medio-Alto | Maridaje: Carnes rojas a la brasa, Caza de montaña, Quesos curados
+- **Borba**: Acidez: Media | Tanino: Medio | Maridaje: Carne roja a la parrilla, Quesos curados portugueses, Embutidos tradicionales
+- **Verdelho Tinto**: Acidez: Alta | Tanino: Bajo | Maridaje: Pescado blanco, Mariscos frescos, Quesos frescos
+- **Incrocio Manzoni 6.0.13**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Pasta con carne roja, Carne a la brasa, Quesos curados
+- **Uva Rara**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Platos de pescado blanco
+- **Bouysselet**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de oveja, Estofados de caza
+- **Clairette Rose**: Acidez: Media-Alta | Tanino: Bajo (Piel rosada) | Maridaje: Pescado blanco, Queso de cabra fresco, Ensaladas con aceite de oliva

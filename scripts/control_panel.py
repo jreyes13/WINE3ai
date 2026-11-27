@@ -28,8 +28,12 @@ PORT = 3169
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "overnight_generation.log")
 LOG_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.log")
+LOG_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers_generation.log")
+LOG_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.log")
 PID_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "worker.pid")
 PID_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.pid")
+PID_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers.pid")
+PID_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.pid")
 GEN_DIR = os.path.join(ROOT_DIR, "data", "generated")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
@@ -111,14 +115,34 @@ def get_stats():
         except Exception:
             pass
 
+    producers_count = 0
+    producers_file = os.path.join(GEN_DIR, "iconic_producers.json")
+    if os.path.exists(producers_file):
+        try:
+            with open(producers_file, "r", encoding="utf-8") as f:
+                producers_count = len(json.load(f))
+        except Exception:
+            pass
+
+    corrected_count = 0
+    corrected_file = os.path.join(REPORTS_DIR, "corrected_regions.json")
+    if os.path.exists(corrected_file):
+        try:
+            with open(corrected_file, "r", encoding="utf-8") as f:
+                corrected_count = len(json.load(f))
+        except Exception:
+            pass
+
     target_articles = 400
     target_cards = 550
     target_grapes = 500
+    target_producers = 120
     total_target = target_articles + target_cards + target_grapes
 
     pending_articles = max(0, target_articles - articles_count)
     pending_cards = max(0, target_cards - cards_count)
     pending_grapes = max(0, target_grapes - grapes_count)
+    pending_producers = max(0, target_producers - producers_count)
     total_pending = pending_articles + pending_cards + pending_grapes
     total_generated = articles_count + cards_count + grapes_count
     percent_done = round((total_generated / total_target) * 100, 1) if total_target else 0
@@ -133,6 +157,11 @@ def get_stats():
         "grapes": grapes_count,
         "grapes_target": target_grapes,
         "grapes_pending": pending_grapes,
+        "producers": producers_count,
+        "producers_target": target_producers,
+        "producers_pending": pending_producers,
+        "corrected_regions": corrected_count,
+        "corrected_target": 677,
         "total_generated": total_generated,
         "total_target": total_target,
         "total_pending": total_pending,
@@ -180,12 +209,16 @@ class DashboardHandler(BaseHTTPRequestHandler):
         elif url.path == "/api/status":
             worker_running, worker_pid = check_process_alive(PID_FILE_WORKER)
             auditor_running, auditor_pid = check_process_alive(PID_FILE_AUDITOR)
+            producers_running, producers_pid = check_process_alive(PID_FILE_PRODUCERS)
+            corrector_running, corrector_pid = check_process_alive(PID_FILE_CORRECTOR)
             lm_ok, lm_active, lm_models = check_lm_studio_health()
 
             self._send_json({
                 "worker": {"running": worker_running, "pid": worker_pid},
                 "auditor": {"running": auditor_running, "pid": auditor_pid},
-                "lm_studio": {"ok": lm_ok, "active_model": lm_active, "models": lm_models},
+                "producers": {"running": producers_running, "pid": producers_pid},
+                "corrector": {"running": corrector_running, "pid": corrector_pid},
+                "lm_studio": {"ok": lm_ok, "active_model": lm_active, "models": lm_models, "host": LM_STUDIO_HOST},
                 "stats": get_stats(),
                 "time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
             })
@@ -194,8 +227,16 @@ class DashboardHandler(BaseHTTPRequestHandler):
             target = "worker"
             if "target=auditor" in params:
                 target = "auditor"
+                log_file = LOG_FILE_AUDITOR
+            elif "target=producers" in params:
+                target = "producers"
+                log_file = LOG_FILE_PRODUCERS
+            elif "target=corrector" in params:
+                target = "corrector"
+                log_file = LOG_FILE_CORRECTOR
+            else:
+                log_file = LOG_FILE_WORKER
 
-            log_file = LOG_FILE_AUDITOR if target == "auditor" else LOG_FILE_WORKER
             self._send_json({
                 "target": target,
                 "logs": get_recent_logs(log_file, 60)
@@ -317,6 +358,95 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 self._send_json({"ok": True, "msg": f"Auditor (PID {pid}) detenido correctamente."})
             except Exception as e:
                 self._send_json({"ok": False, "msg": f"Error deteniendo auditor PID {pid}: {e}"})
+
+        # ---------------- PRODUCERS (HALL OF FAME) START / STOP ----------------
+        elif url.path == "/api/producers/start":
+            running, pid = check_process_alive(PID_FILE_PRODUCERS)
+            if running:
+                self._send_json({"ok": False, "msg": f"El generador de productores ya está corriendo (PID {pid})."})
+                return
+
+            mode = data.get("mode", "end_1615")
+            cmd = [sys.executable, "scripts/generate_iconic_producers.py"]
+            if mode == "indefinite":
+                cmd += ["--indefinite"]
+            elif mode == "end_1615":
+                cmd += ["--end", "16:15"]
+            elif mode == "end_0645":
+                cmd += ["--end", "06:45"]
+            elif mode == "hours_1":
+                cmd += ["--hours", "1"]
+            elif mode == "hours_3":
+                cmd += ["--hours", "3"]
+            elif mode == "hours_5":
+                cmd += ["--hours", "5"]
+            elif mode == "custom" and data.get("custom_end"):
+                cmd += ["--end", data["custom_end"]]
+
+            log_out = open(LOG_FILE_PRODUCERS, "a", encoding="utf-8")
+            proc = subprocess.Popen(cmd, cwd=ROOT_DIR, stdout=log_out, stderr=subprocess.STDOUT)
+            with open(PID_FILE_PRODUCERS, "w") as f:
+                f.write(str(proc.pid))
+            self._send_json({"ok": True, "msg": f"Generador de Productores Míticos iniciado (PID {proc.pid}).", "pid": proc.pid})
+
+        elif url.path == "/api/producers/stop":
+            running, pid = check_process_alive(PID_FILE_PRODUCERS)
+            if not running:
+                self._send_json({"ok": False, "msg": "El generador de productores no está en ejecución."})
+                return
+            try:
+                os.kill(pid, signal.SIGTERM)
+                time.sleep(1)
+                if os.path.exists(PID_FILE_PRODUCERS):
+                    os.remove(PID_FILE_PRODUCERS)
+                self._send_json({"ok": True, "msg": f"Generador de productores (PID {pid}) detenido correctamente."})
+            except Exception as e:
+                self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
+
+        # ---------------- CORRECTOR (MAPS & PLIEGOS) START / STOP ----------------
+        elif url.path == "/api/corrector/start":
+            running, pid = check_process_alive(PID_FILE_CORRECTOR)
+            if running:
+                self._send_json({"ok": False, "msg": f"El subsanador de mapas ya está corriendo (PID {pid})."})
+                return
+
+            mode = data.get("mode", "end_1615")
+            country = data.get("country", "")
+            cmd = [sys.executable, "scripts/lm_studio_corrector.py"]
+            if country:
+                cmd += ["--country", country]
+            if mode == "indefinite":
+                cmd += ["--indefinite"]
+            elif mode == "end_1615":
+                cmd += ["--end", "16:15"]
+            elif mode == "end_0645":
+                cmd += ["--end", "06:45"]
+            elif mode == "hours_1":
+                cmd += ["--hours", "1"]
+            elif mode == "hours_3":
+                cmd += ["--hours", "3"]
+            elif mode == "custom" and data.get("custom_end"):
+                cmd += ["--end", data["custom_end"]]
+
+            log_out = open(LOG_FILE_CORRECTOR, "a", encoding="utf-8")
+            proc = subprocess.Popen(cmd, cwd=ROOT_DIR, stdout=log_out, stderr=subprocess.STDOUT)
+            with open(PID_FILE_CORRECTOR, "w") as f:
+                f.write(str(proc.pid))
+            self._send_json({"ok": True, "msg": f"Subsanador de mapas iniciado (PID {proc.pid}).", "pid": proc.pid})
+
+        elif url.path == "/api/corrector/stop":
+            running, pid = check_process_alive(PID_FILE_CORRECTOR)
+            if not running:
+                self._send_json({"ok": False, "msg": "El subsanador de mapas no está en ejecución."})
+                return
+            try:
+                os.kill(pid, signal.SIGTERM)
+                time.sleep(1)
+                if os.path.exists(PID_FILE_CORRECTOR):
+                    os.remove(PID_FILE_CORRECTOR)
+                self._send_json({"ok": True, "msg": f"Subsanador de mapas (PID {pid}) detenido correctamente."})
+            except Exception as e:
+                self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
 
         # ---------------- SYNC TOTAL (COMPILE + GIT + IONOS) ----------------
         elif url.path == "/api/sync_all":
@@ -449,38 +579,54 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     </div>
 
     <!-- Stats Counter Bar -->
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 font-mono">
-      <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 font-mono">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
           <span>📚 WINEp3dIA</span>
           <span id="stat-articles-badge" class="text-emerald-400 font-bold">100%</span>
         </div>
-        <div class="text-2xl sm:text-3xl font-bold text-amber-300"><span id="stat-articles">--</span> <span class="text-sm font-normal text-slate-500">/ 400</span></div>
-        <div class="text-[10px] text-slate-400 mt-1" id="stat-articles-sub">Meta completada</div>
+        <div class="text-xl sm:text-2xl font-bold text-amber-300"><span id="stat-articles">--</span> <span class="text-xs font-normal text-slate-500">/ 400</span></div>
+        <div class="text-[9px] text-slate-400 mt-0.5" id="stat-articles-sub">Meta completada</div>
       </div>
-      <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
           <span>🎴 Flashcards</span>
           <span id="stat-cards-badge" class="text-amber-400 font-bold">--%</span>
         </div>
-        <div class="text-2xl sm:text-3xl font-bold text-purple-300"><span id="stat-cards">--</span> <span class="text-sm font-normal text-slate-500">/ 550</span></div>
-        <div class="text-[10px] text-slate-400 mt-1" id="stat-cards-sub">Quedan -- pendientes</div>
+        <div class="text-xl sm:text-2xl font-bold text-purple-300"><span id="stat-cards">--</span> <span class="text-xs font-normal text-slate-500">/ 550</span></div>
+        <div class="text-[9px] text-slate-400 mt-0.5" id="stat-cards-sub">Quedan -- pendientes</div>
       </div>
-      <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
           <span>🍇 Uvas</span>
           <span id="stat-grapes-badge" class="text-rose-400 font-bold">--%</span>
         </div>
-        <div class="text-2xl sm:text-3xl font-bold text-rose-300"><span id="stat-grapes">--</span> <span class="text-sm font-normal text-slate-500">/ 500</span></div>
-        <div class="text-[10px] text-slate-400 mt-1" id="stat-grapes-sub">Quedan -- pendientes</div>
+        <div class="text-xl sm:text-2xl font-bold text-rose-300"><span id="stat-grapes">--</span> <span class="text-xs font-normal text-slate-500">/ 500</span></div>
+        <div class="text-[9px] text-slate-400 mt-0.5" id="stat-grapes-sub">Quedan -- pendientes</div>
       </div>
-      <div class="p-4 sm:p-5 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="flex items-center justify-between text-[11px] text-slate-400 uppercase tracking-wider mb-1">
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>👑 Productores</span>
+          <span id="stat-producers-badge" class="text-amber-400 font-bold">Fase 2</span>
+        </div>
+        <div class="text-xl sm:text-2xl font-bold text-yellow-300"><span id="stat-producers">0</span> <span class="text-xs font-normal text-slate-500">/ 120</span></div>
+        <div class="text-[9px] text-slate-400 mt-0.5" id="stat-producers-sub">Hall of Fame</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
           <span>🗺️ Auditoría</span>
           <span class="text-slate-500">Pliegos</span>
         </div>
-        <div class="text-2xl sm:text-3xl font-bold text-emerald-300" id="stat-audit">--</div>
-        <div class="text-[10px] text-slate-500 mt-1">Incidencias GeoJSON</div>
+        <div class="text-xl sm:text-2xl font-bold text-emerald-300" id="stat-audit">--</div>
+        <div class="text-[9px] text-slate-500 mt-0.5">Incidencias GeoJSON</div>
+      </div>
+      <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
+        <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
+          <span>🛠️ Subsanadas</span>
+          <span id="stat-corrected-badge" class="text-cyan-400 font-bold">Terruño</span>
+        </div>
+        <div class="text-xl sm:text-2xl font-bold text-cyan-300"><span id="stat-corrected">0</span> <span class="text-xs font-normal text-slate-500">/ 677</span></div>
+        <div class="text-[9px] text-slate-400 mt-0.5">Regiones Corregidas</div>
       </div>
     </div>
 
@@ -581,6 +727,89 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </p>
       </div>
 
+      <!-- Box 3: Generador de Productores Míticos (Fase 2) -->
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="text-xl">👑</span>
+            <h2 class="text-base font-bold font-serif-wine text-white">Productores Míticos (Hall of Fame)</h2>
+          </div>
+          <span id="producers-status-badge" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10">
+            ⚪ Detenido
+          </span>
+        </div>
+
+        <div>
+          <label class="block text-xs font-mono text-slate-400 mb-1.5">Programación y Límite de Tiempo:</label>
+          <select id="producers-preset" onchange="toggleCustomProducersTime()" class="w-full px-3.5 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
+            <option value="end_1615" selected>💼 Hasta las 16:15 (Jornada laboral)</option>
+            <option value="end_0645">🌙 Hasta las 06:45 (Overnight nocturno)</option>
+            <option value="indefinite">♾️ Modo Indefinido (Hasta pulsar Detener)</option>
+            <option value="hours_1">⏱️ 1 Hora (Prueba rápida)</option>
+            <option value="hours_3">⏱️ 3 Horas (Sesión estándar)</option>
+            <option value="hours_5">⏱️ 5 Horas (Sesión extendida)</option>
+            <option value="custom">🕒 Hora personalizada (HH:MM)...</option>
+          </select>
+          <input type="text" id="custom-producers-time" placeholder="Ej: 19:45" class="hidden mt-2 w-full px-3.5 py-2 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
+        </div>
+
+        <div class="flex items-center gap-3 pt-2">
+          <button id="btn-producers-start" onclick="startProducers()" class="flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+            <span>▶</span> Iniciar Productores
+          </button>
+          <button id="btn-producers-stop" onclick="stopProducers()" class="py-3 px-5 rounded-xl bg-red-950 hover:bg-red-900 text-red-200 border border-red-800/50 font-mono text-xs font-semibold transition-all flex items-center justify-center gap-2 active:scale-95 disabled:opacity-30" disabled>
+            <span>⏹</span> Detener
+          </button>
+        </div>
+        <p class="text-[11px] text-slate-500 font-mono">
+          * Genera 120 bodegas míticas mundiales y flashcards inversas (Productor ↔ Gran Cru / Cuvée).
+        </p>
+      </div>
+
+      <!-- Box 4: Subsanador de Mapas & Terruños (LM Studio) -->
+      <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="text-xl">🛠️</span>
+            <h2 class="text-base font-bold font-serif-wine text-white">Subsanador de Mapas & Terruños</h2>
+          </div>
+          <span id="corrector-status-badge" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10">
+            ⚪ Detenido
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-mono text-slate-400 mb-1.5">Filtro de País:</label>
+            <select id="corrector-country" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
+              <option value="Spain" selected>🇪🇸 España (DOP / IGP / Pagos)</option>
+              <option value="">🌍 Todos los Países</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-mono text-slate-400 mb-1.5">Tiempo Límite:</label>
+            <select id="corrector-preset" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
+              <option value="end_1615" selected>💼 Hasta 16:15</option>
+              <option value="indefinite">♾️ Indefinido</option>
+              <option value="hours_1">⏱️ 1 Hora</option>
+              <option value="hours_3">⏱️ 3 Horas</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 pt-2">
+          <button id="btn-corrector-start" onclick="startCorrector()" class="flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+            <span>▶</span> Iniciar Subsanación
+          </button>
+          <button id="btn-corrector-stop" onclick="stopCorrector()" class="py-3 px-5 rounded-xl bg-red-950 hover:bg-red-900 text-red-200 border border-red-800/50 font-mono text-xs font-semibold transition-all flex items-center justify-center gap-2 active:scale-95 disabled:opacity-30" disabled>
+            <span>⏹</span> Detener
+          </button>
+        </div>
+        <p class="text-[11px] text-slate-500 font-mono">
+          * Extrae municipios canónicos, variedades y suelos para corregir las 677 regiones auditadas.
+        </p>
+      </div>
+
     </div>
 
     <!-- Master Synchronization Bar (Compile + Git + IONOS) -->
@@ -607,12 +836,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-3">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
         <!-- Log Selector Tabs -->
-        <div class="flex items-center gap-2 text-xs font-mono">
+        <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
           <button id="tab-log-worker" onclick="switchLogTab('worker')" class="px-3.5 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all">
-            🍷 Generador de Fichas
+            🍷 Fichas Catálogo
           </button>
           <button id="tab-log-auditor" onclick="switchLogTab('auditor')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
-            🗺️ Auditoría de Mapas
+            🗺️ Auditoría
+          </button>
+          <button id="tab-log-producers" onclick="switchLogTab('producers')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+            👑 Productores Míticos
+          </button>
+          <button id="tab-log-corrector" onclick="switchLogTab('corrector')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+            🛠️ Subsanador Mapas
           </button>
         </div>
 
@@ -691,16 +926,33 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       }
     }
 
+    function toggleCustomProducersTime() {
+      const preset = document.getElementById('producers-preset').value;
+      const input = document.getElementById('custom-producers-time');
+      if (preset === 'custom') {
+        input.classList.remove('hidden');
+      } else {
+        input.classList.add('hidden');
+      }
+    }
+
     function switchLogTab(tab) {
       currentLogTab = tab;
-      const tabWorker = document.getElementById('tab-log-worker');
-      const tabAuditor = document.getElementById('tab-log-auditor');
-      if (tab === 'worker') {
-        tabWorker.className = "px-3.5 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all";
-        tabAuditor.className = "px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all";
-      } else {
-        tabAuditor.className = "px-3.5 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-bold transition-all";
-        tabWorker.className = "px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all";
+      const tabs = {
+        'worker': { id: 'tab-log-worker', color: 'amber' },
+        'auditor': { id: 'tab-log-auditor', color: 'emerald' },
+        'producers': { id: 'tab-log-producers', color: 'yellow' },
+        'corrector': { id: 'tab-log-corrector', color: 'cyan' }
+      };
+      for (const [k, v] of Object.entries(tabs)) {
+        const el = document.getElementById(v.id);
+        if (el) {
+          if (k === tab) {
+            el.className = `px-3.5 py-1.5 rounded-xl bg-${v.color}-500/20 text-${v.color}-300 border border-${v.color}-500/40 font-bold transition-all`;
+          } else {
+            el.className = "px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all";
+          }
+        }
       }
       fetchLogs();
     }
@@ -715,6 +967,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         document.getElementById('stat-grapes').textContent = data.stats.grapes;
         document.getElementById('stat-audit').textContent = data.stats.audit_findings;
         document.getElementById('system-clock').textContent = data.time.split(' ')[1];
+
+        if (data.stats.producers !== undefined) {
+          document.getElementById('stat-producers').textContent = data.stats.producers;
+          document.getElementById('stat-producers-sub').textContent = data.stats.producers_pending === 0 ? '✓ 120 completados' : `Quedan ${data.stats.producers_pending} bodegas`;
+        }
+        if (data.stats.corrected_regions !== undefined) {
+          document.getElementById('stat-corrected').textContent = data.stats.corrected_regions;
+        }
 
         // Advanced Queue and Progress Metrics
         if (data.stats.percent_done !== undefined) {
@@ -754,18 +1014,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           lmAlert.classList.remove('hidden');
         }
 
-        // Worker Status
+        // 1. Worker Status
         const wBadge = document.getElementById('worker-status-badge');
         const btnWStart = document.getElementById('btn-worker-start');
         const btnWStop = document.getElementById('btn-worker-stop');
 
-        if (data.worker.running) {
+        if (data.worker && data.worker.running) {
           wBadge.textContent = `🟢 En Ejecución (PID ${data.worker.pid})`;
           wBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-800/50 font-bold";
           btnWStart.disabled = true;
           btnWStart.classList.add('opacity-40');
           btnWStop.disabled = false;
-        } else {
+        } else if (wBadge) {
           wBadge.textContent = "⚪ Detenido";
           wBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/5 text-slate-400 border border-white/10";
           btnWStart.disabled = false;
@@ -773,24 +1033,67 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           btnWStop.disabled = true;
         }
 
-        // Auditor Status
+        // 2. Auditor Status
         const aBadge = document.getElementById('auditor-status-badge');
         const btnAStart = document.getElementById('btn-auditor-start');
         const btnAStop = document.getElementById('btn-auditor-stop');
 
-        if (data.auditor.running) {
+        if (data.auditor && data.auditor.running) {
           aBadge.textContent = `🟢 En Ejecución (PID ${data.auditor.pid})`;
           aBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-800/50 font-bold";
           btnAStart.disabled = true;
           btnAStart.classList.add('opacity-40');
           btnAStop.disabled = false;
-        } else {
+        } else if (aBadge) {
           aBadge.textContent = "⚪ Detenido";
           aBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/5 text-slate-400 border border-white/10";
           btnAStart.disabled = false;
           btnAStart.classList.remove('opacity-40');
           btnAStop.disabled = true;
         }
+
+        // 3. Producers Status
+        const pBadge = document.getElementById('producers-status-badge');
+        const btnPStart = document.getElementById('btn-producers-start');
+        const btnPStop = document.getElementById('btn-producers-stop');
+
+        if (data.producers && data.producers.running) {
+          pBadge.textContent = `🟢 En Ejecución (PID ${data.producers.pid})`;
+          pBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-yellow-950 text-yellow-300 border border-yellow-800/50 font-bold";
+          btnPStart.disabled = true;
+          btnPStart.classList.add('opacity-40');
+          btnPStop.disabled = false;
+        } else if (pBadge) {
+          pBadge.textContent = "⚪ Detenido";
+          pBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/5 text-slate-400 border border-white/10";
+          btnPStart.disabled = false;
+          btnPStart.classList.remove('opacity-40');
+          btnPStop.disabled = true;
+        }
+
+        // 4. Corrector Status
+        const cBadge = document.getElementById('corrector-status-badge');
+        const btnCStart = document.getElementById('btn-corrector-start');
+        const btnCStop = document.getElementById('btn-corrector-stop');
+
+        if (data.corrector && data.corrector.running) {
+          cBadge.textContent = `🟢 En Ejecución (PID ${data.corrector.pid})`;
+          cBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-cyan-950 text-cyan-300 border border-cyan-800/50 font-bold";
+          btnCStart.disabled = true;
+          btnCStart.classList.add('opacity-40');
+          btnCStop.disabled = false;
+        } else if (cBadge) {
+          cBadge.textContent = "⚪ Detenido";
+          cBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/5 text-slate-400 border border-white/10";
+          btnCStart.disabled = false;
+          btnCStart.classList.remove('opacity-40');
+          btnCStop.disabled = true;
+        }
+
+      } catch (err) {
+        console.error('Error fetching status:', err);
+      }
+    }
 
       } catch (err) {
         console.error('Error fetching status:', err);
@@ -875,6 +1178,78 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       fb.textContent = "Deteniendo auditor de mapas...";
       try {
         const res = await fetch('/api/auditor/stop', { method: 'POST' });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+      } catch (e) {
+        fb.textContent = "Error al detener: " + e;
+      }
+    }
+
+    async function startProducers() {
+      const mode = document.getElementById('producers-preset').value;
+      const customEnd = document.getElementById('custom-producers-time').value;
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Iniciando generador de Productores Míticos con LM Studio...";
+
+      try {
+        const res = await fetch('/api/producers/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ mode, custom_end: customEnd })
+        });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+        switchLogTab('producers');
+      } catch (e) {
+        fb.textContent = "Error al iniciar productores: " + e;
+      }
+    }
+
+    async function stopProducers() {
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Deteniendo generador de productores...";
+      try {
+        const res = await fetch('/api/producers/stop', { method: 'POST' });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+      } catch (e) {
+        fb.textContent = "Error al detener: " + e;
+      }
+    }
+
+    async function startCorrector() {
+      const mode = document.getElementById('corrector-preset').value;
+      const country = document.getElementById('corrector-country').value;
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Iniciando subsanador de mapas con LM Studio...";
+
+      try {
+        const res = await fetch('/api/corrector/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ mode, country })
+        });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+        switchLogTab('corrector');
+      } catch (e) {
+        fb.textContent = "Error al iniciar subsanador: " + e;
+      }
+    }
+
+    async function stopCorrector() {
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Deteniendo subsanador de mapas...";
+      try {
+        const res = await fetch('/api/corrector/stop', { method: 'POST' });
         const data = await res.json();
         fb.textContent = data.msg;
         fetchStatus();

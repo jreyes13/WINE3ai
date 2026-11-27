@@ -1,10 +1,3 @@
-// WINE³ai — Banco Canónico de Fichas de Examen & Cata Deductiva
-// Estructurado estrictamente bajo los 3 grandes cánones internacionales:
-// 1. WSET 3 (Wine & Spirit Education Trust)
-// 2. CMS (Court of Master Sommeliers)
-// 3. ASI (Association de la Sommellerie Internationale)
-// Fuentes y Bibliografía: Jamie Goode, Pascaline Lepeltier, Hugh Johnson & Jancis Robinson, VIVC
-
 window.STUDY_CARDS = [
   {
     "id": "card_wset_factors",
@@ -7514,5 +7507,23 @@ window.STUDY_CARDS = [
     "solution_es": "Antes de servir, inspeccione visualmente la cápsula y el nivel del vino para detectar fugas por presión o corrosión salina.",
     "solution_en": "Before serving, visually inspect the capsule and wine level for leaks due to pressure or salt corrosion.",
     "citation": "Canon oficial ASI & The Oxford Companion to Wine"
+  },
+  {
+    "id": "card_iconic_vega_sicilia_1",
+    "category": "iconic_producers",
+    "topic": "Bodegas Vega Sicilia",
+    "difficulty": "advanced",
+    "question": "¿Qué denominación específica recibe el viñedo donde se elabora la cuvée 'Único' y qué porcentaje de Tinto Fino contiene?",
+    "answer": "Es un Pago Único dentro del DO Ribera del Duero y contiene 100% Tinto Fino (Tempranillo local).",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_vega_sicilia_2",
+    "category": "iconic_producers",
+    "topic": "Bodegas Vega Sicilia",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia varietal fundamental entre las dos cuvées insignia 'Único' y 'Álvaro'?",
+    "answer": "'Único' es 100% Tinto Fino (Tempranillo) y 'Álvaro' es 100% Albillo Mayor.",
+    "source": "WINE³ai Hall of Fame Canon"
   }
 ];
