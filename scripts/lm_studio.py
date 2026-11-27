@@ -11,6 +11,13 @@ import json
 import urllib.request
 import urllib.error
 
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "localhost:1234")
 LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1/chat/completions"
 DEFAULT_MODEL = "qwen/qwen3.5-9b"
