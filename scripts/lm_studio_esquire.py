@@ -309,16 +309,18 @@ def main():
             end_ts = time.time() + args.hours * 3600
 
         count = 0
+        attempts = 0
         for idx, em in enumerate(pending, 1):
             if STOP_REQUESTED:
                 break
             if end_ts and time.time() >= end_ts:
                 print("\n[!] Tiempo límite alcanzado. Deteniendo limpiamente.")
                 break
-            if args.limit and count >= args.limit:
+            if args.limit and attempts >= args.limit:
                 print(f"\n[!] Límite de {args.limit} correos alcanzado.")
                 break
 
+            attempts += 1
             mid = em.get("id")
             subj = em.get("subject", "Sin asunto")
             date_str = em.get("date", "")

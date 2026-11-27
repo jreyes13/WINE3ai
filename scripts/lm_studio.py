@@ -20,9 +20,25 @@ for _stream in (sys.stdout, sys.stderr):
 
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "localhost:1234")
 LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1/chat/completions"
-DEFAULT_MODEL = "qwen/qwen3.5-9b"
+DEFAULT_MODEL = os.environ.get("LM_STUDIO_MODEL", "")
 
-def query_lm(prompt, system_prompt=None, model=DEFAULT_MODEL, max_tokens=5000, temperature=0.2, return_usage=False):
+def get_active_model():
+    if DEFAULT_MODEL:
+        return DEFAULT_MODEL
+    try:
+        req = urllib.request.Request(f"http://{LM_STUDIO_HOST}/v1/models")
+        with urllib.request.urlopen(req, timeout=3) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            models = [m.get("id", "") for m in data.get("data", []) if "embedding" not in m.get("id", "").lower()]
+            if models:
+                return models[0]
+    except Exception:
+        pass
+    return "qwen/qwen3.5-9b"
+
+def query_lm(prompt, system_prompt=None, model=None, max_tokens=5000, temperature=0.2, return_usage=False):
+    if not model:
+        model = get_active_model()
     messages = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
