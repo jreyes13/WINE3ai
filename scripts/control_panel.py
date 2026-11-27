@@ -825,12 +825,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     .font-mono { font-family: 'JetBrains Mono', monospace; }
   </style>
 </head>
-<body class="min-h-screen p-4 sm:p-8 flex flex-col items-center">
+<body class="min-h-screen p-3 sm:p-5 flex flex-col items-center">
 
-  <div class="max-w-6xl w-full space-y-6">
+  <div class="max-w-[1600px] w-full space-y-5">
     
     <!-- Top Bar with Global LM Studio Hub Branding -->
-    <header class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-xl relative overflow-hidden">
+    <header class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 px-6 py-5 rounded-3xl bg-[#12141c] border border-white/10 shadow-xl relative overflow-hidden">
       <!-- Glow ambient accent -->
       <div class="absolute -top-24 -left-24 w-64 h-64 bg-purple-600/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -870,21 +870,21 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </div>
 
       <!-- Live Readiness Badges -->
-      <div class="flex flex-wrap items-center gap-3 text-xs font-mono relative z-10">
+      <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono relative z-10 shrink-0">
         <!-- Active Host Badge -->
-        <div id="host-badge" onclick="switchProject('cluster')" class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-colors" title="Clic para cambiar nodo de cálculo">
+        <div id="host-badge" onclick="switchProject('cluster')" class="cursor-pointer flex items-center gap-2 px-3 py-2 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-colors whitespace-nowrap" title="Clic para cambiar nodo de cálculo">
           <span class="text-slate-400">Host:</span>
           <span id="host-text" class="text-cyan-300 font-bold">127.0.0.1:1234</span>
         </div>
 
         <!-- LM Studio Ready Badge -->
-        <div id="lm-studio-badge" class="flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-white/5 border border-white/10 transition-colors">
-          <span class="w-2.5 h-2.5 rounded-full bg-slate-500" id="lm-dot"></span>
+        <div id="lm-studio-badge" class="flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/5 border border-white/10 transition-colors whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-500 shrink-0" id="lm-dot"></span>
           <span id="lm-text" class="text-slate-300">Verificando LM Studio...</span>
         </div>
 
         <!-- System Clock -->
-        <div class="px-3 py-1.5 rounded-2xl bg-white/5 border border-white/10 text-slate-400 hidden sm:block" id="system-clock">
+        <div class="px-3 py-2 rounded-2xl bg-white/5 border border-white/10 text-slate-400 hidden sm:block whitespace-nowrap" id="system-clock">
           --:--:--
         </div>
       </div>
