@@ -41,10 +41,12 @@ LOG_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "overnight_generation.log")
 LOG_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.log")
 LOG_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers_generation.log")
 LOG_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.log")
+LOG_FILE_ESQUIRE = os.path.join(ROOT_DIR, "logs", "esquire_drinks.log")
 PID_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "worker.pid")
 PID_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.pid")
 PID_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers.pid")
 PID_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.pid")
+PID_FILE_ESQUIRE = os.path.join(ROOT_DIR, "logs", "esquire.pid")
 GEN_DIR = os.path.join(ROOT_DIR, "data", "generated")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
@@ -251,6 +253,26 @@ def get_stats():
         except Exception:
             pass
 
+    esquire_emails_total = 0
+    esquire_emails_done = 0
+    esquire_wines_count = 0
+    esquire_raw = os.path.join(ROOT_DIR, "data", "raw", "esquire_drinks_emails.json")
+    esquire_gen = os.path.join(GEN_DIR, "esquire_drinks_wines.json")
+    if os.path.exists(esquire_raw):
+        try:
+            with open(esquire_raw, "r", encoding="utf-8") as f:
+                esquire_emails_total = len(json.load(f))
+        except Exception:
+            pass
+    if os.path.exists(esquire_gen):
+        try:
+            with open(esquire_gen, "r", encoding="utf-8") as f:
+                ed = json.load(f)
+                esquire_emails_done = len(ed.get("processed_ids", []))
+                esquire_wines_count = len(ed.get("wines", []))
+        except Exception:
+            pass
+
     target_articles = 400
     target_cards = 550
     target_grapes = 500
@@ -280,6 +302,9 @@ def get_stats():
         "producers_pending": pending_producers,
         "corrected_regions": corrected_count,
         "corrected_target": 677,
+        "esquire_emails_total": esquire_emails_total,
+        "esquire_emails_done": esquire_emails_done,
+        "esquire_wines": esquire_wines_count,
         "total_generated": total_generated,
         "total_target": total_target,
         "total_pending": total_pending,
@@ -347,6 +372,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
             auditor_running, auditor_pid = check_process_alive(PID_FILE_AUDITOR)
             producers_running, producers_pid = check_process_alive(PID_FILE_PRODUCERS)
             corrector_running, corrector_pid = check_process_alive(PID_FILE_CORRECTOR)
+            esquire_running, esquire_pid = check_process_alive(PID_FILE_ESQUIRE)
             lm_ok, lm_active, lm_models = check_lm_studio_health()
 
             self._send_json({
@@ -354,6 +380,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 "auditor": {"running": auditor_running, "pid": auditor_pid},
                 "producers": {"running": producers_running, "pid": producers_pid},
                 "corrector": {"running": corrector_running, "pid": corrector_pid},
+                "esquire": {"running": esquire_running, "pid": esquire_pid},
                 "lm_studio": {"ok": lm_ok, "active_model": lm_active, "models": lm_models, "host": LM_STUDIO_HOST},
                 "stats": get_stats(),
                 "time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -370,6 +397,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
             elif "target=corrector" in params:
                 target = "corrector"
                 log_file = LOG_FILE_CORRECTOR
+            elif "target=esquire" in params:
+                target = "esquire"
+                log_file = LOG_FILE_ESQUIRE
             else:
                 log_file = LOG_FILE_WORKER
 
@@ -581,6 +611,47 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 if os.path.exists(PID_FILE_CORRECTOR):
                     os.remove(PID_FILE_CORRECTOR)
                 self._send_json({"ok": True, "msg": f"Subsanador de mapas (PID {pid}) detenido correctamente."})
+            except Exception as e:
+                self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
+
+        # ---------------- ESQUIRE DRINKS (SANTI RIVAS) ----------------
+        elif url.path == "/api/esquire/start":
+            running, pid = check_process_alive(PID_FILE_ESQUIRE)
+            if running:
+                self._send_json({"ok": False, "msg": f"El extractor de Esquire Drinks ya está ejecutándose (PID {pid})."})
+                return
+
+            mode = data.get("mode", "indefinite")
+            sync_gmail = bool(data.get("sync_gmail", False))
+            cmd = [sys.executable, "scripts/lm_studio_esquire.py"]
+            if sync_gmail:
+                cmd.append("--sync-gmail")
+            if mode == "indefinite":
+                cmd.append("--indefinite")
+            elif mode == "end_1615":
+                cmd += ["--end", "16:15"]
+            elif mode == "hours_1":
+                cmd += ["--hours", "1"]
+            elif mode == "limit_5":
+                cmd += ["--limit", "5"]
+
+            log_out = open(LOG_FILE_ESQUIRE, "a", encoding="utf-8")
+            proc = subprocess.Popen(cmd, cwd=ROOT_DIR, stdout=log_out, stderr=subprocess.STDOUT)
+            with open(PID_FILE_ESQUIRE, "w") as f:
+                f.write(str(proc.pid))
+            self._send_json({"ok": True, "msg": f"Radar Santi Rivas iniciado (PID {proc.pid}).", "pid": proc.pid})
+
+        elif url.path == "/api/esquire/stop":
+            running, pid = check_process_alive(PID_FILE_ESQUIRE)
+            if not running:
+                self._send_json({"ok": False, "msg": "El extractor de Esquire Drinks no está en ejecución."})
+                return
+            try:
+                os.kill(pid, signal.SIGTERM)
+                time.sleep(1)
+                if os.path.exists(PID_FILE_ESQUIRE):
+                    os.remove(PID_FILE_ESQUIRE)
+                self._send_json({"ok": True, "msg": f"Radar Santi Rivas (PID {pid}) detenido correctamente."})
             except Exception as e:
                 self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
 
@@ -1096,6 +1167,48 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </p>
       </div>
 
+      <!-- Box 5: Radar Santi Rivas — Club Esquire Drinks (Sugerencias Curiosas) -->
+      <div class="md:col-span-2 p-6 rounded-3xl bg-gradient-to-r from-[#17121b] via-[#1a131f] to-[#12141c] border border-pink-500/25 shadow-lg space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="text-xl">🍷</span>
+            <div>
+              <h2 class="text-base font-bold font-serif-wine text-white">Radar Santi Rivas — Club Esquire Drinks</h2>
+              <p class="text-[11px] font-mono text-slate-400">
+                Extrae recomendaciones semanales fuera de lo clásico (acumulativo por entrega: <span id="esquire-stats-text" class="text-pink-300 font-bold">0 / 76 entregas · 0 vinos</span>)
+              </p>
+            </div>
+          </div>
+          <span id="esquire-status-badge" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10 self-start sm:self-center">
+            ⚪ Detenido
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+          <div>
+            <label class="block text-xs font-mono text-slate-400 mb-1.5">Modo / Alcance:</label>
+            <select id="esquire-preset" class="w-full px-3 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-pink-400">
+              <option value="indefinite" selected>♾️ Procesar todas las entregas pendientes</option>
+              <option value="limit_5">🧪 Prueba rápida (5 entregas)</option>
+              <option value="hours_1">⏱️ 1 Hora</option>
+              <option value="end_1615">💼 Hasta las 16:15</option>
+            </select>
+          </div>
+          <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/10 text-xs font-mono text-slate-300 cursor-pointer hover:border-pink-400/40">
+            <input type="checkbox" id="esquire-sync-gmail" class="rounded accent-pink-500">
+            <span>Sincronizar nuevos correos de Gmail</span>
+          </label>
+          <div class="flex items-center gap-3">
+            <button id="btn-esquire-start" onclick="startEsquire()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-400 hover:to-rose-400 text-white font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+              <span>▶</span> Extraer Vinos
+            </button>
+            <button id="btn-esquire-stop" onclick="stopEsquire()" class="py-2.5 px-5 rounded-xl bg-red-950 hover:bg-red-900 text-red-200 border border-red-800/50 font-mono text-xs font-semibold transition-all flex items-center justify-center gap-2 active:scale-95 disabled:opacity-30" disabled>
+              <span>⏹</span> Detener
+            </button>
+          </div>
+        </div>
+      </div>
+
     </div>
 
     <!-- Master Synchronization Bar (Compile + Git + IONOS) -->
@@ -1134,6 +1247,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           </button>
           <button id="tab-log-corrector" onclick="switchLogTab('corrector')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
             🛠️ Subsanador Mapas
+          </button>
+          <button id="tab-log-esquire" onclick="switchLogTab('esquire')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+            🍷 Esquire Drinks
           </button>
         </div>
 
@@ -1690,7 +1806,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         'worker': { id: 'tab-log-worker', color: 'amber' },
         'auditor': { id: 'tab-log-auditor', color: 'emerald' },
         'producers': { id: 'tab-log-producers', color: 'yellow' },
-        'corrector': { id: 'tab-log-corrector', color: 'cyan' }
+        'corrector': { id: 'tab-log-corrector', color: 'cyan' },
+        'esquire': { id: 'tab-log-esquire', color: 'pink' }
       };
       for (const [k, v] of Object.entries(tabs)) {
         const el = document.getElementById(v.id);
@@ -1843,6 +1960,30 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           btnCStop.disabled = true;
         }
 
+        // 5. Esquire Drinks (Santi Rivas) Status & Stats
+        if (data.stats && data.stats.esquire_emails_total !== undefined) {
+          const esqTxt = document.getElementById('esquire-stats-text');
+          if (esqTxt) {
+            esqTxt.textContent = `${data.stats.esquire_emails_done} / ${data.stats.esquire_emails_total} entregas · ${data.stats.esquire_wines} vinos`;
+          }
+        }
+        const eBadge = document.getElementById('esquire-status-badge');
+        const btnEStart = document.getElementById('btn-esquire-start');
+        const btnEStop = document.getElementById('btn-esquire-stop');
+        if (data.esquire && data.esquire.running) {
+          eBadge.textContent = `🟢 En Ejecución (PID ${data.esquire.pid})`;
+          eBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-pink-950 text-pink-300 border border-pink-800/50 font-bold self-start sm:self-center";
+          btnEStart.disabled = true;
+          btnEStart.classList.add('opacity-40');
+          btnEStop.disabled = false;
+        } else if (eBadge) {
+          eBadge.textContent = "⚪ Detenido";
+          eBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10 self-start sm:self-center";
+          btnEStart.disabled = false;
+          btnEStart.classList.remove('opacity-40');
+          btnEStop.disabled = true;
+        }
+
       } catch (err) {
         console.error('Error fetching status:', err);
       }
@@ -1860,6 +2001,42 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function refreshLogs() {
       fetchLogs();
+    }
+
+    async function startEsquire() {
+      const mode = document.getElementById('esquire-preset').value;
+      const syncGmail = document.getElementById('esquire-sync-gmail').checked;
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Iniciando Radar Santi Rivas (Club Esquire Drinks) con LM Studio...";
+
+      try {
+        const res = await fetch('/api/esquire/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ mode, sync_gmail: syncGmail })
+        });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+        switchLogTab('esquire');
+      } catch (e) {
+        fb.textContent = "Error al iniciar Esquire Drinks: " + e;
+      }
+    }
+
+    async function stopEsquire() {
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Deteniendo Radar Santi Rivas...";
+      try {
+        const res = await fetch('/api/esquire/stop', { method: 'POST' });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+      } catch (e) {
+        fb.textContent = "Error al detener: " + e;
+      }
     }
 
     async function startWorker() {

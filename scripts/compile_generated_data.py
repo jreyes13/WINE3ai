@@ -292,12 +292,35 @@ def merge_iconic():
     print(f"Iconic Producers: Compiled {len(producers)} producers.")
     return len(producers)
 
+def merge_esquire():
+    gen_file = os.path.join(GEN_DIR, "esquire_drinks_wines.json")
+    if not os.path.exists(gen_file):
+        return 0
+
+    with open(gen_file, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    wines = data.get("wines", []) if isinstance(data, dict) else []
+    js_content = "window.ESQUIRE_DRINKS_WINES = " + json.dumps(wines, ensure_ascii=False, indent=2) + ";\n"
+
+    with open(os.path.join(ROOT, "data", "esquire_drinks_wines.js"), "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    web_js_dest = os.path.join(ROOT, "web", "data", "esquire_drinks_wines.js")
+    if os.path.exists(os.path.dirname(web_js_dest)):
+        with open(web_js_dest, "w", encoding="utf-8") as f:
+            f.write(js_content)
+
+    print(f"Esquire Drinks (Santi Rivas): Compiled {len(wines)} curious wines.")
+    return len(wines)
+
 def main():
     print("Compiling overnight generated content into production files safely...")
     merge_winepedia()
     merge_cards()
     merge_grapes()
     merge_iconic()
+    merge_esquire()
     print("Done!")
 
 if __name__ == "__main__":
