@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar de Vinos Curiosos · Selección Santi Rivas | WINE³ai</title>
+  <meta name="description" content="Colección viva y acumulativa de vinos singulares, vermuts, champagnes y recomendaciones fuera de lo clásico extraídas semanalmente de Club Esquire Drinks.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261119_v2">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#5E1C37">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            wine: {
+              950: '#1a050b',
+              900: '#2b0711',
+              800: '#4c0c1e',
+              700: '#72122c',
+              600: '#9b183b',
+              500: '#be123c',
+              400: '#e11d48'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0d13; color: #e2e8f0; }
+    .font-serif-wine { font-family: 'Cinzel', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0b0d13] text-slate-200">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-[#0b0d13]/90 backdrop-blur-md border-b border-white/10 px-4 lg:px-8 py-3 transition-colors">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index_es.html" class="flex items-center gap-3 group">
+        <img src="assets/logo.svg" alt="WINE³ Logo" class="w-9 h-9 transform group-hover:rotate-6 transition-transform">
+        <div>
+          <div class="flex items-center gap-1 font-serif-wine text-lg font-bold text-white tracking-wider">
+            <span>WINE³</span>
+            <span class="bg-[#5E1C37] text-white text-[11px] font-black px-1.5 py-0.5 rounded border border-[#B08D4B]/40 shadow-sm ml-0.5 uppercase tracking-wider">ai</span>
+          </div>
+          <div class="text-[10px] tracking-wider uppercase text-pink-300 font-mono">Radar Santi Rivas · Vinos Curiosos</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5"><span>🗺️</span> Mapa</a>
+        <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5"><span>🍇</span> Uvas</a>
+        <a href="winepedia.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5"><span>📚</span> WINEp3dIA</a>
+        <a href="flashcards.html" class="text-slate-300 hover:text-rose-300 transition-colors flex items-center gap-1.5"><span>🎴</span> Flashcards</a>
+        <a href="sebastian.html" class="text-slate-300 hover:text-purple-300 transition-colors flex items-center gap-1.5"><span>🍷</span> Sebast<strong class="text-amber-400">IA</strong>n</a>
+        <a href="roadmap.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5"><span>🧭</span> Roadmap</a>
+        <a href="radar.html" class="text-pink-400 font-bold flex items-center gap-1.5 border-b-2 border-pink-400 pb-0.5"><span>🔥</span> Radar Curioso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-8 space-y-8">
+    <!-- Hero Banner -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-pink-950/40 via-[#17121e] to-[#12141c] border border-pink-500/30 shadow-2xl space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-mono">
+            <span>🔥</span> Plan de Sugerencias Curiosas · Club Esquire Drinks
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-bold font-serif-wine text-white tracking-wide">
+            Radar de Vinos <span class="text-pink-400">Fuera de lo Clásico</span>
+          </h1>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Archivo acumulativo semanal con los vinos, vermuts, champagnes, generosos y rarezas recomendados por <strong>Santi Rivas</strong> en <em>Club Esquire Drinks</em>, estructurados automáticamente mediante inferencia local offline.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 shrink-0 font-mono">
+          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center">
+            <div class="text-2xl font-bold text-pink-300" id="stat-total-wines">0</div>
+            <div class="text-[10px] text-slate-400 uppercase mt-0.5">Referencias</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center">
+            <div class="text-2xl font-bold text-amber-300" id="stat-total-countries">0</div>
+            <div class="text-[10px] text-slate-400 uppercase mt-0.5">Países</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center">
+            <div class="text-2xl font-bold text-emerald-300" id="stat-filtered">0</div>
+            <div class="text-[10px] text-slate-400 uppercase mt-0.5">Visibles</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters Bar -->
+    <section class="p-4 sm:p-5 rounded-2xl bg-[#12141c] border border-white/10 space-y-4">
+      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+        <div class="flex flex-wrap gap-2 text-xs font-mono" id="category-pills">
+          <button onclick="setCat('ALL')" data-cat="ALL" class="cat-btn px-3.5 py-2 rounded-xl bg-pink-500/20 text-pink-300 border border-pink-500/40 font-bold transition-all">Todos</button>
+          <button onclick="setCat('Tinto')" data-cat="Tinto" class="cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">🍷 Tintos</button>
+          <button onclick="setCat('Blanco')" data-cat="Blanco" class="cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">🥂 Blancos</button>
+          <button onclick="setCat('Espumoso')" data-cat="Espumoso" class="cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">🍾 Espumosos</button>
+          <button onclick="setCat('Vermut')" data-cat="Vermut" class="cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">🍸 Vermuts</button>
+          <button onclick="setCat('Generoso')" data-cat="Generoso" class="cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">🏺 Jerez / Generosos</button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2">
+          <select id="country-filter" onchange="renderGrid()" class="px-3.5 py-2 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white focus:outline-none focus:border-pink-400">
+            <option value="ALL">🌍 Todos los países</option>
+          </select>
+          <input type="text" id="search-input" oninput="renderGrid()" placeholder="Buscar vino, bodega, DO o uva..." class="px-3.5 py-2 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-pink-400 w-full sm:w-64">
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Grid -->
+    <section id="wines-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+      <div class="col-span-full text-center py-12 text-slate-400 font-mono text-sm">Cargando referencias...</div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-6 text-center text-xs font-mono text-slate-500">
+    WINE³ai · Radar Santi Rivas (Club Esquire Drinks) · Actualización acumulativa offline
+  </footer>
+
+  <script src="data/esquire_drinks_wines.js"></script>
+  <script>
+    const ALL_WINES = Array.isArray(window.ESQUIRE_DRINKS_WINES) ? window.ESQUIRE_DRINKS_WINES : [];
+    let activeCategory = 'ALL';
+
+    function init() {
+      document.getElementById('stat-total-wines').textContent = ALL_WINES.length;
+      const countries = new Set();
+      ALL_WINES.forEach(w => {
+        const c = (w.country || '').trim();
+        if (c && c.toLowerCase() !== 'no especificado') countries.add(c);
+      });
+      document.getElementById('stat-total-countries').textContent = countries.size;
+
+      const sel = document.getElementById('country-filter');
+      Array.from(countries).sort().forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        sel.appendChild(opt);
+      });
+
+      renderGrid();
+    }
+
+    function setCat(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = "cat-btn px-3.5 py-2 rounded-xl bg-pink-500/20 text-pink-300 border border-pink-500/40 font-bold transition-all";
+        } else {
+          btn.className = "cat-btn px-3.5 py-2 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all";
+        }
+      });
+      renderGrid();
+    }
+
+    function matchesCategory(wCat, filterCat) {
+      if (filterCat === 'ALL') return true;
+      const c = (wCat || '').toLowerCase();
+      if (filterCat === 'Espumoso') return c.includes('espumoso') || c.includes('champagne') || c.includes('cava');
+      if (filterCat === 'Generoso') return c.includes('generoso') || c.includes('jerez');
+      return c.includes(filterCat.toLowerCase());
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+    }
+
+    function renderGrid() {
+      const q = (document.getElementById('search-input').value || '').toLowerCase().trim();
+      const countryFlt = document.getElementById('country-filter').value;
+      const grid = document.getElementById('wines-grid');
+
+      const filtered = ALL_WINES.filter(w => {
+        if (!matchesCategory(w.category, activeCategory)) return false;
+        if (countryFlt !== 'ALL' && (w.country || '').trim() !== countryFlt) return false;
+        if (q) {
+          const hay = [
+            w.wine_name, w.winery, w.region_do, w.country,
+            (w.grapes || []).join(' '), w.curiosity_angle, w.santi_notes, w.newsletter_subject
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('stat-filtered').textContent = filtered.length;
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="col-span-full p-10 rounded-3xl bg-[#12141c] border border-white/10 text-center text-slate-400 font-mono text-sm">No hay referencias que coincidan con los filtros actuales.</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(w => {
+        const grapes = Array.isArray(w.grapes) && w.grapes.length ? w.grapes.filter(g => g && g.toLowerCase() !== 'no especificado').join(', ') : '';
+        const price = (w.price_approx && w.price_approx.toLowerCase() !== 'no especificado') ? w.price_approx : '';
+        const dateShort = (w.date || '').replace(/\s*\([^)]*\)\s*/g, '').slice(0, 16);
+
+        return `
+          <article class="p-5 rounded-3xl bg-[#12141c] border border-white/10 hover:border-pink-500/40 transition-all flex flex-col justify-between gap-4 shadow-lg">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-pink-500/15 text-pink-300 border border-pink-500/30">${esc(w.category || 'Vino')}</span>
+                ${price ? `<span class="text-xs font-mono font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${esc(price)}</span>` : ''}
+              </div>
+
+              <div>
+                <h2 class="text-base font-bold text-white leading-snug">${esc(w.wine_name)}</h2>
+                <p class="text-xs font-mono text-amber-300/90 mt-0.5">${esc(w.winery)}</p>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-400">
+                ${w.region_do && w.region_do !== 'No especificado' ? `<span class="px-2 py-0.5 rounded-lg bg-black/40 border border-white/5">📍 ${esc(w.region_do)}</span>` : ''}
+                ${w.country && w.country !== 'No especificado' ? `<span class="px-2 py-0.5 rounded-lg bg-black/40 border border-white/5">🌍 ${esc(w.country)}</span>` : ''}
+                ${grapes ? `<span class="px-2 py-0.5 rounded-lg bg-black/40 border border-white/5">🍇 ${esc(grapes)}</span>` : ''}
+              </div>
+
+              ${w.curiosity_angle ? `
+                <div class="p-3 rounded-2xl bg-pink-950/20 border border-pink-500/20 text-xs text-pink-100 leading-relaxed">
+                  <strong class="text-pink-300 font-mono text-[10px] uppercase block mb-0.5">Por qué es curioso:</strong>
+                  ${esc(w.curiosity_angle)}
+                </div>
+              ` : ''}
+
+              ${w.santi_notes ? `<p class="text-xs text-slate-300 leading-relaxed">${esc(w.santi_notes)}</p>` : ''}
+            </div>
+
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-2 text-[10px] font-mono text-slate-500">
+              <span class="truncate" title="${esc(w.newsletter_subject)}">📰 ${esc(w.newsletter_subject || '')}</span>
+              <span class="shrink-0">${esc(dateShort)}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    init();
+  </script>
+</body>
+</html>

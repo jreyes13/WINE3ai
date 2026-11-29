@@ -13,6 +13,7 @@ Features:
   - Dual live console streaming (Fichas log vs Auditoría log)
 """
 
+import re
 import os
 import sys
 import json
@@ -20,6 +21,7 @@ import time
 import glob
 import shutil
 import signal
+import threading
 import subprocess
 import urllib.request
 from datetime import datetime
@@ -51,6 +53,16 @@ GEN_DIR = os.path.join(ROOT_DIR, "data", "generated")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
 LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
+
+# Independent ST3LLA Paths & Sequential Queue Log
+ST3LLA_DIR = "/Users/jreyes13/GitHub/st3lla"
+ST3LLA_PYTHON = os.path.join(ST3LLA_DIR, ".venv", "bin", "python")
+if not os.path.exists(ST3LLA_PYTHON):
+    ST3LLA_PYTHON = sys.executable
+ST3LLA_MASTER_JSON = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "st3lla_master_data.json")
+ST3LLA_REPORTS_DIR = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "reports")
+os.makedirs(os.path.join(ST3LLA_DIR, "logs"), exist_ok=True)
+LOG_FILE_SEQ_QUEUE = os.path.join(ST3LLA_DIR, "logs", "sequential_queue.log")
 
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <defs>
@@ -161,40 +173,419 @@ def check_process_alive(pid_path, script_pattern=None):
     return False, None
 
 def check_lm_studio_health():
+    # First check /api/v0/models to identify the model actually loaded in VRAM (avoids unwanted model swaps!)
+    try:
+        req0 = urllib.request.Request(f"http://{LM_STUDIO_HOST}/api/v0/models", headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req0, timeout=4.0) as resp0:
+            d0 = json.loads(resp0.read().decode("utf-8"))
+            all_m = [m.get("id") for m in d0.get("data", []) if m.get("id")]
+            loaded_m = [
+                m.get("id") for m in d0.get("data", [])
+                if m.get("state") == "loaded" and "embed" not in m.get("id", "").lower()
+            ]
+            if loaded_m:
+                return True, loaded_m[0], all_m
+    except Exception:
+        pass
+
     try:
         req = urllib.request.Request(f"{LM_STUDIO_URL}/models", headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=5.0) as resp:
             data = json.loads(resp.read().decode("utf-8"))
-            models = [m.get("id") for m in data.get("data", [])]
-            active = models[0] if models else "Desconocido"
+            models = [m.get("id") for m in data.get("data", []) if "embed" not in m.get("id", "").lower()]
+            active = "google/gemma-4-e4b" if "google/gemma-4-e4b" in models else (models[0] if models else "Desconocido")
             return True, active, models
-    except Exception as e:
+    except Exception:
         return False, None, []
 
 def query_lm_studio(prompt, system_prompt=None, max_tokens=1500):
     try:
+        ok_h, active_model, _ = check_lm_studio_health()
         messages = []
         if system_prompt:
             messages.append({"role": "system", "content": system_prompt})
         messages.append({"role": "user", "content": prompt})
 
-        payload = json.dumps({
+        body_dict = {
             "messages": messages,
-            "temperature": 0.2,
+            "temperature": 0.25,
             "max_tokens": max_tokens
-        }).encode("utf-8")
+        }
+        if ok_h and active_model and active_model != "Desconocido":
+            body_dict["model"] = active_model
+
+        payload = json.dumps(body_dict).encode("utf-8")
 
         req = urllib.request.Request(
             f"{LM_STUDIO_URL}/chat/completions",
             data=payload,
             headers={"Content-Type": "application/json"}
         )
-        with urllib.request.urlopen(req, timeout=120) as resp:
+        with urllib.request.urlopen(req, timeout=150) as resp:
             data = json.loads(resp.read().decode("utf-8"))
             choice = data["choices"][0]["message"]
-            return True, choice.get("content", "").strip()
+            txt = (choice.get("content") or "").strip()
+            txt = re.sub(r"<think>[\s\S]*?</think>", "", txt).strip()
+            if not txt and choice.get("reasoning_content"):
+                lines = [ln.strip() for ln in choice["reasoning_content"].splitlines() if len(ln.strip()) > 35]
+                txt = "\n".join(lines[-4:]) if lines else ""
+            return True, txt
     except Exception as e:
         return False, f"Error conectando con LM Studio ({LM_STUDIO_HOST}): {e}"
+
+
+# ==============================================================================
+# SEQUENTIAL TASK QUEUE ORCHESTRATOR (1 TASK AT A TIME — GPU + LM STUDIO SAFE)
+# ==============================================================================
+
+SEQUENTIAL_TASK_CATALOG = [
+    {
+        "id": "st3lla_stage1",
+        "project": "ST3LLA",
+        "badge": "ULTRA-GPU MPS + PatchGAN",
+        "icon": "🔥",
+        "title": "Etapa 1 · Modo Ultra-GPU (52 Sectores + RRDB-8B PatchGAN + DeepMISR-16)",
+        "desc": "Entrenamiento pesado (~40–60 min GPU): 52 sectores españoles cacheados en SSD (16 pueblos, 14 autovías, 10 circuitos F1/MotoGP como Jarama/Jerez/Montmeló/MotorLand y 12 polígonos; Fuentecén oculto) + 5.000 iters PatchGAN con consistencia física + 1.800 iters DeepMISR-16 co-estacional.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage1", "--mode", "ultra"],
+        "default_checked": True,
+    },
+    {
+        "id": "st3lla_stage2",
+        "project": "ST3LLA",
+        "badge": "Copernicus S2 + GPU",
+        "icon": "🏎️",
+        "title": "Etapa 2 · Serie Densa Circuito F1 Madring (8 Hitos) & Autovía A-11 (6 Hitos)",
+        "desc": "Genera la evolución temporal True-Color Super-Resuelta mes a mes en Madring (Mar 2025 → GP Sep 2026) y plurianual en la A-11 con puerta de cambio estructural.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage2"],
+        "default_checked": True,
+    },
+    {
+        "id": "st3lla_stage3",
+        "project": "ST3LLA",
+        "badge": "ERA5 + S2 SWIR",
+        "icon": "🍇",
+        "title": "Etapa 3 · Cosechas Oficiales D.O. Ribera del Duero + Heladas ERA5 (2017–2026)",
+        "desc": "Integra heladas nocturnas de abril-mayo (ERA5 Archive) + canal SWIR (1610 nm) sobre recintos SIGPAC con validación cruzada ciega LOOCV e informe LM Studio.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage3"],
+        "default_checked": True,
+    },
+    {
+        "id": "st3lla_stage4",
+        "project": "ST3LLA",
+        "badge": "S1 Radar + S2 SR",
+        "icon": "☕",
+        "title": "Etapa 4 · Anexo Deforestación Cafetalera (Brasil · Vietnam · Honduras)",
+        "desc": "Combina radar polarimétrico Copernicus Sentinel-1 C-SAR (VV/VH + RVI) con Super-Resolución True-Color para distinguir bosque primario, café al sol y café de sombra.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage4"],
+        "default_checked": True,
+    },
+    {
+        "id": "st3lla_deploy",
+        "project": "ST3LLA",
+        "badge": "IONOS Production",
+        "icon": "🚀",
+        "title": "Etapa 5 · Empaquetar Bundle + Commit Git + Publicar st3lla.jreyes13.net",
+        "desc": "Actualiza data/st3lla_sr_bundle.js, guarda commit local en el repositorio independiente ST3LLA y sincroniza por rsync con el servidor IONOS.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "deploy"],
+        "default_checked": True,
+    },
+    {
+        "id": "wine_worker_1h",
+        "project": "WINE³ai",
+        "badge": "LM Studio 1h",
+        "icon": "🍷",
+        "title": "Opcional · WINE³ai Generador de Fichas (Tanda de 1 Hora)",
+        "desc": "Ejecuta overnight_worker.py durante 1 hora en su propio repositorio al terminar las tareas previas de la cola.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/overnight_worker.py", "--hours", "1"],
+        "default_checked": False,
+    },
+    {
+        "id": "wine_producers_1h",
+        "project": "WINE³ai",
+        "badge": "LM Studio 1h",
+        "icon": "👑",
+        "title": "Opcional · WINE³ai Productores Míticos Hall of Fame (1 Hora)",
+        "desc": "Ejecuta generate_iconic_producers.py durante 1 hora de forma desatendida.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/generate_iconic_producers.py", "--hours", "1"],
+        "default_checked": False,
+    },
+    {
+        "id": "wine_esquire",
+        "project": "WINE³ai",
+        "badge": "LM Studio Batch",
+        "icon": "📩",
+        "title": "Opcional · WINE³ai Radar Santi Rivas — Club Esquire Drinks",
+        "desc": "Procesa las entregas pendientes de Esquire Drinks con LM Studio local.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/lm_studio_esquire.py", "--indefinite"],
+        "default_checked": False,
+    },
+]
+
+TASK_BY_ID = {t["id"]: t for t in SEQUENTIAL_TASK_CATALOG}
+
+
+class SequentialQueueManager:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.running = False
+        self.stop_requested = False
+        self.skip_requested = False
+        self.continue_on_error = True
+        self.stop_at_hhmm = ""
+        self.queue_ids = []
+        self.current_task_id = None
+        self.current_proc = None
+        self.queue_started_at = None
+        self.task_states = {
+            t["id"]: {"status": "idle", "duration_s": None, "exit_code": None, "started_at": None}
+            for t in SEQUENTIAL_TASK_CATALOG
+        }
+
+    def _append_log(self, line):
+        ts = datetime.now().strftime("%H:%M:%S")
+        with open(LOG_FILE_SEQ_QUEUE, "a", encoding="utf-8") as f:
+            f.write(f"[{ts}] {line}\n")
+
+    def _past_deadline(self):
+        if not self.stop_at_hhmm:
+            return False
+        now_hhmm = datetime.now().strftime("%H:%M")
+        return now_hhmm == self.stop_at_hhmm
+
+    def start_queue(self, task_ids, continue_on_error=True, stop_at_hhmm="", custom_task=None):
+        with self.lock:
+            if self.running:
+                return False, "La cola secuencial ya está en ejecución."
+            valid_ids = [tid for tid in task_ids if tid in TASK_BY_ID]
+            if not valid_ids and not custom_task:
+                return False, "Selecciona al menos una tarea para lanzar la cola secuencial."
+
+            self.running = True
+            self.stop_requested = False
+            self.skip_requested = False
+            self.continue_on_error = bool(continue_on_error)
+            self.stop_at_hhmm = (stop_at_hhmm or "").strip()
+            self.queue_ids = valid_ids
+            self.queue_started_at = time.time()
+
+            for pos, tid in enumerate(valid_ids, 1):
+                self.task_states[tid] = {
+                    "status": "queued",
+                    "queue_pos": pos,
+                    "duration_s": None,
+                    "exit_code": None,
+                    "started_at": None,
+                }
+
+        t = threading.Thread(target=self._worker_loop, args=(valid_ids, custom_task), daemon=True)
+        t.start()
+        total = len(valid_ids) + (1 if custom_task else 0)
+        return True, f"Cola secuencial iniciada ({total} tarea(s) en orden estricto)."
+
+    def _worker_loop(self, task_ids, custom_task=None):
+        items = []
+        if custom_task:
+            items.append(custom_task)
+        for tid in task_ids:
+            items.append(TASK_BY_ID[tid])
+
+        self._append_log("=========================================================================")
+        self._append_log(f"⛓️ INICIANDO COLA SECUENCIAL ({len(items)} TAREA(S)) · HOST LM STUDIO: {LM_STUDIO_HOST}")
+        self._append_log("=========================================================================")
+
+        for idx, item in enumerate(items, 1):
+            tid = item["id"]
+            with self.lock:
+                if self.stop_requested:
+                    if tid in self.task_states:
+                        self.task_states[tid]["status"] = "stopped"
+                    continue
+                if self._past_deadline():
+                    self._append_log(f"⏰ Hora límite ({self.stop_at_hhmm}) alcanzada antes del paso {idx}. Deteniendo cola.")
+                    self.stop_requested = True
+                    if tid in self.task_states:
+                        self.task_states[tid]["status"] = "stopped"
+                    continue
+
+                self.current_task_id = tid
+                self.skip_requested = False
+                t_start = time.time()
+                if tid in self.task_states:
+                    self.task_states[tid] = {
+                        "status": "running",
+                        "queue_pos": idx,
+                        "duration_s": 0.0,
+                        "exit_code": None,
+                        "started_at": t_start,
+                    }
+
+            self._append_log(f"\n▶ [PASO {idx}/{len(items)}] {item['title']}")
+            self._append_log(f"  Directorio: {item['cwd']} | Comando: {' '.join(item['cmd'])}")
+
+            env = build_subprocess_env()
+            env["LM_STUDIO_HOST"] = LM_STUDIO_HOST
+            env["PYTHONUNBUFFERED"] = "1"
+
+            log_fh = open(LOG_FILE_SEQ_QUEUE, "a", encoding="utf-8")
+            try:
+                proc = subprocess.Popen(
+                    item["cmd"],
+                    cwd=item["cwd"],
+                    stdout=log_fh,
+                    stderr=subprocess.STDOUT,
+                    env=env,
+                )
+                with self.lock:
+                    self.current_proc = proc
+
+                while proc.poll() is None:
+                    time.sleep(0.8)
+                    with self.lock:
+                        if tid in self.task_states and self.task_states[tid]["started_at"]:
+                            self.task_states[tid]["duration_s"] = round(time.time() - self.task_states[tid]["started_at"], 1)
+                        if self.stop_requested or self.skip_requested or self._past_deadline():
+                            try:
+                                terminate_pid(proc.pid)
+                            except Exception:
+                                pass
+                            break
+
+                rc = proc.wait(timeout=10)
+            except Exception as e:
+                self._append_log(f"❌ Excepción lanzando {tid}: {e}")
+                rc = -1
+            finally:
+                log_fh.close()
+                with self.lock:
+                    self.current_proc = None
+
+            dur = round(time.time() - t_start, 1)
+            with self.lock:
+                was_stopped = self.stop_requested
+                was_skipped = self.skip_requested
+                if tid in self.task_states:
+                    if was_stopped:
+                        self.task_states[tid]["status"] = "stopped"
+                    elif was_skipped:
+                        self.task_states[tid]["status"] = "skipped"
+                    elif rc == 0:
+                        self.task_states[tid]["status"] = "completed"
+                    else:
+                        self.task_states[tid]["status"] = "failed"
+                    self.task_states[tid]["duration_s"] = dur
+                    self.task_states[tid]["exit_code"] = rc
+
+            if was_stopped:
+                self._append_log(f"⏹ Tarea '{item['title']}' detenida por el usuario tras {dur}s.")
+                break
+            elif was_skipped:
+                self._append_log(f"⏭️ Tarea '{item['title']}' saltada tras {dur}s. Pasando a la siguiente...")
+                continue
+            elif rc == 0:
+                self._append_log(f"✅ [PASO {idx}/{len(items)} COMPLETADO] {item['title']} ({dur}s)")
+            else:
+                self._append_log(f"❌ [PASO {idx}/{len(items)} ERROR código {rc}] {item['title']} ({dur}s)")
+                if not self.continue_on_error:
+                    self._append_log("⚠️ Cola detenida porque 'Continuar si falla' está desactivado.")
+                    break
+
+        with self.lock:
+            for tid, st in self.task_states.items():
+                if st.get("status") == "queued":
+                    st["status"] = "stopped"
+            self.running = False
+            self.current_task_id = None
+            self.current_proc = None
+
+        self._append_log("🏁 COLA SECUENCIAL FINALIZADA.\n")
+
+    def skip_current(self):
+        with self.lock:
+            if not self.running:
+                return False, "No hay ninguna tarea ejecutándose en la cola."
+            self.skip_requested = True
+            return True, "Saltando tarea actual; la siguiente comenzará en unos segundos..."
+
+    def stop_all(self):
+        with self.lock:
+            if not self.running:
+                return False, "La cola secuencial no está en ejecución."
+            self.stop_requested = True
+            return True, "Deteniendo tarea activa y cancelando el resto de la cola..."
+
+    def reset_states(self):
+        with self.lock:
+            if self.running:
+                return False, "No se puede reiniciar mientras la cola está en ejecución."
+            for tid in self.task_states:
+                self.task_states[tid] = {"status": "idle", "duration_s": None, "exit_code": None, "started_at": None}
+            return True, "Estados de la cola reiniciados."
+
+    def snapshot(self):
+        with self.lock:
+            pid = self.current_proc.pid if self.current_proc else None
+            elapsed = round(time.time() - self.queue_started_at, 1) if (self.running and self.queue_started_at) else None
+            tasks_out = []
+            done_cnt = 0
+            for t in SEQUENTIAL_TASK_CATALOG:
+                st = self.task_states.get(t["id"], {})
+                if st.get("status") == "completed":
+                    done_cnt += 1
+                tasks_out.append({
+                    "id": t["id"],
+                    "project": t["project"],
+                    "badge": t["badge"],
+                    "icon": t["icon"],
+                    "title": t["title"],
+                    "desc": t["desc"],
+                    "default_checked": t["default_checked"],
+                    "status": st.get("status", "idle"),
+                    "duration_s": st.get("duration_s"),
+                    "exit_code": st.get("exit_code"),
+                })
+            return {
+                "running": self.running,
+                "current_task_id": self.current_task_id,
+                "current_pid": pid,
+                "elapsed_s": elapsed,
+                "queued_total": len(self.queue_ids),
+                "completed_count": done_cnt,
+                "tasks": tasks_out,
+            }
+
+
+SEQ_MANAGER = SequentialQueueManager()
+
+
+def get_st3lla_live_summary():
+    if not os.path.exists(ST3LLA_MASTER_JSON):
+        return {}
+    try:
+        with open(ST3LLA_MASTER_JSON, "r", encoding="utf-8") as f:
+            m = json.load(f)
+        bench = {b["id"]: b for b in m.get("fuentecen_sr", {}).get("levels_benchmark", [])}
+        return {
+            "generated_at": m.get("generated_at", "--"),
+            "sisr_psnr": bench.get("sisr", {}).get("psnr_db", "--"),
+            "misr_psnr": bench.get("misr", {}).get("psnr_db", "--"),
+            "refsr_psnr": bench.get("refsr", {}).get("psnr_db", "--"),
+            "refsr_ssim": bench.get("refsr", {}).get("ssim", "--"),
+            "madring_frames": len(m.get("madring_evolution", {}).get("frames", [])),
+            "a11_frames": len(m.get("a11_evolution", {}).get("frames", [])),
+            "harvest_r2": m.get("ribera_harvest_correlation", {}).get("metrics", {}).get("multi_season_r2", "--"),
+            "harvest_mae": m.get("ribera_harvest_correlation", {}).get("metrics", {}).get("loocv_mae_million_kg", "--"),
+            "custom_count": len(m.get("custom_explorations", [])),
+        }
+    except Exception:
+        return {}
 
 def get_stats():
     articles_count = 0
@@ -381,6 +772,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 "producers": {"running": producers_running, "pid": producers_pid},
                 "corrector": {"running": corrector_running, "pid": corrector_pid},
                 "esquire": {"running": esquire_running, "pid": esquire_pid},
+                "seq_queue": SEQ_MANAGER.snapshot(),
+                "st3lla": get_st3lla_live_summary(),
                 "lm_studio": {"ok": lm_ok, "active_model": lm_active, "models": lm_models, "host": LM_STUDIO_HOST},
                 "stats": get_stats(),
                 "time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -388,6 +781,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
         elif url.path == "/api/logs":
             params = url.query
             target = "worker"
+            line_limit = 60
             if "target=auditor" in params:
                 target = "auditor"
                 log_file = LOG_FILE_AUDITOR
@@ -400,13 +794,29 @@ class DashboardHandler(BaseHTTPRequestHandler):
             elif "target=esquire" in params:
                 target = "esquire"
                 log_file = LOG_FILE_ESQUIRE
+            elif "target=seq_queue" in params:
+                target = "seq_queue"
+                log_file = LOG_FILE_SEQ_QUEUE
+                line_limit = 95
             else:
                 log_file = LOG_FILE_WORKER
 
             self._send_json({
                 "target": target,
-                "logs": get_recent_logs(log_file, 60)
+                "logs": get_recent_logs(log_file, line_limit)
             })
+        elif url.path == "/api/st3lla_stage_reports":
+            out_md = []
+            for fn in sorted(glob.glob(os.path.join(ST3LLA_REPORTS_DIR, "stage*.md"))):
+                try:
+                    with open(fn, "r", encoding="utf-8") as f:
+                        out_md.append(f"<!-- {os.path.basename(fn)} -->\n" + f.read().strip())
+                except Exception:
+                    pass
+            if out_md:
+                self._send_json({"ok": True, "content": "\n\n---\n\n".join(out_md)})
+            else:
+                self._send_json({"ok": False, "content": "# Aún no se han ejecutado etapas con informe en data/st3lla_sr/reports/."})
         elif url.path == "/api/report_markdown":
             md_path = os.path.join(REPORTS_DIR, "AUDIT_WINE_REGIONS_LMSTUDIO.md")
             if os.path.exists(md_path):
@@ -671,17 +1081,66 @@ class DashboardHandler(BaseHTTPRequestHandler):
             else:
                 self._send_json({"ok": False, "msg": "Host no válido."})
 
-        # ---------------- ST3LLA & TRISAT ORCHESTRATION ----------------
+        # ---------------- SEQUENTIAL QUEUE ENDPOINTS ----------------
+        elif url.path == "/api/seq_queue/start":
+            task_ids = data.get("task_ids", [])
+            cont_err = bool(data.get("continue_on_error", True))
+            stop_at = data.get("stop_at", "")
+            ok, msg = SEQ_MANAGER.start_queue(task_ids, continue_on_error=cont_err, stop_at_hhmm=stop_at)
+            self._send_json({"ok": ok, "msg": msg})
+
+        elif url.path == "/api/seq_queue/run_one":
+            tid = data.get("task_id", "")
+            ok, msg = SEQ_MANAGER.start_queue([tid], continue_on_error=True)
+            self._send_json({"ok": ok, "msg": msg})
+
+        elif url.path == "/api/seq_queue/skip_current":
+            ok, msg = SEQ_MANAGER.skip_current()
+            self._send_json({"ok": ok, "msg": msg})
+
+        elif url.path == "/api/seq_queue/stop":
+            ok, msg = SEQ_MANAGER.stop_all()
+            self._send_json({"ok": ok, "msg": msg})
+
+        elif url.path == "/api/seq_queue/reset":
+            ok, msg = SEQ_MANAGER.reset_states()
+            self._send_json({"ok": ok, "msg": msg})
+
+        # ---------------- ST3LLA & TRISAT ORCHESTRATION (INDEPENDENT) ----------------
         elif url.path == "/api/stella/analyze":
             prompt = data.get("prompt", "")
             system_prompt = (
-                "Eres el subsistema analítico de ST3LLA (Copernicus Sentinel-2 L2A & PNOA 0.25m). "
-                "Especializado en teledetección multiespectral, índices NDVI/NDRE/NDWI/SAVI, "
-                "desmezclado sub-píxel y monitorización agronómica de viñedos en Ribera del Duero (Fuentecén). "
-                "Responde en español de forma técnica, estructurada, con viñetas y Markdown profesional."
+                "Eres el motor científico de teledetección espacial y Super-Resolución True-Color del proyecto "
+                "100% independiente ST3LLA (Copernicus Sentinel-2 L2A 10m, Sentinel-1 C-SAR y PNOA 0.25m). "
+                "Especializado en redes neuronales RRDB-SRNet8x, Deep MISR multi-órbita, RefSR con puerta de cambio, "
+                "seguimiento de obra civil rápida (Madring F1, Autovía A-11), correlación agro-climática de cosechas "
+                "y deforestación cafetalera. Responde en español con rigor físico y formato Markdown."
             )
-            ok, result = query_lm_studio(prompt, system_prompt=system_prompt, max_tokens=1500)
+            ok, result = query_lm_studio(prompt, system_prompt=system_prompt, max_tokens=1200)
             self._send_json({"ok": ok, "result": result})
+
+        elif url.path == "/api/stella/custom_coords":
+            name = data.get("name", "Exploracion_ST3LLA")
+            lat = float(data.get("lat", 40.4718))
+            lon = float(data.get("lon", -3.6200))
+            date1 = data.get("date1", "2025-03-31")
+            date2 = data.get("date2", "2026-09-21")
+            custom_item = {
+                "id": "st3lla_custom_coords",
+                "title": f"Coordenadas a la Carta: {name} ({lat}, {lon})",
+                "cwd": ST3LLA_DIR,
+                "cmd": [
+                    ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py",
+                    "--stage", "custom",
+                    "--name", str(name),
+                    "--lat", str(lat),
+                    "--lon", str(lon),
+                    "--date1", str(date1),
+                    "--date2", str(date2),
+                ],
+            }
+            ok, msg = SEQ_MANAGER.start_queue([], continue_on_error=True, custom_task=custom_item)
+            self._send_json({"ok": ok, "msg": msg})
 
         elif url.path == "/api/trisat/analyze":
             prompt = data.get("prompt", "")
@@ -738,7 +1197,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     git_bin, "add",
                     "data/", "web/", "reports/", "scripts/",
                     "winepedia.html", "flashcards.html", "sebastian.html",
-                    "map.html", "app.js", "style.css",
+                    "map.html", "roadmap.html", "radar.html", "app.js", "style.css",
                     "index.html", "index_es.html", "grapes.html", "grapes.js", "grapes.css",
                     "OVERNIGHT_REPORT.md", "ROADMAP_TASKS.md"
                 ], cwd=ROOT_DIR, capture_output=True, text=True, encoding="utf-8", errors="replace", env=sub_env)
@@ -764,7 +1223,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     rsync_args = [
                         rsync_bin, "-avz",
                         "-e", f"ssh -i {ssh_key} -o StrictHostKeyChecking=no",
-                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html",
+                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html",
                         "app.js", "style.css", "index.html", "index_es.html",
                         "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
                         "web", "data/", "reports/",
@@ -895,6 +1354,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
         <button onclick="switchProject('wine3ai')" id="nav-btn-wine3ai" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all shadow-sm">
           <span>🍷</span> WINE³ai
+        </button>
+        <button onclick="switchProject('seq')" id="nav-btn-seq" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+          <span>⛓️</span> Cola Secuencial
+          <span id="seq-nav-pill" class="text-[9px] px-1.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-200 border border-indigo-400/40 font-bold">NUEVO</span>
         </button>
         <button onclick="switchProject('stella')" id="nav-btn-stella" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
           <span>🛰️</span> ST3LLA
@@ -1272,115 +1735,249 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   </div>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 2: ST3LLA (Copernicus Sentinel-2 & PNOA Multi-spectral)         -->
+  <!-- VIEW NEW: COLA SECUENCIAL DE TAREAS (GPU MPS + LM STUDIO · 0 TOKENS)  -->
+  <!-- ===================================================================== -->
+  <div id="view-seq" class="hidden space-y-6">
+    <!-- Hero Header & Master Progress -->
+    <div class="p-6 rounded-3xl bg-gradient-to-r from-indigo-950/50 via-[#131726] to-[#12141c] border border-indigo-500/35 shadow-xl space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-indigo-500/20 border border-indigo-400/40 flex items-center justify-center text-2xl shadow-inner shrink-0">
+            ⛓️
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-xl font-bold font-mono text-white tracking-wide">
+                Orquestador de Cola Secuencial Desatendida
+              </h2>
+              <span id="seq-global-badge" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/10 text-slate-300 border border-white/15">
+                ⚪ En espera
+              </span>
+            </div>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">
+              Ejecuta etapas una tras otra sin colisiones de VRAM ni gasto de tokens online (GPU Apple Metal MPS + Modelo cargado en LM Studio).
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+          <button onclick="viewSt3llaReports()" class="px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/35 font-bold transition-all">
+            📄 Informes Etapas (MD)
+          </button>
+          <a href="https://st3lla.jreyes13.net/app.html" target="_blank" class="px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/35 font-bold transition-all">
+            🌐 Abrir ST3LLA Studio ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="space-y-1.5">
+        <div class="flex items-center justify-between text-xs font-mono text-slate-300">
+          <span id="seq-progress-label">Selecciona las etapas en orden y pulsa «Lanzar Cola Secuencial»</span>
+          <span id="seq-elapsed-label" class="text-indigo-300 font-bold">0 / 5 completadas</span>
+        </div>
+        <div class="w-full bg-black/60 rounded-full h-3 p-0.5 border border-white/10">
+          <div id="seq-progress-bar" class="bg-gradient-to-r from-indigo-500 via-cyan-400 to-emerald-400 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Master Action Buttons & Queue Options -->
+      <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3 pt-1 border-t border-white/10">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button id="btn-seq-start" onclick="startSequentialQueue()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-cyan-500 hover:from-indigo-400 hover:to-cyan-400 text-black font-mono text-xs font-bold shadow-lg transition-all active:scale-95 flex items-center gap-2">
+            <span>▶</span> Lanzar Cola Secuencial Seleccionada
+          </button>
+          <button id="btn-seq-skip" onclick="skipSeqTask()" disabled class="px-4 py-2.5 rounded-xl bg-amber-950/70 hover:bg-amber-900 text-amber-200 border border-amber-700/50 font-mono text-xs font-semibold transition-all disabled:opacity-30">
+            ⏭️ Saltar Actual
+          </button>
+          <button id="btn-seq-stop" onclick="stopSequentialQueue()" disabled class="px-4 py-2.5 rounded-xl bg-red-950 hover:bg-red-900 text-red-200 border border-red-800/50 font-mono text-xs font-semibold transition-all disabled:opacity-30">
+            ⏹ Detener Cola
+          </button>
+          <button id="btn-seq-reset" onclick="resetSequentialQueue()" class="px-3.5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 font-mono text-xs transition-all">
+            🔄 Reiniciar Estados
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
+          <label class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-black/40 border border-white/10 text-slate-300 cursor-pointer">
+            <input type="checkbox" id="seq-continue-error" checked class="rounded accent-indigo-500">
+            <span>Continuar si una etapa falla</span>
+          </label>
+          <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-black/40 border border-white/10 text-slate-300">
+            <span class="text-slate-400">Parada opcional:</span>
+            <select id="seq-stop-at" class="bg-transparent text-cyan-300 font-bold focus:outline-none">
+              <option value="" selected>Sin límite</option>
+              <option value="06:45">06:45 (Mañana)</option>
+              <option value="16:15">16:15 (Tarde)</option>
+              <option value="23:55">23:55 (Noche)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="seq-feedback" class="hidden p-3 rounded-xl bg-black/60 border border-indigo-500/30 text-xs font-mono text-indigo-200"></div>
+    </div>
+
+    <!-- Preset Selection Bar + Ordered Task Queue Cards -->
+    <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
+        <div>
+          <h3 class="text-base font-bold font-mono text-white">📋 Secuencia de Ejecución (Puedes marcar/desmarcar, reordenar ↑↓ o lanzar 1 sola)</h3>
+          <p class="text-[11px] font-mono text-slate-400">Las tareas marcadas se ejecutarán estrictamente de arriba abajo de una en una.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+          <button onclick="selectSeqPreset('st3lla_full')" class="px-3 py-1.5 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 font-bold hover:bg-indigo-500/30">
+            🛰️ Roadmap ST3LLA Completo (1→5)
+          </button>
+          <button onclick="selectSeqPreset('st3lla_local')" class="px-3 py-1.5 rounded-lg bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10">
+            🧪 Solo Cálculo Local (1→4 sin Deploy)
+          </button>
+          <button onclick="selectSeqPreset('none')" class="px-3 py-1.5 rounded-lg bg-white/5 text-slate-400 border border-white/10 hover:text-white">
+            Desmarcar todo
+          </button>
+        </div>
+      </div>
+
+      <div id="seq-tasks-container" class="space-y-2.5">
+        <div class="p-4 text-xs font-mono text-slate-400">Cargando catálogo de tareas secuenciales...</div>
+      </div>
+    </div>
+
+    <!-- Live Console Output for Sequential Queue -->
+    <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-3">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <div class="flex items-center gap-2 text-xs font-mono">
+          <span class="w-2.5 h-2.5 rounded-full bg-indigo-400 animate-pulse"></span>
+          <span class="font-bold text-white">Consola en Tiempo Real — Cola Secuencial (`st3lla/logs/sequential_queue.log`)</span>
+        </div>
+        <button onclick="fetchSeqLogs()" class="text-xs font-mono text-slate-400 hover:text-white px-2.5 py-1 rounded-lg bg-white/5 border border-white/10">
+          🔄 Refrescar Log
+        </button>
+      </div>
+      <pre id="seq-log-console" class="w-full p-4 rounded-2xl bg-black/75 border border-white/10 text-[11px] font-mono text-slate-300 overflow-x-auto max-h-80 overflow-y-auto leading-relaxed">Esperando inicio de tareas secuenciales...</pre>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: ST3LLA (Independent Copernicus Super-Resolution & Cortinillas)-->
   <!-- ===================================================================== -->
   <div id="view-stella" class="hidden space-y-6">
     <div class="p-6 rounded-3xl bg-gradient-to-r from-emerald-950/40 via-[#131b18] to-[#12141c] border border-emerald-500/30 shadow-xl space-y-3">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div class="flex items-center gap-3">
           <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-2xl shadow-inner">
             🛰️
           </div>
           <div>
-            <div class="flex items-center gap-2">
+            <div class="flex flex-wrap items-center gap-2">
               <h2 class="text-xl font-bold font-mono text-white tracking-wide">
-                ST3LLA — Earth Observation & Sentinel-2 L2A
+                ST3LLA — Super-Resolución Fotográfica True-Color & Cortinillas
               </h2>
-              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Copernicus Hub</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Proyecto Independiente</span>
             </div>
             <p class="text-xs text-slate-400 font-mono mt-0.5">
-              Teledetección multiespectral 10m/20m · Desmezclado sub-píxel calibrado con ortofoto PNOA 0.25m
+              Copernicus Sentinel-2 (10m → 1.25m RRDB-SRNet8x / Deep MISR / RefSR) · Fuentecén · Madring F1 · Autovía A-11 · Cosechas D.O. · Café
             </p>
           </div>
         </div>
-        <div class="flex items-center gap-2 text-xs font-mono">
-          <span class="px-3 py-1.5 rounded-xl bg-black/50 border border-white/10 text-emerald-300">
-            📍 Fuentecén (Ribera del Duero) · 41°37'N 3°52'W
-          </span>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+          <button onclick="switchProject('seq')" class="px-3.5 py-2 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-400/40 font-bold transition-all">
+            ⛓️ Ir a Cola Secuencial (Etapas 1→5)
+          </button>
+          <a href="https://st3lla.jreyes13.net" target="_blank" class="px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-bold transition-all">
+            🌐 st3lla.jreyes13.net ↗
+          </a>
         </div>
       </div>
     </div>
 
-    <!-- Quick Stats Grid ST3LLA -->
+    <!-- Live Metrics Read Directly from ST3LLA Master JSON -->
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono">
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[10px] text-slate-400 mb-1">CONSTELACIÓN</div>
-        <div class="text-lg font-bold text-white">Sentinel-2A / 2B</div>
-        <div class="text-[10px] text-emerald-400 mt-1">MSI 13 Bandas (VNIR/SWIR)</div>
+        <div class="text-[10px] text-slate-400 mb-1">FUENTECÉN BENCHMARK</div>
+        <div class="text-lg font-bold text-emerald-300"><span id="st3lla-refsr-psnr">--</span> dB · SSIM <span id="st3lla-refsr-ssim">--</span></div>
+        <div class="text-[10px] text-slate-400 mt-1">SISR: <span id="st3lla-sisr-psnr">--</span> dB | MISR: <span id="st3lla-misr-psnr">--</span> dB</div>
       </div>
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[10px] text-slate-400 mb-1">GROUND TRUTH</div>
-        <div class="text-lg font-bold text-emerald-300">PNOA 0.25m</div>
-        <div class="text-[10px] text-slate-400 mt-1">IGN España Ortofotografía</div>
+        <div class="text-[10px] text-slate-400 mb-1">OBRA CIVIL SIN GOOGLE MAPS</div>
+        <div class="text-lg font-bold text-white"><span id="st3lla-madring-cnt">--</span> Hitos Madring F1</div>
+        <div class="text-[10px] text-cyan-400 mt-1"><span id="st3lla-a11-cnt">--</span> Hitos Autovía A-11</div>
       </div>
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[10px] text-slate-400 mb-1">ÍNDICES ESPECTRALES</div>
-        <div class="text-lg font-bold text-cyan-300">NDVI · NDRE · NDWI</div>
-        <div class="text-[10px] text-slate-400 mt-1">Vigor, clorofila y estrés</div>
+        <div class="text-[10px] text-slate-400 mb-1">COSECHAS D.O. (2017–2026)</div>
+        <div class="text-lg font-bold text-amber-300">R² = <span id="st3lla-r2">--</span></div>
+        <div class="text-[10px] text-slate-400 mt-1">LOOCV MAE: ±<span id="st3lla-mae">--</span> M kg</div>
       </div>
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
-        <div class="text-[10px] text-slate-400 mb-1">MOTOR IA LOCAL</div>
-        <div class="text-lg font-bold text-purple-300">LM Studio Qwen</div>
-        <div class="text-[10px] text-purple-400 mt-1">Inferencia offline 0 €</div>
+        <div class="text-[10px] text-slate-400 mb-1">ÚLTIMA COMPILACIÓN ST3LLA</div>
+        <div class="text-sm font-bold text-purple-300" id="st3lla-updated-at">--</div>
+        <div class="text-[10px] text-purple-400 mt-1">GPU Metal MPS + Gemma Local</div>
       </div>
     </div>
 
-    <!-- Interactive Inference Tool ST3LLA -->
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- Box A: On-Demand Coordinate Super-Resolution Generator -->
       <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-4">
         <div class="flex items-center justify-between border-b border-white/10 pb-3">
           <div class="flex items-center gap-2">
-            <span class="text-xl">🌿</span>
-            <h3 class="text-base font-bold text-white font-mono">Diagnóstico Vegetativo & Estrés Hídrico</h3>
+            <span class="text-xl">📍</span>
+            <h3 class="text-base font-bold text-white font-mono">Super-Resolución a la Carta por Coordenadas</h3>
           </div>
-          <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-emerald-950/60 text-emerald-300 border border-emerald-800/40">Inferencia Offline</span>
+          <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-emerald-950/60 text-emerald-300 border border-emerald-800/40">GPU MPS Local</span>
         </div>
 
         <div class="space-y-3 text-xs font-mono">
           <div>
-            <label class="block text-slate-400 mb-1.5">Sector / Viñedo de Referencia:</label>
-            <select id="stella-parcel" class="w-full px-3.5 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
-              <option value="Fuentecén (Burgos) - Parcela Pago Valderrobles - Tempranillo 45 años, suelo franco-arcilloso con caliza activa, altitud 830m">🍇 Fuentecén — Parcela Pago Valderrobles (Tempranillo 45a)</option>
-              <option value="Roa de Duero - Terraza Cuaternaria del Duero - Tinta del País, suelo cascajoso drenante, altitud 800m">🍇 Roa de Duero — Terraza Cuaternaria (Cascajo aluvial)</option>
-              <option value="Pesquera de Duero - Ladera Norte - Tinto Fino, ladera calcárea 850m con exposición solana">🍇 Pesquera de Duero — Ladera Norte Calcárea</option>
-            </select>
+            <label class="block text-slate-400 mb-1">Nombre del Sector / Experimento:</label>
+            <input type="text" id="st3lla-cust-name" value="Circuito_Jarama_Test" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
           </div>
-
           <div class="grid grid-cols-2 gap-3">
             <div>
-              <label class="block text-slate-400 mb-1.5">Valores Teledetección:</label>
-              <input type="text" id="stella-indices" value="NDVI: 0.68, NDRE: 0.42, NDWI: -0.15, SAVI: 0.54" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-emerald-300 focus:outline-none focus:border-emerald-400 text-xs font-mono">
+              <label class="block text-slate-400 mb-1">Latitud (WGS84):</label>
+              <input type="number" step="0.0001" id="st3lla-cust-lat" value="40.6172" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-emerald-300 focus:outline-none focus:border-emerald-400">
             </div>
             <div>
-              <label class="block text-slate-400 mb-1.5">Fecha Gránulo Sentinel-2:</label>
-              <select id="stella-granule" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
-                <option value="S2A_MSIL2A_20240915T105621_N0511_R094 (Víspera de Vendimia)">2024-09-15 (Maduración final)</option>
-                <option value="S2B_MSIL2A_20240722T105829_N0511_R094 (Envero)">2024-07-22 (Envero / Canopia pico)</option>
-                <option value="S2A_MSIL2A_20240610T105031_N0511_R094 (Floración)">2024-06-10 (Crecimiento vegetativo)</option>
-              </select>
+              <label class="block text-slate-400 mb-1">Longitud (WGS84):</label>
+              <input type="number" step="0.0001" id="st3lla-cust-lon" value="-3.5855" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-emerald-300 focus:outline-none focus:border-emerald-400">
             </div>
           </div>
-
-          <div>
-            <label class="block text-slate-400 mb-1.5">Instrucción / Enfoque del Diagnóstico:</label>
-            <textarea id="stella-custom-prompt" rows="3" class="w-full p-3 rounded-xl bg-black/50 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 text-xs font-mono" placeholder="Evaluar el estado del dosel foliar, equilibrio hídrico y riesgo de estrés hídrico moderado frente a estrés severo antes de la vendimia...">Evalúa el vigor del canopeo, equilibrio de nitrógeno (NDRE vs NDVI), suficiencia hídrica (NDWI) y recomienda intervenciones vitícolas antes del despalillado o riego deficitario controlado.</textarea>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-slate-400 mb-1">Fecha 1 (Antes):</label>
+              <input type="text" id="st3lla-cust-d1" value="2024-06-15" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
+            </div>
+            <div>
+              <label class="block text-slate-400 mb-1">Fecha 2 (Después):</label>
+              <input type="text" id="st3lla-cust-d2" value="2026-08-15" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white focus:outline-none focus:border-emerald-400">
+            </div>
           </div>
-
-          <button id="btn-stella-run" onclick="runStellaAnalysis()" class="w-full py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
-            <span>▶</span> Ejecutar Diagnóstico Espectral con LM Studio
+          <button onclick="runStellaCustomCoords()" class="w-full py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+            <span>▶</span> Descargar Sentinel-2 y Generar Super-Resolución GPU
           </button>
         </div>
       </div>
 
-      <!-- Output Window -->
+      <!-- Box B: Independent ST3LLA Technical Query with LM Studio -->
       <div class="p-6 rounded-3xl bg-[#12141c] border border-white/10 shadow-lg space-y-3 flex flex-col">
         <div class="flex items-center justify-between border-b border-white/10 pb-3">
           <h3 class="text-sm font-bold text-white font-mono flex items-center gap-2">
-            <span>📋</span> Dictamen Agronómico y Espectral
+            <span>🧠</span> Consulta Física Teledetección & Super-Resolución (LM Studio)
           </h3>
           <span id="stella-status" class="text-xs font-mono text-slate-400">Listo</span>
         </div>
-        <div id="stella-output" class="flex-1 min-h-[220px] max-h-[380px] overflow-y-auto p-4 rounded-2xl bg-black/70 border border-white/10 text-xs font-mono text-slate-300 leading-relaxed whitespace-pre-wrap">Selecciona los parámetros y pulsa "Ejecutar Diagnóstico Espectral" para que el modelo local de LM Studio analice las bandas multiespectrales y genere el dictamen técnico agronómico.</div>
+        <select id="stella-parcel" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white text-xs font-mono">
+          <option value="Caso 1: Fuentecén — Límite físico de Nyquist en Super-Resolución Ciega SISR vs Deep MISR 16 órbitas vs RefSR con puerta de cambio">🔬 Caso 1: Fuentecén — Límite físico IA (SISR vs Deep MISR vs RefSR)</option>
+          <option value="Caso 2: Circuito F1 Madring y Autovía A-11 — Seguimiento de obra civil rápida con Sentinel-2 True-Color Super-Resuelto">🏎️ Caso 2: Madring F1 y Autovía A-11 — Obra civil sin Google Maps</option>
+          <option value="Caso 3: Correlación cosechas oficiales D.O. Ribera del Duero (2017-2026) con fenología Sentinel-2, SWIR y heladas ERA5">🍇 Caso 3: Correlación Cosechas Oficiales + Heladas ERA5 + SWIR</option>
+          <option value="Caso 4: Deforestación cafetalera en Brasil, Vietnam y Honduras fusionando Sentinel-2 Super-Resolución y radar Sentinel-1 SAR">☕ Caso 4: Anexo Café y Deforestación (Brasil, Vietnam, Honduras)</option>
+        </select>
+        <input type="hidden" id="stella-indices" value="Sentinel-2 L2A 10m [B04,B03,B02,B08,B11] + PNOA 0.25m + Sentinel-1 RTC VV/VH">
+        <input type="hidden" id="stella-granule" value="Serie Multitemporal Copernicus 2017-2026">
+        <textarea id="stella-custom-prompt" rows="2" class="w-full p-2.5 rounded-xl bg-black/50 border border-white/15 text-white text-xs font-mono">Analiza los límites físicos de resolución, riesgos de alucinación neuronal y ventajas de la consistencia radiométrica en este caso de ST3LLA.</textarea>
+        <button id="btn-stella-run" onclick="runStellaAnalysis()" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-emerald-500 hover:text-black text-emerald-300 border border-emerald-500/30 font-mono text-xs font-bold transition-all">
+          ⚡ Consultar Modelo Cargado en LM Studio
+        </button>
+        <div id="stella-output" class="flex-1 min-h-[120px] max-h-[220px] overflow-y-auto p-3.5 rounded-2xl bg-black/70 border border-white/10 text-xs font-mono text-slate-300 leading-relaxed whitespace-pre-wrap">Usa la pestaña «⛓️ Cola Secuencial» para lanzar las etapas pesadas de entrenamiento GPU y procesado satelital en serie.</div>
       </div>
     </div>
   </div>
@@ -1638,12 +2235,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     function switchProject(projectKey) {
       const views = {
         'wine3ai': 'view-wine3ai',
+        'seq': 'view-seq',
         'stella': 'view-stella',
         'trisat': 'view-trisat',
         'cluster': 'view-cluster'
       };
       const buttons = {
         'wine3ai': { id: 'nav-btn-wine3ai', color: 'amber' },
+        'seq': { id: 'nav-btn-seq', color: 'indigo' },
         'stella': { id: 'nav-btn-stella', color: 'emerald' },
         'trisat': { id: 'nav-btn-trisat', color: 'cyan' },
         'cluster': { id: 'nav-btn-cluster', color: 'purple' }
@@ -1671,9 +2270,314 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         }
       }
 
+      if (projectKey === 'seq') {
+        fetchSeqLogs();
+      }
+
       try {
         localStorage.setItem('active_project_view', projectKey);
       } catch (e) {}
+    }
+
+    // ---------------- SEQUENTIAL QUEUE FRONTEND CONTROLLER ----------------
+    let seqTaskOrder = [];
+    let seqCheckedMap = {};
+    let seqCatalogCache = [];
+
+    function formatSecs(s) {
+      if (s === null || s === undefined) return '';
+      const sec = Math.max(0, Math.round(s));
+      const m = Math.floor(sec / 60);
+      const r = sec % 60;
+      return m > 0 ? `${m}m ${String(r).padStart(2, '0')}s` : `${r}s`;
+    }
+
+    function syncSequentialData(seqData) {
+      if (!seqData || !seqData.tasks) return;
+      seqCatalogCache = seqData.tasks;
+      if (seqTaskOrder.length === 0) {
+        seqTaskOrder = seqData.tasks.map(t => t.id);
+        seqData.tasks.forEach(t => {
+          seqCheckedMap[t.id] = !!t.default_checked;
+        });
+      }
+
+      const pill = document.getElementById('seq-nav-pill');
+      const gBadge = document.getElementById('seq-global-badge');
+      const pLabel = document.getElementById('seq-progress-label');
+      const eLabel = document.getElementById('seq-elapsed-label');
+      const pBar = document.getElementById('seq-progress-bar');
+      const btnStart = document.getElementById('btn-seq-start');
+      const btnSkip = document.getElementById('btn-seq-skip');
+      const btnStop = document.getElementById('btn-seq-stop');
+      const btnReset = document.getElementById('btn-seq-reset');
+
+      const byId = {};
+      seqData.tasks.forEach(t => { byId[t.id] = t; });
+
+      const selectedCount = seqTaskOrder.filter(id => seqCheckedMap[id]).length;
+      const doneInQueue = seqData.tasks.filter(t => t.status === 'completed').length;
+      const denom = seqData.running ? Math.max(1, seqData.queued_total) : Math.max(1, selectedCount);
+      const pct = Math.min(100, Math.round((doneInQueue / denom) * 100));
+
+      if (seqData.running) {
+        const cur = byId[seqData.current_task_id];
+        const curTitle = cur ? cur.title : seqData.current_task_id;
+        gBadge.textContent = `🟢 Ejecutando (PID ${seqData.current_pid || '...'})`;
+        gBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-700/60 font-bold animate-pulse";
+        pLabel.textContent = `En curso: ${curTitle}`;
+        eLabel.textContent = `${doneInQueue} / ${seqData.queued_total} completadas · Tiempo total: ${formatSecs(seqData.elapsed_s)}`;
+        pBar.style.width = `${Math.max(8, pct)}%`;
+        if (pill) {
+          pill.textContent = 'ACTIVA';
+          pill.className = 'text-[9px] px-1.5 py-0.5 rounded-full bg-emerald-500/30 text-emerald-200 border border-emerald-400/50 font-bold animate-pulse';
+        }
+        btnStart.disabled = true; btnStart.classList.add('opacity-40');
+        btnSkip.disabled = false;
+        btnStop.disabled = false;
+        btnReset.disabled = true; btnReset.classList.add('opacity-40');
+      } else {
+        gBadge.textContent = doneInQueue > 0 ? `✅ Lista (${doneInQueue} completadas)` : '⚪ En espera';
+        gBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-white/10 text-slate-300 border border-white/15";
+        pLabel.textContent = `${selectedCount} tarea(s) marcadas para ejecución secuencial`;
+        eLabel.textContent = `${doneInQueue} completadas`;
+        pBar.style.width = `${pct}%`;
+        if (pill) {
+          pill.textContent = 'COLA';
+          pill.className = 'text-[9px] px-1.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-200 border border-indigo-400/40 font-bold';
+        }
+        btnStart.disabled = false; btnStart.classList.remove('opacity-40');
+        btnSkip.disabled = true;
+        btnStop.disabled = true;
+        btnReset.disabled = false; btnReset.classList.remove('opacity-40');
+      }
+
+      renderSequentialTasks(byId, seqData.running);
+    }
+
+    function renderSequentialTasks(byId, isQueueRunning) {
+      const box = document.getElementById('seq-tasks-container');
+      if (!box) return;
+
+      let stepNum = 0;
+      let html = '';
+      seqTaskOrder.forEach((tid, idx) => {
+        const t = byId[tid];
+        if (!t) return;
+        const checked = !!seqCheckedMap[tid];
+        if (checked) stepNum++;
+
+        let stBadge = '<span class="px-2.5 py-1 rounded-lg bg-white/5 text-slate-400 border border-white/10">⚪ Pendiente</span>';
+        let cardBorder = checked ? 'border-indigo-500/35 bg-[#151927]' : 'border-white/10 bg-[#10131c] opacity-65';
+
+        if (t.status === 'running') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-emerald-950 text-emerald-300 border border-emerald-600/50 font-bold animate-pulse">🟢 Ejecutando · ${formatSecs(t.duration_s)}</span>`;
+          cardBorder = 'border-emerald-500/60 bg-emerald-950/20 shadow-lg';
+        } else if (t.status === 'queued') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-indigo-950/80 text-indigo-300 border border-indigo-600/40 font-semibold">⏳ En Cola</span>`;
+        } else if (t.status === 'completed') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-emerald-950/60 text-emerald-300 border border-emerald-700/40 font-bold">✅ Completada · ${formatSecs(t.duration_s)}</span>`;
+          cardBorder = 'border-emerald-500/35 bg-[#131d1b]';
+        } else if (t.status === 'failed') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-rose-950/80 text-rose-300 border border-rose-700/50 font-bold">❌ Error (${t.exit_code}) · ${formatSecs(t.duration_s)}</span>`;
+          cardBorder = 'border-rose-500/45 bg-rose-950/15';
+        } else if (t.status === 'skipped') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-700/40">⏭️ Saltada</span>`;
+        } else if (t.status === 'stopped') {
+          stBadge = `<span class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-white/10">⏹ Detenida</span>`;
+        }
+
+        const projColor = t.project === 'ST3LLA' ? 'text-emerald-300 bg-emerald-500/15 border-emerald-500/30' : 'text-amber-300 bg-amber-500/15 border-amber-500/30';
+
+        html += `
+          <div class="p-4 rounded-2xl border transition-all flex flex-col lg:flex-row lg:items-center justify-between gap-3 ${cardBorder}">
+            <div class="flex items-start gap-3 flex-1">
+              <input type="checkbox" ${checked ? 'checked' : ''} ${isQueueRunning ? 'disabled' : ''}
+                onchange="toggleSeqCheck('${tid}', this.checked)"
+                class="mt-1.5 w-4 h-4 rounded accent-indigo-500 cursor-pointer shrink-0">
+
+              <div class="flex flex-col gap-1">
+                <button onclick="moveSeqTask(${idx}, -1)" ${isQueueRunning || idx === 0 ? 'disabled' : ''} class="text-[10px] px-1.5 py-0.5 rounded bg-white/5 hover:bg-white/15 text-slate-400 disabled:opacity-20">▲</button>
+                <button onclick="moveSeqTask(${idx}, 1)" ${isQueueRunning || idx === seqTaskOrder.length - 1 ? 'disabled' : ''} class="text-[10px] px-1.5 py-0.5 rounded bg-white/5 hover:bg-white/15 text-slate-400 disabled:opacity-20">▼</button>
+              </div>
+
+              <div class="space-y-1 flex-1">
+                <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                  ${checked ? `<span class="px-2 py-0.5 rounded-md bg-indigo-500/25 text-indigo-200 font-bold">#${stepNum}</span>` : ''}
+                  <span class="px-2 py-0.5 rounded-md border text-[10px] font-bold ${projColor}">${t.project}</span>
+                  <span class="font-bold text-white text-sm">${t.icon} ${t.title}</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded bg-black/50 text-cyan-300 border border-white/10">${t.badge}</span>
+                </div>
+                <p class="text-xs text-slate-400 font-mono leading-relaxed">${t.desc}</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 text-xs font-mono shrink-0 self-end lg:self-center">
+              ${stBadge}
+              <button onclick="runSingleSeqTask('${tid}')" ${isQueueRunning ? 'disabled' : ''}
+                class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-indigo-500 hover:text-black text-slate-200 border border-white/15 font-bold transition-all disabled:opacity-30"
+                title="Ejecutar únicamente esta etapa ahora">
+                ▶ Solo esta
+              </button>
+            </div>
+          </div>
+        `;
+      });
+
+      box.innerHTML = html;
+    }
+
+    function toggleSeqCheck(tid, val) {
+      seqCheckedMap[tid] = !!val;
+      const byId = {};
+      seqCatalogCache.forEach(t => { byId[t.id] = t; });
+      renderSequentialTasks(byId, false);
+    }
+
+    function moveSeqTask(idx, delta) {
+      const target = idx + delta;
+      if (target < 0 || target >= seqTaskOrder.length) return;
+      const tmp = seqTaskOrder[idx];
+      seqTaskOrder[idx] = seqTaskOrder[target];
+      seqTaskOrder[target] = tmp;
+      const byId = {};
+      seqCatalogCache.forEach(t => { byId[t.id] = t; });
+      renderSequentialTasks(byId, false);
+    }
+
+    function selectSeqPreset(preset) {
+      seqTaskOrder.forEach(tid => {
+        if (preset === 'st3lla_full') {
+          seqCheckedMap[tid] = tid.startsWith('st3lla_');
+        } else if (preset === 'st3lla_local') {
+          seqCheckedMap[tid] = tid.startsWith('st3lla_') && tid !== 'st3lla_deploy';
+        } else {
+          seqCheckedMap[tid] = false;
+        }
+      });
+      const byId = {};
+      seqCatalogCache.forEach(t => { byId[t.id] = t; });
+      renderSequentialTasks(byId, false);
+    }
+
+    function showSeqFeedback(msg) {
+      const fb = document.getElementById('seq-feedback');
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.textContent = msg;
+      }
+    }
+
+    async function startSequentialQueue() {
+      const chosen = seqTaskOrder.filter(tid => seqCheckedMap[tid]);
+      if (!chosen.length) {
+        showSeqFeedback('⚠️ Marca al menos una etapa en la lista antes de iniciar la cola.');
+        return;
+      }
+      const contErr = document.getElementById('seq-continue-error').checked;
+      const stopAt = document.getElementById('seq-stop-at').value;
+      showSeqFeedback(`Iniciando cola secuencial (${chosen.length} etapas)...`);
+      try {
+        const res = await fetch('/api/seq_queue/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ task_ids: chosen, continue_on_error: contErr, stop_at: stopAt })
+        });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+        fetchSeqLogs();
+      } catch (e) {
+        showSeqFeedback('Error iniciando cola: ' + e);
+      }
+    }
+
+    async function runSingleSeqTask(tid) {
+      showSeqFeedback(`Lanzando etapa individual (${tid})...`);
+      try {
+        const res = await fetch('/api/seq_queue/run_one', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ task_id: tid })
+        });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+        fetchSeqLogs();
+      } catch (e) {
+        showSeqFeedback('Error lanzando etapa: ' + e);
+      }
+    }
+
+    async function skipSeqTask() {
+      try {
+        const res = await fetch('/api/seq_queue/skip_current', { method: 'POST' });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+      } catch (e) {}
+    }
+
+    async function stopSequentialQueue() {
+      try {
+        const res = await fetch('/api/seq_queue/stop', { method: 'POST' });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+      } catch (e) {}
+    }
+
+    async function resetSequentialQueue() {
+      try {
+        const res = await fetch('/api/seq_queue/reset', { method: 'POST' });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+      } catch (e) {}
+    }
+
+    async function fetchSeqLogs() {
+      try {
+        const res = await fetch('/api/logs?target=seq_queue');
+        const data = await res.json();
+        const el = document.getElementById('seq-log-console');
+        if (el) {
+          el.textContent = data.logs || 'Cola lista. Pulsa «Lanzar Cola Secuencial Seleccionada» para comenzar.';
+          el.scrollTop = el.scrollHeight;
+        }
+      } catch (e) {}
+    }
+
+    async function viewSt3llaReports() {
+      try {
+        const res = await fetch('/api/st3lla_stage_reports');
+        const data = await res.json();
+        document.getElementById('report-content').textContent = data.content;
+        document.getElementById('report-modal').classList.remove('hidden');
+      } catch (e) {}
+    }
+
+    async function runStellaCustomCoords() {
+      const name = document.getElementById('st3lla-cust-name').value.trim() || 'Sector_Custom';
+      const lat = parseFloat(document.getElementById('st3lla-cust-lat').value);
+      const lon = parseFloat(document.getElementById('st3lla-cust-lon').value);
+      const date1 = document.getElementById('st3lla-cust-d1').value.trim();
+      const date2 = document.getElementById('st3lla-cust-d2').value.trim();
+      switchProject('seq');
+      showSeqFeedback(`Lanzando Super-Resolución GPU para ${name} (${lat}, ${lon})...`);
+      try {
+        const res = await fetch('/api/stella/custom_coords', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ name, lat, lon, date1, date2 })
+        });
+        const data = await res.json();
+        showSeqFeedback(data.msg);
+        fetchStatus();
+        fetchSeqLogs();
+      } catch (e) {
+        showSeqFeedback('Error lanzando coordenadas personalizadas: ' + e);
+      }
     }
 
     // ---------------- CLUSTER HOST MANAGEMENT ----------------
@@ -1982,6 +2886,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           btnEStart.disabled = false;
           btnEStart.classList.remove('opacity-40');
           btnEStop.disabled = true;
+        }
+
+        if (data.seq_queue) {
+          syncSequentialData(data.seq_queue);
+        }
+
+        if (data.st3lla) {
+          const s = data.st3lla;
+          const setTxt = (id, v) => { const el = document.getElementById(id); if (el && v !== undefined) el.textContent = v; };
+          setTxt('st3lla-refsr-psnr', s.refsr_psnr);
+          setTxt('st3lla-refsr-ssim', s.refsr_ssim);
+          setTxt('st3lla-sisr-psnr', s.sisr_psnr);
+          setTxt('st3lla-misr-psnr', s.misr_psnr);
+          setTxt('st3lla-madring-cnt', s.madring_frames);
+          setTxt('st3lla-a11-cnt', s.a11_frames);
+          setTxt('st3lla-r2', s.harvest_r2);
+          setTxt('st3lla-mae', s.harvest_mae);
+          setTxt('st3lla-updated-at', s.generated_at);
         }
 
       } catch (err) {
@@ -2336,8 +3258,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     // Restore active project view from localStorage if set
     try {
-      const savedProject = localStorage.getItem('active_project_view');
-      if (savedProject && ['wine3ai', 'stella', 'trisat', 'cluster'].includes(savedProject)) {
+      const urlTab = new URLSearchParams(window.location.search).get('tab');
+      const savedProject = urlTab || localStorage.getItem('active_project_view');
+      if (savedProject && ['wine3ai', 'seq', 'stella', 'trisat', 'cluster'].includes(savedProject)) {
         switchProject(savedProject);
       }
     } catch (e) {}
@@ -2345,8 +3268,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     // Polling intervals
     fetchStatus();
     fetchLogs();
+    fetchSeqLogs();
     setInterval(fetchStatus, 3000);
-    setInterval(fetchLogs, 4000);
+    setInterval(() => {
+      fetchLogs();
+      const seqView = document.getElementById('view-seq');
+      if (seqView && !seqView.classList.contains('hidden')) {
+        fetchSeqLogs();
+      }
+    }, 3500);
   </script>
 </body>
 </html>

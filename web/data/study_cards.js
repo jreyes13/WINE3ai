@@ -1,3 +1,10 @@
+// WINE³ai — Banco Canónico de Fichas de Examen & Cata Deductiva
+// Estructurado estrictamente bajo los 3 grandes cánones internacionales:
+// 1. WSET 3 (Wine & Spirit Education Trust)
+// 2. CMS (Court of Master Sommeliers)
+// 3. ASI (Association de la Sommellerie Internationale)
+// Fuentes y Bibliografía: Jamie Goode, Pascaline Lepeltier, Hugh Johnson & Jancis Robinson, VIVC
+
 window.STUDY_CARDS = [
   {
     "id": "card_wset_factors",
@@ -7524,6 +7531,1986 @@ window.STUDY_CARDS = [
     "difficulty": "master",
     "question": "¿Cuál es la diferencia varietal fundamental entre las dos cuvées insignia 'Único' y 'Álvaro'?",
     "answer": "'Único' es 100% Tinto Fino (Tempranillo) y 'Álvaro' es 100% Albillo Mayor.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_dominio_de_pingus_3",
+    "category": "iconic_producers",
+    "topic": "Dominio de Pingus",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto clave del microclima continental en la calidad del Tempranillo cultivado en Quintanilla de Onésimo?",
+    "answer": "La gran amplitud térmica (días cálidos y noches frías) permite una maduración óptima de azúcares durante el día, mientras que las bajas temperaturas nocturnas preservan la acidez natural y los aromas florales/frutales en la uva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_dominio_de_pingus_4",
+    "category": "iconic_producers",
+    "topic": "Dominio de Pingus",
+    "difficulty": "master",
+    "question": "¿Por qué es crucial para Pingus el equilibrio entre las barricas de roble francés y americano en su filosofía de envejecimiento?",
+    "answer": "El roble francés aporta estructura, notas especiadas complejas y taninos más suaves, mientras que el americano añade notas de vainilla y coco. El balance permite potenciar la complejidad sin opacar la mineralidad inherente al terruño del Duero.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_pesquera_5",
+    "category": "iconic_producers",
+    "topic": "Bodegas Alejandro Fernández Tinto Pesquera",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia del 'diurnal shift' en el Pago de Pesquera y cómo afecta al perfil tánico del Tempranillo?",
+    "answer": "La gran amplitud térmica (diferencia entre temperatura máxima y mínima) permite que las uvas maduren lentamente, preservando una acidez vibrante y desarrollando taninos más firmes, estructurados y complejos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_pesquera_6",
+    "category": "iconic_producers",
+    "topic": "Bodegas Alejandro Fernández Tinto Pesquera",
+    "difficulty": "master",
+    "question": "¿Qué tipo de suelo es fundamental para la expresión del 'Pago' en Ribera del Duero y por qué se prefiere el roble francés sobre otras maderas?",
+    "answer": "Los suelos calizos y arcillosos son fundamentales. Se prefiere el roble francés (barriques) porque su estructura permite una oxidación controlada, aportando notas de vainilla y especias sin enmascarar la mineralidad inherente al terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_aalto_7",
+    "category": "iconic_producers",
+    "topic": "Aalto Bodegas y Viñedos",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto enológico de la altitud y la composición calcárea del suelo de Quintanilla de Arriba sobre el Tempranillo?",
+    "answer": "La alta altitud ralentiza la maduración, preservando la acidez natural (vital para la longevidad). La caliza aporta una mineralidad distintiva que modera la potencia tánica y confiere notas salinas o pétreas al perfil final.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_aalto_8",
+    "category": "iconic_producers",
+    "topic": "Aalto Bodegas y Viñedos",
+    "difficulty": "master",
+    "question": "¿Por qué es crucial para Aalto el uso de depósitos de hormigón en la fermentación, incluso cuando se busca potencia tánica?",
+    "answer": "El hormigón permite un control térmico más estable y neutro que los tanques metálicos. Esto minimiza la oxidación prematura y preserva la pureza aromática del Tempranillo, permitiendo que el carácter mineral del *terroir* se manifieste antes de la influencia del roble.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_pago_de_carraovejas_9",
+    "category": "iconic_producers",
+    "topic": "Pago de Carraovejas",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto crucial del sustrato calcáreo y las arcillas margosas en la estructura tánica y acidez de los vinos de Pago de Carraovejas?",
+    "answer": "El sustrato calcáreo favorece una mineralidad distintiva y aporta un equilibrio ácido que modera la potencia tánica, permitiendo que el vino mantenga frescura incluso con alta concentración alcohólica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_pago_de_carraovejas_10",
+    "category": "iconic_producers",
+    "topic": "Pago de Carraovejas",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estructural y aromática debe esperar un sommelier entre la 'Reserva Icono' y la 'Crianza Duero Premium' de esta bodega?",
+    "answer": "La Reserva Icono, con su mayor tiempo en Barrique francés, presentará notas terciarias más desarrolladas (cuero, tabaco) y una estructura tánica más pulida. La Crianza será más directa, mostrando la fruta primaria del Tempranillo con un perfil de roble más integrado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_hacienda_monasterio_11",
+    "category": "iconic_producers",
+    "topic": "Hacienda Monasterio",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia del suelo calizo sobre arcilla en el Pago de Pesquera de Duero y cómo afecta a la estructura tánica del Tempranillo cultivado allí?",
+    "answer": "El sustrato mixto (caliza/arcilla) proporciona un drenaje excelente, forzando a la vid a desarrollar raíces profundas. Esto resulta en una concentración mineral única que se traduce en una estructura tánica más firme, persistente y con mayor capacidad de guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_hacienda_monasterio_12",
+    "category": "iconic_producers",
+    "topic": "Hacienda Monasterio",
+    "difficulty": "master",
+    "question": "Si un cuvée de Hacienda Monasterio presenta notas dominantes de cuero, tabaco y grafito en añadas recientes (post-2015), ¿qué indica esto sobre la gestión del roble y el perfil oxidativo esperado?",
+    "answer": "Indica una exposición prolongada a barricas de roble francés con un tostado medio-alto. Estos aromas son característicos de la madurez oxidativa controlada, señalando que el vino ha alcanzado su pico de complejidad terciaria y está listo para ser consumido en guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_marques_de_murrieta_13",
+    "category": "iconic_producers",
+    "topic": "Marqués de Murrieta (Castillo Ygay)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del Pago de Ygay en el perfil aromático y estructural de Marqués de Murrieta, y cómo afecta esto a su clasificación?",
+    "answer": "El pago se beneficia de suelos calizos y arcillosos que retienen bien la humedad y aportan una mineralidad distintiva. Esta composición terrenal es clave para desarrollar un carácter más salino y estructurado en comparación con otras zonas de Rioja, justificando su estatus de Gran Reserva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_marques_de_murrieta_14",
+    "category": "iconic_producers",
+    "topic": "Marqués de Murrieta (Castillo Ygay)",
+    "difficulty": "master",
+    "question": "Si se compara el perfil tánico del Marqués de Murrieta (Rioja Alta) con un gran Rioja Alavesa, ¿qué elemento varietal o de crianza permite al Marqués mantener una identidad más marcada y menos 'universal'?",
+    "answer": "La persistencia en la mezcla Tempranillo-Garnacha Tinta, junto con el uso estratégico del roble francés que modera la potencia americana. Esto le confiere un perfil más clásico de Rioja Alta, manteniendo notas terrosas y una acidez equilibrada frente a las estructuras más potentes o diferentes de Alava.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_la_rioja_alta_15",
+    "category": "iconic_producers",
+    "topic": "La Rioja Alta, S.A. (Gran Reserva 890 / 904)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la función enológica clave del Graciano dentro de los cuvées Gran Reserva de La Rioja Alta y cómo afecta el perfil aromático final?",
+    "answer": "El Graciano aporta acidez vibrante, estructura tánica complementaria al Tempranillo y notas florales o de mora. Su inclusión es crucial para mantener la frescura y la complejidad en añadas muy maduras.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_la_rioja_alta_16",
+    "category": "iconic_producers",
+    "topic": "La Rioja Alta, S.A. (Gran Reserva 890 / 904)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística que un sommelier debe notar entre el Gran Reserva 890 y el Gran Reserva 904 de la bodega?",
+    "answer": "El 890 tiende a ser más etéreo, con una elegancia tánica marcada por notas de cuero y tabaco. El 904 suele presentar un perfil más concentrado en fruta negra madura (mermelada) y una potencia ligeramente superior.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_lopez_de_heredia_17",
+    "category": "iconic_producers",
+    "topic": "R. López de Heredia Viña Tondonia",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el principal indicador enológico que distingue a R. López de Heredia de muchas bodegas modernas de Rioja, especialmente en sus cuvées Reserva?",
+    "answer": "Su compromiso histórico y visible con la crianza prolongada (guarda), priorizando la complejidad aromática terciaria sobre la fruta inmediata, lo cual se refleja en su uso tradicional de mezclas varietales complejas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_lopez_de_heredia_18",
+    "category": "iconic_producers",
+    "topic": "R. López de Heredia Viña Tondonia",
+    "difficulty": "master",
+    "question": "Si un sommelier debe comparar el perfil tánico y la estructura entre Viña Tondonia Reserva y Viña Bosconyán Gran Reserva, ¿qué diferencia clave debería notar en términos de elegancia y acidez?",
+    "answer": "El Bosconyán tiende a exhibir una mayor persistencia ácida y una estructura más etérea y elegante, mientras que el Tondonia ofrece un perfil tánico ligeramente más robusto y terroso, aunque ambos son ejemplos supremos de guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cvne_imperial_19",
+    "category": "iconic_producers",
+    "topic": "CVNE - Compañía Vitivinícola del Norte de España (Imperial)",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica del subsuelo de Haro es crucial para el desarrollo de la acidez y estructura mineral en los vinos CVNE?",
+    "answer": "La presencia dominante de suelos calcáreos (calizas) mezclados con arcillas, que confieren una columna vertebral ácida y tánica distintiva al perfil del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cvne_imperial_20",
+    "category": "iconic_producers",
+    "topic": "CVNE - Compañía Vitivinícola del Norte de España (Imperial)",
+    "difficulty": "master",
+    "question": "¿Cuál es el propósito enológico de la mezcla tradicional (Tempranillo/Garnacha/Mazuelo) y cómo afecta esto a la longevidad del vino?",
+    "answer": "La mezcla busca un equilibrio estructural: Tempranillo aporta elegancia, Garnacha potencia aromática, y Mazuelo estabiliza el color y añade estructura tánica complementaria. Esta composición es clave para su capacidad de guarda (longevidad).",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_muga_21",
+    "category": "iconic_producers",
+    "topic": "Bodegas Muga (Prado Enea / Aro)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial del suelo en la zona de Haro para las cuvées emblemáticas como Prado Enea, y cómo afecta esto a su estructura final?",
+    "answer": "Los suelos aluviales mixtos (arcilla/caliza) retienen humedad y aportan mineralidad. Esta composición confiere a los vinos una estructura tánica firme y una acidez equilibrada que permite la guarda prolongada sin perder frescura.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_muga_22",
+    "category": "iconic_producers",
+    "topic": "Bodegas Muga (Prado Enea / Aro)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística o de composición entre el perfil tánico esperado en un 'Aro' y el de un 'Prado Enea', considerando su uso como blend de guarda?",
+    "answer": "Mientras que Prado Enea suele ser más enfocado en una expresión profunda y potente del terruño con mayor énfasis en la estructura (tánica), Aro tiende a buscar un equilibrio más amplio, mostrando la diversidad varietal de Haro con una elegancia aromática ligeramente más accesible tras su guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_marques_de_riscal_23",
+    "category": "iconic_producers",
+    "topic": "Bodegas Herederos del Marqués de Riscal",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del Pago de Elciego en el perfil aromático y estructural de los vinos de Marqués de Riscal?",
+    "answer": "El pago se beneficia de suelos calcáreos que, combinados con un microclima continental moderado, permiten una maduración óptima de las variedades autóctonas (Tempranillo/Garnacha), aportando mineralidad y estructura tánica definida.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_marques_de_riscal_24",
+    "category": "iconic_producers",
+    "topic": "Bodegas Herederos del Marqués de Riscal",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental debe notar un sommelier entre la crianza de 'Reserva' y 'Gran Selección' en términos de manejo oxidativo?",
+    "answer": "La Reserva mantiene una oxidación controlada, mientras que la Gran Selección implica un mayor tiempo de contacto con lías (sur lie) o barrica, lo que resulta en vinos más complejos, notas especiadas intensificadas y taninos más pulidos por el proceso oxidativo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodega_contador_25",
+    "category": "iconic_producers",
+    "topic": "Bodega Contador (Benjamín Romeo)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más determinante en la calidad del vino de Bodega Contador, y cómo afecta a la maduración fenólica?",
+    "answer": "El notable contraste térmico diurno (gran amplitud térmica) debido a la altitud. Esto permite que las uvas desarrollen azúcares durante el día, pero conservan una acidez vibrante y polifenoles complejos por la baja temperatura nocturna.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodega_contador_26",
+    "category": "iconic_producers",
+    "topic": "Bodega Contador (Benjamín Romeo)",
+    "difficulty": "master",
+    "question": "Si un cuvée de Contador se etiqueta como 'Pago X', ¿qué implica esto en términos de filosofía vinícola comparado con una mezcla tradicional de Rioja?",
+    "answer": "Implica que la expresión del terruño es el objetivo primordial. El vino no busca ser un blend regional, sino un retrato fiel y singular de las características geológicas (mineralidad, acidez) y microclimáticas de esa parcela específica, priorizando la identidad sobre la uniformidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_artadi_27",
+    "category": "iconic_producers",
+    "topic": "Artadi (Viña El Pisón)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto del suelo calcáreo en las uvas cultivadas en Laguardia, y cómo afecta esto al perfil aromático final?",
+    "answer": "Los suelos calcáreos (limestone) aportan una mineralidad distintiva que modera la intensidad tánica. Esto permite que los vinos mantengan un equilibrio entre estructura robusta y notas frescas de fruta roja madura.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_artadi_28",
+    "category": "iconic_producers",
+    "topic": "Artadi (Viña El Pisón)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia metodológica clave distingue la crianza en Artadi respecto a otras bodegas de Rioja que utilizan predominantemente roble americano?",
+    "answer": "Artadi prioriza el uso del roble francés (Barrique), lo cual confiere notas más sutiles y elegantes, con un perfil especiado más complejo y menos dominante que los taninos o vainillinas asociados al roble americano.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_alvaro_palacios_29",
+    "category": "iconic_producers",
+    "topic": "Álvaro Palacios (L'Ermita / Finca Dofí)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico específico del sustrato de 'llicorella' en la expresión aromática y estructural de los vinos de Priorat?",
+    "answer": "La pizarra negra (llicorella) actúa como un regulador térmico, garantizando una mineralidad salina distintiva y promoviendo el drenaje extremo. Esta composición fuerza a las vides a desarrollar raíces profundas, lo que se traduce en mayor complejidad tánica y notas minerales persistentes en la copa.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_alvaro_palacios_30",
+    "category": "iconic_producers",
+    "topic": "Álvaro Palacios (L'Ermita / Finca Dofí)",
+    "difficulty": "master",
+    "question": "¿Por qué Álvaro Palacios tiende a mantener una proporción equilibrada entre Garnacha Tinta y Cariñena, incluso cuando se podría priorizar una uva sobre la otra en un Pago específico?",
+    "answer": "La combinación de ambas variedades permite construir un perfil más completo: mientras que la Garnacha aporta potencia aromática y estructura inicial, la Cariñena introduce acidez vibrante, notas balsámicas y una mayor capacidad de longevidad (aging potential), mitigando el riesgo de vinos excesivamente densos o unidimensionales.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_clos_mogador_31",
+    "category": "iconic_producers",
+    "topic": "Clos Mogador (René Barbier)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo 'llicorella' en el Priorat y cómo afecta directamente a las variedades Cariñena y Garnacha cultivadas en Clos Mogador?",
+    "answer": "La llicorella (pizarra negra) proporciona un drenaje extremo, lo que obliga a las raíces a buscar nutrientes profundos. Esto confiere a la uva una mineralidad única y una estructura tánica potente, esencial para resistir el envejecimiento prolongado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_clos_mogador_32",
+    "category": "iconic_producers",
+    "topic": "Clos Mogador (René Barbier)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estilística clave debe buscarse al comparar un Clos Mogador con un vino de Priorat proveniente de suelos más calcáreos (ej. zonas cercanas a Montsant)?",
+    "answer": "El Clos Mogador, debido a su exposición directa a la llicorella, presentará una mineralidad más marcada y taninos más persistentes y 'salinos' en boca, mientras que los vinos de suelos calcáreos pueden mostrar mayor untuosidad o notas más mediterráneas menos agresivas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_clos_erasmus_33",
+    "category": "iconic_producers",
+    "topic": "Clos Erasmus (Daphne Glorian)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico más distintivo del terruño de Clos Erasmus y cómo afecta directamente la estructura ácida de sus vinos?",
+    "answer": "La llicorella (pizarra negra). Este suelo, altamente drenante, fuerza a las raíces a buscar nutrientes en profundidad, lo que confiere una mineralidad salina única y ayuda a mantener una acidez vibrante incluso en añadas cálidas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_clos_erasmus_34",
+    "category": "iconic_producers",
+    "topic": "Clos Erasmus (Daphne Glorian)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe en la filosofía de crianza entre Clos Erasmus y otros grandes productores del Priorat que utilizan mayor cantidad de roble americano o francés?",
+    "answer": "Clos Erasmus prioriza la integración del carácter mineral del terruño sobre la madera. Utilizan el roble (generalmente francés) como un vehículo sutil para potenciar la estructura, manteniendo siempre la acidez y las notas pétreas propias de la pizarra en primer plano.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_mas_doix_35",
+    "category": "iconic_producers",
+    "topic": "Mas Doix (Doix Costers de Vinyes Velles)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente mineral definitorio del suelo en la zona de Doix Costers, y qué efecto directo tiene este sustrato sobre el perfil aromático y la acidez del vino?",
+    "answer": "La pizarra o esquisto (llicorella). Este material confiere una marcada mineralidad salina, notas de cuarcita húmeda y eleva significativamente la estructura ácida del vino, haciéndolo más persistente.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_mas_doix_36",
+    "category": "iconic_producers",
+    "topic": "Mas Doix (Doix Costers de Vinyes Velles)",
+    "difficulty": "master",
+    "question": "¿Cómo gestiona Mas Doix el equilibrio entre Garnacha Tinta y Cariñena en sus cuvées de prestigio para mitigar la rusticidad inherente al Priorat, sin perder su carácter telúrico?",
+    "answer": "Se busca un balance donde la Cariñena aporta estructura tánica y acidez persistente (el esqueleto), mientras que la Garnacha añade complejidad aromática y fruta madura. El roble francés se utiliza estratégicamente para integrar estos componentes y aportar una capa de taninos más pulidos, sin enmascarar el carácter mineral.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_espectacle_montsant_37",
+    "category": "iconic_producers",
+    "topic": "Espectacle del Montsant",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal influencia geológica del Montsant que confiere a sus vinos su estructura mineral y capacidad de maduración lenta?",
+    "answer": "La matriz compleja de esquisto, pizarra y caliza. Estos suelos no solo aportan minerales, sino que también modulan el microclima al retener y liberar calor lentamente durante la noche.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_espectacle_montsant_38",
+    "category": "iconic_producers",
+    "topic": "Espectacle del Montsant",
+    "difficulty": "master",
+    "question": "¿Por qué es crucial para Espectacle del Montsant mantener un equilibrio entre Mourvèdre (potencia) y Cariñena (acidez/estructura), especialmente en la Reserva de Altura?",
+    "answer": "El Mourvèdre aporta el cuerpo tánico y los aromas terciarios potentes, mientras que la Cariñena introduce la acidez vibrante necesaria para mantener la frescura y la complejidad aromática del perfil mediterráneo, evitando que el vino sea excesivamente pesado o monótono.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_recaredo_39",
+    "category": "iconic_producers",
+    "topic": "Recaredo (Turó d'en Mota / Reserva Particular)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal característica geológica y el impacto en los aromas que confiere el terruño calcáreo y margoso de Corpinnat?",
+    "answer": "La mineralidad marcada, notas salinas o de piedra húmeda (petricor), lo que eleva la complejidad del perfil 'Brut Nature' sobre las uvas Macabeo y Xarel·lo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_recaredo_40",
+    "category": "iconic_producers",
+    "topic": "Recaredo (Turó d'en Mota / Reserva Particular)",
+    "difficulty": "master",
+    "question": "¿Qué proceso enológico, fundamental para el estilo de Mas Recaredo, permite desarrollar la textura cremosa y complejidad aromática sin añadir estructura externa?",
+    "answer": "La crianza prolongada sobre lías (sur lie), que aporta lípidos y compuestos fenólicos durante la fermentación maloláctica y el envejecimiento.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gramona_41",
+    "category": "iconic_producers",
+    "topic": "Gramona (Celler Batlle / Enoteca)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto principal de los suelos calcáreos y margosos del Penedès en la mineralidad y acidez de las uvas utilizadas para Cava?",
+    "answer": "Los suelos calcáreos favorecen una alta retención de acidez natural (acidez titulable), lo que confiere a los vinos un perfil salino, fresco y una marcada mineralidad 'salina' o costera.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gramona_42",
+    "category": "iconic_producers",
+    "topic": "Gramona (Celler Batlle / Enoteca)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia funcional en el perfil aromático que aporta Xarel·lo comparado con Macabeo (Viura) dentro de un blend clásico de Cava?",
+    "answer": "Macabeo tiende a aportar notas más florales y cítricas, mientras que Xarel·lo contribuye con mayor estructura tánica, complejidad aromática (notas de panadería o frutos secos) y una sensación de cuerpo más robusta al vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_equipo_navazos_43",
+    "category": "iconic_producers",
+    "topic": "Equipo Navazos (La Bota de...)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel fundamental del 'Sistema Solera' en la filosofía de Equipo Navazos, más allá de ser un método de venta?",
+    "answer": "El Sistema Solera permite una gestión temporal y económica del vino. Permite mezclar vinos de diferentes añadas (y por ende, diferente nivel de madurez) para crear un producto final armónico que solo puede lograrse mediante la acumulación gradual de cosechas a lo largo de décadas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_equipo_navazos_44",
+    "category": "iconic_producers",
+    "topic": "Equipo Navazos (La Bota de...)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estructural y aromática debe notar un sommelier al comparar un Sherry Fino joven con el blend 'La Bota de...'?",
+    "answer": "El Fino joven es predominantemente fresco, salino y floral (notas de levadura), reflejando la crianza biológica bajo velo de flor. En contraste, 'La Bota de...' presenta una complejidad oxidativa superior; sus notas son más profundas, terrosas, con matices de nuez, caramelo tostado y un cuerpo mucho más estructurado debido a su mezcla de estilos envejecidos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_valdespino_45",
+    "category": "iconic_producers",
+    "topic": "Valdespino (Macharnudo Alto / Inocente / Coliseo)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel fundamental del sistema 'Criaderas y Soleras' en la gestión del terruño y la calidad constante de Valdespino?",
+    "answer": "Este sistema asegura que los vinos se mezclen continuamente con cosechas más antiguas (Solera), manteniendo un perfil aromático estable, complejo y característico a lo largo de décadas, mitigando las variaciones anuales.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_valdespino_46",
+    "category": "iconic_producers",
+    "topic": "Valdespino (Macharnudo Alto / Inocente / Coliseo)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia en el proceso de envejecimiento entre un Fino y un Amontillado, más allá del tiempo?",
+    "answer": "El Fino se mantiene bajo una capa protectora de levadura (*flor*), lo que limita el contacto con el oxígeno. El Amontillado rompe esta protección biológica para iniciar una oxidación controlada, desarrollando notas tostadas y caramelo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_tradicion_47",
+    "category": "iconic_producers",
+    "topic": "Bodegas Tradición (VORS)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el propósito fundamental del 'Sistema Solera' en la elaboración de Jerez, y qué proceso químico permite su complejidad aromática?",
+    "answer": "El sistema Solera permite envejecer vinos por etapas (criaderas), mezclando diferentes añadas. El proceso clave es la oxidación controlada, que desarrolla compuestos fenólicos y ésteres responsables del perfil tostado y complejo característico de los Amontillados y Olorosos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_tradicion_48",
+    "category": "iconic_producers",
+    "topic": "Bodegas Tradición (VORS)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia técnica fundamental existe entre la crianza biológica (Fino) y la oxidación controlada (Amontillado/Oloroso), más allá de la presencia de flor?",
+    "answer": "La crianza biológica mantiene el vino en un estado semi-anaeróbico, protegido por el velo de levadura (*flor*), lo que aporta frescura y notas salinas. La oxidación controlada permite una interacción gradual con el oxígeno, desarrollando estructuras más robustas, mayor cuerpo y perfiles aromáticos tostados/nueces.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_barbadillo_49",
+    "category": "iconic_producers",
+    "topic": "Bodegas Barbadillo (Reliquia / Solear)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más determinante en el perfil aromático y salino de los vinos Manzanilla de Sanlúcar, y cómo afecta a la levadura *flor*?",
+    "answer": "La brisa atlántica constante (el 'mar de fondo') modera las temperaturas y deposita sales minerales. Este ambiente es crucial para el desarrollo de la levadura *Saccharomyces cerevisiae*, que forma la capa biológica (*flor*), responsable del perfil salino, notas marinas y la crianza biológica característica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodegas_barbadillo_50",
+    "category": "iconic_producers",
+    "topic": "Bodegas Barbadillo (Reliquia / Solear)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia en el manejo de la crianza entre un Fino clásico de Jerez y una Manzanilla de Sanlúcar, más allá de su ubicación geográfica?",
+    "answer": "Aunque ambos usan *flor* y sistema de solera, la Manzanilla está expuesta directamente a la brisa atlántica, lo que intensifica el perfil salino y mineral. Además, las condiciones climáticas costeras suelen resultar en una acidez más marcada y un carácter más fresco y directo que los Finos interiores.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_descendientes_j_palacios_51",
+    "category": "iconic_producers",
+    "topic": "Descendientes de J. Palacios (La Faraona / Moncerbal)",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica específica, presente en los pagos como La Faraona, es fundamental para dotar al Mencía de su distintivo perfil mineral y estructura salina?",
+    "answer": "La presencia dominante de suelos graníticos y pizarras (slate), que interactúan con la vid y confieren una marcada acidez natural y notas pétreas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_descendientes_j_palacios_52",
+    "category": "iconic_producers",
+    "topic": "Descendientes de J. Palacios (La Faraona / Moncerbal)",
+    "difficulty": "master",
+    "question": "¿Cuál es el principal desafío enológica de trabajar con Mencía en Bierzo, comparado con otras regiones vinícolas más conocidas?",
+    "answer": "Mantener la coherencia entre su perfil floral y afrutado (notas de violetas) y la estructura mineral que puede ser eclipsada por un manejo excesivo del roble o una falta de acidez.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_rafael_palacios_53",
+    "category": "iconic_producers",
+    "topic": "Rafael Palacios (As Sortes / Sorte O Soro)",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica define el perfil mineral distintivo de Valdeorras y cómo afecta la expresión aromática de Mencía en esta zona?",
+    "answer": "La presencia dominante de suelos graníticos y pizarra confiere una marcada acidez vibrante, notas salinas y un carácter pétreo que potencia las cualidades más frescas y minerales de la uva Mencía.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_rafael_palacios_54",
+    "category": "iconic_producers",
+    "topic": "Rafael Palacios (As Sortes / Sorte O Soro)",
+    "difficulty": "master",
+    "question": "¿Cuál es el objetivo conceptual al diferenciar entre 'As Sortes' y un vino purista como 'Sorte O Soro' en la filosofía de Palacios?",
+    "answer": "Mientras que 'As Sortes' busca una complejidad armónica mediante la mezcla controlada de varias variedades autóctonas (blending), 'Sorte O Soro' se enfoca en la expresión más pura, singular y directa del terruño específico de un viñedo determinado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_pazo_senorans_55",
+    "category": "iconic_producers",
+    "topic": "Pazo de Señorans (Selección de Añada)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor geográfico más determinante en el perfil salino y mineral del Albariño cultivado en Meis, según Pazo de Señoráns?",
+    "answer": "La influencia directa del Atlántico (efecto *marhitic*), que aporta una constante brisa marina y sales disueltas al microclima y los suelos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_pazo_senorans_56",
+    "category": "iconic_producers",
+    "topic": "Pazo de Señorans (Selección de Añada)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia técnica fundamental debe buscar un sommelier entre la 'Selección de Añada' y una edición estándar de Pazo de Señoráns?",
+    "answer": "La Selección de Añada enfatiza la expresión pura del año específico (la añada), mostrando mayor concentración en acidez, salinidad y estructura mineral que las ediciones más accesibles.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gerardo_mendez_57",
+    "category": "iconic_producers",
+    "topic": "Gerardo Méndez / Do Ferreiro (Cepas Vellas)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más determinante en el perfil mineral y salino del Albariño producido en las parcelas Vellas de Meaño?",
+    "answer": "La proximidad al océano Atlántico, combinada con suelos base de pizarra y granito, que confieren una marcada acidez iónica y notas salinas distintivas (salinidad atlántica).",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gerardo_mendez_58",
+    "category": "iconic_producers",
+    "topic": "Gerardo Méndez / Do Ferreiro (Cepas Vellas)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia metodológica clave distingue la filosofía de crianza de Do Ferreiro respecto a un productor más enfocado en el volumen o la potencia tánica?",
+    "answer": "Su enfoque se centra en preservar la pureza aromática y la acidez natural mediante tanques de acero inoxidable y una intervención mínima, priorizando la expresión del *terroir* sobre la complejidad aportada por grandes cantidades de roble.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_teso_la_monja_59",
+    "category": "iconic_producers",
+    "topic": "Teso La Monja (Teso La Monja / Victorino)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica distintiva del manejo de viñedos en el Pago de La Monja que contribuye a su perfil estructural, y qué tipo de suelo lo sustenta?",
+    "answer": "La baja densidad de plantación combinada con suelos mixtos (arcilla/caliza) obliga a las vides a desarrollar raíces profundas, resultando en uvas concentradas y vinos con una estructura tánica robusta.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_teso_la_monja_60",
+    "category": "iconic_producers",
+    "topic": "Teso La Monja (Teso La Monja / Victorino)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental debe notar un sommelier entre la crianza de su 'Reserva' y su 'Gran Reserva' en términos de tiempo mínimo y objetivo sensorial?",
+    "answer": "La Reserva implica una crianza estructurada (generalmente 2-3 años) para potenciar el carácter. La Gran Reserva exige un periodo significativamente mayor (mínimo 3 años, a menudo más), buscando la máxima complejidad aromática, suavidad tánica y longevidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_margaux_61",
+    "category": "iconic_producers",
+    "topic": "Château Margaux",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica geológica distintiva del terruño de Margaux que contribuye a su perfil aromático único, y cómo afecta esto al manejo de las variedades principales?",
+    "answer": "La grava sobre subsuelos arcillosos. Esta composición drena excepcionalmente bien, forzando a las vides a desarrollar raíces profundas y un carácter más floral y menos tánico en comparación con otros Médoc.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_margaux_62",
+    "category": "iconic_producers",
+    "topic": "Château Margaux",
+    "difficulty": "master",
+    "question": "Si se compara el perfil de Château Margaux (elegancia aromática) con otro Premier Cru Classé del Médoc, ¿qué varietal o característica enológica es clave para diferenciar su estilo distintivo?",
+    "answer": "Su capacidad para integrar la suavidad y notas florales del Merlot sin perder la estructura noble del Cabernet Sauvignon. Su perfil se inclina más hacia la finura aromática que el poderío estructurado de, por ejemplo, Château Lafite Rothschild.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_latour_63",
+    "category": "iconic_producers",
+    "topic": "Château Latour",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo aluvial de grava (gravel) en Pauillac para el desarrollo estructural y tánico de Latour?",
+    "answer": "La grava asegura un drenaje perfecto, lo que obliga a las raíces a profundizarse. Esto no solo previene enfermedades por exceso de humedad sino que también concentra los polifenoles y taninos necesarios para la longevidad y estructura monumental del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_latour_64",
+    "category": "iconic_producers",
+    "topic": "Château Latour",
+    "difficulty": "master",
+    "question": "¿Qué variedad secundaria, además de Cabernet Sauvignon, es vital en el perfil aromático de Latour, aportando notas de mora o grosella negra y contribuyendo a la estabilidad del color?",
+    "answer": "Petit Verdot. Aunque su porcentaje varía, esta uva aporta profundidad, estructura tánica adicional y un matiz floral/frutal oscuro que equilibra la potencia pura de la Cabernet Sauvignon.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_lafite_rothschild_65",
+    "category": "iconic_producers",
+    "topic": "Château Lafite Rothschild",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia del suelo graveleux en Pauillac para el perfil aromático y estructural de Lafite Rothschild?",
+    "answer": "La grava asegura un drenaje excepcional, lo que obliga a las vides a desarrollar raíces profundas y complejas. Esto resulta en vinos con una estructura tánica firme, notas minerales distintivas (grafito) y una capacidad de envejecimiento superior.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_lafite_rothschild_66",
+    "category": "iconic_producers",
+    "topic": "Château Lafite Rothschild",
+    "difficulty": "master",
+    "question": "¿Qué característica define el perfil aromático de Lafite Rothschild en comparación con un First Growth más orientado al poder (ej. Margaux)?",
+    "answer": "Lafite es conocido por su elegancia, mineralidad y estructura fina, manifestando notas de grafito y tabaco húmedo. Mientras que otros pueden enfatizar la potencia o el perfil floral, Lafite mantiene una distinción marcada por su nobleza tánica y acidez equilibrada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_mouton_rothschild_67",
+    "category": "iconic_producers",
+    "topic": "Château Mouton Rothschild",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo 'graves' de Pauillac para el perfil aromático y estructural de Mouton, y cómo afecta esto a su varietal dominante?",
+    "answer": "Los suelos de grava (graves) garantizan un drenaje óptimo y una exposición constante a las brisas atlánticas. Esta composición favorece la maduración lenta y profunda del Cabernet Sauvignon, permitiendo que sus taninos desarrollen una estructura firme, mineralidad y notas grafíticas distintivas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_mouton_rothschild_68",
+    "category": "iconic_producers",
+    "topic": "Château Mouton Rothschild",
+    "difficulty": "master",
+    "question": "En comparación con otros Premier Cru Classé de Pauillac (ej. Lafite), ¿qué característica enológica o varietal distingue históricamente a Mouton Rothschild, especialmente en sus añadas más potentes?",
+    "answer": "Mouton es conocido por su capacidad para integrar una estructura tánica excepcionalmente potente y un perfil que tiende a ser ligeramente más especiado y mineral. Su manejo de la mezcla permite que el Cabernet Sauvignon se combine con notas secundarias de Merlot y Cabernet Franc, resultando en una complejidad aromática muy amplia y evolucionada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_leoville_las_cases_69",
+    "category": "iconic_producers",
+    "topic": "Château Léoville-Las Cases",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial del suelo de grava ('graves') en Saint-Julien y cómo afecta la maduración de las variedades principales?",
+    "answer": "Los suelos de grava garantizan una excelente aireación y drenaje, lo que obliga a las raíces a profundizar. Esto ralentiza la maduración de los taninos y permite que el Cabernet Sauvignon desarrolle su estructura tánica característica sin acumular excesivo calor o humedad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_leoville_las_cases_70",
+    "category": "iconic_producers",
+    "topic": "Château Léoville-Las Cases",
+    "difficulty": "master",
+    "question": "¿Por qué es fundamental la proporción entre Cabernet Sauvignon y Merlot en un ensamblaje clásico de Saint-Julien, según su perfil?",
+    "answer": "El Cabernet Sauvignon aporta el carácter estructural (taninos firmes, notas grafíticas) esencial para el envejecimiento. El Merlot actúa como amortiguador aromático, aportando redondez, fruta negra madura y una textura más sedosa que equilibra la potencia tánica del Cab Sauv.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_palmer_71",
+    "category": "iconic_producers",
+    "topic": "Château Palmer",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente mineral clave del terruño de Margaux que confiere su característica elegancia y estructura tánica distintiva?",
+    "answer": "La mezcla de grava aluvial (gravel) con arcillas sedimentarias, lo que garantiza un drenaje óptimo y una retención hídrica moderada, elementos cruciales para la maduración lenta del Cabernet Sauvignon.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_palmer_72",
+    "category": "iconic_producers",
+    "topic": "Château Palmer",
+    "difficulty": "master",
+    "question": "¿Cómo se diferencia el perfil de Château Palmer en términos de equilibrio varietal respecto a otros grandes Médoc, manteniendo su identidad margauxense?",
+    "answer": "Mientras que algunos vecinos pueden inclinarse más hacia la potencia del Cabernet Sauvignon puro, Palmer mantiene un balance magistral donde el Merlot aporta una redondez y notas aromáticas (fruta negra madura) que suavizan la estructura tánica inherente al Cab Sauv, resultando en una elegancia distintiva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_cos_destournel_73",
+    "category": "iconic_producers",
+    "topic": "Château Cos d'Estournel",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente mineral y estructural clave del terruño de Saint-Estèphe que confiere a Cos d'Estournel su notable persistencia tánica, diferenciándolo de los Médoc más orientales?",
+    "answer": "La mezcla específica de grava sobre subsuelos arcillosos y margas (marls), lo que permite un drenaje excelente y una retención hídrica moderada, favoreciendo la maduración lenta del Cabernet Sauvignon.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_cos_destournel_74",
+    "category": "iconic_producers",
+    "topic": "Château Cos d'Estournel",
+    "difficulty": "master",
+    "question": "¿Por qué se considera que el perfil de Cos d'Estournel tiende a ser más 'estructural y grafítico' en comparación con otros Premier Cru del Médoc, incluso cuando ambos comparten la misma composición varietal principal?",
+    "answer": "Debido a su alta proporción de Cabernet Sauvignon cultivado sobre suelos particularmente gravosos. Esta combinación maximiza el desarrollo tánico y los aromas terciarios (cuero, pimiento verde) asociados al envejecimiento en roble.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_montrose_75",
+    "category": "iconic_producers",
+    "topic": "Château Montrose",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño de Saint-Estèphe que confiere a los vinos de Montrose su estructura y capacidad de envejecimiento, diferenciándolo de otras zonas del Médoc?",
+    "answer": "La mezcla compleja de grava (gravel) sobre subsuelos calcáreos y arcillosos. Esta matriz mixta proporciona una mineralidad única y la firmeza tánica necesaria para soportar décadas en botella.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_montrose_76",
+    "category": "iconic_producers",
+    "topic": "Château Montrose",
+    "difficulty": "master",
+    "question": "¿Cuál es el propósito de utilizar tanques de acero inoxidable durante la fermentación, incluso cuando se busca un perfil bordelés clásico y potente?",
+    "answer": "Mantener la pureza aromática del *bouquet* primario (fruta negra, grafito) sin que los compuestos fenólicos o las notas de madera prematuras interfieran con el desarrollo natural en bodega.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_pichon_longueville_comtesse_77",
+    "category": "iconic_producers",
+    "topic": "Château Pichon Longueville Comtesse de Lalande",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica del Pago de Pichon Longueville es fundamental para la maduración lenta y el desarrollo de taninos pulidos, en contraste con los suelos más arcillosos?",
+    "answer": "La presencia dominante de depósitos aluviales y gravosos (gravel/alluvial) depositados por el río Dordoña. Estos suelos garantizan un drenaje óptimo y una retención térmica que modera la maduración.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_pichon_longueville_comtesse_78",
+    "category": "iconic_producers",
+    "topic": "Château Pichon Longueville Comtesse de Lalande",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística o de perfil tánico que se espera encontrar en un Pichon Longueville Comtesse de Lalande comparado con otros Cru Classé I de Pauillac?",
+    "answer": "Mientras muchos vecinos pueden mostrar una potencia inmediata más marcada, este Château tiende a exhibir una elegancia superior y una estructura tánica notablemente más refinada y persistente, lo que le confiere un potencial de guarda excepcional.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_dyquem_79",
+    "category": "iconic_producers",
+    "topic": "Château d'Yquem",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la función biológica crítica del *Botrytis cinerea* en Sauternes, más allá de simplemente causar podredumbre?",
+    "answer": "El moho noble no solo causa el deterioro superficial; su acción metabólica provoca una deshidratación selectiva y un proceso osmótico que concentra los azúcares (brix) y los compuestos aromáticos dentro de la baya, elevando drásticamente el grado alcohólico potencial y la complejidad organoléptica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_dyquem_80",
+    "category": "iconic_producers",
+    "topic": "Château d'Yquem",
+    "difficulty": "master",
+    "question": "¿Por qué se considera que la composición varietal (Sémillon/Sauvignon Blanc) de Yquem es estructuralmente superior a otras mezclas dulces de Bordeaux, y cómo afecta esto su perfil en guarda?",
+    "answer": "La combinación Sémillon-Sauvignon Blanc proporciona una estructura tánica y aromática más robusta que el simple dulzor. El Sémillon aporta cuerpo y notas melosas persistentes, mientras que el Sauvignon Blanc añade acidez vibrante y un toque mineral, permitiendo al vino mantener su complejidad y frescura incluso tras décadas de guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_petrus_81",
+    "category": "iconic_producers",
+    "topic": "Château Pétrus",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño de Pomerol que permite a Château Pétrus expresar su perfil distintivo y cómo difiere de los suelos puramente gravosos del Médoc?",
+    "answer": "La mezcla de arcilla (clay) con grava rica en hierro. Esta matriz mixta retiene la humedad de manera diferente, permitiendo una maduración más lenta y desarrollando un carácter terroso y profundo que el perfil predominantemente gravoso.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_petrus_82",
+    "category": "iconic_producers",
+    "topic": "Château Pétrus",
+    "difficulty": "master",
+    "question": "¿Qué varietal define la estructura de Pétrus en comparación con los grandes vinos del Médoc, y qué implica esta dominancia para el perfil tánico esperado?",
+    "answer": "La dominancia de Merlot (apoyado por Cabernet Franc). Esto confiere un perfil más redondo y accesible que el Cabernet Sauvignon puro, pero mantiene una estructura tánica formidable y persistente, lo que garantiza su longevidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_cheval_blanc_83",
+    "category": "iconic_producers",
+    "topic": "Château Cheval Blanc",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del sustrato de arcilla caliza (calcaire) en Saint-Émilion y cómo afecta específicamente al perfil aromático del Merlot cultivado en Château Cheval Blanc?",
+    "answer": "El calcaire aporta una mineralidad distintiva, confiriendo notas salinas o de piedra húmeda. Esta estructura mineral es crucial para elevar la complejidad tánica del Merlot, evitando que el vino sea excesivamente suave y dotándolo de un carácter más persistente y elegante.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_cheval_blanc_84",
+    "category": "iconic_producers",
+    "topic": "Château Cheval Blanc",
+    "difficulty": "master",
+    "question": "En comparación con otros grandes Saint-Émilion, ¿cuál es el rol estructural del Cabernet Franc en la composición de Château Cheval Blanc y qué aporta que lo diferencia de un perfil puramente Merlot?",
+    "answer": "El Cabernet Franc actúa como el elemento estructurante secundario. Aporta notas herbáceas (pimienta negra, pimiento verde) y una acidez vibrante que eleva la tensión del vino. Su presencia equilibra la dulzura inherente al Merlot, aportando complejidad aromática en lugar de solo volumen.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_le_pin_85",
+    "category": "iconic_producers",
+    "topic": "Château Le Pin",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica edáfica más definitoria del terruño de Château Le Pin en Pomerol y cómo afecta esto al perfil aromático del Merlot?",
+    "answer": "La mezcla de gravas sobre arcilla (gravel-clay mix) confiere una mineralidad distintiva. Esta composición permite que el Merlot desarrolle notas terciarias complejas, alejándose de la simple dulzura para adquirir estructura y persistencia.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_le_pin_86",
+    "category": "iconic_producers",
+    "topic": "Château Le Pin",
+    "difficulty": "master",
+    "question": "¿Por qué se considera a Château Le Pin un referente en Pomerol si no posee una clasificación oficial (First Growth)? ¿Qué varietal es crucial para equilibrar la potencia del Merlot?",
+    "answer": "Su prestigio radica en su gestión de parcelas limitadas y su excepcional concentración de calidad, rivalizando con los clasificados. El Cabernet Franc es el varietal clave que aporta acidez vibrante, estructura vegetal (pimiento verde) y un contrapeso tánico necesario para elevar la complejidad del Merlot.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_lafleur_87",
+    "category": "iconic_producers",
+    "topic": "Château Lafleur",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica geológica distintiva del terruño de Pomerol que permite al Merlot desarrollar notas florales complejas sin sacrificar estructura?",
+    "answer": "La mezcla de arcilla roja sobre grava y caliza. Esta composición retiene la humedad, permitiendo una maduración lenta y equilibrada de las uvas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_lafleur_88",
+    "category": "iconic_producers",
+    "topic": "Château Lafleur",
+    "difficulty": "master",
+    "question": "¿Por qué el perfil aromático de Château Lafleur se considera un ejemplo de 'Merlot noble' en comparación con otros grandes Merlot de Bordeaux?",
+    "answer": "Debido a su capacidad para mantener una acidez vibrante y notas terciarias complejas (especias, sotobosque) incluso cuando la fruta es exuberante, gracias al impacto estructural del subsuelo arcilloso.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_angelus_89",
+    "category": "iconic_producers",
+    "topic": "Château Angélus",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal ventaja estructural del terruño de Saint-Émilion (caliza sobre arcilla) que permite a Château Angélus desarrollar su perfil tánico y mineral?",
+    "answer": "La combinación calizo-arcillosa asegura un drenaje óptimo, lo cual obliga a las raíces a profundizar en busca de nutrientes, desarrollando una estructura vegetal robusta capaz de soportar la crianza prolongada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_angelus_90",
+    "category": "iconic_producers",
+    "topic": "Château Angélus",
+    "difficulty": "master",
+    "question": "¿Por qué el perfil aromático de Angélus tiende a ser más 'terciario' y menos 'frutal' en comparación con otros grandes bordeles, especialmente tras 10 años de crianza?",
+    "answer": "Debido al predominio del Merlot junto con la influencia mineral de la caliza y las técnicas de envejecimiento prolongado en roble francés, los aromas primarios (fruta) evolucionan hacia notas más complejas como cuero, grafito, tabaco y especias.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_de_la_romanee_conti_91",
+    "category": "iconic_producers",
+    "topic": "Domaine de la Romanée-Conti (DRC)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del 'marl' en el terruño de Romanée-Conti y cómo afecta su perfil aromático?",
+    "answer": "El 'marl' (marga) confiere una mineralidad distintiva, a menudo descrita como notas de pizarra o tierra húmeda. Esta composición ayuda a retener la acidez natural del Pinot Noir incluso en añadas cálidas, aportando estructura y longevidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_de_la_romanee_conti_92",
+    "category": "iconic_producers",
+    "topic": "Domaine de la Romanée-Conti (DRC)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe entre el manejo de cuvées como Romanée-Conti vs. Echézeaux en términos de expresión varietal y estructura tánica?",
+    "answer": "Romanée-Conti tiende a priorizar la elegancia, la acidez y los aromas florales/terciarios (más delicado). Echézeaux, aunque igualmente sublime, suele mostrar una mayor concentración de fruta madura y un perfil más estructurado con taninos ligeramente más presentes, reflejando su exposición a diferentes microclimas dentro del mismo appellation.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_leroy_93",
+    "category": "iconic_producers",
+    "topic": "Domaine Leroy",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el pilar fundamental que distingue la filosofía vitivinícola de Domaine Leroy respecto a otras grandes casas de Bourgogne, y qué práctica agrícola lo sustenta?",
+    "answer": "La mínima intervención absoluta (méthode naturelle) en bodega. Esto se apoya directamente en su compromiso biodinámico con la salud del suelo, buscando preservar la biodiversidad microbiana nativa.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_leroy_94",
+    "category": "iconic_producers",
+    "topic": "Domaine Leroy",
+    "difficulty": "master",
+    "question": "¿Cuál es el propósito técnico y conceptual de las cuvées 'Les Carrés' en comparación con un Grand Cru tradicional, y qué implica esto para la experiencia del consumidor?",
+    "answer": "Representan la expresión más pura y literal de una micro-parcela específica (terroir puro). Implica que el vino no es un ensamblaje o una mezcla regional, sino la cristalización precisa de las condiciones edáficas y climáticas de ese pequeño cuadrado de viñedo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_armand_rousseau_95",
+    "category": "iconic_producers",
+    "topic": "Domaine Armand Rousseau",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal característica geológica del suelo en Gevrey-Chambertin que confiere su perfil mineral a los vinos de Domaine Rousseau?",
+    "answer": "La presencia dominante de pizarra (schiste) y caliza, lo que aporta una estructura tánica firme y notas minerales distintivas al Pinot Noir.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_armand_rousseau_96",
+    "category": "iconic_producers",
+    "topic": "Domaine Armand Rousseau",
+    "difficulty": "master",
+    "question": "¿Qué técnica enológica utiliza el Domaine Rousseau para garantizar la máxima expresión del terruño, minimizando la alteración de los aromas primarios?",
+    "answer": "La fermentación y crianza en cuvees o tanques de hormigón (béton), limitando el uso de roble nuevo y evitando procesos agresivos como filtraciones excesivas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_georges_roumier_97",
+    "category": "iconic_producers",
+    "topic": "Domaine Georges Roumier",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del 'mosaico' de suelos en Chambolle-Musigny que permite a Roumier expresar su singularidad, y qué tipo de mineralidad se espera encontrar?",
+    "answer": "La mezcla de pizarra (schiste), arcilla y caliza confiere una complejidad edáfica única. La mineralidad esperada es terrosa, con notas de grafito o piedra húmeda, características del Pinot Noir en esta zona.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_georges_roumier_98",
+    "category": "iconic_producers",
+    "topic": "Domaine Georges Roumier",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estilística debe notar un sommelier entre el cuvée 'Roumier Proper' y un Grand Cru de Musigny, incluso si ambos son Pinot Noir? ¿Cómo afecta esto la elección del maridaje?",
+    "answer": "El Roumier Proper tiende a ser más elegante, floral y expresivo de su parcela específica (terroir), mientras que el Musigny Grand Cru presenta mayor estructura tánica y potencia. El cuvée propio se recomienda con platos delicados; el Grand Cru requiere la robustez de una caza mayor o un plato principal complejo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_dujac_99",
+    "category": "iconic_producers",
+    "topic": "Domaine Dujac",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del subsuelo en Morey-Saint-Denis que permite a Domaine Dujac expresar su Pinot Noir, y qué tipo de manejo vitícola se requiere para explotar esta característica?",
+    "answer": "La interacción entre el caliza superficial y los subsuelos arcillosos/margosos es clave. Este perfil exige un manejo manual intensivo (selectionnement) en viñedos de pendiente pronunciada para garantizar la exposición solar óptima y la maduración lenta, preservando la acidez.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_dujac_100",
+    "category": "iconic_producers",
+    "topic": "Domaine Dujac",
+    "difficulty": "master",
+    "question": "¿Qué diferencia técnica debe notar un sommelier entre el perfil de crianza de Domaine Dujac en comparación con una bodega más potente de Côte de Nuits, y qué elemento aromático es crucial para identificar su estilo?",
+    "answer": "Dujac tiende a priorizar la elegancia mineral y la acidez sobre la potencia tánica. El elemento aromático crucial es el perfil terroso o 'sous-bois' (bosque), que debe ser sutil, no dominante, indicando una integración perfecta entre fruta y suelo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_comte_georges_de_vogue_101",
+    "category": "iconic_producers",
+    "topic": "Domaine Comte Georges de Vogüé",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente mineral clave del terruño de Chambolle-Musigny que confiere la característica 'salinidad' y elegancia distintiva al Pinot Noir de Vogüé?",
+    "answer": "La interacción entre los suelos arcillosos (argilo-calcáreos) y las vetas de caliza, lo que permite una excelente retención hídrica y un perfil mineral notablemente salino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_comte_georges_de_vogue_102",
+    "category": "iconic_producers",
+    "topic": "Domaine Comte Georges de Vogüé",
+    "difficulty": "master",
+    "question": "¿Por qué la filosofía enológica de Vogüé prioriza el uso de barricas muy viejas o acero inoxidable sobre el roble nuevo, incluso cuando se busca estructura tánica?",
+    "answer": "Para garantizar que el perfil aromático del Pinot Noir (floral, terroso y mineral) permanezca como protagonista absoluto. El objetivo es la pureza expresiva del viñedo, no la potencia de crianza en madera.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_leflaive_103",
+    "category": "iconic_producers",
+    "topic": "Domaine Leflaive",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño en Puligny-Montrachet que confiere a sus Chardonnays su distintivo perfil mineral y salino?",
+    "answer": "La capa de caliza (limestone) sobre los suelos más profundos, que interactúa con la acidez natural de las uvas, generando notas de piedra mojada o tiza.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_leflaive_104",
+    "category": "iconic_producers",
+    "topic": "Domaine Leflaive",
+    "difficulty": "master",
+    "question": "¿Qué técnica enológica específica utiliza Domaine Leflaive para aportar cuerpo y complejidad a sus cuvées sin recurrir a la adición de grasas o texturas excesivas, y cuál es su objetivo principal?",
+    "answer": "El *bâtonnage* (remoción manual de lías). Su objetivo es estabilizar el vino, aumentar la sensación en boca (textura cremosa) y desarrollar notas más complejas a través de la interacción con los nutrientes residuales.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_coche_dury_105",
+    "category": "iconic_producers",
+    "topic": "Domaine Coche-Dury",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño de Meursault que, según Coche-Dury, confiere la mineralidad distintiva y la estructura ácida a sus Chardonnays?",
+    "answer": "La interacción entre los suelos calizos (limestone) y las margas (chalk), lo cual favorece el desarrollo de una acidez vibrante y notas salinas en la uva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_coche_dury_106",
+    "category": "iconic_producers",
+    "topic": "Domaine Coche-Dury",
+    "difficulty": "master",
+    "question": "¿Cómo diferencia Coche-Dury su filosofía de vinificación respecto a otras grandes casas de Bourgogne, especialmente en el uso del roble y los recipientes?",
+    "answer": "Priorizan la fermentación en cuvees o foudres para preservar las características minerales primarias. El roble es un acento sutil (barricas viejas, tostado ligero), nunca el protagonista, manteniendo el foco en la pureza del terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_des_comtes_lafon_107",
+    "category": "iconic_producers",
+    "topic": "Domaine des Comtes Lafon",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño en Meursault que confiere a los vinos Comtes Lafon su distintiva mineralidad y acidez, y cómo afecta esto al perfil aromático?",
+    "answer": "La presencia de marga sobre un subsuelo calcáreo. Esta composición permite una excelente drenaje y retiene la tensión ácida en las uvas, manifestándose en notas salinas, crayón o piedra mojada, lo que eleva el carácter mineral del Chardonnay.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_des_comtes_lafon_108",
+    "category": "iconic_producers",
+    "topic": "Domaine des Comtes Lafon",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe en la gestión de la crianza entre un Meursault Comtes Lafon y un productor vecino que utilice mayor proporción de roble americano o tostado?",
+    "answer": "Comtes Lafon prioriza el uso de barriques franceses con bajo grado de tueste para preservar la pureza del Chardonnay y acentuar la mineralidad. El roble americano/tostado tiende a introducir notas más potentes, vanílicas y especiadas que pueden enmascarar la delicadeza del terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_bonneau_du_martray_109",
+    "category": "iconic_producers",
+    "topic": "Domaine Bonneau du Martray",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del sustrato de piedra caliza en el perfil aromático y estructural de los Pinot Noir cultivados en Pernand-Vergelesses?",
+    "answer": "La base calcárea permite un drenaje excepcional, forzando a la vid a desarrollar raíces profundas que acceden a minerales específicos. Esto confiere al vino una mineralidad distintiva (notas salinas o de pizarra) y una estructura tánica más firme en comparación con suelos puramente arcillosos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_bonneau_du_martray_110",
+    "category": "iconic_producers",
+    "topic": "Domaine Bonneau du Martray",
+    "difficulty": "master",
+    "question": "¿Por qué la filosofía de 'mínima intervención' (approche naturelle) es crucial para preservar el carácter distintivo del Pinot Noir en esta región, y cómo afecta esto al uso del roble?",
+    "answer": "Permite que los aromas primarios del terruño (fruta roja silvestre, tierra húmeda) sean protagonistas. Esto obliga a utilizar el roble de manera complementaria, seleccionando barricas con vetas específicas o incluso utilizando madera más antigua para aportar estructura y oxidación controlada sin dominar la delicadeza inherente a la uva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_jean_louis_chave_111",
+    "category": "iconic_producers",
+    "topic": "Domaine Jean-Louis Chave",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la influencia geológica más determinante en el perfil aromático y estructural del Syrah cultivado en Maujacourt?",
+    "answer": "El subsuelo granítico, que obliga a las raíces a profundizarse. Esto confiere una mineralidad distintiva (notas de pizarra o grafito) y aporta estructura tánica robusta al vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_jean_louis_chave_112",
+    "category": "iconic_producers",
+    "topic": "Domaine Jean-Louis Chave",
+    "difficulty": "master",
+    "question": "¿Cómo logra Domaine Jean-Louis Chave equilibrar la potencia inherente a Syrah de Hermitage con una notable elegancia aromática, evitando el carácter excesivamente 'macho'?",
+    "answer": "Mediante un manejo meticuloso del dosel y la selección de racimos (selection masal), junto con una crianza en roble francés que modera los taninos sin anular las notas primarias características: pimienta negra, violetas y frutos negros maduros.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_de_beaucastel_113",
+    "category": "iconic_producers",
+    "topic": "Château de Beaucastel (Famille Perrin)",
+    "difficulty": "master",
+    "question": "¿Cuál es el papel crucial del 'Mourvèdre' (Monastrell) en la composición de Beaucastel y cómo modera el perfil general del vino?",
+    "answer": "El Mourvèdre aporta estructura tánica, notas terrosas profundas (cuero, pimiento negro) y una acidez natural que equilibra la calidez y dulzura inherentes a la Grenache. Es clave para la longevidad y complejidad aromática.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_de_beaucastel_114",
+    "category": "iconic_producers",
+    "topic": "Château de Beaucastel (Famille Perrin)",
+    "difficulty": "advanced",
+    "question": "¿Por qué el uso de 'galets roulés' (grava rodada) en este terroir específico es más beneficioso que un suelo puramente arcilloso para la maduración de las uvas?",
+    "answer": "Los galets garantizan una excelente aireación y drenaje, previniendo la pudrición radicular. Además, su capacidad de retener calor durante el día ayuda a mantener temperaturas óptimas en la zona radicular, crucial para la madurez fenólica tardía.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_rayas_115",
+    "category": "iconic_producers",
+    "topic": "Château Rayas (Emmanuel Reynaud)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la función termorreguladora específica que cumplen los 'galets roulés' en el microclima de Châteauneuf-du-Pape, y cómo afecta esto a la maduración fenólica?",
+    "answer": "Los galets actúan como un acumulador térmico. Absorben calor solar durante las horas pico del día y lo irradian lentamente por la noche, mitigando el riesgo de fluctuaciones extremas de temperatura que podrían detener o alterar la maduración óptima de los taninos y antocianos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_rayas_116",
+    "category": "iconic_producers",
+    "topic": "Château Rayas (Emmanuel Reynaud)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia estructural clave en el perfil aromático entre un vino dominado por Mourvèdre versus uno con mayor peso de Syrah dentro del mismo blend de Châteauneuf-du-Pape?",
+    "answer": "El Mourvèdre aporta notas terrosas, especiadas oscuras (pimentón, cuero) y una estructura tánica más persistente. El Syrah, por su parte, introduce complejidad aromática con matices de pimienta negra, humo y notas negras (cacao), aportando un carácter más vertical y potente.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_etienne_guigal_117",
+    "category": "iconic_producers",
+    "topic": "E. Guigal (La Mouline / La Landonne / La Turque)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica de la mezcla de esquisto y granito en el terruño de Côte-Rôtie para las variedades Syrah?",
+    "answer": "La interacción entre estos minerales confiere a los vinos una mineralidad salina distintiva (notas 'saline' o 'petrol'), que actúa como un anclaje estructural, equilibrando la potencia aromática del Syrah.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_etienne_guigal_118",
+    "category": "iconic_producers",
+    "topic": "E. Guigal (La Mouline / La Landonne / La Turque)",
+    "difficulty": "master",
+    "question": "¿Cuál es el rol enológico principal de Viognier dentro de los cuvées emblemáticos de Guigal, más allá de su perfil floral?",
+    "answer": "Viognier aporta una capa aromática secundaria (notas florales y melosas) que eleva la complejidad olfativa del Syrah, mientras que su estructura ayuda a mitigar la posible rusticidad o excesiva potencia en ciertas añadas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_krug_119",
+    "category": "iconic_producers",
+    "topic": "Champagne Krug",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo de caliza (chalky limestone) en el perfil aromático y estructural de los Champagne producidos por Krug?",
+    "answer": "La caliza confiere una acidez vibrante, notas minerales persistentes (salinidad/piedra mojada) y estructura tánica que permite al vino mantener su frescura y complejidad a largo plazo, siendo clave para la longevidad del cuvée.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_krug_120",
+    "category": "iconic_producers",
+    "topic": "Champagne Krug",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental en el perfil de crianza debe esperar un sommelier al comparar la Grande Cuvée con un cuvée mono-viñedo como Krug Clos des Ursules?",
+    "answer": "La Grande Cuvée busca la sinfonía y la amplitud (breadth), mezclando múltiples terruños para una complejidad general. En contraste, el cuvée de viñedo único enfatiza la pureza del sitio (site specificity), revelando las características más íntimas y singulares de ese pago en particular.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_salon_121",
+    "category": "iconic_producers",
+    "topic": "Champagne Salon",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica del suelo en Le Mesnil-sur-Oger es crucial para dotar al Chardonnay de Salon de su distintiva acidez y mineralidad salina?",
+    "answer": "El subsuelo de caliza (chalky limestone), que actúa como un regulador térmico y confiere una estructura ácida vibrante a la uva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_salon_122",
+    "category": "iconic_producers",
+    "topic": "Champagne Salon",
+    "difficulty": "master",
+    "question": "¿Cuál es el principal diferenciador enológico de Salon respecto a otros productores de Blanc de Blancs, más allá del terruño?",
+    "answer": "Su compromiso con la filosofía Brut Nature y su enfoque en la crianza prolongada sobre lías (sur lie) sin clarificación ni filtración, lo que maximiza el desarrollo textural y la complejidad aromática.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_louis_roederer_123",
+    "category": "iconic_producers",
+    "topic": "Louis Roederer (Cristal)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño de Reims que confiere a los vinos la característica mineralidad y acidez distintiva?",
+    "answer": "La marga caliza (Kimmeridgian marl), un tipo de suelo sedimentario rico en carbonato de calcio, que interactúa con las uvas para potenciar el perfil salino y mineral.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_louis_roederer_124",
+    "category": "iconic_producers",
+    "topic": "Louis Roederer (Cristal)",
+    "difficulty": "master",
+    "question": "¿Por qué se considera históricamente que Cristal fue un vino reservado a la élite, y cómo influyó esto en su composición varietal?",
+    "answer": "Su exclusividad histórica (asociada al lujo y la realeza) lo mantuvo como un cuvée de máxima expresión. Esto ha impulsado una tendencia hacia el equilibrio Chardonnay-Pinot Noir que maximiza la elegancia sobre la potencia, manteniendo siempre un perfil mineral dominante.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_jacques_selosse_125",
+    "category": "iconic_producers",
+    "topic": "Jacques Selosse (Anselme Selosse)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial de los suelos de marga caliza (chalky limestone) en el desarrollo del Chardonnay de Champagne, según la filosofía Selosse?",
+    "answer": "Estos suelos confieren una mineralidad salina y una acidez natural excepcionalmente alta al Chardonnay. Esta estructura mineral actúa como un ancla aromática que permite al vino mantener su frescura y complejidad incluso tras años de crianza.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_champagne_jacques_selosse_126",
+    "category": "iconic_producers",
+    "topic": "Jacques Selosse (Anselme Selosse)",
+    "difficulty": "master",
+    "question": "¿Cómo se diferencia la filosofía enológica de Jacques Selosse respecto a las grandes casas tradicionales de Champagne (ej. Moët & Chandon o Veuve Clicquot) en términos de crianza y perfil aromático?",
+    "answer": "Mientras que las grandes casas pueden buscar un equilibrio más amplio entre estilos, Selosse prioriza la expresión pura del *climat* mediante una mínima intervención, prolongado contacto con lías (autólisis) y el uso selectivo de roble para potenciar la textura sin enmascarar la acidez y mineralidad primaria del Chardonnay.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_didier_dagueneau_127",
+    "category": "iconic_producers",
+    "topic": "Domaine Didier Dagueneau (Silex / Pur Sang)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico clave del terruño de Pouilly-Fumé que confiere la nota aromática distintiva a 'pedernal' (flint) en los vinos de Didier Dagueneau?",
+    "answer": "La presencia de pedernal o sílex, un tipo de cuarcita rica en sílice, que interactúa con el proceso de maduración y confiere notas minerales y ahumadas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_didier_dagueneau_128",
+    "category": "iconic_producers",
+    "topic": "Domaine Didier Dagueneau (Silex / Pur Sang)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia conceptual entre los cuvées 'Silex' y 'Pur Sang' en términos de enfoque vitivinícola, más allá de su composición varietal?",
+    "answer": "'Silex' se enfoca en la expresión pura del terruño (el sílex), mientras que 'Pur Sang' representa una selección aún más premium de racimos para potenciar la concentración aromática y la potencia sin perder la identidad mineral.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_haut_brion_129",
+    "category": "iconic_producers",
+    "topic": "Château Haut-Brion",
+    "difficulty": "advanced",
+    "question": "¿Qué característica geológica define el terroir de Haut-Brion en Pessac, diferenciándolo estructuralmente de los suelos puramente gravosos del Médoc?",
+    "answer": "La mezcla única de gravas aluviales con una capa subyacente significativa de arcilla y marga. Esta composición mixta confiere a la uva un perfil más complejo, mineral y menos unidimensional que el puro gravel.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_haut_brion_130",
+    "category": "iconic_producers",
+    "topic": "Château Haut-Brion",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia en el perfil de expresión entre Château Haut-Brion y los grandes Cru Classé del Médoc (ej. Lafite) a pesar de compartir la misma región?",
+    "answer": "Haut-Brion tiende a mostrar una mayor integración de Merlot y Cabernet Franc, lo que resulta en un bouquet más elegante, con notas herbáceas distintivas y una acidez vibrante. Los grandes del Médoc suelen ser percibidos como más potentes, estructurados y dominados por la potencia pura del Cabernet Sauvignon.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_ausone_131",
+    "category": "iconic_producers",
+    "topic": "Château Ausone",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente geológico dominante en los viñedos de Ausone que confiere su estructura tánica y mineralidad distintiva, diferenciándolo de otras zonas bordelesas?",
+    "answer": "La presencia predominante de arcillas calcáreas (limestone clay) sobre suelos más arenosos o puramente margosos. Esta composición retiene la humedad y aporta una nota mineral salina característica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_ausone_132",
+    "category": "iconic_producers",
+    "topic": "Château Ausone",
+    "difficulty": "master",
+    "question": "¿Por qué el Château Ausone, a pesar de su alta concentración en Merlot, mantiene un perfil aromático que requiere la presencia estructural del Cabernet Franc y Sauvignon para alcanzar su máxima elegancia?",
+    "answer": "El Cabernet Franc aporta notas herbáceas (pimienta, pimiento verde) y una acidez vibrante que equilibra la riqueza tánica del Merlot. El Sauvignon complementa con toques cítricos o de violeta, elevando el perfil aromático general y aportando complejidad floral.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_pavie_133",
+    "category": "iconic_producers",
+    "topic": "Château Pavie",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la composición geológica clave del terruño de Château Pavie y cómo afecta esta mezcla al perfil tánico del Merlot?",
+    "answer": "La combinación argilo-calcárea (arcilla sobre piedra caliza) permite una retención hídrica óptima. Esta estructura confiere a los taninos un carácter más mineral, persistente y complejo, evitando la sensación de sequedad excesiva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_pavie_134",
+    "category": "iconic_producers",
+    "topic": "Château Pavie",
+    "difficulty": "master",
+    "question": "¿Qué varietal secundario es crucial en el perfil de Château Pavie para equilibrar la riqueza del Merlot y aportar una estructura aromática distintiva?",
+    "answer": "El Cabernet Franc. Su presencia modera la dulzura excesiva, aporta notas herbáceas (pimienta, guindilla) y eleva la complejidad aromática sin sacrificar la fruta característica de Saint-Émilion.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_huet_135",
+    "category": "iconic_producers",
+    "topic": "Domaine Huet",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial del suelo calizo en la expresión del Chenin Blanc de Vouvray y cómo afecta a su perfil ácido?",
+    "answer": "El subsuelo calcáreo (limestone) garantiza una excelente drenaje y favorece la retención de minerales, lo que se traduce directamente en una acidez natural elevada y persistente. Esta alta acidez es el sello distintivo del Chenin Blanc de Vouvray, permitiéndole mantener su estructura incluso en añadas más cálidas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_huet_136",
+    "category": "iconic_producers",
+    "topic": "Domaine Huet",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental debe notar un sommelier entre el perfil aromático del 'Vouvray Sec' y el 'Vouvray Demi-sec' de Huet, más allá del nivel de dulzor?",
+    "answer": "Mientras que ambos comparten la mineralidad característica (notas de piedra mojada), el 'Demi-sec' mostrará una integración más evidente de notas florales complejas o melifluas debido a su crianza en roble y mayor grado alcohólico, mientras que el 'Sec' mantendrá un perfil más puro, vibrante y enfocado exclusivamente en la acidez y los aromas primarios del Chenin Blanc.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_trimbach_137",
+    "category": "iconic_producers",
+    "topic": "Maison Trimbach (Clos Ste Hune)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo granítico y pizarra en el perfil mineral de los vinos de Trimbach?",
+    "answer": "Estos suelos confieren una marcada estructura mineralidad (notas de piedra mojada o grafito) que actúa como un contrapeso ácido a la riqueza aromática, permitiendo que los vinos mantengan su frescura incluso con crianza prolongada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_trimbach_138",
+    "category": "iconic_producers",
+    "topic": "Maison Trimbach (Clos Ste Hune)",
+    "difficulty": "master",
+    "question": "¿Cómo diferencia el perfil de un Riesling de Clos Ste Hune en Trimbach respecto a un Pinot Gris del mismo productor, y qué implica esto para su potencial de guarda?",
+    "answer": "El Riesling exhibirá una acidez más marcada, notas cítricas/minerales y mayor tensión (tensión ácida), lo que le confiere un potencial de guarda superior. El Pinot Gris será generalmente más untuoso, con cuerpo y notas de frutas maduras, siendo ideal para consumo más temprano.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giacomo_conterno_139",
+    "category": "iconic_producers",
+    "topic": "Giacomo Conterno (Barolo Monfortino)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal característica geológica que distingue a los viñedos de Monforte d'Alba y cómo afecta esto al perfil tánico del Nebbiolo cultivado allí?",
+    "answer": "La presencia de suelos arcillosos rojizos sobre una base caliza (calcarenite). Esta composición confiere al vino una estructura tánica excepcionalmente potente, mineralidad marcada y una acidez vibrante que lo distingue de otras áreas de Barolo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giacomo_conterno_140",
+    "category": "iconic_producers",
+    "topic": "Giacomo Conterno (Barolo Monfortino)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia fundamental en el proceso de envejecimiento entre un 'Barolo Monfortino' y su versión 'Riserva', más allá del tiempo?",
+    "answer": "El 'Monfortino' representa la expresión pura y potente del pago, mientras que el 'Riserva' implica una mezcla o selección aún más rigurosa de las mejores parcelas (crues) y un compromiso con un envejecimiento mínimo superior, buscando mayor complejidad aromática y sedosidad tánica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bruno_giacosa_141",
+    "category": "iconic_producers",
+    "topic": "Bruno Giacosa (Asili / Santo Stefano / Falletto)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia crucial del 'diurnal shift' en el Nebbiolo cultivado en Neive y cómo afecta su perfil de acidez?",
+    "answer": "El marcado cambio térmico entre día (calor) y noche (frío alpino) permite que las uvas desarrollen una alta concentración de azúcares durante el día, pero lo más importante es la retención de ácidos malatados por la noche fresca. Esto resulta en un Nebbiolo con estructura tánica potente y una acidez vibrante, esencial para su longevidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bruno_giacosa_142",
+    "category": "iconic_producers",
+    "topic": "Bruno Giacosa (Asili / Santo Stefano / Falletto)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia estilística fundamental que Giacosa busca transmitir al diferenciar entre el 'Rosso di Neive' y el 'Superiore' en términos de madurez y estructura?",
+    "answer": "El Rosso di Neive captura la expresión más juvenil, floral y ácida del Nebbiolo (más cercano a un vino de mesa elegante), mientras que el Superiore es su cuvée de guarda. Este último está diseñado para desarrollar complejidad tánica con el tiempo, requiriendo mayor estructura en roble y capacidad de envejecimiento prolongado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_angelo_gaja_143",
+    "category": "iconic_producers",
+    "topic": "Gaja (Barbaresco / Sperss / Sorì San Lorenzo)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica geológica más determinante del terruño de Barbaresco que permite a Nebbiolo desarrollar su estructura tánica y acidez distintivas?",
+    "answer": "La mezcla de suelos arcillosos (argilla) con depósitos de marga, lo cual proporciona una retención hídrica óptima y aporta complejidad mineral al perfil del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_angelo_gaja_144",
+    "category": "iconic_producers",
+    "topic": "Gaja (Barbaresco / Sperss / Sorì San Lorenzo)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia en el manejo de crianza entre un Gaja Barbaresco estándar y su versión Riserva, desde una perspectiva técnica?",
+    "answer": "El Riserva implica un periodo significativamente más largo de envejecimiento (tanto en barrica como en botella), buscando la integración total de los taninos y desarrollando notas terciarias complejas que mitigan la astringencia juvenil.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bartolo_mascarello_145",
+    "category": "iconic_producers",
+    "topic": "Bartolo Mascarello",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal característica del Nebbiolo cultivado por Mascarello que lo diferencia de otros Barolos comerciales en términos de perfil aromático?",
+    "answer": "Su énfasis en la pureza y el carácter terroso/floral (rosa, violeta, liquen) sobre la fruta roja madura. El vino es un reflejo directo del pago, resistiendo mezclas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bartolo_mascarello_146",
+    "category": "iconic_producers",
+    "topic": "Bartolo Mascarello",
+    "difficulty": "advanced",
+    "question": "¿Por qué el proceso de selección masal (selection masale) en Bartolo Mascarello es crucial para la expresión del Barolo?",
+    "answer": "Garantiza que cada botella represente un microclima y una composición mineral específica dentro de la denominación, preservando la complejidad y la singularidad del *terroir* sobre la uniformidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giuseppe_rinaldi_147",
+    "category": "iconic_producers",
+    "topic": "Giuseppe Rinaldi",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo mixto (arcilla/caliza) en los *paghi* de Barolo y cómo afecta esto al perfil aromático del Nebbiolo?",
+    "answer": "La combinación de arcillas rojas y calizas confiere una estructura mineralidad notable y un carácter tánico persistente. Esta composición permite que el Nebbiolo desarrolle notas terciarias complejas (tierra húmeda, liquen) en lugar de solo aromas primarios.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giuseppe_rinaldi_148",
+    "category": "iconic_producers",
+    "topic": "Giuseppe Rinaldi",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental debe notar un sommelier entre la crianza 'Riserva' y una cuvée más joven de Giuseppe Rinaldi, en términos de integración tánica?",
+    "answer": "En la Riserva, el objetivo es la máxima integración. El roble no solo aporta sabor, sino que actúa como agente estabilizador del tanino, logrando un perfil donde la estructura (tánico) y la acidez están perfectamente equilibradas, lo cual se evidencia en una textura más sedosa y menos punzante.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_san_guido_149",
+    "category": "iconic_producers",
+    "topic": "Tenuta San Guido (Sassicaia)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica edáfica más definitoria del terruño de Bolgheri que confiere a Sassicaia su estructura mineral única?",
+    "answer": "La mezcla de suelos aluviales, arcillas y areniscas (derivados de las formaciones sedimentarias costeras), lo que interactúa con el clima marítimo para dotar a la uva de una acidez vibrante y notas salinas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_san_guido_150",
+    "category": "iconic_producers",
+    "topic": "Tenuta San Guido (Sassicaia)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística que distingue a Sassicaia de otros grandes Super Tuscans, más allá del uso de Cabernet Sauvignon?",
+    "answer": "Su marcada influencia costera y su énfasis en la longevidad estructural (estructura tánica firme), lo que resulta en un perfil menos 'terroso' o especiado que algunos competidores interiores, manteniendo una notable mineralidad salina.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_dell_ornellaia_151",
+    "category": "iconic_producers",
+    "topic": "Tenuta dell'Ornellaia (Masseto / Ornellaia)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor geográfico más determinante en la expresión aromática y estructural del vino de Bolgheri, según la filosofía de Ornellaia?",
+    "answer": "La influencia marítima (Tirreno) que modera las temperaturas extremas y aporta una mineralidad salina única a los perfiles tánicos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_dell_ornellaia_152",
+    "category": "iconic_producers",
+    "topic": "Tenuta dell'Ornellaia (Masseto / Ornellaia)",
+    "difficulty": "master",
+    "question": "¿Por qué la composición de Ornellaia (Cabernet Sauvignon/Merlot/Sangiovese) se considera un 'blending' más que una simple mezcla, y cuál es el rol del Sangiovese en este contexto?",
+    "answer": "No es solo una mezcla; es una integración donde cada uva aporta una función específica: la estructura tánica (Cabernet), la fruta madura (Merlot) y la acidez vibrante/notas ácidas de cereza (Sangiovese), que actúa como el hilo conductor ácido.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_antinori_tignanello_153",
+    "category": "iconic_producers",
+    "topic": "Marchesi Antinori (Tignanello / Solaia)",
+    "difficulty": "master",
+    "question": "¿Cuál es el componente varietal clave que distingue a Solaia de Tignanello, y qué efecto aporta este cambio en la estructura aromática del vino?",
+    "answer": "Solaia incorpora Cabernet Franc, mientras que Tignanello utiliza Cabernet Sauvignon. El Cabernet Franc tiende a aportar notas más herbáceas (pimiento verde) y una mayor elegancia tánica, lo que resulta en un perfil ligeramente menos potente pero más complejo y mineral.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_antinori_tignanello_154",
+    "category": "iconic_producers",
+    "topic": "Marchesi Antinori (Tignanello / Solaia)",
+    "difficulty": "advanced",
+    "question": "¿Qué tipo de suelo toscano (mencionado en la viticultura) es crucial para el desarrollo del carácter tánico y la acidez, y por qué su composición es vital para un vino de guarda?",
+    "answer": "El 'galestro' (pizarra caliza) combinado con arcillas. Esta mezcla garantiza una excelente aireación y drenaje que obliga a las raíces a buscar nutrientes en profundidad, lo cual es fundamental para desarrollar la estructura tánica necesaria para un vino de larga guarda.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_biondi_santi_155",
+    "category": "iconic_producers",
+    "topic": "Biondi-Santi - Tenuta Greppo (Brunello di Montalcino)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo en Montalcino que confiere longevidad al Sangiovese Grosso, y qué tipo de manejo vitícola se emplea para maximizar esta característica?",
+    "answer": "La mezcla de suelos calcáreos y arcillosos proporciona una estructura mineral crucial. El manejo clave es la 'selezione' (selección masal), que garantiza que solo las cepas más vigorosas y con mejor exposición reciban el cuidado, concentrando la calidad en los racimos óptimos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_biondi_santi_156",
+    "category": "iconic_producers",
+    "topic": "Biondi-Santi - Tenuta Greppo (Brunello di Montalcino)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia técnica clave entre un Brunello de Biondi-Santi y su versión 'Riserva' en términos de crianza, y qué implicación tiene esto para el perfil tánico esperado?",
+    "answer": "La Riserva implica un tiempo significativamente mayor de paso por barrica (a menudo 3 años o más) comparado con la etiqueta estándar. Esto resulta en una capa tánica más integrada, redondeada y compleja, además de notas secundarias de vainilla y especias añejadas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_soldera_case_basse_157",
+    "category": "iconic_producers",
+    "topic": "Soldera - Case Basse",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica más distintiva del terruño de Soldera que permite a Sangiovese Grosso mantener su acidez vibrante, incluso en años cálidos?",
+    "answer": "La combinación de arcillas y calizas con un drenaje excepcional y una altitud media que modera las temperaturas, favoreciendo una maduración lenta y la preservación del carácter ácido.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_soldera_case_basse_158",
+    "category": "iconic_producers",
+    "topic": "Soldera - Case Basse",
+    "difficulty": "master",
+    "question": "¿Por qué Soldera es un ejemplo de 'mínima intervención' en comparación con otros grandes productores de Brunello, y cómo afecta esto al perfil tánico?",
+    "answer": "Su filosofía prioriza la fermentación en hormigón/acero e incorpora roble moderadamente (tostado bajo) para preservar los taninos naturales del vino. Esto resulta en un perfil más puro, ácido y menos 'masivo' que aquellos con mayor uso de barrica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_montevertine_159",
+    "category": "iconic_producers",
+    "topic": "Montevertine (Le Pergole Torte)",
+    "difficulty": "master",
+    "question": "¿Cuál es la característica más distintiva del perfil aromático y estructural que Montevertine busca lograr al utilizar grandes barricas de roble en lugar de un roble francés más potente?",
+    "answer": "Busca integrar el carácter mineral y la acidez vibrante del Sangiovese con una estructura tánica elegante y persistente, priorizando la longevidad sobre la potencia inmediata.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_montevertine_160",
+    "category": "iconic_producers",
+    "topic": "Montevertine (Le Pergole Torte)",
+    "difficulty": "advanced",
+    "question": "¿Cómo influye el microclima de Radda in Chianti en la composición varietal y la madurez fenólica del Sangiovese cultivado por Montevertine?",
+    "answer": "La combinación de suelos gravosos con depósitos arcillosos, junto a las fluctuaciones térmicas diarias (diurnal shift) debido a la altitud, fuerza al racimo a desarrollar una piel gruesa y concentrada, resultando en taninos más firmes y un perfil ácido superior.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giuseppe_quintarelli_161",
+    "category": "iconic_producers",
+    "topic": "Giuseppe Quintarelli (Amarone della Valpolicella)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el propósito enológico principal del método *di appassimento* aplicado a las uvas Corvina y Corvinone en la zona de Negrar?",
+    "answer": "El objetivo primario es concentrar azúcares, polifenoles y sólidos totales (Brix) en la uva. Esto no solo aumenta el potencial alcohólico, sino que también intensifica la complejidad aromática y estructural del vino final, permitiendo una crianza más larga.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_giuseppe_quintarelli_162",
+    "category": "iconic_producers",
+    "topic": "Giuseppe Quintarelli (Amarone della Valpolicella)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe en el perfil de taninos y acidez entre un Amarone joven (sin *appassimento*) y un Quintarelli Riserva, considerando la crianza?",
+    "answer": "Un Amarone joven tiende a ser más frutal con taninos más suaves. El Quintarelli Riserva, debido al secado prolongado y la doble crianza (roble grande + botella), presenta una estructura tánica mucho más marcada, un mayor grado de astringencia controlada y una acidez persistente que equilibra el poder del alcohol.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_romano_dal_forno_163",
+    "category": "iconic_producers",
+    "topic": "Romano Dal Forno",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el propósito enológico fundamental del proceso 'Appassimento' en la región de Valpolicella y cómo afecta directamente a los perfiles fenólicos?",
+    "answer": "El Appassimento (secado de uva) incrementa drásticamente la concentración de azúcares, ácidos orgánicos y polifenoles. Esto no solo eleva el potencial alcohólico, sino que también concentra los taninos, haciéndolos más suaves y complejos tras la vinificación.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_romano_dal_forno_164",
+    "category": "iconic_producers",
+    "topic": "Romano Dal Forno",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estructural debe notar un sommelier entre el Amarone Riserva de Dal Forno (con crianza en roble) y un vino tinto DOCG Valpolicella más joven, en términos de taninos y estructura?",
+    "answer": "El Amarone Riserva mostrará una estructura más pulida, con taninos aterciopelados y notas secundarias complejas (especias, chocolate negro) debido a la doble intervención: el Appassimento y la crianza prolongada en roble. El vino joven será más primario, mostrando mayor intensidad de fruta fresca.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_josko_gravner_165",
+    "category": "iconic_producers",
+    "topic": "Josko Gravner (Ribolla Gialla Anfora)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto enológico primario del envejecimiento en ánforas (*anfora*) sobre la Ribolla Gialla, más allá de su carácter mineral?",
+    "answer": "El contacto con las paredes porosas y ligeramente oxidativas de la cerámica confiere notas secundarias de tostado (almendra/panadería) y potencia el perfil salino del vino, aportando una estructura tánica más suave que el roble.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_josko_gravner_166",
+    "category": "iconic_producers",
+    "topic": "Josko Gravner (Ribolla Gialla Anfora)",
+    "difficulty": "master",
+    "question": "¿Cómo influye la composición de suelos (arcilla limosa y caliza) en la expresión aromática de Ribolla Gialla en la subregión del Collio, comparado con otras zonas vitivinícolas italianas?",
+    "answer": "La mezcla calcárea-limosa confiere a la uva una marcada capacidad salina (salinidad percibida), que se traduce en aromas más frescos y notas de cítricos intensos o marinos, diferenciándola de las expresiones más robustas de otras regiones.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_delle_terre_nere_167",
+    "category": "iconic_producers",
+    "topic": "Tenuta delle Terre Nere (Marco de Grazia)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal ventaja vitivinícola que proporciona el 'diurnal shift' en los viñedos del Etna?",
+    "answer": "Permite una maduración lenta y gradual de las uvas, lo cual resulta crucial para mantener niveles óptimos de acidez natural (pH bajo) incluso cuando se alcanza un alto grado de azúcar residual.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tenuta_delle_terre_nere_168",
+    "category": "iconic_producers",
+    "topic": "Tenuta delle Terre Nere (Marco de Grazia)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia clave en el perfil aromático y estructural entre los cuvées basados en Nerello Mascalese y aquellos que incorporan Carricante?",
+    "answer": "Nerello Mascalese aporta estructura tánica, notas de cereza negra y pimienta (perfil rojo). Carricante, por su parte, es una variedad blanca con alta acidez, aportando perfiles salinos, cítricos y un carácter más mineral y fresco.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_opus_one_169",
+    "category": "iconic_producers",
+    "topic": "Opus One Winery",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal razón por la que Opus One se considera una 'interpretación moderna' del estilo Bordeaux en Napa Valley?",
+    "answer": "Porque su éxito radica en el blending intencional de uvas provenientes de múltiples subzonas (Oakville, Rutherford) para replicar la complejidad estructural y el equilibrio característico de los grandes blends franceses, en lugar de depender de un único terroir.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_opus_one_170",
+    "category": "iconic_producers",
+    "topic": "Opus One Winery",
+    "difficulty": "master",
+    "question": "¿Qué función aromática crítica cumple el Cabernet Franc dentro del blend Opus One, y cómo afecta esto su perfil comparado con un puro Cabernet Sauvignon?",
+    "answer": "El Cabernet Franc aporta notas florales (violeta) y una complejidad aromática distintiva (pyrazine), además de suavizar la estructura tánica. Esto eleva el perfil olfativo más allá del carácter puramente vegetal o terroso que puede presentar un Cab Sauv dominante.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_screaming_eagle_171",
+    "category": "iconic_producers",
+    "topic": "Screaming Eagle",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor clave del microclima en Oakville que permite a Screaming Eagle desarrollar taninos complejos y una estructura potente, y cómo afecta esto al perfil de la uva?",
+    "answer": "El marcado gradiente térmico diurno (gran diferencia entre las temperaturas máximas y mínimas) es crucial. Esto permite que las bayas retengan acidez natural durante la noche, manteniendo la frescura ácida necesaria para equilibrar la madurez fenólica extrema de los taninos en el Cabernet Sauvignon.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_screaming_eagle_172",
+    "category": "iconic_producers",
+    "topic": "Screaming Eagle",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe entre la filosofía de manejo de parcelas (parcel selection) de Screaming Eagle y un productor Napa Valley más grande, en términos de riesgo y recompensa?",
+    "answer": "Mientras que los grandes productores gestionan extensiones amplias buscando consistencia varietal, Screaming Eagle opera con una selección hiper-limitada de micro-parcels. Esto aumenta el riesgo (dependiendo del rendimiento anual) pero garantiza la máxima expresión de un terruño específico y único en cada añada, priorizando la calidad sobre el volumen.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_harlan_estate_173",
+    "category": "iconic_producers",
+    "topic": "Harlan Estate",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto viticultural clave de la baja densidad de plantación (low-density planting) en los viñedos de Harlan Estate?",
+    "answer": "Permite una gestión hídrica y nutricional más precisa, forzando a las vides a concentrar sus recursos en un número menor de racimos. Esto resulta en uvas con mayor concentración fenólica, mejor estructura tánica y acidez óptima para la longevidad.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_harlan_estate_174",
+    "category": "iconic_producers",
+    "topic": "Harlan Estate",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estructural o de perfil aromático se espera al comparar el 'Harlan Estate Reserve' con un Cabernet Sauvignon puro de Oak Knoll?",
+    "answer": "El Harlan Estate Reserve es típicamente más complejo y blendo, buscando la sinergia entre diferentes parcelas (mayor cuerpo y notas terciarias). El Oak Knoll Cabernet, en cambio, se enfoca en una expresión más pura del terruño específico, destacando la mineralidad y la estructura tánica precisa de esa subzona.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_ridge_vineyards_175",
+    "category": "iconic_producers",
+    "topic": "Ridge Vineyards (Monte Bello)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica climática más determinante del viñedo Monte Bello que contribuye a su complejidad aromática y estructura?",
+    "answer": "La marcada amplitud térmica (diurnal shift) generada por su exposición costera en las laderas de Santa Cruz Mountains, lo que permite una maduración lenta y el desarrollo de acidez natural.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_ridge_vineyards_176",
+    "category": "iconic_producers",
+    "topic": "Ridge Vineyards (Monte Bello)",
+    "difficulty": "master",
+    "question": "¿Por qué se considera que la composición del suelo en Monte Bello (combinación de aluviales, granito y serpentinito) confiere un perfil mineral tan distintivo a sus Cabernet Sauvignon?",
+    "answer": "La mezcla geológica compleja asegura una drenaje óptimo y aporta minerales específicos (como el magnesio o hierro), lo que se traduce en notas terrosas, salinas y de pizarra en la copa del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_heitz_cellar_177",
+    "category": "iconic_producers",
+    "topic": "Heitz Cellar (Martha's Vineyard)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la característica climática más definitoria del terruño de Martha's Vineyard que lo diferencia radicalmente de los viñedos interiores de Napa Valley?",
+    "answer": "La influencia marítima atlántica, que modera las temperaturas extremas y aporta una salinidad mineral única al perfil aromático de la uva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_heitz_cellar_178",
+    "category": "iconic_producers",
+    "topic": "Heitz Cellar (Martha's Vineyard)",
+    "difficulty": "master",
+    "question": "Si un cuvée de Heitz Cellar presenta notas prominentes a 'algas marinas' o 'pimienta negra fresca', ¿qué componente del proceso enológico está acentuando esta característica?",
+    "answer": "La interacción entre la alta salinidad mineral del suelo (terroir) y el uso controlado de barricas francesas, que aportan complejidad sin dominar la frescura natural.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_dominus_estate_179",
+    "category": "iconic_producers",
+    "topic": "Dominus Estate (Christian Moueix)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia del 'diurnal shift' en el perfil aromático y estructural de las uvas cultivadas por Dominus Estate?",
+    "answer": "La gran amplitud térmica (diferencia entre temperaturas diurnas y nocturnas) permite que las vides desarrollen azúcares altos durante el día, pero que la baja temperatura nocturna preserve los ácidos malatados y aromáticos volátiles, resultando en vinos de alta estructura y frescura.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_dominus_estate_180",
+    "category": "iconic_producers",
+    "topic": "Dominus Estate (Christian Moueix)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estilística fundamental se espera entre 'Le Dominus' y 'Domaine', considerando la filosofía bordelesa del productor?",
+    "answer": "Mientras que 'Domaine' busca expresar la pureza varietal y el terruño de manera más elegante, 'Le Dominus' es su cuvée guarda por excelencia; típicamente presenta una mayor concentración de estructura tánica, complejidad aromática terciaria y un carácter más potente y bordelés en general.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_colgin_cellars_181",
+    "category": "iconic_producers",
+    "topic": "Colgin Cellars (IX Estate)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto vitivinícola más significativo del terruño de Pritchard Hill en comparación con las zonas bajas del Valle de Napa?",
+    "answer": "La pendiente extrema y la composición pedregosa fuerzan un sistema radicular profundo, lo que obliga a la vid a extraer minerales y agua de capas profundas. Esto confiere a las uvas una estructura tánica más marcada, acidez elevada y una complejidad mineral distintiva.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_colgin_cellars_182",
+    "category": "iconic_producers",
+    "topic": "Colgin Cellars (IX Estate)",
+    "difficulty": "master",
+    "question": "¿Por qué la combinación de roble americano y francés en el IX Estate Reserve es crucial para su perfil final?",
+    "answer": "El roble francés aporta notas de elegancia, vainilla sutil y estructura aromática compleja (crianza), mientras que el roble americano añade taninos más robustos, especias potentes y una capa de potencia que equilibra la acidez inherente al terruño de Pritchard Hill.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_serene_183",
+    "category": "iconic_producers",
+    "topic": "Domaine Serene (Evenstad Reserve)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más distintivo del terruño de Willamette Valley que diferencia su Pinot Noir de los estilos clásicos de Borgoña?",
+    "answer": "La composición volcánica (Grupo Basáltico) y la influencia marítima, lo que confiere notas minerales únicas y una capacidad excepcional para manejar las fluctuaciones térmicas en comparación con los suelos calcáreos o arcillosos más tradicionales.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_serene_184",
+    "category": "iconic_producers",
+    "topic": "Domaine Serene (Evenstad Reserve)",
+    "difficulty": "master",
+    "question": "¿Qué implica la filosofía de 'parcela única' (single-estate) como la utilizada en Evenstad Reserve, y cómo se relaciona con el concepto de *terroir*?",
+    "answer": "Implica que la expresión del vino está ligada a un micro-pago específico dentro de la propiedad. Esto eleva el enfoque del 'terruño' (el conjunto regional) al nivel de la parcela individual, donde las variaciones en orientación, pendiente y composición del suelo son los factores determinantes.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_penfolds_grange_185",
+    "category": "iconic_producers",
+    "topic": "Penfolds (Grange / Bin 707)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más crítico que permite a Grange desarrollar su estructura tánica y complejidad aromática, y cómo afecta esto al perfil del vino?",
+    "answer": "La gran amplitud térmica (diurnal shift). Las noches frescas son esenciales porque ralentizan la respiración de las uvas, preservando la acidez natural y los aromas florales/frutales en contraste con el calor diurno que asegura una maduración fenólica óptima.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_penfolds_grange_186",
+    "category": "iconic_producers",
+    "topic": "Penfolds (Grange / Bin 707)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia estructural o de crianza debe señalarse al comparar Grange con otros Shiraz australianos premium, y qué implica esta distinción para el consumidor?",
+    "answer": "Grange se distingue por su compromiso histórico con la crianza prolongada (mínimo 3 años) en roble potente. Esto le confiere una capa de complejidad especiada y tánica más elevada que muchos competidores, posicionándolo como un vino de guarda excepcional y estructura monumental.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_henschke_187",
+    "category": "iconic_producers",
+    "topic": "Henschke (Hill of Grace / Mount Edelstone)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más distintivo del terruño de Henschke y cómo afecta la estructura tánica de sus cuvées?",
+    "answer": "El sustrato calcáreo (limestone) confiere una mineralidad salina única a los vinos. Este tipo de suelo obliga a las vides a desarrollar raíces profundas, lo que resulta en taninos más firmes, persistentes y con un carácter distintivo 'salino' o pétreo.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_henschke_188",
+    "category": "iconic_producers",
+    "topic": "Henschke (Hill of Grace / Mount Edelstone)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística esperada entre Hill of Grace y Mount Edelstone, a pesar de que ambos son blends icónicos?",
+    "answer": "Hill of Grace tiende a ser más redondo, especiado y con una integración más suave del roble. Mount Edelstone, por su parte, suele mostrar un carácter más austero, mineral y tánico, reflejando la pureza y potencia directa de su pago histórico.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_torbreck_189",
+    "category": "iconic_producers",
+    "topic": "Torbreck Vintners (RunRig / The Laird)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto enológico más significativo del cultivo de 'Old Vines' en un clima semiárido como el de la Barossa Valley, y cómo lo gestiona Torbreck?",
+    "answer": "Los viñedos viejos (más de 50 años) presentan una baja densidad de racimos por cepa. Esto obliga a las vides a concentrar sus recursos limitados en pocos frutos, resultando en uvas con mayor concentración fenólica y complejidad aromática que resiste la maduración prolongada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_torbreck_190",
+    "category": "iconic_producers",
+    "topic": "Torbreck Vintners (RunRig / The Laird)",
+    "difficulty": "master",
+    "question": "¿Por qué el perfil de blend (Shiraz/Grenache/Mourvèdre) es fundamental en Torbreck, y cómo contribuye cada variedad a la estructura final del cuvee?",
+    "answer": "El blend GSM proporciona un equilibrio tridimensional: El Shiraz aporta potencia, especias y cuerpo; el Grenache añade acidez vibrante y notas de frutos rojos maduros; y el Mourvèdre (Mataro) confiere taninos persistentes, estructura mineral y una nota terrosa que eleva la complejidad del perfil.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cloudy_bay_191",
+    "category": "iconic_producers",
+    "topic": "Cloudy Bay Vineyards",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto crucial del 'diurnal shift' (amplitud térmica diaria) en la calidad del Sauvignon Blanc cultivado en Wairau Valley?",
+    "answer": "El gran contraste entre las altas temperaturas diurnas y las bajas nocturnas permite que las uvas desarrollen azúcares de manera eficiente, pero lo más importante es que preservan una acidez natural elevada (ácido tartárico), manteniendo la frescura vibrante característica del estilo Marlborough.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cloudy_bay_192",
+    "category": "iconic_producers",
+    "topic": "Cloudy Bay Vineyards",
+    "difficulty": "master",
+    "question": "¿Cómo diferencia Cloudy Bay su perfil de Sauvignon Blanc en comparación con otros productores de Marlborough que pueden utilizar mayor intervención o crianza en roble?",
+    "answer": "Cloudy Bay mantiene un enfoque más purista, minimizando la madera para preservar el carácter mineral y los aromas primarios (maracuyá, pomelo) del terroir. Su objetivo es la expresión directa del clima marítimo sobre cualquier influencia oak-driven.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_felton_road_193",
+    "category": "iconic_producers",
+    "topic": "Felton Road (Block 3 / Block 5)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto crucial del clima continental de Central Otago sobre la composición ácida y aromática del Pinot Noir, y qué tipo de suelo lo potencia?",
+    "answer": "La marcada amplitud térmica (días cálidos/noches frías) permite una maduración óptima sin sacrificar acidez. Los suelos de esquisto (schist) aportan minerales que potencian la estructura tánica y la complejidad terrosa del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_felton_road_194",
+    "category": "iconic_producers",
+    "topic": "Felton Road (Block 3 / Block 5)",
+    "difficulty": "master",
+    "question": "¿Por qué el uso selectivo de roble francés en Felton Road es más crítico para su perfil que un roble americano, y cómo afecta esto al concepto de 'pureza expresiva'?",
+    "answer": "El roble francés aporta notas de vainilla y especias con una integración más sutil y compleja. Su uso selectivo permite añadir estructura tánica sin enmascarar la acidez vibrante ni los aromas primarios del Pinot Noir, manteniendo el foco en la expresión pura del terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_catena_zapata_195",
+    "category": "iconic_producers",
+    "topic": "Bodega Catena Zapata (Adrianna Vineyard)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más significativo de los suelos calcáreos del Pago Gualtallary en las variedades Cabernet Sauvignon cultivadas por Catena Zapata?",
+    "answer": "Los suelos calcáreos (caliche) son responsables de elevar la acidez natural y aportar una marcada mineralidad a la uva, lo que confiere estructura y longevidad al vino, mitigando el riesgo de vinos planos o excesivamente frutales.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_catena_zapata_196",
+    "category": "iconic_producers",
+    "topic": "Bodega Catena Zapata (Adrianna Vineyard)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia en el perfil aromático esperado entre un cuvée basado predominantemente en Malbec y uno con alta proporción de Cabernet Sauvignon, ambos provenientes del mismo viñedo?",
+    "answer": "El Malbec tiende a ofrecer notas más profundas de frutos negros maduros (ciruela, mora) y una textura aterciopelada. El Cabernet Sauvignon, por su parte, aporta mayor estructura tánica, complejidad aromática con toques de pimiento verde o grafito, y una acidez más marcada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodega_noemia_197",
+    "category": "iconic_producers",
+    "topic": "Bodega Noemía de Patagonia",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más determinante en la expresión del Pinot Noir en Valle Azul y cómo afecta a la acidez?",
+    "answer": "La gran amplitud térmica patagónica. Las noches gélidas son cruciales, ya que ralentizan la respiración de los azúcares durante la maduración, preservando así una alta acidez natural (acidez malica) esencial para la longevidad y frescura del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_bodega_noemia_198",
+    "category": "iconic_producers",
+    "topic": "Bodega Noemía de Patagonia",
+    "difficulty": "master",
+    "question": "¿Por qué el uso de roble francés en Noemía Grand Cru es más estratégico que el roble americano, considerando la delicadeza varietal del Pinot Noir?",
+    "answer": "El roble francés (Chêne) aporta notas de especias y vainilla con una integración más sutil y compleja. Su estructura tánica es más fina y complementaria a los taninos delicados del Pinot Noir patagónico, evitando el efecto 'sobre-roble' que podría opacar la mineralidad inherente al terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cheval_des_andes_199",
+    "category": "iconic_producers",
+    "topic": "Cheval des Andes",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto principal del terroir de Las Compuertas en la composición ácida y tánica de los Cabernet Sauvignon?",
+    "answer": "La combinación de altitud elevada y suelos graveleños aluviales promueve una acidez natural superior (vital para la longevidad) y permite que las vides desarrollen taninos más firmes, pero pulidos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_cheval_des_andes_200",
+    "category": "iconic_producers",
+    "topic": "Cheval des Andes",
+    "difficulty": "master",
+    "question": "¿Por qué es crucial el uso de roble francés en la Reserva Icono comparado con un roble americano para este perfil regional?",
+    "answer": "El roble francés aporta una estructura más sutil y compleja, enfatizando las notas terciarias (cuero, tabaco) sin dominar los aromas primarios del Cabernet Sauvignon mendocino. El roble americano tiende a aportar mayor vanilina y especias más pronunciadas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_almaviva_201",
+    "category": "iconic_producers",
+    "topic": "Viña Almaviva (Rothschild & Concha y Toro)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto principal del microclima alpino y la altitud en el perfil tánico y aromático de Almaviva comparado con vinos de valle más bajos?",
+    "answer": "La alta altitud genera un estrés hídrico controlado, lo que obliga a las vides a desarrollar una concentración excepcional de polifenoles (taninos) y azúcares. Esto resulta en estructuras monumentales, mayor acidez natural y notas minerales distintivas del terroir andino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_almaviva_202",
+    "category": "iconic_producers",
+    "topic": "Viña Almaviva (Rothschild & Concha y Toro)",
+    "difficulty": "master",
+    "question": "¿Por qué la crianza prolongada en Barrique de roble francés es crucial para el perfil final de Almaviva, y cómo se equilibra con la pureza del Cabernet Sauvignon?",
+    "answer": "El roble aporta complejidad aromática (vainilla, especias) y estructura tánica secundaria. El equilibrio se logra mediante un tostado moderado y una larga maceración/crianza que permite que el carácter mineral primario de la uva no sea enmascarado por las notas de madera.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_vinedo_chadwick_203",
+    "category": "iconic_producers",
+    "topic": "Viñedo Chadwick",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto crucial del 'diurnal shift' (amplitud térmica diaria) en los vinos de Viñedo Chadwick, y qué componente vitivinícola se beneficia directamente?",
+    "answer": "La gran amplitud térmica permite que las uvas experimenten un enfriamiento significativo por la noche. Esto detiene la respiración de los azúcares y preserva una acidez natural elevada (acidez malica), lo cual es vital para mantener la frescura y el potencial de guarda en taninos complejos.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_vinedo_chadwick_204",
+    "category": "iconic_producers",
+    "topic": "Viñedo Chadwick",
+    "difficulty": "master",
+    "question": "¿Por qué se considera que la inclusión de Carmenère, además del Cabernet Sauvignon, eleva la complejidad estructural de los cuvées premium de esta zona?",
+    "answer": "Carmenère aporta notas distintivas de pimiento negro y especias (notas 'bell pepper' o 'black spice') que contrastan con el perfil más clásico y terroso del Cab Sauv. Esta adición no solo añade color, sino también una capa aromática única que equilibra la potencia tánica.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_sena_205",
+    "category": "iconic_producers",
+    "topic": "Seña (Chadwick & Mondavi)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto crucial de la amplitud térmica en el Valle de Aconcagua, y cómo afecta esto específicamente a la estructura tánica del Cabernet Sauvignon cultivado por Seña?",
+    "answer": "La gran amplitud térmica (diferencia entre las temperaturas diurnas y nocturnas) permite que las uvas desarrollen una acidez natural superior. Por la noche fresca, el metabolismo de los compuestos fenólicos se ralentiza, permitiendo una maduración lenta y completa de taninos más firmes, complejos y menos astringentes.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_sena_206",
+    "category": "iconic_producers",
+    "topic": "Seña (Chadwick & Mondavi)",
+    "difficulty": "master",
+    "question": "Si un blend de Seña presenta una proporción elevada de Syrah en comparación con el Cabernet Sauvignon, ¿qué cambio estructural o aromático debe esperar el sommelier y por qué?",
+    "answer": "Se esperará un aumento notable en la intensidad de los aromas especiados (pimienta negra, clavo) y notas negras (cuero húmedo). Estructuralmente, el Syrah aporta una capa de taninos más 'negros' o minerales que complementan la estructura del Cabernet, elevando la complejidad aromática general.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_quinta_do_noval_207",
+    "category": "iconic_producers",
+    "topic": "Quinta do Noval (Nacional Vintage Port)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal característica geológica y vitivinícola del Alto Douro Vinhateiro que obliga a las bodegas a utilizar el sistema de terrazas (padrões)?",
+    "answer": "La pendiente extrema y los suelos mixtos de xisto y granito, que requieren la creación artificial de plataformas horizontales para permitir el cultivo y facilitar el drenaje.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_quinta_do_noval_208",
+    "category": "iconic_producers",
+    "topic": "Quinta do Noval (Nacional Vintage Port)",
+    "difficulty": "master",
+    "question": "¿Qué proceso enológico define un 'Vintage Port' de Noval, diferenciándolo de los cuvées de cosecha tardía (Late Harvest) o el Tawny?",
+    "answer": "La elaboración se basa exclusivamente en la añada más excepcional del año, con una mínima intervención post-fermentación y una crianza prolongada en bodegas subterráneas sin clarificación ni filtrado para preservar su estructura primaria.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_taylors_port_209",
+    "category": "iconic_producers",
+    "topic": "Taylor's Port (Vintage / Scion)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal implicación geológica y vitivinícola del cultivo en los socalcos (terrazas) del Douro, más allá de la mera adaptación al desnivel?",
+    "answer": "El sistema de terrazas no solo permite el cultivo en pendientes extremas, sino que también maximiza la exposición solar y facilita un drenaje óptimo, lo cual es crucial para preservar la acidez natural y la mineralidad del perfil aromático.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_taylors_port_210",
+    "category": "iconic_producers",
+    "topic": "Taylor's Port (Vintage / Scion)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia técnica fundamental en el proceso de elaboración entre un 'Vintage Port' y un 'Late Bottled Vintage (LBV)' en términos de tiempo de crianza?",
+    "answer": "El Vintage Port se elabora a partir de una cosecha excepcional, con mínima intervención post-fermentación. El LBV, por otro lado, es un blend que pasa por un periodo de envejecimiento prolongado (generalmente 4-6 años) en barrica antes del embotellamiento, lo que resulta en una estructura más suave y compleja temporalmente.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_casa_ferreirinha_211",
+    "category": "iconic_producers",
+    "topic": "Casa Ferreirinha (Barca Velha)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la principal implicación geológica del suelo xisto y granítico en los viñedos de Douro Superior que afecta directamente a la estructura tánica de las variedades autóctonas?",
+    "answer": "La composición mineral (xisto/granito) fuerza un drenaje excepcional, lo que obliga a las vides a desarrollar raíces profundas. Esto resulta en uvas con una concentración elevada de taninos polifenólicos y acidez natural, cruciales para la longevidad del vino.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_casa_ferreirinha_212",
+    "category": "iconic_producers",
+    "topic": "Casa Ferreirinha (Barca Velha)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental debe considerar un sommelier al comparar el perfil de 'Barca Velha' con un DOC Douro más joven, en términos de estructura y potencial de guarda?",
+    "answer": "El Barca Velha, por su denominación específica y la gestión del viñedo, suele representar una expresión máxima de complejidad y taninos maduros. Mientras que un Douro más joven puede ser vibrante y frutal, el Barca Velha exige mayor tiempo en botella para integrar sus estructuras tánicas complejas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_egon_muller_213",
+    "category": "iconic_producers",
+    "topic": "Weingut Egon Müller (Scharzhofberger Trockenbeerenauslese)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica de la pizarra (slate) en el perfil mineral y acidez del Riesling cultivado en las laderas de Mosel?",
+    "answer": "La pizarra, al ser un material altamente drenante y con composición rica en minerales metálicos, confiere una marcada estructura salina y una capacidad única para retener la frescura ácida (acidez vibrante) incluso en vinos extremadamente dulces.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_egon_muller_214",
+    "category": "iconic_producers",
+    "topic": "Weingut Egon Müller (Scharzhofberger Trockenbeerenauslese)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia botánica y de madurez que distingue un Trockenbeerenauslese de un Auslese, más allá del contenido de azúcar?",
+    "answer": "El TBA se obtiene de racimos en el punto máximo de desarrollo botrizado (Botrytis cinerea), donde las uvas están semi-secas y han sufrido una concentración extrema por la pudrición noble. El Auslese es un vino dulce obtenido de racimos más jóvenes, pero ya maduros, sin el grado extremo de secado ni la complejidad microbiana del TBA.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_joh_jos_prum_215",
+    "category": "iconic_producers",
+    "topic": "Weingut Joh. Jos. Prüm (Wehlener Sonnenuhr)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto directo del suelo de pizarra (Schiefer) en el perfil mineralógico de los Rieslings de Mosel, según Prüm?",
+    "answer": "El Schiefer confiere una marcada salinidad y un carácter pétreo distintivo que se manifiesta como notas minerales o 'piedra mojada' en la boca, potenciando la acidez natural.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_joh_jos_prum_216",
+    "category": "iconic_producers",
+    "topic": "Weingut Joh. Jos. Prüm (Wehlener Sonnenuhr)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia técnica clave entre un Riesling Kabinett y su contraparte Trockenbeerenauslese (TBA) de Wehlener Sonnenuhr?",
+    "answer": "El Kabinett mantiene una acidez alta con bajo grado alcohólico, mientras que el TBA presenta niveles extremadamente altos de azúcar residual (debido a la maduración tardía), pero este dulzor está perfectamente equilibrado por una acidez igualmente elevada, resultando en un perfil más complejo y concentrado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_klaus_peter_keller_217",
+    "category": "iconic_producers",
+    "topic": "Weingut Keller (G-Max / Kirchspiel / Hubacker)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más determinante en los vinos de G-Max y Kirchspiel, y cómo afecta esto al perfil mineral del Riesling?",
+    "answer": "La influencia de la piedra caliza (Kalkstein) y las capas sedimentarias mixtas confieren una marcada mineralidad salina o 'pizarra húmeda' a los Rieslings. Esta estructura mineral es lo que permite a los vinos mantener su acidez vibrante incluso en añadas cálidas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_klaus_peter_keller_218",
+    "category": "iconic_producers",
+    "topic": "Weingut Keller (G-Max / Kirchspiel / Hubacker)",
+    "difficulty": "master",
+    "question": "¿Por qué el Weingut Keller prefiere la fermentación en acero inoxidable y cuándo se justifica el uso de roble en sus cuvées?",
+    "answer": "El acero inoxidable es preferido para preservar la pureza mineralidad del terruño, evitando que los taninos o vainillinas del roble dominen. El roble solo se utiliza estratégicamente (y con moderación) en las etapas finales de crianza para añadir complejidad aromática y estructura a cuvées destinados a guarda prolongada.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_klein_constantia_219",
+    "category": "iconic_producers",
+    "topic": "Klein Constantia (Vin de Constance)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más determinante en la calidad del Vin de Constance y cómo afecta a su perfil aromático?",
+    "answer": "El clima marítimo atlántico moderado, combinado con los vientos frescos (Cape Doctor), modera las temperaturas extremas. Esto permite una maduración lenta que preserva la acidez vibrante necesaria para equilibrar el dulzor botrizado.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_klein_constantia_220",
+    "category": "iconic_producers",
+    "topic": "Klein Constantia (Vin de Constance)",
+    "difficulty": "master",
+    "question": "¿Por qué se considera crucial en la composición de Klein Constantia mantener una expresión seca junto al icónico vino dulce, y cuál es el propósito sommelier?",
+    "answer": "Mantener la expresión seca (ej. Chenin Blanc seco) permite al consumidor apreciar la mineralidad pura del terruño sin la capa de dulzor. Sirve como contrapunto en servicio o maridaje, limpiando el paladar después de un vino dulce intenso.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_sadie_family_221",
+    "category": "iconic_producers",
+    "topic": "The Sadie Family Wines (Columella / Palladius)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más crítico que permite a Swartland desarrollar uvas complejas y estructuradas, especialmente en Pinotage?",
+    "answer": "La marcada oscilación térmica diurna (gran diferencia entre las temperaturas máximas de día y mínimas nocturnas), lo cual preserva la acidez natural y favorece el desarrollo aromático.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_sadie_family_222",
+    "category": "iconic_producers",
+    "topic": "The Sadie Family Wines (Columella / Palladius)",
+    "difficulty": "master",
+    "question": "¿Por qué es crucial para The Sadie Family Wines mantener una gestión de baja densidad en viñedos como Columella o Palladius, y cómo afecta esto al perfil final del vino?",
+    "answer": "La baja densidad asegura que cada cepa compita por recursos limitados, forzando la maduración lenta y concentrada. Esto resulta en vinos con mayor complejidad aromática, taninos más refinados y una expresión de terruño más pura.",
     "source": "WINE³ai Hall of Fame Canon"
   }
 ];

@@ -17255,5 +17255,79 @@
     },
     "sommelier_note_es": "La Clairette Rose es una mutación de piel rosada de la Clairette Blanc, aportando frescura cítrica y notas florales delicadas. Ideal para vinos rosados ligeros o blancos con estructura fina.",
     "sommelier_note_en": "Clairette Rose is a pink-skinned mutation of Clairette Blanc, contributing fresh citrus and delicate floral notes. Ideal for light rosés or whites with fine structure."
+  },
+  {
+    "grape": "Nero d Avola",
+    "profile": {
+      "acidity": "Media / Alta",
+      "tannin": "Medio / Alto",
+      "alcohol": "Medio (13-14%)",
+      "body": "Completo",
+      "aromas_primary": [
+        "Mora negra",
+        "Ciruela madura",
+        "Cereza negra",
+        "Chocolate negro"
+      ],
+      "aromas_secondary": [
+        "Tabaco húmedo",
+        "Cuero joven",
+        "Notas especiadas"
+      ],
+      "aromas_tertiary": [
+        "Tierra mojada (Petrichor)",
+        "Piel de animal",
+        "Hojas secas"
+      ],
+      "benchmark_appellations": [
+        "Marsala DOC",
+        "Avola DOC",
+        "Sicilia (General)"
+      ],
+      "ideal_food_pairings": [
+        "Caza en salsa de vino tinto",
+        "Quesos curados y fuertes",
+        "Carne roja a la parrilla"
+      ]
+    },
+    "sommelier_note_es": "Este vino exhibe una estructura robusta gracias a su acidez media-alta y taninos firmes, que le confieren gran persistencia. Sus notas de fruta negra madura se complementan con un fondo terroso distintivo, haciéndolo ideal para maridar platos potentes.",
+    "sommelier_note_en": "This wine exhibits a robust structure due to its medium-high acidity and firm tannins, providing great persistence. Its signature notes of ripe black fruit are complemented by a distinctive earthy undertone, making it ideal for pairing with powerful dishes."
+  },
+  {
+    "grape": "Arbois (Menu Pineau)",
+    "profile": {
+      "acidity": "Media-Alta",
+      "tannin": "Medio-Bajo",
+      "alcohol": "Medio-Alto (13.5%-14.5%)",
+      "body": "Medio",
+      "aromas_primary": [
+        "Manzana madura",
+        "Nuez tostada",
+        "Miel de bosque",
+        "Fruta seca"
+      ],
+      "aromas_secondary": [
+        "Sherry (oxidativo)",
+        "Panadería fermentativa",
+        "Huevo cocido"
+      ],
+      "aromas_tertiary": [
+        "Hongos y tierra húmeda",
+        "Cebo de vino oxidativo",
+        "Vainilla ligera"
+      ],
+      "benchmark_appellations": [
+        "AOC Arbois (Francia)",
+        "Jura (Francia)",
+        "Côte Jura (Francia)"
+      ],
+      "ideal_food_pairings": [
+        "Quesos fuertes de oveja (Comté, Morbier)",
+        "Carnes asadas con setas",
+        "Platos de caza en reducción de vino tinto"
+      ]
+    },
+    "sommelier_note_es": "Esta variedad exhibe un perfil complejo característico del Jura, donde la oxidación controlada aporta notas tostadas y de frutos secos. Su estructura se complementa con el dulzor sutil del Pineau, creando vinos elegantes ideales para maridar con gastronomía regional.",
+    "sommelier_note_en": "This variety exhibits a complex profile characteristic of the Jura region, where controlled oxidation contributes toasted and nutty notes. Its structure is complemented by the subtle sweetness of the Pineau, creating elegant wines ideal for pairing with regional cuisine."
   }
 ]

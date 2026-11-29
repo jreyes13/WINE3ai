@@ -1,11 +1,11 @@
 # 🍷 WINE³ai — Informe de Generación Nocturna (LM Studio)
 
-- **Fecha y hora de finalización:** 2026-11-27 00:58:56
-- **Consumo de tokens en la nube:** **0 tokens** (100% inferencia local GPU en Apple Silicon)
-- **Total tokens procesados localmente:** **35,934 tokens**
+- **Fecha y hora de finalización:** 2026-11-29 01:31:23
+- **Consumo de tokens en la nube:** **0 tokens** (100% inferencia local en Apple Silicon)
+- **Total tokens procesados localmente:** **0 tokens**
 - **Total artículos técnicos generados:** 403
 - **Total fichas de examen generadas:** 564
-- **Total perfiles de uvas generados:** 468
+- **Total perfiles de uvas generados:** 470
 
 ## 1. Artículos Nuevos de WINEp3dIA
 
@@ -1450,3 +1450,5 @@
 - **Uva Rara**: Acidez: Alta | Tanino: Bajo | Maridaje: Mariscos frescos, Quesos de cabra, Platos de pescado blanco
 - **Bouysselet**: Acidez: Media-Alta | Tanino: Medio | Maridaje: Carnes rojas a la parrilla, Quesos curados de oveja, Estofados de caza
 - **Clairette Rose**: Acidez: Media-Alta | Tanino: Bajo (Piel rosada) | Maridaje: Pescado blanco, Queso de cabra fresco, Ensaladas con aceite de oliva
+- **Nero d Avola**: Acidez: Media / Alta | Tanino: Medio / Alto | Maridaje: Caza en salsa de vino tinto, Quesos curados y fuertes, Carne roja a la parrilla
+- **Arbois (Menu Pineau)**: Acidez: Media-Alta | Tanino: Medio-Bajo | Maridaje: Quesos fuertes de oveja (Comté, Morbier), Carnes asadas con setas, Platos de caza en reducción de vino tinto
