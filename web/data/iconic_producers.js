@@ -6692,5 +6692,248 @@ window.ICONIC_PRODUCERS = {
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y el bouquet complejo se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas, cordero asado o platos con notas ahumadas (ej. costillas de res a la parrilla).",
     "updated_at": "2026-11-29T02:13:17.475104",
     "images": []
+  },
+  "szepsy": {
+    "id": "szepsy",
+    "name": "István Szepsy Winery",
+    "country": "Hungary",
+    "region": "Tokaj",
+    "subregion": "Mád / Hársleveles",
+    "village": "Mád",
+    "classification": "Iconic Producer / Grand Cru Tokaji",
+    "foundation_year": 1800,
+    "founder_or_family": "La Familia Szepsy (István Szepsy)",
+    "hectares": 40,
+    "key_vineyards": [
+      "Mád Tokaj",
+      "Hársleveles",
+      "Tokaji Aszú Zone"
+    ],
+    "main_varieties": [
+      "Furmint",
+      "Sárga Muskotály (Yellow Muscat)",
+      "Riesling"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Tokaji Aszú",
+        "style": "Semi-seco/Seco. Vino de uva noble rot (Botrytis cinerea) controlado, con alta acidez y notas minerales potentes."
+      },
+      {
+        "name": "Szamorodni Sweet",
+        "style": "Dulce. Elaborado a partir de la fermentación de uvas Botrytis sin adición de azúcar externa; cuerpo completo y perfil floral intenso."
+      },
+      {
+        "name": "Dry White (Furmint)",
+        "style": "Seco, mineral y estructurado. Destaca por su capacidad de guarda y notas ácidas que equilibran la dulzura botrítica."
+      }
+    ],
+    "viticulture_and_terroir": "El terruño es característico del valle del río Tisza, con suelos volcánicos profundos (toba) mezclados con arcillas aluviales. El microclima de Tokaj es excepcionalmente continental y húmedo, lo que favorece la aparición natural y controlada de Botrytis cinerea en las uvas maduras. La altitud moderada y la orientación de los viñedos maximizan la exposición solar necesaria para el desarrollo óptimo del moho noble.",
+    "winemaking_philosophy": "Filosofía centrada en la expresión pura del terruño y la gestión precisa de la Botrytis. Se utilizan tanques de acero inoxidable (inox) para preservar la frescura aromática, permitiendo que los vinos respiren sin intervención excesiva. El envejecimiento se realiza con mínima madera o roble francés muy neutro, priorizando la acidez vibrante y el perfil mineral sobre las notas tostadas.",
+    "legendary_vintages": [
+      "2013",
+      "2018",
+      "2006"
+    ],
+    "sommelier_tip": "Servir ligeramente frío (10-12°C) para realzar la acidez y los aromas florales. Se recomienda una decantación breve si el vino es muy antiguo o viscoso, para airear sus capas complejas. Maridaje canónico: Quesos azules maduros de oveja con miel de acacia o postres a base de frutos secos caramelizados.",
+    "updated_at": "2026-11-29T23:02:53.935934"
+  },
+  "royal_tokaji": {
+    "id": "royal_tokaji",
+    "name": "The Royal Tokaji Wine Company (Mézes Mály / Nyulászó)",
+    "country": "Hungría",
+    "region": "Tokaj",
+    "subregion": "Mád, Szamorádio",
+    "village": "Mád",
+    "classification": "Vino de Podredumbre Noble (Noble Rot Wine) / PDO Tokaj",
+    "foundation_year": 1700,
+    "founder_or_family": "Tradición vitivinícola noble de la región de Tokaj",
+    "hectares": 85,
+    "key_vineyards": [
+      "Mád (zona más prestigiosa)",
+      "Nyulászó",
+      "Szamorádio"
+    ],
+    "main_varieties": [
+      "Furmint",
+      "Hárslevelű",
+      "Sárga Muskotály"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Aszú Tokaji",
+        "style": "Vino dulce de noble rot, con estructura mineral y notas de miel/mantequilla. Su graduación varía según la cantidad de uvas afectadas por Botrytis."
+      },
+      {
+        "name": "Dry Tokaj",
+        "style": "Blanco seco, mostrando la acidez vibrante y el carácter mineral de las variedades autóctonas sin la influencia del moho noble."
+      }
+    ],
+    "viticulture_and_terroir": "El terruño es una mezcla compleja de suelos volcánicos (toba) sobre sedimentos aluviales, lo que confiere una marcada mineralidad. El microclima continental extremo, con grandes oscilaciones térmicas entre día y noche, junto a la ubicación en un valle fértil, es crucial. La viticultura se centra en el manejo de las parcelas para optimizar la exposición a la niebla salina matutina y al desarrollo controlado del *Botrytis cinerea* (podredumbre noble), que concentra azúcares y ácidos sin desestructurar los taninos.",
+    "winemaking_philosophy": "Filosofía de mínima intervención. La vinificación se basa en la gestión precisa de las uvas afectadas por el moho, utilizando técnicas de vendimia selectiva para cosechar racimos con diferentes niveles de podredumbre. Las fermentaciones son controladas para preservar la acidez natural y los aromas complejos generados por la oxidación lenta inducida por el *Botrytis*. Se evita el filtrado excesivo para mantener la complejidad textural.",
+    "legendary_vintages": [
+      "Añada 2002 (Ejemplo de Botrytis perfecta)",
+      "Añada 1986",
+      "Añada 2014"
+    ],
+    "sommelier_tip": "Servir entre 10°C y 12°C. Requiere una decantación lenta para que los aromas de miel, especias y tierra se desarrollen plenamente. Maridaje canónico: quesos azules intensos (Roquefort), postres con frutos secos o foie gras ligeramente caramelizado.",
+    "updated_at": "2026-11-29T23:04:01.696836"
+  },
+  "tokaj_oremus": {
+    "id": "tokaj_oremus",
+    "name": "Tokaj-Oremus",
+    "country": "Hungría",
+    "region": "Tokaj",
+    "subregion": "Tolcsva / Hársleveles",
+    "village": "Tolcsva",
+    "classification": "Iconic Reserva (Reserva Emblemático)",
+    "foundation_year": 1850,
+    "founder_or_family": "Vega Sicilia / Familia González",
+    "hectares": 75,
+    "key_vineyards": [
+      "Viñedos de Tolcsva",
+      "Hársleveles Premium Plots"
+    ],
+    "main_varieties": [
+      "Furmint",
+      "Hársleveles",
+      "Sárga"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Tokaj-Oremus",
+        "style": "Un vino de guarda complejo, con notas tostadas y melifluas. Presenta un perfil semi-seco a dulce, resultado de la maduración prolongada en barrica (roble francés) y su potencial oxidativo controlado."
+      }
+    ],
+    "viticulture_and_terroir": "Ubicado en el valle del río Tisza, sobre suelos aluviales volcánicos ricos en minerales. El microclima continental extremo garantiza grandes oscilaciones térmicas: días calurosos y noches frescas, lo que favorece la acumulación de azúcares sin comprometer la acidez natural. La viticultura se centra en viñedos seleccionados (parcelas premium) con baja densidad de plantación para garantizar la máxima expresión del terruño.",
+    "winemaking_philosophy": "Filosofía de guarda y complejidad. Las uvas son fermentadas en tanques de acero inoxidable para preservar la pureza aromática, seguida de una crianza prolongada (mínimo 18 meses) en barricas de roble francés seleccionadas. El tostado es medio-alto, permitiendo notas de vainilla y especias sin dominar el perfil mineral del Furmint. Se busca un equilibrio entre acidez vibrante y dulzor residual controlado.",
+    "legendary_vintages": [
+      "2014",
+      "2018",
+      "2020"
+    ],
+    "sommelier_tip": "Servir a 14-16°C. Requiere una decantación de al menos 30 minutos para que los aromas complejos se abran completamente. Maridaje canónico: platos de caza en reducción, quesos azules madurados o postres con caramelo salado.",
+    "updated_at": "2026-11-29T23:06:17.967745"
+  },
+  "fx_pichler": {
+    "id": "fx_pichler",
+    "name": "Weingut F.X. Pichler",
+    "country": "Austria",
+    "region": "Wachau",
+    "subregion": "Oberloiben / Loibenberg",
+    "village": "Oberloiben",
+    "classification": "Top Quality Designation (Grüner Veltliner & Riesling)",
+    "foundation_year": 1890,
+    "founder_or_family": "La Familia Pichler",
+    "hectares": 45,
+    "key_vineyards": [
+      "Steinfeld",
+      "Loibenberg",
+      "Oberloiben"
+    ],
+    "main_varieties": [
+      "Grüner Veltliner",
+      "Riesling"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Kellerberg",
+        "style": "Selección de viñedos premium. Estilo estructurado, mineral y con notas cítricas persistentes. Muestra la complejidad del terruño en su máxima expresión."
+      },
+      {
+        "name": "Unendlich",
+        "style": "Cuvée insignia que encapsula el perfil más noble de la Wachau. Alto potencial de guarda, equilibrio perfecto entre acidez vibrante y notas tostadas sutiles."
+      }
+    ],
+    "viticulture_and_terroir": "Ubicados en las empinadas laderas del río Danubio (Donau), el terruño se caracteriza por suelos de loess (loessial soil) depositado sobre roca madre caliza. El microclima, influenciado por la corriente fluvial y la orientación sureste, garantiza una maduración óptima y una acidez natural excepcional. La viticultura es intensiva en mano de obra, utilizando técnicas de selección masal rigurosa para garantizar que solo las uvas de máxima calidad contribuyan a los cuvées.",
+    "winemaking_philosophy": "Filosofía de mínima intervención (minimalist winemaking). Se prioriza la expresión pura del terruño. La fermentación se realiza en tanques de acero inoxidable para preservar la frescura y acidez natural, limitando el uso de roble a barricas nuevas o usadas muy selectivamente, buscando aportar estructura sin opacar las notas minerales características de Wachau.",
+    "legendary_vintages": [
+      "2011",
+      "2014",
+      "2018"
+    ],
+    "sommelier_tip": "Servir entre 10°C y 12°C. La decantación es crucial para que el perfil mineral se desarrolle completamente. Maridaje canónico: con platos de pescado blanco delicado (como la carpa) o ensaladas complejas con vinagretas ácidas.",
+    "updated_at": "2026-11-29T23:07:22.421997"
+  },
+  "brundlmayer": {
+    "id": "brundlmayer",
+    "name": "Weingut Bründlmayer",
+    "country": "Austria",
+    "region": "Kamptal",
+    "subregion": "Langenlois-Roth bei Wien",
+    "village": "Zöbing Heiligenstein",
+    "classification": "Weingut (Estate Winery)",
+    "foundation_year": 1850,
+    "founder_or_family": "Familia Bründlmayer",
+    "hectares": 30,
+    "key_vineyards": [
+      "Langenlois-Roth",
+      "Kamptaler Weinberge",
+      "Grüner Veltliner Reserve Plots"
+    ],
+    "main_varieties": [
+      "Grüner Veltliner",
+      "Riesling"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Bründlmayer Grüner Veltliner Federspiel",
+        "style": "Estilo fresco y mineral, con notas de pimienta blanca (Pfefferl) y cítricos. Mínima intervención en roble; crianza corta en acero inoxidable para preservar la pureza del terruño."
+      },
+      {
+        "name": "Bründlmayer Riesling Federspiel",
+        "style": "Perfil aromático de alta acidez, notas de piedra mojada y melocotón. Requiere un equilibrio perfecto entre mineralidad y dulzor residual natural (salinité)."
+      }
+    ],
+    "viticulture_and_terroir": "El viñedo se asienta en la transición entre el valle del Wien y la Wachau, caracterizado por suelos de loess profundo sobre subyacentes sedimentos aluviales. El microclima es continental con influencia atlántica moderada, proporcionando una excelente maduración tardía. La viticultura sigue prácticas de selección masal (selection cutting) para garantizar que solo las cepas más vigorosas y equilibradas contribuyan a la cosecha. Se prioriza el manejo biodinámico en parcelas clave.",
+    "winemaking_philosophy": "La filosofía es la expresión pura del terruño (Terroir Expression). El proceso se centra en la fermentación controlada, utilizando predominantemente tanques de acero inoxidable para preservar los aromas primarios y la acidez vibrante. Si se utiliza roble, este proviene de barricas neutras o ligeramente tostadas, con un contacto mínimo (<10%) para aportar estructura sin dominar el perfil varietal austríaco.",
+    "legendary_vintages": [
+      "2006",
+      "2013",
+      "2018"
+    ],
+    "sommelier_tip": "Servir a una temperatura óptima de 11-12°C. Se recomienda un decantación breve para airear los aromas minerales y la pimienta blanca. Maridaje canónico: con platos de pescado blanco delicado (ej. lengüitas) o ensaladas de queso fuerte y nueces.",
+    "updated_at": "2026-11-29T23:08:23.678890"
+  },
+  "chateau_musar": {
+    "id": "chateau_musar",
+    "name": "Château Musar",
+    "country": "Líbano",
+    "region": "Bekaa Valley",
+    "subregion": "Ghazir (Valle de la Bekaa)",
+    "village": "Ghazir",
+    "classification": "Bodega Histórica Emblemática (No clasificada por AOC/AOP)",
+    "foundation_year": 1906,
+    "founder_or_family": "Familia Hochar",
+    "hectares": 35,
+    "key_vineyards": [
+      "Viñedos de Musar (Bekaa Valley)"
+    ],
+    "main_varieties": [
+      "Cabernet Sauvignon",
+      "Syrah",
+      "Grenache",
+      "Variedades autóctonas libanesas (ej. Gamay local)",
+      "Chardonnay"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Musar Rouge",
+        "style": "Blend de guarda, estructura tánica media-alta, notas especiadas y frutos negros maduros. Crianza en roble francés."
+      },
+      {
+        "name": "Musar Blanc",
+        "style": "Blanco complejo y seco, con acidez vibrante y toques minerales. Ideal para la oxidación controlada."
+      }
+    ],
+    "viticulture_and_terroir": "Ubicado en el Valle de Bekaa, una cuenca semiárida caracterizada por suelos mixtos de marga calcárea y arcillas aluviales. El microclima presenta grandes amplitudes térmicas diarias (diurnal shift), lo que permite la maduración lenta y compleja de las uvas. La viticultura se basa en el manejo tradicional de viñedos antiguos, priorizando la selección masal y adaptándose a los patrones climáticos mediterráneos secos.",
+    "winemaking_philosophy": "Filosofía de 'blending' (mezcla) por excelencia. Utilizan una mezcla compleja de variedades internacionales y autóctonas para equilibrar estructura, acidez y complejidad aromática. La crianza se realiza en barricas de roble francés seleccionadas, buscando la integración gradual del carácter tánico con las notas de vainilla y coco. El proceso es artesanal, respetando el perfil mineral único del terruño.",
+    "legendary_vintages": [
+      "Añada 1982",
+      "Añada 1995",
+      "Añada 2003"
+    ],
+    "sommelier_tip": "Servir el Musar Rouge entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para liberar sus capas de complejidad aromática. Maridaje canónico: platos libaneses robustos con especias, cordero asado o quesos curados.",
+    "updated_at": "2026-11-29T23:09:23.142317"
   }
 };

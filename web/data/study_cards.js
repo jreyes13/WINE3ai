@@ -1,10 +1,3 @@
-// WINE³ai — Banco Canónico de Fichas de Examen & Cata Deductiva
-// Estructurado estrictamente bajo los 3 grandes cánones internacionales:
-// 1. WSET 3 (Wine & Spirit Education Trust)
-// 2. CMS (Court of Master Sommeliers)
-// 3. ASI (Association de la Sommellerie Internationale)
-// Fuentes y Bibliografía: Jamie Goode, Pascaline Lepeltier, Hugh Johnson & Jancis Robinson, VIVC
-
 window.STUDY_CARDS = [
   {
     "id": "card_wset_factors",
@@ -9511,6 +9504,114 @@ window.STUDY_CARDS = [
     "difficulty": "master",
     "question": "¿Por qué es crucial para The Sadie Family Wines mantener una gestión de baja densidad en viñedos como Columella o Palladius, y cómo afecta esto al perfil final del vino?",
     "answer": "La baja densidad asegura que cada cepa compita por recursos limitados, forzando la maduración lenta y concentrada. Esto resulta en vinos con mayor complejidad aromática, taninos más refinados y una expresión de terruño más pura.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_szepsy_223",
+    "category": "iconic_producers",
+    "topic": "Szepsy (István Szepsy - Úrágya / Szent Tamás)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial del microclima de Tokaj que permite la formación controlada de Botrytis cinerea, y qué efecto tiene este moho en las uvas?",
+    "answer": "El clima continental húmedo favorece la infección por Botrytis. El moho no solo concentra azúcares (elevando el potencial alcohólico), sino que también genera ácidos orgánicos y compuestos fenólicos complejos, aportando notas de higo, miel y especias.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_szepsy_224",
+    "category": "iconic_producers",
+    "topic": "Szepsy (István Szepsy - Úrágya / Szent Tamás)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística entre un 'Tokaji Aszú' clásico y el 'Szamorodni Sweet', a pesar de que ambos provienen de uvas Botrytis?",
+    "answer": "El Tokaji Aszú se enfoca en la expresión botrítica con una estructura ácida notable (a menudo semi-seco), mientras que el Szamorodni Sweet es un vino más dulce y redondo, donde la fermentación ocurre sin adición de azúcar externa, resultando en mayor cuerpo y notas florales intensas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_royal_tokaji_225",
+    "category": "iconic_producers",
+    "topic": "The Royal Tokaji Wine Company (Mézes Mály / Nyulászó)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el papel crucial del *Botrytis cinerea* en la elaboración de los vinos Tokaji Aszú, y cómo afecta esto a su perfil organoléptico?",
+    "answer": "El Botrytis no es un defecto, sino un proceso biológico deseado. Al penetrar las uvas, provoca una deshidratación controlada que concentra azúcares (elevando el potencial alcohólico) y ácidos orgánicos, mientras que la oxidación parcial genera compuestos de sabor complejos como miel, caramelo y notas terrosas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_royal_tokaji_226",
+    "category": "iconic_producers",
+    "topic": "The Royal Tokaji Wine Company (Mézes Mály / Nyulászó)",
+    "difficulty": "master",
+    "question": "¿Qué diferencia fundamental existe en el perfil mineral y varietal entre un 'Dry Tokaj' y un 'Aszú Tokaji', a pesar de provenir del mismo terruño?",
+    "answer": "El Dry Tokaj enfatiza la acidez vibrante, la estructura ácida y las notas minerales puras (típicas de Furmint), reflejando el carácter fresco de la uva. El Aszú, por otro lado, prioriza la dulzura compleja, la textura untuosa y los aromas terciarios generados por la concentración del moho noble.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tokaj_oremus_227",
+    "category": "iconic_producers",
+    "topic": "Tokaj-Oremus (Bodegas Vega Sicilia)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto del suelo aluvial volcánico y la ubicación ribereña (Tisza) en el perfil mineral y estructural del Tokaj-Oremus, diferenciándolo de los vinos de otras regiones húngaras?",
+    "answer": "El suelo volcánico aporta una marcada mineralidad salina que se integra con la acidez natural. La proximidad al río Tisza modera las temperaturas extremas, permitiendo una maduración lenta y compleja, lo cual es crucial para el desarrollo del Furmint.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_tokaj_oremus_228",
+    "category": "iconic_producers",
+    "topic": "Tokaj-Oremus (Bodegas Vega Sicilia)",
+    "difficulty": "advanced",
+    "question": "¿Cómo afecta la composición varietal (Furmint/Hársleveles) y el proceso de crianza en roble francés al perfil aromático del Oremus, comparándolo con un Aszú tradicionalmente seco?",
+    "answer": "Mientras que un Aszú clásico se enfoca en la dulzura natural y acidez vibrante (perfil más directo), el Oremus añade capas de complejidad gracias a la crianza prolongada. El roble aporta notas tostadas, especiadas y vainillinas, elevando el perfil aromático hacia una guarda más estructurada y meliflua.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_fx_pichler_229",
+    "category": "iconic_producers",
+    "topic": "Weingut F.X. Pichler (Kellerberg / Unendlich)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la importancia geológica del suelo loess en los vinos de Wachau, y cómo afecta esto al perfil ácido de Grüner Veltliner?",
+    "answer": "El loess (loessial soil) retiene excepcionalmente bien el agua y aporta una mineralidad distintiva. Esto permite que las vides desarrollen un equilibrio óptimo entre acidez vibrante y estructura tánica moderada, característico del estilo Wachau.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_fx_pichler_230",
+    "category": "iconic_producers",
+    "topic": "Weingut F.X. Pichler (Kellerberg / Unendlich)",
+    "difficulty": "master",
+    "question": "¿Cuál es la principal diferencia estilística que el productor F.X. Pichler busca preservar al utilizar acero inoxidable en lugar de madera, especialmente en sus cuvées premium?",
+    "answer": "Buscan preservar la frescura (freshness) y la acidez natural del vino. El uso limitado de roble evita la dominancia de notas especiadas o tostadas excesivas, permitiendo que el perfil mineral y las características cítricas propias del terruño sean los protagonistas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_brundlmayer_231",
+    "category": "iconic_producers",
+    "topic": "Weingut Bründlmayer (Zöbing Heiligenstein)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el componente aromático distintivo que caracteriza al Grüner Veltliner en la región de Kamptal, y qué indica su presencia?",
+    "answer": "La 'Pfefferl' (pimienta blanca). Indica un equilibrio entre acidez vibrante, notas cítricas y una estructura vegetal característica del terruño loess.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_brundlmayer_232",
+    "category": "iconic_producers",
+    "topic": "Weingut Bründlmayer (Zöbing Heiligenstein)",
+    "difficulty": "master",
+    "question": "En comparación con los Rieslings de la Wachau, ¿qué factor geográfico o edáfico permite a Bründlmayer desarrollar un perfil más mineral y menos dulce en sus cuvées? ",
+    "answer": "La influencia del loess profundo y el microclima específico de Kamptal, que favorece una maduración lenta pero ácida, manteniendo la acidez natural (salinité) incluso en añadas cálidas.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_musar_233",
+    "category": "iconic_producers",
+    "topic": "Château Musar (Gaston Hochar)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el factor climático más determinante en la calidad del vino de Bekaa Valley y cómo afecta a la maduración de las uvas?",
+    "answer": "La gran amplitud térmica diaria (diurnal shift). Las altas temperaturas diurnas promueven la madurez fenólica, mientras que las noches frescas preservan la acidez natural, resultando en vinos con estructura tánica equilibrada y frescura persistente.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_chateau_musar_234",
+    "category": "iconic_producers",
+    "topic": "Château Musar (Gaston Hochar)",
+    "difficulty": "master",
+    "question": "¿Por qué el Château Musar es considerado un maestro del 'blending' (mezcla) en comparación con bodegas que enfatizan la pureza varietal?",
+    "answer": "Debido a su necesidad histórica de equilibrar las condiciones climáticas variables y la diversidad genética local. El blending les permite mitigar los excesos de una variedad o añada específica, creando un perfil armónico y complejo que define el carácter único del valle.",
     "source": "WINE³ai Hall of Fame Canon"
   }
 ];
