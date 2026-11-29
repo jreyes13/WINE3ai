@@ -49,49 +49,31 @@
     </div>
   </header>
 
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-8 space-y-8">
-    <!-- Hero Banner -->
-    <section class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-amber-950/35 via-[#181410] to-[#12141c] border border-amber-500/30 shadow-2xl">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div class="space-y-2 max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-mono">
-            <span>👑</span> <span id="i-badge">Hall of Fame Vitivinícola · WINEp3dIA</span>
-          </div>
-          <h1 id="i-title" class="text-2xl sm:text-4xl font-bold font-serif-wine text-white tracking-wide">
-            Vinos &amp; Productores <span class="text-amber-400">Míticos</span>
-          </h1>
-          <p id="i-desc" class="text-sm text-slate-300 leading-relaxed">
-            Directorio visual de las grandes bodegas históricas, pagos legendarios y cuvées de culto del mundo, con su etiqueta heráldica, silueta de botella y ficha técnica de sumillería.
-          </p>
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-8 space-y-6">
+    <!-- Unified Hero + Filters + Map Box -->
+    <section class="p-5 sm:p-7 rounded-3xl bg-gradient-to-r from-amber-950/35 via-[#181410] to-[#12141c] border border-amber-500/30 shadow-2xl space-y-5">
+      <div class="space-y-2 max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-mono">
+          <span>👑</span> <span id="i-badge">Hall of Fame Vitivinícola · WINEp3dIA</span>
         </div>
-
-        <div class="flex items-center gap-3 shrink-0 font-mono">
-          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center min-w-[95px]">
-            <div class="text-2xl font-bold text-amber-300" id="i-stat-total">0</div>
-            <div class="text-[10px] text-slate-400 uppercase mt-0.5" id="i-lbl-estates">Bodegas</div>
-          </div>
-          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center min-w-[95px]">
-            <div class="text-2xl font-bold text-emerald-300" id="i-stat-countries">0</div>
-            <div class="text-[10px] text-slate-400 uppercase mt-0.5" id="i-lbl-countries">Países</div>
-          </div>
-          <a href="winepedia.html#vinos-miticos" class="px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs text-amber-300 font-bold transition-all">
-            🗺️ <span id="i-btn-map">Ver Mapa</span>
-          </a>
-        </div>
+        <h1 id="i-title" class="text-2xl sm:text-4xl font-bold font-serif-wine text-white tracking-wide">
+          Vinos &amp; Productores <span class="text-amber-400">Míticos</span>
+        </h1>
+        <p id="i-desc" class="text-sm text-slate-300 leading-relaxed">
+          Directorio visual de las grandes bodegas históricas, pagos legendarios y cuvées de culto del mundo, con su etiqueta heráldica, silueta de botella y ficha técnica de sumillería.
+        </p>
       </div>
-    </section>
 
-    <!-- Filters Bar -->
-    <section class="p-4 sm:p-5 rounded-2xl bg-[#12141c] border border-white/10 space-y-4">
-      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+      <!-- Filters Bar -->
+      <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
         <div id="i-country-pills" class="flex flex-wrap gap-2 text-xs font-mono"></div>
-        <input type="text" id="i-search" oninput="currentPage=1; renderGrid(true)" placeholder="Buscar bodega, cuvée (Sassicaia), DO..." class="px-3.5 py-2 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 w-full md:w-72">
+        <input type="text" id="i-search" oninput="currentPage=1; renderGrid(true)" placeholder="Buscar bodega, cuvée (Sassicaia), DO..." class="px-3.5 py-2 rounded-xl bg-black/60 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 w-full md:w-72 shrink-0">
       </div>
-    </section>
 
-    <!-- Interactive World Map -->
-    <section class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-[#090b10]">
-      <div id="i-map" style="height: 360px; width: 100%; z-index: 1;"></div>
+      <!-- Interactive World Map inside the Box -->
+      <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl bg-[#090b10]">
+        <div id="i-map" style="height: 360px; width: 100%; z-index: 1;"></div>
+      </div>
     </section>
 
     <!-- Cards Grid (12 per page) -->
@@ -274,8 +256,6 @@
     function buildPills() {
       const counts = {};
       ALL_PRODUCERS.forEach(p => { const c = normCountry(p.country); counts[c] = (counts[c] || 0) + 1; });
-      document.getElementById('i-stat-total').textContent = ALL_PRODUCERS.length;
-      document.getElementById('i-stat-countries').textContent = Object.keys(counts).length;
 
       const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
       const el = document.getElementById('i-country-pills');
@@ -387,9 +367,6 @@
       document.getElementById('i-desc').textContent = isEn
         ? 'Visual directory of the world’s historic estates, legendary vineyards, and cult cuvées, featuring heraldic cellar labels, bottle silhouettes, and sommelier profiles.'
         : 'Directorio visual de las grandes bodegas históricas, pagos legendarios y cuvées de culto del mundo, con su etiqueta heráldica, silueta de botella y ficha técnica de sumillería.';
-      document.getElementById('i-lbl-estates').textContent = isEn ? 'Wineries' : 'Bodegas';
-      document.getElementById('i-lbl-countries').textContent = isEn ? 'Countries' : 'Países';
-      document.getElementById('i-btn-map').textContent = isEn ? 'View Map' : 'Ver Mapa';
       document.getElementById('i-search').placeholder = isEn ? 'Search winery, cuvée (Sassicaia), DO...' : 'Buscar bodega, cuvée (Sassicaia), DO...';
       document.getElementById('i-prev').textContent = isEn ? '← Previous' : '← Anterior';
       document.getElementById('i-next').textContent = isEn ? 'Next →' : 'Siguiente →';
