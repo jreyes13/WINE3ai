@@ -1373,7 +1373,8 @@
   <script src="data/iconic_producers.js"></script>
   <script>
     (function() {
-      const list = Array.isArray(window.ICONIC_PRODUCERS) ? window.ICONIC_PRODUCERS : [];
+      const rawIconic = window.ICONIC_PRODUCERS;
+      const list = Array.isArray(rawIconic) ? rawIconic : (rawIconic && typeof rawIconic === 'object' ? Object.values(rawIconic) : []);
       const badge = document.getElementById('iconic-count-badge');
       const grid = document.getElementById('iconic-producers-grid');
       const input = document.getElementById('iconic-search');
