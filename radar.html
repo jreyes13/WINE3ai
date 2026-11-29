@@ -127,6 +127,13 @@
     <section id="wines-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
       <div class="col-span-full text-center py-12 text-slate-400 font-mono text-sm">Cargando referencias...</div>
     </section>
+
+    <!-- Pagination -->
+    <div class="flex items-center justify-between pt-2 text-xs font-mono text-slate-400">
+      <button id="radar-prev" onclick="changePage(-1)" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">← Anterior</button>
+      <span id="radar-page-info">Página 1</span>
+      <button id="radar-next" onclick="changePage(1)" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">Siguiente →</button>
+    </div>
   </main>
 
   <footer class="border-t border-white/10 py-6 text-center text-xs font-mono text-slate-500">
@@ -137,6 +144,14 @@
   <script>
     const ALL_WINES = Array.isArray(window.ESQUIRE_DRINKS_WINES) ? window.ESQUIRE_DRINKS_WINES : [];
     let activeCategory = 'ALL';
+    let currentPage = 1;
+    const PAGE_SIZE = 12;
+
+    function changePage(delta) {
+      currentPage += delta;
+      renderGrid();
+      window.scrollTo({ top: 260, behavior: 'smooth' });
+    }
 
     function init() {
       document.getElementById('stat-total-wines').textContent = ALL_WINES.length;
@@ -202,12 +217,21 @@
 
       document.getElementById('stat-filtered').textContent = filtered.length;
 
-      if (!filtered.length) {
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+      const pageItems = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+
+      document.getElementById('radar-page-info').textContent = `Página ${currentPage} de ${totalPages} (${filtered.length} vinos)`;
+      document.getElementById('radar-prev').disabled = currentPage <= 1;
+      document.getElementById('radar-next').disabled = currentPage >= totalPages;
+
+      if (!pageItems.length) {
         grid.innerHTML = '<div class="col-span-full p-10 rounded-3xl bg-[#12141c] border border-white/10 text-center text-slate-400 font-mono text-sm">No hay referencias que coincidan con los filtros actuales.</div>';
         return;
       }
 
-      grid.innerHTML = filtered.map(w => {
+      grid.innerHTML = pageItems.map(w => {
         const grapes = Array.isArray(w.grapes) && w.grapes.length ? w.grapes.filter(g => g && g.toLowerCase() !== 'no especificado').join(', ') : '';
         const price = (w.price_approx && w.price_approx.toLowerCase() !== 'no especificado') ? w.price_approx : '';
         const dateShort = (w.date || '').replace(/\s*\([^)]*\)\s*/g, '').slice(0, 16);

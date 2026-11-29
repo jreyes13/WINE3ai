@@ -46,6 +46,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
   <style>
     body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0d13; color: #e2e8f0; }
@@ -359,7 +361,7 @@
     <!-- VINOS MÍTICOS (HALL OF FAME) + HOMENAJE APARTE A SANTI RIVAS -->
     <!-- ============================================================ -->
     <section id="vinos-miticos" class="py-14 border-t border-white/10 bg-[#0d1018]">
-      <div class="max-w-7xl mx-auto px-6 space-y-10">
+      <div class="max-w-7xl mx-auto px-6 space-y-6">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono mb-3">
@@ -369,18 +371,34 @@
               Vinos &amp; Productores Míticos
             </h2>
             <p class="text-sm text-slate-400 mt-1 max-w-2xl">
-              Bodegas históricas, grandes pagos y cuvées de culto mundiales integrados dentro de WINEp3dIA (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">0</span> productores catalogados).
+              Mapa interactivo y directorio paginado de bodegas históricas, grandes pagos y cuvées de culto (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">0</span> productores catalogados).
             </p>
           </div>
           <input type="text" id="iconic-search" placeholder="Filtrar productor, región o cuvée..." class="px-4 py-2.5 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 w-full md:w-72">
         </div>
 
-        <div id="iconic-producers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-h-[540px] overflow-y-auto pr-1">
+        <!-- Country Pills -->
+        <div id="iconic-country-pills" class="flex flex-wrap gap-2 text-xs font-mono"></div>
+
+        <!-- Interactive World Map of Iconic Producers -->
+        <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-[#090b10]">
+          <div id="iconic-map" style="height: 380px; width: 100%; z-index: 1;"></div>
+        </div>
+
+        <!-- Paginated Grid (9 per page) -->
+        <div id="iconic-producers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <!-- Populated from data/iconic_producers.js -->
         </div>
 
+        <!-- Pagination Controls -->
+        <div id="iconic-pagination" class="flex items-center justify-between pt-2 text-xs font-mono text-slate-400">
+          <button id="iconic-prev-btn" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">← Anterior</button>
+          <span id="iconic-page-info">Página 1</span>
+          <button id="iconic-next-btn" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">Siguiente →</button>
+        </div>
+
         <!-- Apartado Aparte: Homenaje a Santi Rivas -->
-        <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-pink-950/35 via-[#18121f] to-[#12141c] border border-pink-500/30 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="mt-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-pink-950/35 via-[#18121f] to-[#12141c] border border-pink-500/30 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div class="space-y-2 max-w-3xl">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-mono">
               <span>🔥</span> <span>Colección Aparte · Homenaje</span>
@@ -398,6 +416,20 @@
         </div>
       </div>
     </section>
+
+    <!-- Iconic Producer Detail Modal -->
+    <div id="iconic-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
+      <div class="bg-[#12141c] border border-white/15 rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col p-6 shadow-2xl relative space-y-4">
+        <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3">
+          <div>
+            <div id="im-meta" class="text-[11px] font-mono text-amber-400 mb-1"></div>
+            <h3 id="im-title" class="text-xl sm:text-2xl font-bold font-serif-wine text-white"></h3>
+          </div>
+          <button onclick="document.getElementById('iconic-modal').classList.add('hidden')" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-sm shrink-0">✕</button>
+        </div>
+        <div id="im-body" class="overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed pr-1"></div>
+      </div>
+    </div>
   </main>
 
   <!-- ============================================================ -->
@@ -1378,42 +1410,196 @@
       const badge = document.getElementById('iconic-count-badge');
       const grid = document.getElementById('iconic-producers-grid');
       const input = document.getElementById('iconic-search');
+      const pillsEl = document.getElementById('iconic-country-pills');
+      const prevBtn = document.getElementById('iconic-prev-btn');
+      const nextBtn = document.getElementById('iconic-next-btn');
+      const pageInfo = document.getElementById('iconic-page-info');
       if (badge) badge.textContent = list.length;
+
+      let activeCountry = 'ALL';
+      let currentPage = 1;
+      const PAGE_SIZE = 9;
+      let map = null;
+      let markersLayer = null;
+
+      const REGION_COORDS = {
+        'ribera del duero': [41.65, -3.95], 'rioja': [42.54, -2.65], 'priorat': [41.20, 0.77],
+        'montsant': [41.17, 0.80], 'penedès': [41.42, 1.78], 'jerez': [36.73, -6.14],
+        'manzanilla': [36.78, -6.35], 'bierzo': [42.58, -6.78], 'valdeorras': [42.40, -7.11],
+        'rías baixas': [42.50, -8.78], 'toro': [41.52, -5.39], 'pauillac': [45.20, -0.75],
+        'margaux': [45.04, -0.67], 'saint-julien': [45.14, -0.74], 'saint-estèphe': [45.26, -0.77],
+        'pomerol': [44.93, -0.20], 'saint-émilion': [44.89, -0.15], 'sauternes': [44.53, -0.34],
+        'graves': [44.76, -0.58], 'bordeaux': [44.92, -0.55], 'bourgogne': [47.12, 4.91],
+        'chablis': [47.81, 3.80], 'champagne': [49.04, 3.96], 'rhône': [44.50, 4.82],
+        'loire': [47.33, 0.90], 'alsace': [48.16, 7.31], 'jura': [46.78, 5.65],
+        'piemonte': [44.61, 7.94], 'toscana': [43.25, 11.15], 'veneto': [45.54, 10.90],
+        'sicilia': [37.75, 15.00], 'napa': [38.45, -122.38], 'sonoma': [38.40, -122.72],
+        'california': [38.30, -122.30], 'oregon': [45.25, -123.08], 'washington': [46.25, -119.35],
+        'mendoza': [-33.30, -69.10], 'maipo': [-33.65, -70.65], 'chile': [-34.15, -70.85],
+        'australia': [-34.55, 138.95], 'douro': [41.18, -7.54], 'portugal': [41.15, -7.80],
+        'mosel': [49.95, 7.05], 'alemania': [49.95, 7.95], 'marlborough': [-41.52, 173.95],
+        'nueva zelanda': [-41.50, 173.90], 'sudáfrica': [-33.93, 18.86]
+      };
+      const COUNTRY_COORDS = {
+        'españa': [40.4, -3.7], 'francia': [46.6, 2.2], 'france': [46.6, 2.2],
+        'italia': [43.5, 11.5], 'estados unidos': [38.4, -122.4], 'australia': [-34.5, 138.9],
+        'argentina': [-33.3, -69.1], 'chile': [-33.7, -70.7], 'portugal': [41.2, -7.5],
+        'alemania': [49.9, 7.5], 'nueva zelanda': [-41.5, 173.9], 'sudáfrica': [-33.9, 18.8]
+      };
+
+      function getCoords(p, idx) {
+        const text = ((p.region || '') + ' ' + (p.subregion || '') + ' ' + (p.village || '')).toLowerCase();
+        let base = null;
+        for (const [k, c] of Object.entries(REGION_COORDS)) {
+          if (text.includes(k)) { base = c; break; }
+        }
+        if (!base) {
+          const ck = (p.country || '').toLowerCase().trim();
+          base = COUNTRY_COORDS[ck] || [20, 0];
+        }
+        const angle = (idx * 137.5) * Math.PI / 180;
+        const r = 0.08 + (idx % 5) * 0.04;
+        return [base[0] + Math.sin(angle) * r, base[1] + Math.cos(angle) * r];
+      }
 
       function esc(s) {
         return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       }
 
-      function renderIconic() {
+      function normCountry(c) {
+        if (!c) return 'Otros';
+        return c.trim() === 'France' ? 'Francia' : c.trim();
+      }
+
+      window.openIconicModal = function(pid) {
+        const p = list.find(x => x.id === pid);
+        if (!p) return;
+        document.getElementById('im-meta').textContent = `${p.country || ''} · ${p.region || ''}${p.village ? ' (' + p.village + ')' : ''}${p.foundation_year ? ' · Fundada en ' + p.foundation_year : ''}`;
+        document.getElementById('im-title').textContent = p.name;
+        const cuveesHtml = (p.flagship_cuvees || []).map(c => `
+          <div class="p-3 rounded-xl bg-black/40 border border-white/10">
+            <div class="font-bold text-amber-300 font-mono text-xs">${esc(c.name || c)}${c.style ? ' · ' + esc(c.style) : ''}</div>
+            ${c.legendary_vintages ? `<div class="text-[11px] text-slate-400 mt-1">Añadas míticas: ${esc(Array.isArray(c.legendary_vintages) ? c.legendary_vintages.join(', ') : c.legendary_vintages)}</div>` : ''}
+          </div>
+        `).join('');
+        document.getElementById('im-body').innerHTML = `
+          ${p.classification ? `<div class="inline-block px-2.5 py-1 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-800/40 font-mono text-xs">${esc(p.classification)}</div>` : ''}
+          ${p.founder_or_family ? `<p><strong class="text-white">Familia / Historia:</strong> ${esc(p.founder_or_family)}</p>` : ''}
+          ${p.main_varieties && p.main_varieties.length ? `<p><strong class="text-white">Variedades:</strong> ${esc(p.main_varieties.join(', '))}</p>` : ''}
+          ${p.terroir_philosophy ? `<div class="p-4 rounded-2xl bg-white/5 border border-white/10"><strong class="text-amber-300 font-mono text-xs block mb-1 uppercase">Filosofía de Terroir</strong>${esc(p.terroir_philosophy)}</div>` : ''}
+          ${cuveesHtml ? `<div><strong class="text-white font-mono text-xs uppercase block mb-2">Cuvées Emblemáticas</strong><div class="space-y-2">${cuveesHtml}</div></div>` : ''}
+        `;
+        document.getElementById('iconic-modal').classList.remove('hidden');
+      };
+
+      function buildPills() {
+        if (!pillsEl) return;
+        const counts = {};
+        list.forEach(p => { const c = normCountry(p.country); counts[c] = (counts[c] || 0) + 1; });
+        const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+        let html = `<button data-c="ALL" class="ic-pill px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all">Todos (${list.length})</button>`;
+        sorted.forEach(([c, n]) => {
+          html += `<button data-c="${esc(c)}" class="ic-pill px-3 py-1.5 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">${esc(c)} (${n})</button>`;
+        });
+        pillsEl.innerHTML = html;
+        pillsEl.querySelectorAll('.ic-pill').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeCountry = btn.dataset.c;
+            currentPage = 1;
+            pillsEl.querySelectorAll('.ic-pill').forEach(b => {
+              b.className = b.dataset.c === activeCountry
+                ? "ic-pill px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all"
+                : "ic-pill px-3 py-1.5 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all";
+            });
+            renderIconic(true);
+          });
+        });
+      }
+
+      function initMap() {
+        const mapEl = document.getElementById('iconic-map');
+        if (!mapEl || typeof L === 'undefined') return;
+        map = L.map('iconic-map', { scrollWheelZoom: false }).setView([32, 5], 2);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+          attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18
+        }).addTo(map);
+        markersLayer = L.layerGroup().addTo(map);
+      }
+
+      function renderIconic(fitMap) {
         if (!grid) return;
         const q = (input && input.value ? input.value : '').toLowerCase().trim();
         const filtered = list.filter(p => {
+          if (activeCountry !== 'ALL' && normCountry(p.country) !== activeCountry) return false;
           if (!q) return true;
-          const hay = [p.name, p.country, p.region, p.village, p.classification, (p.flagship_cuvees || []).map(c => c.name).join(' ')].join(' ').toLowerCase();
+          const hay = [p.name, p.country, p.region, p.village, p.classification, (p.flagship_cuvees || []).map(c => c.name || c).join(' ')].join(' ').toLowerCase();
           return hay.includes(q);
         });
-        if (!filtered.length) {
+
+        // Update Map
+        if (map && markersLayer) {
+          markersLayer.clearLayers();
+          const pts = [];
+          filtered.forEach((p, idx) => {
+            const [lat, lng] = getCoords(p, idx);
+            pts.push([lat, lng]);
+            const m = L.circleMarker([lat, lng], {
+              radius: 6, fillColor: '#f59e0b', color: '#fef3c7', weight: 1.2, opacity: 0.9, fillOpacity: 0.85
+            });
+            m.bindPopup(`
+              <div style="font-family:monospace;min-width:190px;color:#111;">
+                <strong style="font-size:13px;">${esc(p.name)}</strong><br/>
+                <span style="color:#666;font-size:11px;">${esc(p.region)} · ${esc(normCountry(p.country))}</span><br/>
+                <button onclick="window.openIconicModal('${esc(p.id)}')" style="margin-top:6px;padding:4px 8px;background:#b45309;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:11px;">Ver Ficha Completa →</button>
+              </div>
+            `);
+            m.addTo(markersLayer);
+          });
+          if (fitMap && pts.length) {
+            if (activeCountry === 'ALL' && !q) map.setView([32, 5], 2);
+            else map.fitBounds(pts, { padding: [35, 35], maxZoom: 7 });
+          }
+        }
+
+        const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+        if (currentPage > totalPages) currentPage = totalPages;
+        const start = (currentPage - 1) * PAGE_SIZE;
+        const pageItems = filtered.slice(start, start + PAGE_SIZE);
+
+        if (pageInfo) pageInfo.textContent = `Página ${currentPage} de ${totalPages} (${filtered.length} bodegas)`;
+        if (prevBtn) prevBtn.disabled = currentPage <= 1;
+        if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+
+        if (!pageItems.length) {
           grid.innerHTML = '<div class="col-span-full p-6 text-center text-slate-500 font-mono text-xs">No se encontraron bodegas míticas con ese criterio.</div>';
           return;
         }
-        grid.innerHTML = filtered.map(p => {
-          const cuvees = Array.isArray(p.flagship_cuvees) ? p.flagship_cuvees.slice(0, 3).map(c => c.name || c).join(' · ') : '';
+        grid.innerHTML = pageItems.map(p => {
+          const cuvees = Array.isArray(p.flagship_cuvees) ? p.flagship_cuvees.slice(0, 2).map(c => c.name || c).join(' · ') : '';
           return `
-            <div class="p-4 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/40 transition-all space-y-2">
-              <div class="flex items-start justify-between gap-2">
-                <h4 class="text-sm font-bold font-serif-wine text-white">${esc(p.name)}</h4>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-800/40 shrink-0">${esc(p.country)}</span>
+            <div onclick="window.openIconicModal('${esc(p.id)}')" class="cursor-pointer p-4 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/50 transition-all space-y-2 flex flex-col justify-between">
+              <div class="space-y-2">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="text-sm font-bold font-serif-wine text-white">${esc(p.name)}</h4>
+                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-800/40 shrink-0">${esc(normCountry(p.country))}</span>
+                </div>
+                <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.village ? ' · ' + esc(p.village) : ''}</div>
+                ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
+                ${p.terroir_philosophy ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(p.terroir_philosophy)}</p>` : ''}
               </div>
-              <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.village ? ' · ' + esc(p.village) : ''}</div>
-              ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
-              ${p.terroir_philosophy ? `<p class="text-xs text-slate-400 line-clamp-3 leading-relaxed">${esc(p.terroir_philosophy)}</p>` : ''}
+              <div class="text-[10px] font-mono text-amber-400 pt-1">Ver ficha técnica completa →</div>
             </div>
           `;
         }).join('');
       }
 
-      if (input) input.addEventListener('input', renderIconic);
-      renderIconic();
+      if (input) input.addEventListener('input', () => { currentPage = 1; renderIconic(true); });
+      if (prevBtn) prevBtn.addEventListener('click', () => { if (currentPage > 1) { currentPage--; renderIconic(false); } });
+      if (nextBtn) nextBtn.addEventListener('click', () => { currentPage++; renderIconic(false); });
+
+      initMap();
+      buildPills();
+      renderIconic(false);
     })();
   </script>
   <script>
