@@ -1164,7 +1164,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     git_bin, "add",
                     "data/", "web/", "reports/", "scripts/",
                     "winepedia.html", "flashcards.html", "sebastian.html",
-                    "map.html", "roadmap.html", "radar.html", "app.js", "style.css",
+                    "map.html", "roadmap.html", "radar.html", "iconic.html", "app.js", "style.css",
                     "index.html", "index_es.html", "grapes.html", "grapes.js", "grapes.css",
                     "OVERNIGHT_REPORT.md", "ROADMAP_TASKS.md"
                 ], cwd=ROOT_DIR, capture_output=True, text=True, encoding="utf-8", errors="replace", env=sub_env)
@@ -1190,7 +1190,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     rsync_args = [
                         rsync_bin, "-avz",
                         "-e", f"ssh -i {ssh_key} -o StrictHostKeyChecking=no",
-                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html",
+                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html", "iconic.html",
                         "app.js", "style.css", "index.html", "index_es.html",
                         "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
                         "web", "data", "reports",

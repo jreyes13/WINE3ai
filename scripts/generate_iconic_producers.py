@@ -195,7 +195,18 @@ CANONICAL_PRODUCERS = [
     {"id": "joh_jos_prum", "name": "Weingut Joh. Jos. Prüm (Wehlener Sonnenuhr)", "country": "Alemania", "region": "Mosel", "village": "Bernkastel-Kues"},
     {"id": "klaus_peter_keller", "name": "Weingut Keller (G-Max / Kirchspiel / Hubacker)", "country": "Alemania", "region": "Rheinhessen", "village": "Flörsheim-Dalsheim"},
     {"id": "klein_constantia", "name": "Klein Constantia (Vin de Constance)", "country": "Sudáfrica", "region": "Constantia", "village": "Cape Town"},
-    {"id": "sadie_family", "name": "The Sadie Family Wines (Columella / Palladius)", "country": "Sudáfrica", "region": "Swartland", "village": "Malmesbury"}
+    {"id": "sadie_family", "name": "The Sadie Family Wines (Columella / Palladius)", "country": "Sudáfrica", "region": "Swartland", "village": "Malmesbury"},
+
+    # Hungría (Tokaj), Austria, Líbano, Grecia & Suiza
+    {"id": "szepsy", "name": "Szepsy (István Szepsy - Úrágya / Szent Tamás)", "country": "Hungría", "region": "Tokaj", "village": "Mád"},
+    {"id": "royal_tokaji", "name": "The Royal Tokaji Wine Company (Mézes Mály / Nyulászó)", "country": "Hungría", "region": "Tokaj", "village": "Mád"},
+    {"id": "disznoko", "name": "Disznókő (Tokaji Aszú & Eszencia)", "country": "Hungría", "region": "Tokaj", "village": "Mezőzombor"},
+    {"id": "tokaj_oremus", "name": "Tokaj-Oremus (Bodegas Vega Sicilia)", "country": "Hungría", "region": "Tokaj", "village": "Tolcsva"},
+    {"id": "fx_pichler", "name": "Weingut F.X. Pichler (Kellerberg / Unendlich)", "country": "Austria", "region": "Wachau", "village": "Oberloiben"},
+    {"id": "brundlmayer", "name": "Weingut Bründlmayer (Zöbing Heiligenstein)", "country": "Austria", "region": "Kamptal", "village": "Langenlois"},
+    {"id": "chateau_musar", "name": "Château Musar (Gaston Hochar)", "country": "Líbano", "region": "Bekaa Valley", "village": "Ghazir"},
+    {"id": "domaine_sigalas", "name": "Domaine Sigalas (Kavalieros / Santorini Assyrtiko)", "country": "Grecia", "region": "Santorini", "village": "Oia"},
+    {"id": "gantenbein", "name": "Weingut Gantenbein (Pinot Noir & Chardonnay)", "country": "Suiza", "region": "Graubünden (Bündner Herrschaft)", "village": "Fläsch"}
 ]
 
 SYSTEM_PROMPT = """Eres el Maestro Sumiller y Director Técnico de WINE³ai.

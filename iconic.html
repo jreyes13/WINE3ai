@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinos &amp; Productores Míticos | WINE³ai</title>
+  <meta name="description" content="Directorio visual de los grandes productores míticos del mundo, cuvées legendarias, etiquetas heráldicas y terruños históricos en WINE³ai.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261119_v2">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#5E1C37">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b0d13; color: #e2e8f0; }
+    .font-serif-wine { font-family: 'Cinzel', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0b0d13] text-slate-200">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-[#0b0d13]/90 backdrop-blur-md border-b border-white/10 px-4 lg:px-8 py-3">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index_es.html" class="flex items-center gap-3 group">
+        <img src="assets/logo.svg" alt="WINE³ai Logo" class="w-10 h-10 transform group-hover:rotate-6 transition-transform">
+        <div class="text-xl font-black tracking-tight flex items-baseline gap-1" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+          <span class="text-[#B08D4B] font-extrabold tracking-tight">WINE<sup class="text-xs font-black ml-0.5">3</sup></span>
+          <span class="bg-[#5E1C37] text-white text-[11px] font-black px-1.5 py-0.5 rounded border border-[#B08D4B]/40 shadow-sm ml-0.5 uppercase tracking-wider">ai</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5"><span>🗺️</span> <span>Wine Map</span></a>
+        <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5"><span>🍇</span> <span>Grape Varieties</span></a>
+        <a href="winepedia.html" class="text-amber-400 font-bold flex items-center gap-1.5 border-b-2 border-amber-400 pb-0.5"><span>📚</span> <span>WINEp3dIA</span></a>
+      </nav>
+
+      <div class="flex items-center bg-white/5 border border-white/10 rounded-lg p-0.5 text-xs font-mono">
+        <button id="i-lang-es" onclick="setIconicLang('es')" class="px-2.5 py-1 rounded bg-amber-950 text-amber-300 font-bold border border-amber-800/40">ES</button>
+        <button id="i-lang-en" onclick="setIconicLang('en')" class="px-2.5 py-1 text-slate-400 hover:text-white transition-colors">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-8 space-y-8">
+    <!-- Hero Banner -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-amber-950/35 via-[#181410] to-[#12141c] border border-amber-500/30 shadow-2xl">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-mono">
+            <span>👑</span> <span id="i-badge">Hall of Fame Vitivinícola · WINEp3dIA</span>
+          </div>
+          <h1 id="i-title" class="text-2xl sm:text-4xl font-bold font-serif-wine text-white tracking-wide">
+            Vinos &amp; Productores <span class="text-amber-400">Míticos</span>
+          </h1>
+          <p id="i-desc" class="text-sm text-slate-300 leading-relaxed">
+            Directorio visual de las grandes bodegas históricas, pagos legendarios y cuvées de culto del mundo, con su etiqueta heráldica, silueta de botella y ficha técnica de sumillería.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0 font-mono">
+          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center min-w-[95px]">
+            <div class="text-2xl font-bold text-amber-300" id="i-stat-total">0</div>
+            <div class="text-[10px] text-slate-400 uppercase mt-0.5" id="i-lbl-estates">Bodegas</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center min-w-[95px]">
+            <div class="text-2xl font-bold text-emerald-300" id="i-stat-countries">0</div>
+            <div class="text-[10px] text-slate-400 uppercase mt-0.5" id="i-lbl-countries">Países</div>
+          </div>
+          <a href="winepedia.html#vinos-miticos" class="px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs text-amber-300 font-bold transition-all">
+            🗺️ <span id="i-btn-map">Ver Mapa</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters Bar -->
+    <section class="p-4 sm:p-5 rounded-2xl bg-[#12141c] border border-white/10 space-y-4">
+      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+        <div id="i-country-pills" class="flex flex-wrap gap-2 text-xs font-mono"></div>
+        <input type="text" id="i-search" oninput="currentPage=1; renderGrid()" placeholder="Buscar bodega, cuvée (Sassicaia), DO..." class="px-3.5 py-2 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 w-full md:w-72">
+      </div>
+    </section>
+
+    <!-- Cards Grid (12 per page) -->
+    <section id="i-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></section>
+
+    <!-- Pagination -->
+    <div class="flex items-center justify-between pt-2 text-xs font-mono text-slate-400">
+      <button id="i-prev" onclick="changePage(-1)" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">← Anterior</button>
+      <span id="i-page-info">Página 1</span>
+      <button id="i-next" onclick="changePage(1)" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">Siguiente →</button>
+    </div>
+  </main>
+
+  <!-- Detail Modal -->
+  <div id="iconic-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-[#12141c] border border-white/15 rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col p-6 shadow-2xl relative space-y-4">
+      <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3">
+        <div>
+          <div id="im-meta" class="text-[11px] font-mono text-amber-400 mb-1"></div>
+          <h3 id="im-title" class="text-xl sm:text-2xl font-bold font-serif-wine text-white"></h3>
+        </div>
+        <button onclick="document.getElementById('iconic-modal').classList.add('hidden')" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-sm shrink-0">✕</button>
+      </div>
+      <div id="im-body" class="overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed pr-1"></div>
+    </div>
+  </div>
+
+  <footer class="border-t border-white/10 py-6 text-center text-xs font-mono text-slate-500">
+    WINE³ai · Vinos &amp; Productores Míticos (WINEp3dIA Hall of Fame)
+  </footer>
+
+  <script src="data/iconic_producers.js"></script>
+  <script>
+    const rawIconic = window.ICONIC_PRODUCERS;
+    const ALL_PRODUCERS = Array.isArray(rawIconic) ? rawIconic : (rawIconic && typeof rawIconic === 'object' ? Object.values(rawIconic) : []);
+    let activeCountry = 'ALL';
+    let currentPage = 1;
+    let lang = 'es';
+    const PAGE_SIZE = 12;
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function normCountry(c) {
+      if (!c) return 'Otros';
+      return c.trim() === 'France' ? 'Francia' : c.trim();
+    }
+
+    function getBottleShape(p) {
+      const txt = ((p.region || '') + ' ' + (p.classification || '') + ' ' + (p.country || '')).toLowerCase();
+      if (txt.includes('champagne') || txt.includes('corpinnat')) return 'champagne';
+      if (txt.includes('mosel') || txt.includes('alsace') || txt.includes('rhein') || txt.includes('tokaj') || txt.includes('wachau')) return 'flute';
+      if (txt.includes('bourgogne') || txt.includes('piemonte') || txt.includes('rhône') || txt.includes('oregon')) return 'burgundy';
+      return 'bordeaux';
+    }
+
+    function buildVisualLabel(p) {
+      const shape = getBottleShape(p);
+      const words = (p.name || 'W').replace(/^(Château|Domaine|Bodegas|Weingut|Tenuta|Viña)\s+/i, '').split(/\s+/);
+      const mono = words.slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || 'W';
+      const year = p.foundation_year ? `EST. ${p.foundation_year}` : 'GRAND CRU';
+
+      let bottlePath = 'M15 4 L19 4 L19 13 C22 15 23 18 23 22 L23 44 L11 44 L11 22 C11 18 12 15 15 13 Z';
+      let accent = '#d97706';
+      if (shape === 'burgundy') {
+        bottlePath = 'M15 4 L19 4 L19 12 C23 16 24 22 24 28 L24 44 L10 44 L10 28 C10 22 11 16 15 12 Z';
+        accent = '#be123c';
+      } else if (shape === 'champagne') {
+        bottlePath = 'M15 4 L19 4 L20 12 C23 16 24 22 24 28 L24 44 L10 44 L10 28 C10 22 11 16 14 12 Z';
+        accent = '#eab308';
+      } else if (shape === 'flute') {
+        bottlePath = 'M15 2 L19 2 L19 14 C21 18 21 24 21 30 L21 44 L13 44 L13 30 C13 24 13 18 15 14 Z';
+        accent = '#10b981';
+      }
+
+      return `
+        <div class="relative rounded-2xl p-3.5 bg-gradient-to-br from-[#1b1610] via-[#141118] to-[#0d0f17] border border-amber-500/25 flex items-center justify-between gap-3 overflow-hidden">
+          <div class="space-y-1 min-w-0">
+            <div class="text-[9px] font-mono tracking-widest uppercase text-amber-400/90">${esc(year)} · ${esc(normCountry(p.country))}</div>
+            <div class="text-xs font-serif-wine font-bold text-amber-100 truncate">${esc(p.region || '')}</div>
+          </div>
+          <div class="flex items-center gap-2.5 shrink-0">
+            <div class="w-10 h-10 rounded-full border border-amber-400/40 bg-amber-950/50 flex items-center justify-center font-serif-wine font-bold text-xs text-amber-200 shadow-inner">
+              ${esc(mono)}
+            </div>
+            <svg width="26" height="36" viewBox="0 0 34 48" class="opacity-90">
+              <path d="${bottlePath}" fill="${accent}" fill-opacity="0.22" stroke="${accent}" stroke-width="1.6"/>
+              <rect x="13" y="23" width="8" height="10" rx="1" fill="#fef3c7" fill-opacity="0.85"/>
+            </svg>
+          </div>
+        </div>
+      `;
+    }
+
+    function openModal(pid) {
+      const p = ALL_PRODUCERS.find(x => x.id === pid);
+      if (!p) return;
+      const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+      const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
+      document.getElementById('im-meta').textContent = `${normCountry(p.country)} · ${p.region || ''}${p.subregion ? ' · ' + p.subregion : ''}${p.foundation_year ? ' · Est. ' + p.foundation_year : ''}`;
+      document.getElementById('im-title').textContent = p.name;
+
+      const cuveesHtml = cuveesArr.map(c => `
+        <div class="p-3 rounded-xl bg-black/40 border border-white/10">
+          <div class="font-bold text-amber-300 font-mono text-xs">${esc(c.name || c)}${c.style ? ' · ' + esc(c.style) : ''}</div>
+          ${c.legendary_vintages ? `<div class="text-[11px] text-slate-400 mt-1">Añadas: ${esc(Array.isArray(c.legendary_vintages) ? c.legendary_vintages.join(', ') : c.legendary_vintages)}</div>` : ''}
+        </div>
+      `).join('');
+
+      document.getElementById('im-body').innerHTML = `
+        ${buildVisualLabel(p)}
+        ${p.classification ? `<div class="inline-block px-2.5 py-1 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-800/40 font-mono text-xs">${esc(p.classification)}</div>` : ''}
+        ${p.founder_or_family ? `<p><strong class="text-white">${lang === 'en' ? 'Family / History:' : 'Familia / Historia:'}</strong> ${esc(p.founder_or_family)}</p>` : ''}
+        ${p.main_varieties && p.main_varieties.length ? `<p><strong class="text-white">${lang === 'en' ? 'Varieties:' : 'Variedades:'}</strong> ${esc(p.main_varieties.join(', '))}</p>` : ''}
+        ${terroirText ? `<div class="p-4 rounded-2xl bg-white/5 border border-white/10"><strong class="text-amber-300 font-mono text-xs block mb-1 uppercase">${lang === 'en' ? 'Terroir & Viticulture' : 'Terruño y Viticultura'}</strong>${esc(terroirText)}</div>` : ''}
+        ${p.winemaking_philosophy ? `<div class="p-4 rounded-2xl bg-white/5 border border-white/10"><strong class="text-amber-300 font-mono text-xs block mb-1 uppercase">${lang === 'en' ? 'Winemaking' : 'Elaboración'}</strong>${esc(p.winemaking_philosophy)}</div>` : ''}
+        ${cuveesHtml ? `<div><strong class="text-white font-mono text-xs uppercase block mb-2">${lang === 'en' ? 'Signature Cuvées' : 'Cuvées Emblemáticas'}</strong><div class="space-y-2">${cuveesHtml}</div></div>` : ''}
+        ${p.sommelier_tip ? `<div class="p-3 rounded-xl bg-purple-950/30 border border-purple-500/30 text-xs text-purple-200"><strong>🍷 ${lang === 'en' ? 'Sommelier Tip:' : 'Servicio:'}</strong> ${esc(p.sommelier_tip)}</div>` : ''}
+      `;
+      document.getElementById('iconic-modal').classList.remove('hidden');
+    }
+
+    function buildPills() {
+      const counts = {};
+      ALL_PRODUCERS.forEach(p => { const c = normCountry(p.country); counts[c] = (counts[c] || 0) + 1; });
+      document.getElementById('i-stat-total').textContent = ALL_PRODUCERS.length;
+      document.getElementById('i-stat-countries').textContent = Object.keys(counts).length;
+
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      const el = document.getElementById('i-country-pills');
+      let html = `<button data-c="ALL" class="ic-p px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all">${lang === 'en' ? 'All' : 'Todos'} (${ALL_PRODUCERS.length})</button>`;
+      sorted.forEach(([c, n]) => {
+        html += `<button data-c="${esc(c)}" class="ic-p px-3 py-1.5 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all">${esc(c)} (${n})</button>`;
+      });
+      el.innerHTML = html;
+      el.querySelectorAll('.ic-p').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCountry = btn.dataset.c;
+          currentPage = 1;
+          el.querySelectorAll('.ic-p').forEach(b => {
+            b.className = b.dataset.c === activeCountry
+              ? "ic-p px-3 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold transition-all"
+              : "ic-p px-3 py-1.5 rounded-xl bg-white/5 text-slate-300 hover:text-white border border-white/10 transition-all";
+          });
+          renderGrid();
+        });
+      });
+    }
+
+    function changePage(d) {
+      currentPage += d;
+      renderGrid();
+      window.scrollTo({ top: 220, behavior: 'smooth' });
+    }
+
+    function renderGrid() {
+      const q = (document.getElementById('i-search').value || '').toLowerCase().trim();
+      const filtered = ALL_PRODUCERS.filter(p => {
+        if (activeCountry !== 'ALL' && normCountry(p.country) !== activeCountry) return false;
+        if (!q) return true;
+        const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+        const hay = [p.id, p.name, p.country, p.region, p.subregion, p.village, p.classification, cuveesArr.map(c => (c.name || c) + ' ' + (c.style || '')).join(' ')].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+      const items = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+
+      document.getElementById('i-page-info').textContent = lang === 'en'
+        ? `Page ${currentPage} of ${totalPages} (${filtered.length} wineries)`
+        : `Página ${currentPage} de ${totalPages} (${filtered.length} bodegas)`;
+      document.getElementById('i-prev').disabled = currentPage <= 1;
+      document.getElementById('i-next').disabled = currentPage >= totalPages;
+
+      const grid = document.getElementById('i-grid');
+      if (!items.length) {
+        grid.innerHTML = `<div class="col-span-full p-10 rounded-3xl bg-[#12141c] border border-white/10 text-center text-slate-400 font-mono text-sm">${lang === 'en' ? 'No wineries match your filters.' : 'No hay bodegas que coincidan con los filtros.'}</div>`;
+        return;
+      }
+
+      grid.innerHTML = items.map(p => {
+        const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+        const cuvees = cuveesArr.slice(0, 2).map(c => c.name || c).join(' · ');
+        const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
+        return `
+          <article onclick="openModal('${esc(p.id)}')" class="cursor-pointer p-5 rounded-3xl bg-[#12141c] border border-white/10 hover:border-amber-500/50 transition-all flex flex-col justify-between gap-4 shadow-lg">
+            <div class="space-y-3">
+              ${buildVisualLabel(p)}
+              <div>
+                <h2 class="text-base font-bold font-serif-wine text-white">${esc(p.name)}</h2>
+                <div class="text-[11px] font-mono text-slate-400 mt-0.5">${esc(p.region)}${p.subregion ? ' · ' + esc(p.subregion) : ''}${p.village ? ' · ' + esc(p.village) : ''}</div>
+              </div>
+              ${cuvees ? `<div class="text-xs font-mono text-amber-300">🍷 ${esc(cuvees)}</div>` : ''}
+              ${terroirText ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(terroirText)}</p>` : ''}
+            </div>
+            <div class="text-[10px] font-mono text-amber-400 pt-2 border-t border-white/5">${lang === 'en' ? 'View full profile →' : 'Ver ficha técnica completa →'}</div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function setIconicLang(newLang) {
+      lang = newLang === 'en' ? 'en' : 'es';
+      const isEn = lang === 'en';
+      document.documentElement.lang = lang;
+      document.getElementById('i-lang-es').className = !isEn ? "px-2.5 py-1 rounded bg-amber-950 text-amber-300 font-bold border border-amber-800/40" : "px-2.5 py-1 text-slate-400 hover:text-white transition-colors";
+      document.getElementById('i-lang-en').className = isEn ? "px-2.5 py-1 rounded bg-amber-950 text-amber-300 font-bold border border-amber-800/40" : "px-2.5 py-1 text-slate-400 hover:text-white transition-colors";
+      document.getElementById('i-badge').textContent = isEn ? 'Viticultural Hall of Fame · WINEp3dIA' : 'Hall of Fame Vitivinícola · WINEp3dIA';
+      document.getElementById('i-title').innerHTML = isEn ? 'Iconic Wines &amp; <span class="text-amber-400">Producers</span>' : 'Vinos &amp; Productores <span class="text-amber-400">Míticos</span>';
+      document.getElementById('i-desc').textContent = isEn
+        ? 'Visual directory of the world’s historic estates, legendary vineyards, and cult cuvées, featuring heraldic cellar labels, bottle silhouettes, and sommelier profiles.'
+        : 'Directorio visual de las grandes bodegas históricas, pagos legendarios y cuvées de culto del mundo, con su etiqueta heráldica, silueta de botella y ficha técnica de sumillería.';
+      document.getElementById('i-lbl-estates').textContent = isEn ? 'Wineries' : 'Bodegas';
+      document.getElementById('i-lbl-countries').textContent = isEn ? 'Countries' : 'Países';
+      document.getElementById('i-btn-map').textContent = isEn ? 'View Map' : 'Ver Mapa';
+      document.getElementById('i-search').placeholder = isEn ? 'Search winery, cuvée (Sassicaia), DO...' : 'Buscar bodega, cuvée (Sassicaia), DO...';
+      document.getElementById('i-prev').textContent = isEn ? '← Previous' : '← Anterior';
+      document.getElementById('i-next').textContent = isEn ? 'Next →' : 'Siguiente →';
+      buildPills();
+      renderGrid();
+    }
+
+    buildPills();
+    renderGrid();
+    if (new URLSearchParams(window.location.search).get('lang') === 'en') {
+      setIconicLang('en');
+    }
+  </script>
+</body>
+</html>

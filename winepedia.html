@@ -383,19 +383,17 @@
 
         <!-- Interactive World Map of Iconic Producers -->
         <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-[#090b10]">
-          <div id="iconic-map" style="height: 380px; width: 100%; z-index: 1;"></div>
+          <div id="iconic-map" style="height: 440px; width: 100%; z-index: 1;"></div>
         </div>
 
-        <!-- Paginated Grid (9 per page) -->
-        <div id="iconic-producers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          <!-- Populated from data/iconic_producers.js -->
-        </div>
-
-        <!-- Pagination Controls -->
-        <div id="iconic-pagination" class="flex items-center justify-between pt-2 text-xs font-mono text-slate-400">
-          <button id="iconic-prev-btn" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">← Anterior</button>
-          <span id="iconic-page-info">Página 1</span>
-          <button id="iconic-next-btn" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-white border border-white/10 disabled:opacity-30 transition-all">Siguiente →</button>
+        <!-- CTA to Dedicated Directory Page -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 rounded-2xl bg-black/40 border border-white/10">
+          <div class="text-xs font-mono text-slate-300" id="iconic-map-summary">
+            Mostrando bodegas en el mapa mundial. Haz clic en cualquier punto para ver su ficha técnica.
+          </div>
+          <a id="iconic-dir-link" href="iconic.html" class="shrink-0 px-6 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-mono text-xs font-bold uppercase tracking-wider shadow-lg transition-all flex items-center gap-2">
+            <span>👑</span> <span id="iconic-dir-btn-lbl">Abrir Directorio Completo</span> <span>→</span>
+          </a>
         </div>
 
         <!-- Apartado Aparte: Homenaje a Santi Rivas -->
@@ -1443,13 +1441,17 @@
         'mendoza': [-33.30, -69.10], 'maipo': [-33.65, -70.65], 'chile': [-34.15, -70.85],
         'australia': [-34.55, 138.95], 'douro': [41.18, -7.54], 'portugal': [41.15, -7.80],
         'mosel': [49.95, 7.05], 'alemania': [49.95, 7.95], 'marlborough': [-41.52, 173.95],
-        'nueva zelanda': [-41.50, 173.90], 'sudáfrica': [-33.93, 18.86]
+        'nueva zelanda': [-41.50, 173.90], 'sudáfrica': [-33.93, 18.86],
+        'tokaj': [48.12, 21.41], 'wachau': [48.39, 15.52], 'kamptal': [48.48, 15.69],
+        'bekaa': [33.85, 35.90], 'santorini': [36.42, 25.43], 'graubünden': [47.00, 9.53]
       };
       const COUNTRY_COORDS = {
         'españa': [40.4, -3.7], 'francia': [46.6, 2.2], 'france': [46.6, 2.2],
         'italia': [43.5, 11.5], 'estados unidos': [38.4, -122.4], 'australia': [-34.5, 138.9],
         'argentina': [-33.3, -69.1], 'chile': [-33.7, -70.7], 'portugal': [41.2, -7.5],
-        'alemania': [49.9, 7.5], 'nueva zelanda': [-41.5, 173.9], 'sudáfrica': [-33.9, 18.8]
+        'alemania': [49.9, 7.5], 'nueva zelanda': [-41.5, 173.9], 'sudáfrica': [-33.9, 18.8],
+        'hungría': [48.12, 21.41], 'austria': [48.4, 15.6], 'líbano': [33.85, 35.9],
+        'grecia': [36.42, 25.43], 'suiza': [47.0, 9.53]
       };
 
       function getCoords(p, idx) {
@@ -1534,7 +1536,6 @@
       }
 
       function renderIconic(fitMap) {
-        if (!grid) return;
         const q = (input && input.value ? input.value : '').toLowerCase().trim();
         const filtered = list.filter(p => {
           if (activeCountry !== 'ALL' && normCountry(p.country) !== activeCountry) return false;
@@ -1552,13 +1553,13 @@
             const [lat, lng] = getCoords(p, idx);
             pts.push([lat, lng]);
             const m = L.circleMarker([lat, lng], {
-              radius: 6, fillColor: '#f59e0b', color: '#fef3c7', weight: 1.2, opacity: 0.9, fillOpacity: 0.85
+              radius: 6.5, fillColor: '#f59e0b', color: '#fef3c7', weight: 1.2, opacity: 0.9, fillOpacity: 0.85
             });
             m.bindPopup(`
               <div style="font-family:monospace;min-width:190px;color:#111;">
                 <strong style="font-size:13px;">${esc(p.name)}</strong><br/>
                 <span style="color:#666;font-size:11px;">${esc(p.region)} · ${esc(normCountry(p.country))}</span><br/>
-                <button onclick="window.openIconicModal('${esc(p.id)}')" style="margin-top:6px;padding:4px 8px;background:#b45309;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:11px;">Ver Ficha Completa →</button>
+                <button onclick="window.openIconicModal('${esc(p.id)}')" style="margin-top:6px;padding:4px 8px;background:#b45309;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:11px;">${iconicLang === 'en' ? 'View Full Profile →' : 'Ver Ficha Completa →'}</button>
               </div>
             `);
             m.addTo(markersLayer);
@@ -1569,42 +1570,12 @@
           }
         }
 
-        const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-        if (currentPage > totalPages) currentPage = totalPages;
-        const start = (currentPage - 1) * PAGE_SIZE;
-        const pageItems = filtered.slice(start, start + PAGE_SIZE);
-
-        if (pageInfo) {
-          pageInfo.textContent = iconicLang === 'en'
-            ? `Page ${currentPage} of ${totalPages} (${filtered.length} wineries)`
-            : `Página ${currentPage} de ${totalPages} (${filtered.length} bodegas)`;
+        const summaryEl = document.getElementById('iconic-map-summary');
+        if (summaryEl) {
+          summaryEl.textContent = iconicLang === 'en'
+            ? `Showing ${filtered.length} iconic wineries on the map. Click any marker for details or open the visual directory.`
+            : `Mostrando ${filtered.length} bodegas míticas en el mapa. Haz clic en cualquier punto o abre el directorio visual.`;
         }
-        if (prevBtn) prevBtn.disabled = currentPage <= 1;
-        if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
-
-        if (!pageItems.length) {
-          grid.innerHTML = `<div class="col-span-full p-6 text-center text-slate-500 font-mono text-xs">${iconicLang === 'en' ? 'No iconic wineries found matching that criteria.' : 'No se encontraron bodegas míticas con ese criterio.'}</div>`;
-          return;
-        }
-        grid.innerHTML = pageItems.map(p => {
-          const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
-          const cuvees = cuveesArr.slice(0, 2).map(c => c.name || c).join(' · ');
-          const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
-          return `
-            <div onclick="window.openIconicModal('${esc(p.id)}')" class="cursor-pointer p-4 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/50 transition-all space-y-2 flex flex-col justify-between">
-              <div class="space-y-2">
-                <div class="flex items-start justify-between gap-2">
-                  <h4 class="text-sm font-bold font-serif-wine text-white">${esc(p.name)}</h4>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-800/40 shrink-0">${esc(normCountry(p.country))}</span>
-                </div>
-                <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.subregion ? ' · ' + esc(p.subregion) : ''}${p.village ? ' · ' + esc(p.village) : ''}</div>
-                ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
-                ${terroirText ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(terroirText)}</p>` : ''}
-              </div>
-              <div class="text-[10px] font-mono text-amber-400 pt-1">${iconicLang === 'en' ? 'View full technical profile →' : 'Ver ficha técnica completa →'}</div>
-            </div>
-          `;
-        }).join('');
       }
 
       window.updateIconicLanguage = function(lang) {
@@ -1614,11 +1585,11 @@
         if (el('iconic-badge-lbl')) el('iconic-badge-lbl').textContent = isEn ? 'Viticultural Hall of Fame' : 'Hall of Fame Vitivinícola';
         if (el('iconic-heading')) el('iconic-heading').textContent = isEn ? 'Iconic Wines & Producers' : 'Vinos & Productores Míticos';
         if (el('iconic-sub')) el('iconic-sub').innerHTML = isEn
-          ? `Interactive map and paginated directory of historic estates, grand crus, and cult cuvées (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> wineries cataloged).`
-          : `Mapa interactivo y directorio paginado de bodegas históricas, grandes pagos y cuvées de culto (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> productores catalogados).`;
+          ? `Interactive world map of historic estates, grand crus, and cult cuvées (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> wineries cataloged).`
+          : `Mapa interactivo de bodegas históricas, grandes pagos y cuvées de culto (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> productores catalogados).`;
         if (input) input.placeholder = isEn ? 'Filter producer, region, or cuvée...' : 'Filtrar productor, región o cuvée...';
-        if (prevBtn) prevBtn.textContent = isEn ? '← Previous' : '← Anterior';
-        if (nextBtn) nextBtn.textContent = isEn ? 'Next →' : 'Siguiente →';
+        if (el('iconic-dir-btn-lbl')) el('iconic-dir-btn-lbl').textContent = isEn ? 'Open Visual Directory' : 'Abrir Directorio Completo';
+        if (el('iconic-dir-link')) el('iconic-dir-link').href = isEn ? 'iconic.html?lang=en' : 'iconic.html';
 
         if (el('santi-badge-lbl')) el('santi-badge-lbl').textContent = isEn ? 'Separate Collection · Tribute' : 'Colección Aparte · Homenaje';
         if (el('santi-heading')) el('santi-heading').innerHTML = isEn
