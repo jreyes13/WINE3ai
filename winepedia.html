@@ -366,12 +366,12 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono mb-3">
-              <span>👑</span> <span>Hall of Fame Vitivinícola</span>
+              <span>👑</span> <span id="iconic-badge-lbl">Hall of Fame Vitivinícola</span>
             </div>
-            <h2 class="text-2xl sm:text-3xl font-bold font-serif-wine text-white">
+            <h2 id="iconic-heading" class="text-2xl sm:text-3xl font-bold font-serif-wine text-white">
               Vinos &amp; Productores Míticos
             </h2>
-            <p class="text-sm text-slate-400 mt-1 max-w-2xl">
+            <p id="iconic-sub" class="text-sm text-slate-400 mt-1 max-w-2xl">
               Mapa interactivo y directorio paginado de bodegas históricas, grandes pagos y cuvées de culto (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">0</span> productores catalogados).
             </p>
           </div>
@@ -402,17 +402,17 @@
         <div class="mt-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-pink-950/35 via-[#18121f] to-[#12141c] border border-pink-500/30 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div class="space-y-2 max-w-3xl">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-mono">
-              <span>🔥</span> <span>Colección Aparte · Homenaje</span>
+              <span>🔥</span> <span id="santi-badge-lbl">Colección Aparte · Homenaje</span>
             </div>
-            <h3 class="text-xl sm:text-2xl font-bold font-serif-wine text-white">
+            <h3 id="santi-heading" class="text-xl sm:text-2xl font-bold font-serif-wine text-white">
               Selección Curiosa de <span class="text-pink-400">Santi Rivas</span> (Club Esquire Drinks)
             </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <p id="santi-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Al margen del canon clásico de los grandes pagos históricos, dedicamos este espacio independiente a las propuestas irreverentes, descubrimientos asequibles, vermuts, champagnes y regiones invisibles recomendadas semanalmente por Santi Rivas.
             </p>
           </div>
-          <a href="radar.html" class="shrink-0 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-pink-600 to-rose-600 hover:from-pink-500 hover:to-rose-500 text-white font-mono text-xs font-bold uppercase tracking-wider shadow-lg transition-all flex items-center gap-2">
-            <span>🔥</span> <span>Explorar Vinos de Santi Rivas</span> <span>→</span>
+          <a id="santi-radar-link" href="radar.html" class="shrink-0 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-pink-600 to-rose-600 hover:from-pink-500 hover:to-rose-500 text-white font-mono text-xs font-bold uppercase tracking-wider shadow-lg transition-all flex items-center gap-2">
+            <span>🔥</span> <span id="santi-btn-lbl">Explorar Vinos de Santi Rivas</span> <span>→</span>
           </a>
         </div>
       </div>
@@ -914,6 +914,9 @@
 
         if (deckModal && !deckModal.classList.contains('hidden')) {
           renderCurrentDeckSlide();
+        }
+        if (window.updateIconicLanguage) {
+          window.updateIconicLanguage(lang);
         }
       }
 
@@ -1419,6 +1422,7 @@
 
       let activeCountry = 'ALL';
       let currentPage = 1;
+      let iconicLang = 'es';
       const PAGE_SIZE = 6;
       let map = null;
       let markersLayer = null;
@@ -1567,12 +1571,16 @@
         const start = (currentPage - 1) * PAGE_SIZE;
         const pageItems = filtered.slice(start, start + PAGE_SIZE);
 
-        if (pageInfo) pageInfo.textContent = `Página ${currentPage} de ${totalPages} (${filtered.length} bodegas)`;
+        if (pageInfo) {
+          pageInfo.textContent = iconicLang === 'en'
+            ? `Page ${currentPage} of ${totalPages} (${filtered.length} wineries)`
+            : `Página ${currentPage} de ${totalPages} (${filtered.length} bodegas)`;
+        }
         if (prevBtn) prevBtn.disabled = currentPage <= 1;
         if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
 
         if (!pageItems.length) {
-          grid.innerHTML = '<div class="col-span-full p-6 text-center text-slate-500 font-mono text-xs">No se encontraron bodegas míticas con ese criterio.</div>';
+          grid.innerHTML = `<div class="col-span-full p-6 text-center text-slate-500 font-mono text-xs">${iconicLang === 'en' ? 'No iconic wineries found matching that criteria.' : 'No se encontraron bodegas míticas con ese criterio.'}</div>`;
           return;
         }
         grid.innerHTML = pageItems.map(p => {
@@ -1588,11 +1596,40 @@
                 ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
                 ${p.terroir_philosophy ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(p.terroir_philosophy)}</p>` : ''}
               </div>
-              <div class="text-[10px] font-mono text-amber-400 pt-1">Ver ficha técnica completa →</div>
+              <div class="text-[10px] font-mono text-amber-400 pt-1">${iconicLang === 'en' ? 'View full technical profile →' : 'Ver ficha técnica completa →'}</div>
             </div>
           `;
         }).join('');
       }
+
+      window.updateIconicLanguage = function(lang) {
+        iconicLang = lang === 'en' ? 'en' : 'es';
+        const isEn = iconicLang === 'en';
+        const el = id => document.getElementById(id);
+        if (el('iconic-badge-lbl')) el('iconic-badge-lbl').textContent = isEn ? 'Viticultural Hall of Fame' : 'Hall of Fame Vitivinícola';
+        if (el('iconic-heading')) el('iconic-heading').textContent = isEn ? 'Iconic Wines & Producers' : 'Vinos & Productores Míticos';
+        if (el('iconic-sub')) el('iconic-sub').innerHTML = isEn
+          ? `Interactive map and paginated directory of historic estates, grand crus, and cult cuvées (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> wineries cataloged).`
+          : `Mapa interactivo y directorio paginado de bodegas históricas, grandes pagos y cuvées de culto (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">${list.length}</span> productores catalogados).`;
+        if (input) input.placeholder = isEn ? 'Filter producer, region, or cuvée...' : 'Filtrar productor, región o cuvée...';
+        if (prevBtn) prevBtn.textContent = isEn ? '← Previous' : '← Anterior';
+        if (nextBtn) nextBtn.textContent = isEn ? 'Next →' : 'Siguiente →';
+
+        if (el('santi-badge-lbl')) el('santi-badge-lbl').textContent = isEn ? 'Separate Collection · Tribute' : 'Colección Aparte · Homenaje';
+        if (el('santi-heading')) el('santi-heading').innerHTML = isEn
+          ? `Curious Selection by <span class="text-pink-400">Santi Rivas</span> (Club Esquire Drinks)`
+          : `Selección Curiosa de <span class="text-pink-400">Santi Rivas</span> (Club Esquire Drinks)`;
+        if (el('santi-desc')) el('santi-desc').textContent = isEn
+          ? 'Apart from the classic canon of historic estates, we dedicate this independent space to the irreverent picks, affordable discoveries, vermouths, champagnes, and hidden regions curated weekly by Santi Rivas.'
+          : 'Al margen del canon clásico de los grandes pagos históricos, dedicamos este espacio independiente a las propuestas irreverentes, descubrimientos asequibles, vermuts, champagnes y regiones invisibles recomendadas semanalmente por Santi Rivas.';
+        if (el('santi-btn-lbl')) el('santi-btn-lbl').textContent = isEn ? 'Explore Santi Rivas Wines' : 'Explorar Vinos de Santi Rivas';
+        if (el('santi-radar-link')) el('santi-radar-link').href = isEn ? 'radar.html?lang=en' : 'radar.html';
+
+        const allPill = pillsEl ? pillsEl.querySelector('[data-c="ALL"]') : null;
+        if (allPill) allPill.textContent = `${isEn ? 'All' : 'Todos'} (${list.length})`;
+
+        renderIconic(false);
+      };
 
       if (input) input.addEventListener('input', () => { currentPage = 1; renderIconic(true); });
       if (prevBtn) prevBtn.addEventListener('click', () => { if (currentPage > 1) { currentPage--; renderIconic(false); } });

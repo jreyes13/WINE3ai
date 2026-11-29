@@ -58,14 +58,14 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
-        <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5"><span>🗺️</span> Mapa</a>
-        <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5"><span>🍇</span> Uvas</a>
-        <a href="winepedia.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5"><span>📚</span> WINEp3dIA</a>
-        <a href="flashcards.html" class="text-slate-300 hover:text-rose-300 transition-colors flex items-center gap-1.5"><span>🎴</span> Flashcards</a>
-        <a href="sebastian.html" class="text-slate-300 hover:text-purple-300 transition-colors flex items-center gap-1.5"><span>🍷</span> Sebast<strong class="text-amber-400">IA</strong>n</a>
-        <a href="roadmap.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5"><span>🧭</span> Roadmap</a>
-        <a href="radar.html" class="text-pink-400 font-bold flex items-center gap-1.5 border-b-2 border-pink-400 pb-0.5"><span>🔥</span> Radar Curioso</a>
+        <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5"><span>🗺️</span> <span id="r-nav-map">Wine Map</span></a>
+        <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5"><span>🍇</span> <span id="r-nav-grapes">Grape Varieties</span></a>
+        <a href="winepedia.html" class="text-slate-300 hover:text-amber-300 transition-colors flex items-center gap-1.5"><span>📚</span> <span>WINEp3dIA</span></a>
       </nav>
+      <div class="flex items-center bg-white/5 border border-white/10 rounded-lg p-0.5 text-xs font-mono">
+        <button id="r-lang-es" onclick="setRadarLang('es')" class="px-2.5 py-1 rounded bg-pink-950 text-pink-300 font-bold border border-pink-800/40">ES</button>
+        <button id="r-lang-en" onclick="setRadarLang('en')" class="px-2.5 py-1 text-slate-400 hover:text-white transition-colors">EN</button>
+      </div>
     </div>
   </header>
 
@@ -274,7 +274,31 @@
       }).join('');
     }
 
+    function setRadarLang(lang) {
+      const isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      const bEs = document.getElementById('r-lang-es');
+      const bEn = document.getElementById('r-lang-en');
+      if (bEs && bEn) {
+        bEs.className = !isEn ? "px-2.5 py-1 rounded bg-pink-950 text-pink-300 font-bold border border-pink-800/40" : "px-2.5 py-1 text-slate-400 hover:text-white transition-colors";
+        bEn.className = isEn ? "px-2.5 py-1 rounded bg-pink-950 text-pink-300 font-bold border border-pink-800/40" : "px-2.5 py-1 text-slate-400 hover:text-white transition-colors";
+      }
+      const h1 = document.querySelector('h1');
+      if (h1) h1.innerHTML = isEn
+        ? 'Curious Wines <span class="text-pink-400">Beyond the Classics</span>'
+        : 'Radar de Vinos <span class="text-pink-400">Fuera de lo Clásico</span>';
+      const si = document.getElementById('search-input');
+      if (si) si.placeholder = isEn ? 'Search wine, winery, DO, or grape...' : 'Buscar vino, bodega, DO o uva...';
+      const prev = document.getElementById('radar-prev');
+      const next = document.getElementById('radar-next');
+      if (prev) prev.textContent = isEn ? '← Previous' : '← Anterior';
+      if (next) next.textContent = isEn ? 'Next →' : 'Siguiente →';
+    }
+
     init();
+    if (new URLSearchParams(window.location.search).get('lang') === 'en') {
+      setRadarLang('en');
+    }
   </script>
 </body>
 </html>
