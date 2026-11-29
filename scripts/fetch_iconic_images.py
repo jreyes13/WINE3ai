@@ -1,107 +1,133 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WINE³ai — Enriquecedor de Imágenes Libres (Wikimedia Commons / Wikipedia)
-=========================================================================
-Obtiene URLs de fotografías reales con licencia libre (châteaux, bodegas,
-viñedos o botellas históricas) mediante la API pública gratuita de Wikipedia
-sin consumir ningún token de IA.
+WINE³ai — Galería Libre de Bodegas y Botellas (Wikimedia Commons)
+=================================================================
+Consulta directamente Wikimedia Commons (namespace=6) por el nombre real
+de cada bodega mítica (hasta 13 fotografías por bodega: edificios, viñedos,
+etiquetas y botellas históricas) sin consumir tokens de IA.
 """
 
 import os
 import re
 import json
 import time
+import unicodedata
 import urllib.request
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ICONIC_FILE = os.path.join(ROOT, "data", "generated", "iconic_producers.json")
 HEADERS = {"User-Agent": "WINE3ai/1.0 (https://wine3ai.jreyes13.net; educational research)"}
+MAX_PHOTOS = 13
 
-def fetch_wiki_thumb(query, lang="en"):
-    # 1. Search page title via opensearch / search
-    search_url = (
-        f"https://{lang}.wikipedia.org/w/api.php?"
+STOPWORDS = {
+    "chateau", "domaine", "bodegas", "bodega", "weingut", "tenuta", "vina",
+    "maison", "champagne", "del", "de", "la", "las", "los", "the", "and",
+    "wine", "wines", "cellars", "winery", "estate", "family", "reserve",
+    "company", "marchesi", "herederos", "comte", "des", "du", "dell", "delle"
+}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9\s]", " ", s.lower()).strip()
+
+
+def clean_search_name(name):
+    return re.sub(r"\s*\([^)]*\)", "", name).strip()
+
+
+def get_keywords(name):
+    tokens = [w for w in norm(clean_search_name(name)).split() if len(w) >= 4 and w not in STOPWORDS]
+    return tokens
+
+
+def search_commons_images(query, keywords, max_items=MAX_PHOTOS):
+    url = (
+        "https://commons.wikimedia.org/w/api.php?"
         + urllib.parse.urlencode({
             "action": "query",
-            "list": "search",
-            "srsearch": query,
-            "srlimit": 2,
+            "generator": "search",
+            "gsrsearch": query,
+            "gsrnamespace": 6,
+            "gsrlimit": 24,
+            "prop": "imageinfo",
+            "iiprop": "url|mime",
+            "iiurlwidth": 800,
             "format": "json"
         })
     )
+    results = []
     try:
-        req = urllib.request.Request(search_url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=8) as r:
-            sdata = json.loads(r.read())
-        hits = sdata.get("query", {}).get("search", [])
-        if not hits:
-            return None
-        title = hits[0]["title"]
-        img_url = (
-            f"https://{lang}.wikipedia.org/w/api.php?"
-            + urllib.parse.urlencode({
-                "action": "query",
-                "prop": "pageimages",
-                "piprop": "thumbnail",
-                "pithumbsize": 640,
-                "titles": title,
-                "format": "json"
-            })
-        )
-        req2 = urllib.request.Request(img_url, headers=HEADERS)
-        with urllib.request.urlopen(req2, timeout=8) as r2:
-            pdata = json.loads(r2.read())
-        pages = pdata.get("query", {}).get("pages", {})
-        for p in pages.values():
-            src = p.get("thumbnail", {}).get("source")
-            if src and not src.lower().endswith(".svg"):
-                return src
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read())
+        pages = data.get("query", {}).get("pages", {})
+        for p in sorted(pages.values(), key=lambda x: x.get("index", 999)):
+            title = p.get("title", "")
+            norm_t = norm(title)
+            # Exigir que al menos una palabra clave distintiva aparezca en el nombre del archivo
+            if keywords and not any(kw in norm_t for kw in keywords):
+                continue
+            ii = (p.get("imageinfo") or [{}])[0]
+            mime = ii.get("mime", "")
+            if not mime.startswith("image/") or "svg" in mime or "tiff" in mime:
+                continue
+            thumb = ii.get("thumburl") or ii.get("url")
+            if not thumb:
+                continue
+            clean_caption = title.replace("File:", "")
+            clean_caption = re.sub(r"\.[^.]+$", "", clean_caption).replace("_", " ")
+            results.append({"url": thumb, "caption": clean_caption})
+            if len(results) >= max_items:
+                break
     except Exception:
         pass
-    return None
+    return results
 
-def clean_search_name(name):
-    # Remove parenthetical additions for cleaner Wikipedia hits
-    base = re.sub(r"\s*\([^)]*\)", "", name).strip()
-    return base
 
 def main():
     with open(ICONIC_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     total = len(data)
-    found = 0
+    with_gallery = 0
+    total_photos = 0
+
     for idx, (pid, p) in enumerate(data.items(), 1):
-        if p.get("image_url"):
-            found += 1
-            continue
         name = clean_search_name(p.get("name", ""))
-        cuvees = p.get("flagship_cuvees") or p.get("signature_cuvees") or []
-        cuvee_name = cuvees[0].get("name", "") if cuvees and isinstance(cuvees[0], dict) else ""
+        kws = get_keywords(name)
+        if not kws:
+            continue
 
-        img = fetch_wiki_thumb(name, "en")
-        if not img and cuvee_name:
-            img = fetch_wiki_thumb(cuvee_name + " wine", "en")
-        if not img:
-            img = fetch_wiki_thumb(name, "es")
-        if not img and "fran" in p.get("country", "").lower():
-            img = fetch_wiki_thumb(name, "fr")
-        if not img and "ital" in p.get("country", "").lower():
-            img = fetch_wiki_thumb(name, "it")
+        imgs = search_commons_images(f'"{name}"', kws, MAX_PHOTOS)
+        if len(imgs) < 3:
+            more = search_commons_images(name, kws, MAX_PHOTOS)
+            seen = {x["url"] for x in imgs}
+            for item in more:
+                if item["url"] not in seen:
+                    imgs.append(item)
+                    seen.add(item["url"])
+                if len(imgs) >= MAX_PHOTOS:
+                    break
 
-        if img:
-            p["image_url"] = img
-            found += 1
-            print(f"[{idx}/{total}] ✓ {name}")
+        if imgs:
+            p["images"] = imgs[:MAX_PHOTOS]
+            p["image_url"] = imgs[0]["url"]
+            with_gallery += 1
+            total_photos += len(p["images"])
+            print(f"[{idx}/{total}] ✓ {name}: {len(p['images'])} fotos")
         else:
-            print(f"[{idx}/{total}] - {name} (sin foto libre)")
+            p["images"] = []
+            p.pop("image_url", None)
+            print(f"[{idx}/{total}] - {name}: 0 fotos específicas")
         time.sleep(0.08)
 
     with open(ICONIC_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    print(f"\nCompletado: {found}/{total} bodegas con fotografía libre de Wikimedia Commons.")
+    print(f"\nCompletado: {with_gallery}/{total} bodegas con galería ({total_photos} fotos reales en total).")
+
 
 if __name__ == "__main__":
     main()

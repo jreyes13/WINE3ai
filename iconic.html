@@ -225,6 +225,35 @@
       `;
     }
 
+    let galleryPhotos = [];
+    let galleryIdx = 0;
+
+    function renderGallery() {
+      const box = document.getElementById('im-gallery-box');
+      if (!box || !galleryPhotos.length) return;
+      const cur = galleryPhotos[galleryIdx];
+      document.getElementById('im-g-img').src = cur.url;
+      document.getElementById('im-g-img').alt = cur.caption || '';
+      document.getElementById('im-g-cap').textContent = cur.caption || '';
+      document.getElementById('im-g-cnt').textContent = `${galleryIdx + 1} / ${galleryPhotos.length}`;
+      box.querySelectorAll('.im-thumb').forEach((t, i) => {
+        t.className = i === galleryIdx
+          ? "im-thumb h-12 w-12 rounded-lg object-cover cursor-pointer border-2 border-amber-400 opacity-100 shrink-0 transition-all"
+          : "im-thumb h-12 w-12 rounded-lg object-cover cursor-pointer border border-white/15 opacity-55 hover:opacity-90 shrink-0 transition-all";
+      });
+    }
+
+    function stepGallery(delta) {
+      if (!galleryPhotos.length) return;
+      galleryIdx = (galleryIdx + delta + galleryPhotos.length) % galleryPhotos.length;
+      renderGallery();
+    }
+
+    function setGalleryIndex(i) {
+      galleryIdx = i;
+      renderGallery();
+    }
+
     function openModal(pid) {
       const p = ALL_PRODUCERS.find(x => x.id === pid);
       if (!p) return;
@@ -232,6 +261,28 @@
       const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
       document.getElementById('im-meta').textContent = `${normCountry(p.country)} · ${p.region || ''}${p.subregion ? ' · ' + p.subregion : ''}${p.foundation_year ? ' · Est. ' + p.foundation_year : ''}`;
       document.getElementById('im-title').textContent = p.name;
+
+      galleryPhotos = Array.isArray(p.images) && p.images.length ? p.images : (p.image_url ? [{ url: p.image_url, caption: p.name }] : []);
+      galleryIdx = 0;
+
+      const galleryHtml = galleryPhotos.length ? `
+        <div id="im-gallery-box" class="rounded-2xl bg-[#090b10] border border-white/10 p-3 space-y-2.5">
+          <div class="relative flex items-center justify-center bg-black/50 rounded-xl overflow-hidden min-h-[220px] max-h-[290px]">
+            <img id="im-g-img" src="" alt="" class="max-h-[280px] w-auto object-contain rounded-lg">
+            ${galleryPhotos.length > 1 ? `
+              <button onclick="stepGallery(-1)" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/75 hover:bg-amber-500 hover:text-black text-white flex items-center justify-center text-sm border border-white/20 transition-all">←</button>
+              <button onclick="stepGallery(1)" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/75 hover:bg-amber-500 hover:text-black text-white flex items-center justify-center text-sm border border-white/20 transition-all">→</button>
+            ` : ''}
+            <span id="im-g-cnt" class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/80 text-amber-300 font-mono text-[10px] border border-white/10"></span>
+          </div>
+          <div id="im-g-cap" class="text-[11px] font-mono text-slate-400 text-center truncate px-2"></div>
+          ${galleryPhotos.length > 1 ? `
+            <div class="flex items-center gap-2 overflow-x-auto pb-1">
+              ${galleryPhotos.map((ph, i) => `<img src="${esc(ph.url)}" loading="lazy" onclick="setGalleryIndex(${i})" class="im-thumb h-12 w-12 rounded-lg object-cover cursor-pointer border border-white/15 opacity-55 shrink-0">`).join('')}
+            </div>
+          ` : ''}
+        </div>
+      ` : '';
 
       const cuveesHtml = cuveesArr.map(c => `
         <div class="p-3 rounded-xl bg-black/40 border border-white/10">
@@ -242,7 +293,7 @@
 
       document.getElementById('im-body').innerHTML = `
         ${buildVisualLabel(p)}
-        ${p.image_url ? `<div class="p-3 rounded-2xl bg-black/50 border border-white/10 flex justify-center"><img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentElement.style.display='none'" class="max-h-56 w-auto object-contain rounded-xl"></div>` : ''}
+        ${galleryHtml}
         ${p.classification ? `<div class="inline-block px-2.5 py-1 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-800/40 font-mono text-xs">${esc(p.classification)}</div>` : ''}
         ${p.founder_or_family ? `<p><strong class="text-white">${lang === 'en' ? 'Family / History:' : 'Familia / Historia:'}</strong> ${esc(p.founder_or_family)}</p>` : ''}
         ${p.main_varieties && p.main_varieties.length ? `<p><strong class="text-white">${lang === 'en' ? 'Varieties:' : 'Variedades:'}</strong> ${esc(p.main_varieties.join(', '))}</p>` : ''}
@@ -251,6 +302,7 @@
         ${cuveesHtml ? `<div><strong class="text-white font-mono text-xs uppercase block mb-2">${lang === 'en' ? 'Signature Cuvées' : 'Cuvées Emblemáticas'}</strong><div class="space-y-2">${cuveesHtml}</div></div>` : ''}
         ${p.sommelier_tip ? `<div class="p-3 rounded-xl bg-purple-950/30 border border-purple-500/30 text-xs text-purple-200"><strong>🍷 ${lang === 'en' ? 'Sommelier Tip:' : 'Servicio:'}</strong> ${esc(p.sommelier_tip)}</div>` : ''}
       `;
+      if (galleryPhotos.length) renderGallery();
       document.getElementById('iconic-modal').classList.remove('hidden');
     }
 
@@ -340,6 +392,7 @@
         const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
         const cuvees = cuveesArr.slice(0, 2).map(c => c.name || c).join(' · ');
         const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
+        const nPhotos = Array.isArray(p.images) ? p.images.length : 0;
         return `
           <article onclick="openModal('${esc(p.id)}')" class="cursor-pointer p-5 rounded-3xl bg-[#12141c] border border-white/10 hover:border-amber-500/50 transition-all flex flex-col justify-between gap-4 shadow-lg">
             <div class="space-y-3">
@@ -351,7 +404,10 @@
               ${cuvees ? `<div class="text-xs font-mono text-amber-300">🍷 ${esc(cuvees)}</div>` : ''}
               ${terroirText ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(terroirText)}</p>` : ''}
             </div>
-            <div class="text-[10px] font-mono text-amber-400 pt-2 border-t border-white/5">${lang === 'en' ? 'View full profile →' : 'Ver ficha técnica completa →'}</div>
+            <div class="flex items-center justify-between text-[10px] font-mono text-amber-400 pt-2 border-t border-white/5">
+              <span>${lang === 'en' ? 'View full profile →' : 'Ver ficha técnica completa →'}</span>
+              ${nPhotos ? `<span class="text-slate-400">📷 ${nPhotos}</span>` : ''}
+            </div>
           </article>
         `;
       }).join('');
