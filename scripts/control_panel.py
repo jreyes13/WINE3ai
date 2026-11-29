@@ -240,23 +240,34 @@ def query_lm_studio(prompt, system_prompt=None, max_tokens=1500):
 
 SEQUENTIAL_TASK_CATALOG = [
     {
+        "id": "st3lla_calibrate",
+        "project": "ST3LLA",
+        "badge": "SSD Cache + Real-ESRGAN (~3m)",
+        "icon": "✨",
+        "title": "Etapa 1B · Calibración Anti-Grano Real-ESRGAN (52 Sectores SSD) + Capa Límite GAN",
+        "desc": "Lee al instante los 52 sectores cacheados en SSD, guarda la captura PatchGAN como capa didáctica de Nyquist y calibra CleanRRDB-8B sin grano + DeepMISR-16 sin marco de borde.",
+        "cwd": ST3LLA_DIR,
+        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "calibrate"],
+        "default_checked": True,
+    },
+    {
         "id": "st3lla_stage1",
         "project": "ST3LLA",
         "badge": "ULTRA-GPU MPS + PatchGAN",
         "icon": "🔥",
-        "title": "Etapa 1 · Modo Ultra-GPU (52 Sectores + RRDB-8B PatchGAN + DeepMISR-16)",
-        "desc": "Entrenamiento pesado (~40–60 min GPU): 52 sectores españoles cacheados en SSD (16 pueblos, 14 autovías, 10 circuitos F1/MotoGP como Jarama/Jerez/Montmeló/MotorLand y 12 polígonos; Fuentecén oculto) + 5.000 iters PatchGAN con consistencia física + 1.800 iters DeepMISR-16 co-estacional.",
+        "title": "Etapa 1 · Re-entrenamiento Completo desde Cero (52 Sectores · ~75 min)",
+        "desc": "Ya completado anoche. Desmarcado por defecto para no repetir los 75 min salvo que quieras re-entrenar desde cero.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage1", "--mode", "ultra"],
-        "default_checked": True,
+        "default_checked": False,
     },
     {
         "id": "st3lla_stage2",
         "project": "ST3LLA",
-        "badge": "Copernicus S2 + GPU",
+        "badge": "CleanRRDB-8B + S2",
         "icon": "🏎️",
-        "title": "Etapa 2 · Serie Densa Circuito F1 Madring (8 Hitos) & Autovía A-11 (6 Hitos)",
-        "desc": "Genera la evolución temporal True-Color Super-Resuelta mes a mes en Madring (Mar 2025 → GP Sep 2026) y plurianual en la A-11 con puerta de cambio estructural.",
+        "title": "Etapa 2 · Regenerar Madring F1 (8 Hitos) & Autovía A-11 (6 Hitos) Sin Grano",
+        "desc": "Reconstruye todos los hitos de Madring y la A-11 con los nuevos pesos CleanRRDB-8B libres de punteado adversarial.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage2"],
         "default_checked": True,
@@ -267,18 +278,18 @@ SEQUENTIAL_TASK_CATALOG = [
         "badge": "ERA5 + S2 SWIR",
         "icon": "🍇",
         "title": "Etapa 3 · Cosechas Oficiales D.O. Ribera del Duero + Heladas ERA5 (2017–2026)",
-        "desc": "Integra heladas nocturnas de abril-mayo (ERA5 Archive) + canal SWIR (1610 nm) sobre recintos SIGPAC con validación cruzada ciega LOOCV e informe LM Studio.",
+        "desc": "Ya completado (LOOCV MAE ±13.98 M kg). Opcional si quieres regenerar el análisis con otro modelo en LM Studio.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage3"],
-        "default_checked": True,
+        "default_checked": False,
     },
     {
         "id": "st3lla_stage4",
         "project": "ST3LLA",
-        "badge": "S1 Radar + S2 SR",
+        "badge": "S1 Radar + Clean SR",
         "icon": "☕",
-        "title": "Etapa 4 · Anexo Deforestación Cafetalera (Brasil · Vietnam · Honduras)",
-        "desc": "Combina radar polarimétrico Copernicus Sentinel-1 C-SAR (VV/VH + RVI) con Super-Resolución True-Color para distinguir bosque primario, café al sol y café de sombra.",
+        "title": "Etapa 4 · Regenerar Anexo Cafetalero Sin Grano (Brasil · Vietnam · Honduras)",
+        "desc": "Actualiza las capturas True-Color Super-Resueltas del cinturón del café con CleanRRDB-8B junto al Radar Sentinel-1 SAR.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage4"],
         "default_checked": True,
@@ -289,42 +300,31 @@ SEQUENTIAL_TASK_CATALOG = [
         "badge": "IONOS Production",
         "icon": "🚀",
         "title": "Etapa 5 · Empaquetar Bundle + Commit Git + Publicar st3lla.jreyes13.net",
-        "desc": "Actualiza data/st3lla_sr_bundle.js, guarda commit local en el repositorio independiente ST3LLA y sincroniza por rsync con el servidor IONOS.",
+        "desc": "Actualiza data/st3lla_sr_bundle.js y app.html, guarda commit local y sincroniza con el servidor IONOS.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "deploy"],
         "default_checked": True,
     },
     {
-        "id": "wine_worker_1h",
+        "id": "wine_corrector_1h",
         "project": "WINE³ai",
-        "badge": "LM Studio 1h",
-        "icon": "🍷",
-        "title": "Opcional · WINE³ai Generador de Fichas (Tanda de 1 Hora)",
-        "desc": "Ejecuta overnight_worker.py durante 1 hora en su propio repositorio al terminar las tareas previas de la cola.",
+        "badge": "LM Studio 1h (0/677)",
+        "icon": "🛠️",
+        "title": "Opcional · WINE³ai Subsanador de Mapas & Terruños (1 Hora)",
+        "desc": "Única cola pendiente en WINE³ai (0/677 regiones subsanadas). Fichas (1.437), Productores (111/111) y Esquire (76/76) ya están al 100%.",
         "cwd": ROOT_DIR,
-        "cmd": [sys.executable, "scripts/overnight_worker.py", "--hours", "1"],
+        "cmd": [sys.executable, "scripts/lm_studio_corrector.py", "--country", "Spain", "--hours", "1"],
         "default_checked": False,
     },
     {
-        "id": "wine_producers_1h",
+        "id": "wine_compile_only",
         "project": "WINE³ai",
-        "badge": "LM Studio 1h",
-        "icon": "👑",
-        "title": "Opcional · WINE³ai Productores Míticos Hall of Fame (1 Hora)",
-        "desc": "Ejecuta generate_iconic_producers.py durante 1 hora de forma desatendida.",
+        "badge": "Compilar Datos",
+        "icon": "📦",
+        "title": "Opcional · WINE³ai Compilar los 111 Productores Míticos y 346 Vinos Esquire",
+        "desc": "Integra en los ficheros locales de WINE³ai las 47 bodegas míticas finales generadas esta madrugada (recuerda pulsar luego Sincronizar en la pestaña WINE³ai para subirlas a IONOS).",
         "cwd": ROOT_DIR,
-        "cmd": [sys.executable, "scripts/generate_iconic_producers.py", "--hours", "1"],
-        "default_checked": False,
-    },
-    {
-        "id": "wine_esquire",
-        "project": "WINE³ai",
-        "badge": "LM Studio Batch",
-        "icon": "📩",
-        "title": "Opcional · WINE³ai Radar Santi Rivas — Club Esquire Drinks",
-        "desc": "Procesa las entregas pendientes de Esquire Drinks con LM Studio local.",
-        "cwd": ROOT_DIR,
-        "cmd": [sys.executable, "scripts/lm_studio_esquire.py", "--indefinite"],
+        "cmd": [sys.executable, "scripts/compile_generated_data.py"],
         "default_checked": False,
     },
 ]
@@ -1826,11 +1826,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <p class="text-[11px] font-mono text-slate-400">Las tareas marcadas se ejecutarán estrictamente de arriba abajo de una en una.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2 text-[11px] font-mono">
-          <button onclick="selectSeqPreset('st3lla_full')" class="px-3 py-1.5 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 font-bold hover:bg-indigo-500/30">
-            🛰️ Roadmap ST3LLA Completo (1→5)
+          <button onclick="selectSeqPreset('esrgan_polish')" class="px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-bold hover:bg-emerald-500/30">
+            ✨ Pulido Anti-Grano + Deploy (~6 min)
           </button>
-          <button onclick="selectSeqPreset('st3lla_local')" class="px-3 py-1.5 rounded-lg bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10">
-            🧪 Solo Cálculo Local (1→4 sin Deploy)
+          <button onclick="selectSeqPreset('st3lla_full')" class="px-3 py-1.5 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 font-bold hover:bg-indigo-500/30">
+            🛰️ Todo ST3LLA
           </button>
           <button onclick="selectSeqPreset('none')" class="px-3 py-1.5 rounded-lg bg-white/5 text-slate-400 border border-white/10 hover:text-white">
             Desmarcar todo
@@ -2447,7 +2447,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function selectSeqPreset(preset) {
       seqTaskOrder.forEach(tid => {
-        if (preset === 'st3lla_full') {
+        if (preset === 'esrgan_polish') {
+          seqCheckedMap[tid] = ['st3lla_calibrate', 'st3lla_stage2', 'st3lla_stage4', 'st3lla_deploy'].includes(tid);
+        } else if (preset === 'st3lla_full') {
           seqCheckedMap[tid] = tid.startsWith('st3lla_');
         } else if (preset === 'st3lla_local') {
           seqCheckedMap[tid] = tid.startsWith('st3lla_') && tid !== 'st3lla_deploy';

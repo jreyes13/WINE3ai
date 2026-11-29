@@ -164,33 +164,21 @@
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3.5 group">
         <img src="assets/logo.svg?v=20261119_v2" alt="WINE³ai — Triqueta Oficial" class="w-11 h-11 group-hover:scale-105 transition-transform drop-shadow-[0_4px_12px_rgba(94,28,55,0.4)]">
-        <div>
-          <div class="text-xl font-black tracking-tight flex items-baseline gap-1" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-            <span class="text-[#B08D4B] font-extrabold tracking-tight">WINE<sup class="text-xs font-black ml-0.5">3</sup></span>
-            <span class="bg-[#5E1C37] text-white text-[11px] font-black px-1.5 py-0.5 rounded border border-[#B08D4B]/40 shadow-sm ml-0.5 uppercase tracking-wider">ai</span>
-          </div>
-          <div class="text-[10px] tracking-wider uppercase text-slate-400 font-mono">Pilar III · WINEp3dIA</div>
+        <div class="text-xl font-black tracking-tight flex items-baseline gap-1" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+          <span class="text-[#B08D4B] font-extrabold tracking-tight">WINE<sup class="text-xs font-black ml-0.5">3</sup></span>
+          <span class="bg-[#5E1C37] text-white text-[11px] font-black px-1.5 py-0.5 rounded border border-[#B08D4B]/40 shadow-sm ml-0.5 uppercase tracking-wider">ai</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
         <a href="map.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5" id="nav-map">
-          <span>🗺️</span> <span id="nav-map-text">Mapa</span>
+          <span>🗺️</span> <span id="nav-map-text">Wine Map</span>
         </a>
         <a href="grapes.html" class="text-slate-300 hover:text-rose-400 transition-colors flex items-center gap-1.5" id="nav-grapes">
-          <span>🍇</span> <span id="nav-grapes-text">Uvas</span>
+          <span>🍇</span> <span id="nav-grapes-text">Grape Varieties</span>
         </a>
         <a href="winepedia.html" class="text-amber-400 font-bold border-b border-amber-400 pb-0.5 flex items-center gap-1.5" id="nav-winepedia">
           <span>📚</span> <span>WINEp3dIA</span>
-        </a>
-        <a href="flashcards.html" class="text-rose-300 hover:text-rose-400 transition-colors flex items-center gap-1.5" id="nav-flashcards">
-          <span>🎴</span> <span>Flashcards</span>
-        </a>
-        <a href="sebastian.html" class="text-slate-300 hover:text-rose-300 transition-colors flex items-center gap-1.5" id="nav-sommelier">
-          <span>🍷</span> <span>Sebast<strong class="text-amber-400">IA</strong>n</span>
-        </a>
-        <a href="roadmap.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5">
-          <span>🧭</span> <span>Roadmap</span>
         </a>
       </nav>
 
@@ -224,14 +212,18 @@
           La enciclopedia técnica de sumillería, bioquímica enológica y terruño estructurada en 5 ejes temáticos y disponible mediante visualización deslizable o consulta interactiva.
         </p>
 
-        <!-- Switcher / Direct Link to Flashcards -->
+        <!-- Switcher / Direct Link to Flashcards & Vinos Míticos -->
         <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500 text-black font-mono text-xs font-bold shadow-lg shadow-amber-950/40">
             <span>📚</span> <span>Artículos Enciclopédicos</span>
           </span>
           <a href="flashcards.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-rose-950/60 hover:text-rose-300 text-slate-300 border border-white/10 hover:border-rose-800/60 font-mono text-xs font-semibold transition-all group">
-            <span>🎴</span> <span>Entrenador de Flashcards de Examen (+136 Fichas WSET · CMS · ASI)</span>
+            <span>🎴</span> <span>Flashcards &amp; Preguntas de Examen</span>
             <span class="text-rose-400 group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+          <a href="#vinos-miticos" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-amber-950/60 hover:text-amber-300 text-slate-300 border border-white/10 hover:border-amber-800/60 font-mono text-xs font-semibold transition-all group">
+            <span>👑</span> <span>Vinos Míticos &amp; Santi Rivas</span>
+            <span class="text-amber-400 group-hover:translate-y-0.5 transition-transform">↓</span>
           </a>
         </div>
 
@@ -360,6 +352,50 @@
         <button id="reset-filters-btn" class="px-4 py-2 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs font-mono hover:bg-amber-500/30 transition-colors">
           Restablecer búsqueda
         </button>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- VINOS MÍTICOS (HALL OF FAME) + HOMENAJE APARTE A SANTI RIVAS -->
+    <!-- ============================================================ -->
+    <section id="vinos-miticos" class="py-14 border-t border-white/10 bg-[#0d1018]">
+      <div class="max-w-7xl mx-auto px-6 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono mb-3">
+              <span>👑</span> <span>Hall of Fame Vitivinícola</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold font-serif-wine text-white">
+              Vinos &amp; Productores Míticos
+            </h2>
+            <p class="text-sm text-slate-400 mt-1 max-w-2xl">
+              Bodegas históricas, grandes pagos y cuvées de culto mundiales integrados dentro de WINEp3dIA (<span id="iconic-count-badge" class="text-amber-300 font-mono font-bold">0</span> productores catalogados).
+            </p>
+          </div>
+          <input type="text" id="iconic-search" placeholder="Filtrar productor, región o cuvée..." class="px-4 py-2.5 rounded-xl bg-black/50 border border-white/15 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 w-full md:w-72">
+        </div>
+
+        <div id="iconic-producers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-h-[540px] overflow-y-auto pr-1">
+          <!-- Populated from data/iconic_producers.js -->
+        </div>
+
+        <!-- Apartado Aparte: Homenaje a Santi Rivas -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-pink-950/35 via-[#18121f] to-[#12141c] border border-pink-500/30 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-mono">
+              <span>🔥</span> <span>Colección Aparte · Homenaje</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold font-serif-wine text-white">
+              Selección Curiosa de <span class="text-pink-400">Santi Rivas</span> (Club Esquire Drinks)
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Al margen del canon clásico de los grandes pagos históricos, dedicamos este espacio independiente a las propuestas irreverentes, descubrimientos asequibles, vermuts, champagnes y regiones invisibles recomendadas semanalmente por Santi Rivas.
+            </p>
+          </div>
+          <a href="radar.html" class="shrink-0 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-pink-600 to-rose-600 hover:from-pink-500 hover:to-rose-500 text-white font-mono text-xs font-bold uppercase tracking-wider shadow-lg transition-all flex items-center gap-2">
+            <span>🔥</span> <span>Explorar Vinos de Santi Rivas</span> <span>→</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -1333,6 +1369,51 @@
       // Initial boot in default language
       applyLanguage('es');
     });
+  </script>
+  <script src="data/iconic_producers.js"></script>
+  <script>
+    (function() {
+      const list = Array.isArray(window.ICONIC_PRODUCERS) ? window.ICONIC_PRODUCERS : [];
+      const badge = document.getElementById('iconic-count-badge');
+      const grid = document.getElementById('iconic-producers-grid');
+      const input = document.getElementById('iconic-search');
+      if (badge) badge.textContent = list.length;
+
+      function esc(s) {
+        return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function renderIconic() {
+        if (!grid) return;
+        const q = (input && input.value ? input.value : '').toLowerCase().trim();
+        const filtered = list.filter(p => {
+          if (!q) return true;
+          const hay = [p.name, p.country, p.region, p.village, p.classification, (p.flagship_cuvees || []).map(c => c.name).join(' ')].join(' ').toLowerCase();
+          return hay.includes(q);
+        });
+        if (!filtered.length) {
+          grid.innerHTML = '<div class="col-span-full p-6 text-center text-slate-500 font-mono text-xs">No se encontraron bodegas míticas con ese criterio.</div>';
+          return;
+        }
+        grid.innerHTML = filtered.map(p => {
+          const cuvees = Array.isArray(p.flagship_cuvees) ? p.flagship_cuvees.slice(0, 3).map(c => c.name || c).join(' · ') : '';
+          return `
+            <div class="p-4 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/40 transition-all space-y-2">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="text-sm font-bold font-serif-wine text-white">${esc(p.name)}</h4>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-800/40 shrink-0">${esc(p.country)}</span>
+              </div>
+              <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.village ? ' · ' + esc(p.village) : ''}</div>
+              ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
+              ${p.terroir_philosophy ? `<p class="text-xs text-slate-400 line-clamp-3 leading-relaxed">${esc(p.terroir_philosophy)}</p>` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (input) input.addEventListener('input', renderIconic);
+      renderIconic();
+    })();
   </script>
   <script>
     if ('serviceWorker' in navigator) {
