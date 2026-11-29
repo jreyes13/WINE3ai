@@ -314,6 +314,27 @@ def merge_esquire():
     print(f"Esquire Drinks (Santi Rivas): Compiled {len(wines)} curious wines.")
     return len(wines)
 
+def merge_exam_questions():
+    gen_file = os.path.join(GEN_DIR, "exam_questions.json")
+    if not os.path.exists(gen_file):
+        return 0
+
+    with open(gen_file, "r", encoding="utf-8") as f:
+        questions = json.load(f)
+
+    js_content = "window.EXAM_QUESTIONS = " + json.dumps(questions, ensure_ascii=False, indent=2) + ";\n"
+
+    with open(os.path.join(ROOT, "data", "exam_questions.js"), "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    web_js_dest = os.path.join(ROOT, "web", "data", "exam_questions.js")
+    if os.path.exists(os.path.dirname(web_js_dest)):
+        with open(web_js_dest, "w", encoding="utf-8") as f:
+            f.write(js_content)
+
+    print(f"Exam Questions (WSET/CMS/ASI): Compiled {len(questions)} multiple-choice questions.")
+    return len(questions)
+
 def main():
     print("Compiling overnight generated content into production files safely...")
     merge_winepedia()
@@ -321,6 +342,7 @@ def main():
     merge_grapes()
     merge_iconic()
     merge_esquire()
+    merge_exam_questions()
     print("Done!")
 
 if __name__ == "__main__":

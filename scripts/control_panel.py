@@ -44,11 +44,13 @@ LOG_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.log")
 LOG_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers_generation.log")
 LOG_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.log")
 LOG_FILE_ESQUIRE = os.path.join(ROOT_DIR, "logs", "esquire_drinks.log")
+LOG_FILE_EXAM = os.path.join(ROOT_DIR, "logs", "exam_generation.log")
 PID_FILE_WORKER = os.path.join(ROOT_DIR, "logs", "worker.pid")
 PID_FILE_AUDITOR = os.path.join(ROOT_DIR, "reports", "auditor.pid")
 PID_FILE_PRODUCERS = os.path.join(ROOT_DIR, "logs", "producers.pid")
 PID_FILE_CORRECTOR = os.path.join(ROOT_DIR, "reports", "corrector.pid")
 PID_FILE_ESQUIRE = os.path.join(ROOT_DIR, "logs", "esquire.pid")
+PID_FILE_EXAM = os.path.join(ROOT_DIR, "logs", "exam.pid")
 GEN_DIR = os.path.join(ROOT_DIR, "data", "generated")
 REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
@@ -631,6 +633,15 @@ def get_stats():
         except Exception:
             pass
 
+    exam_count = 0
+    exam_file = os.path.join(GEN_DIR, "exam_questions.json")
+    if os.path.exists(exam_file):
+        try:
+            with open(exam_file, "r", encoding="utf-8") as f:
+                exam_count = len(json.load(f))
+        except Exception:
+            pass
+
     target_articles = 400
     target_cards = 550
     target_grapes = 470
@@ -663,6 +674,8 @@ def get_stats():
         "esquire_emails_total": esquire_emails_total,
         "esquire_emails_done": esquire_emails_done,
         "esquire_wines": esquire_wines_count,
+        "exam_questions": exam_count,
+        "exam_target": 427,
         "total_generated": total_generated,
         "total_target": total_target,
         "total_pending": total_pending,
@@ -731,6 +744,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
             producers_running, producers_pid = check_process_alive(PID_FILE_PRODUCERS)
             corrector_running, corrector_pid = check_process_alive(PID_FILE_CORRECTOR)
             esquire_running, esquire_pid = check_process_alive(PID_FILE_ESQUIRE)
+            exam_running, exam_pid = check_process_alive(PID_FILE_EXAM)
             lm_ok, lm_active, lm_models = check_lm_studio_health()
 
             self._send_json({
@@ -739,6 +753,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 "producers": {"running": producers_running, "pid": producers_pid},
                 "corrector": {"running": corrector_running, "pid": corrector_pid},
                 "esquire": {"running": esquire_running, "pid": esquire_pid},
+                "exam": {"running": exam_running, "pid": exam_pid},
                 "seq_queue": SEQ_MANAGER.snapshot(),
                 "st3lla": get_st3lla_live_summary(),
                 "lm_studio": {"ok": lm_ok, "active_model": lm_active, "models": lm_models, "host": LM_STUDIO_HOST},
@@ -761,6 +776,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
             elif "target=esquire" in params:
                 target = "esquire"
                 log_file = LOG_FILE_ESQUIRE
+            elif "target=exam" in params:
+                target = "exam"
+                log_file = LOG_FILE_EXAM
             elif "target=seq_queue" in params:
                 target = "seq_queue"
                 log_file = LOG_FILE_SEQ_QUEUE
@@ -1032,6 +1050,43 @@ class DashboardHandler(BaseHTTPRequestHandler):
             except Exception as e:
                 self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
 
+        # ---------------- EXAM QUESTIONS GENERATOR ----------------
+        elif url.path == "/api/exam/start":
+            running, pid = check_process_alive(PID_FILE_EXAM)
+            if running:
+                self._send_json({"ok": False, "msg": f"El generador de examen ya está ejecutándose (PID {pid})."})
+                return
+            mode = data.get("mode", "indefinite")
+            cmd = [sys.executable, "scripts/generate_exam_questions.py"]
+            if mode == "indefinite":
+                cmd.append("--indefinite")
+            elif mode == "limit_10":
+                cmd += ["--limit", "10"]
+            elif mode == "hours_1":
+                cmd += ["--hours", "1"]
+            elif mode == "end_1615":
+                cmd += ["--end", "16:15"]
+
+            log_out = open(LOG_FILE_EXAM, "a", encoding="utf-8")
+            proc = subprocess.Popen(cmd, cwd=ROOT_DIR, stdout=log_out, stderr=subprocess.STDOUT)
+            with open(PID_FILE_EXAM, "w") as f:
+                f.write(str(proc.pid))
+            self._send_json({"ok": True, "msg": f"Generador de Examen Test iniciado (PID {proc.pid}).", "pid": proc.pid})
+
+        elif url.path == "/api/exam/stop":
+            running, pid = check_process_alive(PID_FILE_EXAM)
+            if not running:
+                self._send_json({"ok": False, "msg": "El generador de examen no está en ejecución."})
+                return
+            try:
+                os.kill(pid, signal.SIGTERM)
+                time.sleep(1)
+                if os.path.exists(PID_FILE_EXAM):
+                    os.remove(PID_FILE_EXAM)
+                self._send_json({"ok": True, "msg": f"Generador de examen (PID {pid}) detenido correctamente."})
+            except Exception as e:
+                self._send_json({"ok": False, "msg": f"Error deteniendo PID {pid}: {e}"})
+
         # ---------------- CLUSTER & LM STUDIO HOST CONTROL ----------------
         elif url.path == "/api/cluster/set_host":
             global LM_STUDIO_HOST, LM_STUDIO_URL
@@ -1164,7 +1219,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     git_bin, "add",
                     "data/", "web/", "reports/", "scripts/",
                     "winepedia.html", "flashcards.html", "sebastian.html",
-                    "map.html", "roadmap.html", "radar.html", "iconic.html", "app.js", "style.css",
+                    "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html", "app.js", "style.css",
                     "index.html", "index_es.html", "grapes.html", "grapes.js", "grapes.css",
                     "OVERNIGHT_REPORT.md", "ROADMAP_TASKS.md"
                 ], cwd=ROOT_DIR, capture_output=True, text=True, encoding="utf-8", errors="replace", env=sub_env)
@@ -1190,7 +1245,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     rsync_args = [
                         rsync_bin, "-avz",
                         "-e", f"ssh -i {ssh_key} -o StrictHostKeyChecking=no",
-                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html", "iconic.html",
+                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html",
                         "app.js", "style.css", "index.html", "index_es.html",
                         "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
                         "web", "data", "reports",
@@ -1639,6 +1694,44 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
       </div>
 
+      <!-- Box 6: Generador de Preguntas de Examen (Test WSET 3 / CMS / ASI) -->
+      <div class="md:col-span-2 p-6 rounded-3xl bg-gradient-to-r from-[#121622] via-[#151828] to-[#12141c] border border-indigo-500/25 shadow-lg space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="text-xl">📝</span>
+            <div>
+              <h2 class="text-base font-bold font-serif-wine text-white">Simulador de Examen — Preguntas Tipo Test (WSET 3 / CMS / ASI)</h2>
+              <p class="text-[11px] font-mono text-slate-400">
+                Genera preguntas de 4 opciones (A/B/C/D) bilingües desde WINEp3dIA (<span id="exam-stats-text" class="text-indigo-300 font-bold">0 / 427 preguntas</span>)
+              </p>
+            </div>
+          </div>
+          <span id="exam-status-badge" class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10 self-start sm:self-center">
+            ⚪ Detenido
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-end">
+          <div>
+            <label class="block text-xs font-mono text-slate-400 mb-1.5">Modo / Límite:</label>
+            <select id="exam-preset" class="w-full px-3 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-indigo-400">
+              <option value="indefinite" selected>♾️ Generar todas las pendientes (hasta 427)</option>
+              <option value="limit_10">🧪 Prueba rápida (10 preguntas)</option>
+              <option value="hours_1">⏱️ 1 Hora</option>
+              <option value="end_1615">💼 Hasta las 16:15</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-3">
+            <button id="btn-exam-start" onclick="startExam()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-indigo-500 to-violet-500 hover:from-indigo-400 hover:to-violet-400 text-white font-mono text-xs font-bold transition-all shadow-lg flex items-center justify-center gap-2 active:scale-95">
+              <span>▶</span> Generar Preguntas Test
+            </button>
+            <button id="btn-exam-stop" onclick="stopExam()" class="py-2.5 px-5 rounded-xl bg-red-950 hover:bg-red-900 text-red-200 border border-red-800/50 font-mono text-xs font-semibold transition-all flex items-center justify-center gap-2 active:scale-95 disabled:opacity-30" disabled>
+              <span>⏹</span> Detener
+            </button>
+          </div>
+        </div>
+      </div>
+
     </div>
 
     <!-- Master Synchronization Bar (Compile + Git + IONOS) -->
@@ -1680,6 +1773,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           </button>
           <button id="tab-log-esquire" onclick="switchLogTab('esquire')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
             🍷 Esquire Drinks
+          </button>
+          <button id="tab-log-exam" onclick="switchLogTab('exam')" class="px-3.5 py-1.5 rounded-xl bg-white/5 text-slate-400 hover:text-white border border-white/10 transition-all">
+            📝 Examen Test
           </button>
         </div>
 
@@ -2680,7 +2776,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         'auditor': { id: 'tab-log-auditor', color: 'emerald' },
         'producers': { id: 'tab-log-producers', color: 'yellow' },
         'corrector': { id: 'tab-log-corrector', color: 'cyan' },
-        'esquire': { id: 'tab-log-esquire', color: 'pink' }
+        'esquire': { id: 'tab-log-esquire', color: 'pink' },
+        'exam': { id: 'tab-log-exam', color: 'indigo' }
       };
       for (const [k, v] of Object.entries(tabs)) {
         const el = document.getElementById(v.id);
@@ -2857,6 +2954,30 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           btnEStop.disabled = true;
         }
 
+        // 6. Exam Questions Status & Stats
+        if (data.stats && data.stats.exam_questions !== undefined) {
+          const exTxt = document.getElementById('exam-stats-text');
+          if (exTxt) {
+            exTxt.textContent = `${data.stats.exam_questions} / ${data.stats.exam_target} preguntas`;
+          }
+        }
+        const exBadge = document.getElementById('exam-status-badge');
+        const btnExStart = document.getElementById('btn-exam-start');
+        const btnExStop = document.getElementById('btn-exam-stop');
+        if (data.exam && data.exam.running) {
+          exBadge.textContent = `🟢 En Ejecución (PID ${data.exam.pid})`;
+          exBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-indigo-950 text-indigo-300 border border-indigo-800/50 font-bold self-start sm:self-center";
+          btnExStart.disabled = true;
+          btnExStart.classList.add('opacity-40');
+          btnExStop.disabled = false;
+        } else if (exBadge) {
+          exBadge.textContent = "⚪ Detenido";
+          exBadge.className = "text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-white/10 self-start sm:self-center";
+          btnExStart.disabled = false;
+          btnExStart.classList.remove('opacity-40');
+          btnExStop.disabled = true;
+        }
+
         if (data.seq_queue) {
           syncSequentialData(data.seq_queue);
         }
@@ -2892,6 +3013,41 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function refreshLogs() {
       fetchLogs();
+    }
+
+    async function startExam() {
+      const mode = document.getElementById('exam-preset').value;
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Iniciando generador de Preguntas de Examen con LM Studio...";
+
+      try {
+        const res = await fetch('/api/exam/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ mode })
+        });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+        switchLogTab('exam');
+      } catch (e) {
+        fb.textContent = "Error al iniciar examen: " + e;
+      }
+    }
+
+    async function stopExam() {
+      const fb = document.getElementById('sync-feedback');
+      fb.classList.remove('hidden');
+      fb.textContent = "Deteniendo generador de examen...";
+      try {
+        const res = await fetch('/api/exam/stop', { method: 'POST' });
+        const data = await res.json();
+        fb.textContent = data.msg;
+        fetchStatus();
+      } catch (e) {
+        fb.textContent = "Error al detener: " + e;
+      }
     }
 
     async function startEsquire() {
