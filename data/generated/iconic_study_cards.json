@@ -2102,5 +2102,59 @@
     "producer_id": "chateau_musar",
     "producer_name": "Château Musar (Gaston Hochar)",
     "created_at": "2026-11-29T23:09:23.144894"
+  },
+  {
+    "question": "¿Cuál es el impacto geológico más determinante en el perfil salino y ácido del Assyrtiko cultivado en Santorini?",
+    "answer": "El suelo volcánico de ceniza puzolánica (lapilli) y la extrema drenabilidad, que obliga a la vid a desarrollar una marcada concentración mineral y acidez natural para sobrevivir al estrés hídrico.",
+    "category": "iconic_producers",
+    "difficulty": "advanced",
+    "producer_id": "domaine_sigalas",
+    "producer_name": "Domaine Sigalas (Kavalieros / Santorini Assyrtiko)",
+    "created_at": "2026-11-29T23:10:23.287217"
+  },
+  {
+    "question": "¿Qué característica enológica distingue el perfil de Domaine Sigalas de otros vinos blancos mediterráneos, incluso si comparten la misma variedad (Assyrtiko)?",
+    "answer": "Su marcada salinidad y acidez tartárica excepcionalmente altas, resultado directo del terroir volcánico único que confiere una estructura mineral casi 'marina' inigualable.",
+    "category": "iconic_producers",
+    "difficulty": "master",
+    "producer_id": "domaine_sigalas",
+    "producer_name": "Domaine Sigalas (Kavalieros / Santorini Assyrtiko)",
+    "created_at": "2026-11-29T23:10:23.287222"
+  },
+  {
+    "question": "¿Cuál es la influencia clave del suelo pizarra/grava en los vinos Pinot Noir de Bündner Herrschaft y cómo afecta su perfil aromático?",
+    "answer": "La pizarra (schiefer) aporta una mineralidad salina distintiva, que se manifiesta como notas terrosas, grafito o incluso un toque de humo húmedo. Esta composición ayuda a estabilizar el acidez del Pinot Noir en climas variables.",
+    "category": "iconic_producers",
+    "difficulty": "advanced",
+    "producer_id": "gantenbein",
+    "producer_name": "Weingut Gantenbein (Pinot Noir & Chardonnay)",
+    "created_at": "2026-11-29T23:11:16.866536"
+  },
+  {
+    "question": "¿Por qué la filosofía de 'mínima intervención' (levaduras autóctonas, no filtración) es crucial para diferenciar el Chardonnay de Gantenbein del Chardonnay más comercial?",
+    "answer": "Permite que las levaduras y bacterias naturales desarrollen perfiles secundarios complejos en botella (notas de mantequilla, nuez o tostado), lo cual es un marcador directo de la salud microbiana del viñedo y la autenticidad del terruño.",
+    "category": "iconic_producers",
+    "difficulty": "master",
+    "producer_id": "gantenbein",
+    "producer_name": "Weingut Gantenbein (Pinot Noir & Chardonnay)",
+    "created_at": "2026-11-29T23:11:16.866539"
+  },
+  {
+    "question": "¿Cuál es la función biológica y química principal de *Botrytis cinerea* en el contexto del vino Tokaji, más allá de simplemente aumentar el azúcar?",
+    "answer": "El moho noble no solo concentra azúcares (glucosa/fructosa), sino que también induce una concentración simultánea de ácidos orgánicos (tartárico y cítrico) y polifenoles. Este equilibrio es crucial para la longevidad y la estructura del vino, evitando el colapso total del pH.",
+    "category": "iconic_producers",
+    "difficulty": "advanced",
+    "producer_id": "disznoko",
+    "producer_name": "Disznókő (Tokaji Aszú & Eszencia)",
+    "created_at": "2026-11-29T23:12:23.634495"
+  },
+  {
+    "question": "¿Cuál es la diferencia estructural clave entre un 'Aszú' de Disznókő y un vino dulce tradicionalmente elaborado sin influencia botrítica, en términos de acidez percibida?",
+    "answer": "El Aszú mantiene una acidez natural notable (gracias a la concentración ácida inducida por el moho), lo que le confiere una vivacidad refrescante. Un vino dulce no botrítico tiende a tener un perfil más plano y pesado, donde el dulzor puede dominar sin el contrapunto ácido necesario para el equilibrio.",
+    "category": "iconic_producers",
+    "difficulty": "master",
+    "producer_id": "disznoko",
+    "producer_name": "Disznókő (Tokaji Aszú & Eszencia)",
+    "created_at": "2026-11-29T23:12:23.634551"
   }
 ]

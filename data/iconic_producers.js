@@ -1253,12 +1253,12 @@ window.ICONIC_PRODUCERS = {
         "caption": "Gramona granja"
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gramona-cavalls19.jpg/960px-Gramona-cavalls19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "caption": "Gramona-cavalls19"
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gramona-granja12.jpg/960px-Gramona-granja12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "caption": "Gramona-granja12"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gramona-cavalls19.jpg/960px-Gramona-cavalls19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Gramona-cavalls19"
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/GRAMONA_XARELLO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -2384,16 +2384,16 @@ window.ICONIC_PRODUCERS = {
         "caption": "Exterior of Château Cos D'Estournel"
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029810583%29.jpg/960px-Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029810583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "caption": "Cos d'Estournel, Saint-Estèphe, France (48029810583)"
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029806468%29.jpg/960px-Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029806468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "caption": "Cos d'Estournel, Saint-Estèphe, France (48029806468)"
       },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_10.jpg/960px-Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "caption": "Vinbieno Château Cos d'Estournel 10"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029810583%29.jpg/960px-Cos_d%27Estournel%2C_Saint-Est%C3%A8phe%2C_France_%2848029810583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cos d'Estournel, Saint-Estèphe, France (48029810583)"
       },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_15.jpg/960px-Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5310,12 +5310,12 @@ window.ICONIC_PRODUCERS = {
         "caption": "Screaming Eagle (3)"
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Screaming_Eagle.JPG/960px-Screaming_Eagle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "caption": "Screaming Eagle"
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Screaming_Eagle_%281%29.jpg/960px-Screaming_Eagle_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "caption": "Screaming Eagle (1)"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Screaming_Eagle.JPG/960px-Screaming_Eagle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Screaming Eagle"
       },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Screaming_Eagle_%284%29.jpg/960px-Screaming_Eagle_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6736,7 +6736,8 @@ window.ICONIC_PRODUCERS = {
       "2006"
     ],
     "sommelier_tip": "Servir ligeramente frío (10-12°C) para realzar la acidez y los aromas florales. Se recomienda una decantación breve si el vino es muy antiguo o viscoso, para airear sus capas complejas. Maridaje canónico: Quesos azules maduros de oveja con miel de acacia o postres a base de frutos secos caramelizados.",
-    "updated_at": "2026-11-29T23:02:53.935934"
+    "updated_at": "2026-11-29T23:02:53.935934",
+    "images": []
   },
   "royal_tokaji": {
     "id": "royal_tokaji",
@@ -6777,7 +6778,14 @@ window.ICONIC_PRODUCERS = {
       "Añada 2014"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Requiere una decantación lenta para que los aromas de miel, especias y tierra se desarrollen plenamente. Maridaje canónico: quesos azules intensos (Roquefort), postres con frutos secos o foie gras ligeramente caramelizado.",
-    "updated_at": "2026-11-29T23:04:01.696836"
+    "updated_at": "2026-11-29T23:04:01.696836",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Royal_Tokaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Royal Tokaji"
+      }
+    ],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Royal_Tokaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   "tokaj_oremus": {
     "id": "tokaj_oremus",
@@ -6813,7 +6821,18 @@ window.ICONIC_PRODUCERS = {
       "2020"
     ],
     "sommelier_tip": "Servir a 14-16°C. Requiere una decantación de al menos 30 minutos para que los aromas complejos se abran completamente. Maridaje canónico: platos de caza en reducción, quesos azules madurados o postres con caramelo salado.",
-    "updated_at": "2026-11-29T23:06:17.967745"
+    "updated_at": "2026-11-29T23:06:17.967745",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tokaji_from_Hungary_made_from_Oremus.jpg/960px-Tokaji_from_Hungary_made_from_Oremus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tokaji from Hungary made from Oremus"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/A_glass_of_Tokaji.jpg/960px-A_glass_of_Tokaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "A glass of Tokaji"
+      }
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tokaji_from_Hungary_made_from_Oremus.jpg/960px-Tokaji_from_Hungary_made_from_Oremus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "fx_pichler": {
     "id": "fx_pichler",
@@ -6853,7 +6872,26 @@ window.ICONIC_PRODUCERS = {
       "2018"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. La decantación es crucial para que el perfil mineral se desarrolle completamente. Maridaje canónico: con platos de pescado blanco delicado (como la carpa) o ensaladas complejas con vinagretas ácidas.",
-    "updated_at": "2026-11-29T23:07:22.421997"
+    "updated_at": "2026-11-29T23:07:22.421997",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Weingut_F_X_Pichler_Keller_Oberloiben.JPG/960px-Weingut_F_X_Pichler_Keller_Oberloiben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Weingut F X Pichler Keller Oberloiben"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/FX_Pichler_Logo_gebogen.jpg/960px-FX_Pichler_Logo_gebogen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "FX Pichler Logo gebogen"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Weingut_FX_Pichler_Lage.JPG/960px-Weingut_FX_Pichler_Lage.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Weingut FX Pichler Lage"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Weingut_FX_Pichler_Ober_Loiben.JPG/960px-Weingut_FX_Pichler_Ober_Loiben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Weingut FX Pichler Ober Loiben"
+      }
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Weingut_F_X_Pichler_Keller_Oberloiben.JPG/960px-Weingut_F_X_Pichler_Keller_Oberloiben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "brundlmayer": {
     "id": "brundlmayer",
@@ -6893,7 +6931,8 @@ window.ICONIC_PRODUCERS = {
       "2018"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 11-12°C. Se recomienda un decantación breve para airear los aromas minerales y la pimienta blanca. Maridaje canónico: con platos de pescado blanco delicado (ej. lengüitas) o ensaladas de queso fuerte y nueces.",
-    "updated_at": "2026-11-29T23:08:23.678890"
+    "updated_at": "2026-11-29T23:08:23.678890",
+    "images": []
   },
   "chateau_musar": {
     "id": "chateau_musar",
@@ -6934,6 +6973,219 @@ window.ICONIC_PRODUCERS = {
       "Añada 2003"
     ],
     "sommelier_tip": "Servir el Musar Rouge entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para liberar sus capas de complejidad aromática. Maridaje canónico: platos libaneses robustos con especias, cordero asado o quesos curados.",
-    "updated_at": "2026-11-29T23:09:23.142317"
+    "updated_at": "2026-11-29T23:09:23.142317",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chateau_Musar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Chateau Musar"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/ChateauMusar1999.jpg/960px-ChateauMusar1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "ChateauMusar1999"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Serge_Hochar_of_Chateau_Musar%2C_Taste3.jpg/960px-Serge_Hochar_of_Chateau_Musar%2C_Taste3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Serge Hochar of Chateau Musar, Taste3"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ch%C3%A2teau_Musar_B%C3%A9kaa_Valley_Libanon.jpg/960px-Ch%C3%A2teau_Musar_B%C3%A9kaa_Valley_Libanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Musar Békaa Valley Libanon"
+      }
+    ],
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chateau_Musar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "domaine_sigalas": {
+    "id": "domaine_sigalas",
+    "name": "Domaine Sigalas",
+    "country": "Greece",
+    "region": "Santorini",
+    "subregion": "Oia / Megalochori Slopes",
+    "village": "Oia",
+    "classification": "Artisanal/Iconic Producer (AOC Santorini)",
+    "foundation_year": 1980,
+    "founder_or_family": "Familia Sigalas",
+    "hectares": 15,
+    "key_vineyards": [
+      "Mesopotamia Plots",
+      "Megalochori Slopes",
+      "Volcanic Ash Terraces"
+    ],
+    "main_varieties": [
+      "Assyrtiko",
+      "Thymele"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Signature Assyrtiko",
+        "style": "Extremadamente seco, mineral y salino. Presenta una acidez vibrante (tartárica) que lo hace excepcionalmente apto para el envejecimiento en botella."
+      }
+    ],
+    "viticulture_and_terroir": "El viñedo se asienta sobre un paisaje volcánico único de ceniza puzolánica y lapilli. El suelo es extremadamente drenante, con una composición mineral que fuerza a la vid (Assyrtiko) a desarrollar una marcada salinidad y acidez natural. La altitud y el microclima mediterráneo, combinado con la intensa radiación UV, son factores clave que concentran los ácidos tartáricos en la uva, resultando en vinos de gran longevidad y perfil marino.",
+    "winemaking_philosophy": "Filosofía de mínima intervención. Se prioriza la pureza del terruño. La fermentación se realiza preferentemente en acero inoxidable para preservar la frescura y el carácter mineral. El uso de roble es mínimo o nulo, permitiendo que las notas salinas y cítricas del Assyrtiko dominen. No hay filtrado ni clarificación excesiva, buscando un perfil crudo y auténtico.",
+    "legendary_vintages": [
+      "2019",
+      "2021",
+      "2017"
+    ],
+    "sommelier_tip": "Servir entre 8°C y 10°C para potenciar su acidez vibrante. Se recomienda una decantación muy breve (máximo 30 minutos) para airear la mineralidad sin perder frescura. Maridaje canónico: Pescados blancos a la parrilla, ceviches o platos de mariscos con notas cítricas.",
+    "updated_at": "2026-11-29T23:10:23.286827",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Old_vines_at_Domaine_Sigalas_in_Santorini%2C_Greece.jpg/960px-Old_vines_at_Domaine_Sigalas_in_Santorini%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Old vines at Domaine Sigalas in Santorini, Greece"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ch%C3%A2teau_Sigalas-Rabaud_main_building_20110508.jpg/960px-Ch%C3%A2teau_Sigalas-Rabaud_main_building_20110508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Sigalas-Rabaud main building 20110508"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ch%C3%A2teau_Sigalas-Rabaud_side_20110508.jpg/960px-Ch%C3%A2teau_Sigalas-Rabaud_side_20110508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Sigalas-Rabaud side 20110508"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sigalas_Rabaud_-_F%C3%A9ret.jpg/960px-Sigalas_Rabaud_-_F%C3%A9ret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sigalas Rabaud - Féret"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ch%C3%A2teau_Sigalas-Rabaud_barrel_cellar_1.jpg/960px-Ch%C3%A2teau_Sigalas-Rabaud_barrel_cellar_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Sigalas-Rabaud barrel cellar 1"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ch%C3%A2teau_Sigalas-Rabaud_barrel_cellar_2.jpg/960px-Ch%C3%A2teau_Sigalas-Rabaud_barrel_cellar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Sigalas-Rabaud barrel cellar 2"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sigalas_Rabaud_1955.jpg/960px-Sigalas_Rabaud_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sigalas Rabaud 1955"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo_sigalas_signature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Logo sigalas signature"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ch%C3%A2teau_Sigalas.jpg/960px-Ch%C3%A2teau_Sigalas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Château Sigalas"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sigalas-Rabaud_1989_tartrate_crystals.jpg/960px-Sigalas-Rabaud_1989_tartrate_crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sigalas-Rabaud 1989 tartrate crystals"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Portail_de_Sigalas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Portail de Sigalas"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ch%C3%A2teau_Sigalas-Rabaud_wine_range_20110508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Château Sigalas-Rabaud wine range 20110508"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Marquise_Marie_Antoinette_de_Sigalas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Marquise Marie Antoinette de Sigalas"
+      }
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Old_vines_at_Domaine_Sigalas_in_Santorini%2C_Greece.jpg/960px-Old_vines_at_Domaine_Sigalas_in_Santorini%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "gantenbein": {
+    "id": "gantenbein",
+    "name": "Weingut Gantenbein",
+    "country": "Suiza",
+    "region": "Graubünden",
+    "subregion": "Bündner Herrschaft (Fläsch)",
+    "village": "Fläsch",
+    "classification": "Producent/Domaine de Cru",
+    "foundation_year": 1890,
+    "founder_or_family": "Familia Gantenbein",
+    "hectares": 25,
+    "key_vineyards": [
+      "Fläscher Pinot Noir Premier Cru",
+      "Chardonnay de la Rive Gauche"
+    ],
+    "main_varieties": [
+      "Pinot Noir",
+      "Chardonnay"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Fläsch Pinot Noir (Premier Cru)",
+        "style": "Vino de guarda, elegante y terroso. Fermentación natural con mínima intervención; crianza en roble neutro o muy ligero tostado para potenciar la estructura sin dominar la fruta."
+      },
+      {
+        "name": "Chardonnay d'Altitude",
+        "style": "Mineral, cítrico y delicadamente cremoso. Se busca la expresión pura del terruño; envejecido en cuve o barricas de roble francés muy jóvenes (1-2 años)."
+      }
+    ],
+    "viticulture_and_terroir": "Ubicado en el valle de Rhine, este microclima alpino se beneficia de una altitud moderada y la protección del río. Los suelos son predominantemente un complejo mezcla de pizarra grisácea (schiefer), grava y arcilla mineral, lo que confiere una excelente drenaje y retención de calor. El manejo es extremadamente selectivo (selection masal) y biodinámico, priorizando la salud del suelo sobre el rendimiento, con densidades plantaciones bajas para garantizar la madurez óptima de las uvas.",
+    "winemaking_philosophy": "Filosofía de mínima intervención ('Vin Naturel' en espíritu). Se realiza fermentación espontánea o controlada con levaduras autóctonas. El uso del roble es mínimo y estratégico: se prefieren barricas de roble francés (Tronc) muy jóvenes, a menudo sin vaporizar, para aportar estructura tánica sutilmente integrada. No hay filtrado ni clarificación artificial; el objetivo es la pureza expresiva del terruño.",
+    "legendary_vintages": [
+      "2018",
+      "2005",
+      "2013"
+    ],
+    "sommelier_tip": "Servir a 12-14°C. Requiere una decantación de al menos 60 minutos para que los aromas terrosos y minerales se desarrollen completamente. Maridaje canónico: platos delicados de caza menor (perdiz, faisán) o quesos alpinos curados con notas ahumadas.",
+    "updated_at": "2026-11-29T23:11:16.866417",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fl%C3%A4sch_Gantenbein2.JPG/960px-Fl%C3%A4sch_Gantenbein2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Fläsch Gantenbein2"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fl%C3%A4sch_Weingut_Gantenbein_1.JPG/960px-Fl%C3%A4sch_Weingut_Gantenbein_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Fläsch Weingut Gantenbein 1"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Fl%C3%A4sch_Gantenbein1.JPG/960px-Fl%C3%A4sch_Gantenbein1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Fläsch Gantenbein1"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Weingut_Gantenbein%2C_Brutarchitekt.jpg/960px-Weingut_Gantenbein%2C_Brutarchitekt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Weingut Gantenbein, Brutarchitekt"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Fl%C3%A4sch_Meliorationsstein_beim_Weingut_Gantenbein.JPG/960px-Fl%C3%A4sch_Meliorationsstein_beim_Weingut_Gantenbein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Fläsch Meliorationsstein beim Weingut Gantenbein"
+      }
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fl%C3%A4sch_Gantenbein2.JPG/960px-Fl%C3%A4sch_Gantenbein2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "disznoko": {
+    "id": "disznoko",
+    "name": "Disznókő Winery",
+    "country": "Hungría",
+    "region": "Tokaj",
+    "subregion": "Mezőzombor",
+    "village": "Mezőzombor",
+    "classification": "Bodega Histórica de Denominación de Origen (DO)",
+    "foundation_year": 1850,
+    "founder_or_family": "Familia propietaria histórica",
+    "hectares": 120,
+    "key_vineyards": [
+      "Mezőzombor I",
+      "Tokaj Hill Slopes"
+    ],
+    "main_varieties": [
+      "Furmint",
+      "Hárslevelű",
+      "Sárga Muskotály"
+    ],
+    "signature_cuvees": [
+      {
+        "name": "Aszú (Tokaji Aszú)",
+        "style": "Vino dulce natural de uva afectadas por Botrytis cinerea. Equilibrio entre la acidez vibrante y el dulzor concentrado, con notas de miel, frutas secas y especias."
+      },
+      {
+        "name": "Eszencia",
+        "style": "Cuvée premium de máxima concentración, seleccionando las mejores parcelas y añadas. Exhibe complejidad aromática superior y una estructura más potente que el Aszú estándar."
+      }
+    ],
+    "viticulture_and_terroir": "El terroir es único, caracterizado por suelos volcánicos (tuff) sobre sedimentos aluviales en la cuenca del Danubio. El microclima continental extremo, combinado con la altitud y la orientación de las laderas, permite una acumulación óptima de azúcar. La clave vitícola es la exposición natural a *Botrytis cinerea* (moho noble), que penetra los racimos en condiciones específicas de niebla matutina y humedad, concentrando azúcares y ácidos simultáneamente.",
+    "winemaking_philosophy": "Filosofía de mínima intervención. La vinificación se centra en la gestión del moho noble para maximizar su efecto sin sobrepasar el equilibrio natural. Las fermentaciones son controladas para preservar los aromas primarios. El envejecimiento es generalmente corto, utilizando barricas de roble francés muy ligeramente tostado (o a veces ninguna) solo para aportar estructura y complejidad aromática sutil, manteniendo la pureza del perfil botrítico.",
+    "legendary_vintages": [
+      "Añada 2013",
+      "Añada 2018",
+      "Añada 2020"
+    ],
+    "sommelier_tip": "Servir entre 10°C y 12°C. Se recomienda una decantación lenta para permitir que los aromas complejos de la Botrytis se desarrollen plenamente, evitando el contacto directo con el oxígeno en exceso. Maridaje canónico: Quesos azules intensos (Roquefort), Foie Gras o postres especiados.",
+    "updated_at": "2026-11-29T23:12:23.633571",
+    "images": []
   }
 };

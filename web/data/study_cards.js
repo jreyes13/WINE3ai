@@ -1,3 +1,10 @@
+// WINE³ai — Banco Canónico de Fichas de Examen & Cata Deductiva
+// Estructurado estrictamente bajo los 3 grandes cánones internacionales:
+// 1. WSET 3 (Wine & Spirit Education Trust)
+// 2. CMS (Court of Master Sommeliers)
+// 3. ASI (Association de la Sommellerie Internationale)
+// Fuentes y Bibliografía: Jamie Goode, Pascaline Lepeltier, Hugh Johnson & Jancis Robinson, VIVC
+
 window.STUDY_CARDS = [
   {
     "id": "card_wset_factors",
@@ -9612,6 +9619,60 @@ window.STUDY_CARDS = [
     "difficulty": "master",
     "question": "¿Por qué el Château Musar es considerado un maestro del 'blending' (mezcla) en comparación con bodegas que enfatizan la pureza varietal?",
     "answer": "Debido a su necesidad histórica de equilibrar las condiciones climáticas variables y la diversidad genética local. El blending les permite mitigar los excesos de una variedad o añada específica, creando un perfil armónico y complejo que define el carácter único del valle.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_sigalas_235",
+    "category": "iconic_producers",
+    "topic": "Domaine Sigalas (Kavalieros / Santorini Assyrtiko)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es el impacto geológico más determinante en el perfil salino y ácido del Assyrtiko cultivado en Santorini?",
+    "answer": "El suelo volcánico de ceniza puzolánica (lapilli) y la extrema drenabilidad, que obliga a la vid a desarrollar una marcada concentración mineral y acidez natural para sobrevivir al estrés hídrico.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_domaine_sigalas_236",
+    "category": "iconic_producers",
+    "topic": "Domaine Sigalas (Kavalieros / Santorini Assyrtiko)",
+    "difficulty": "master",
+    "question": "¿Qué característica enológica distingue el perfil de Domaine Sigalas de otros vinos blancos mediterráneos, incluso si comparten la misma variedad (Assyrtiko)?",
+    "answer": "Su marcada salinidad y acidez tartárica excepcionalmente altas, resultado directo del terroir volcánico único que confiere una estructura mineral casi 'marina' inigualable.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gantenbein_237",
+    "category": "iconic_producers",
+    "topic": "Weingut Gantenbein (Pinot Noir & Chardonnay)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la influencia clave del suelo pizarra/grava en los vinos Pinot Noir de Bündner Herrschaft y cómo afecta su perfil aromático?",
+    "answer": "La pizarra (schiefer) aporta una mineralidad salina distintiva, que se manifiesta como notas terrosas, grafito o incluso un toque de humo húmedo. Esta composición ayuda a estabilizar el acidez del Pinot Noir en climas variables.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_gantenbein_238",
+    "category": "iconic_producers",
+    "topic": "Weingut Gantenbein (Pinot Noir & Chardonnay)",
+    "difficulty": "master",
+    "question": "¿Por qué la filosofía de 'mínima intervención' (levaduras autóctonas, no filtración) es crucial para diferenciar el Chardonnay de Gantenbein del Chardonnay más comercial?",
+    "answer": "Permite que las levaduras y bacterias naturales desarrollen perfiles secundarios complejos en botella (notas de mantequilla, nuez o tostado), lo cual es un marcador directo de la salud microbiana del viñedo y la autenticidad del terruño.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_disznoko_239",
+    "category": "iconic_producers",
+    "topic": "Disznókő (Tokaji Aszú & Eszencia)",
+    "difficulty": "advanced",
+    "question": "¿Cuál es la función biológica y química principal de *Botrytis cinerea* en el contexto del vino Tokaji, más allá de simplemente aumentar el azúcar?",
+    "answer": "El moho noble no solo concentra azúcares (glucosa/fructosa), sino que también induce una concentración simultánea de ácidos orgánicos (tartárico y cítrico) y polifenoles. Este equilibrio es crucial para la longevidad y la estructura del vino, evitando el colapso total del pH.",
+    "source": "WINE³ai Hall of Fame Canon"
+  },
+  {
+    "id": "card_iconic_disznoko_240",
+    "category": "iconic_producers",
+    "topic": "Disznókő (Tokaji Aszú & Eszencia)",
+    "difficulty": "master",
+    "question": "¿Cuál es la diferencia estructural clave entre un 'Aszú' de Disznókő y un vino dulce tradicionalmente elaborado sin influencia botrítica, en términos de acidez percibida?",
+    "answer": "El Aszú mantiene una acidez natural notable (gracias a la concentración ácida inducida por el moho), lo que le confiere una vivacidad refrescante. Un vino dulce no botrítico tiende a tener un perfil más plano y pesado, donde el dulzor puede dominar sin el contrapunto ácido necesario para el equilibrio.",
     "source": "WINE³ai Hall of Fame Canon"
   }
 ];
