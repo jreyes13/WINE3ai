@@ -1481,7 +1481,9 @@
         if (!p) return;
         document.getElementById('im-meta').textContent = `${p.country || ''} · ${p.region || ''}${p.village ? ' (' + p.village + ')' : ''}${p.foundation_year ? ' · Fundada en ' + p.foundation_year : ''}`;
         document.getElementById('im-title').textContent = p.name;
-        const cuveesHtml = (p.flagship_cuvees || []).map(c => `
+        const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+        const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
+        const cuveesHtml = cuveesArr.map(c => `
           <div class="p-3 rounded-xl bg-black/40 border border-white/10">
             <div class="font-bold text-amber-300 font-mono text-xs">${esc(c.name || c)}${c.style ? ' · ' + esc(c.style) : ''}</div>
             ${c.legendary_vintages ? `<div class="text-[11px] text-slate-400 mt-1">Añadas míticas: ${esc(Array.isArray(c.legendary_vintages) ? c.legendary_vintages.join(', ') : c.legendary_vintages)}</div>` : ''}
@@ -1491,7 +1493,7 @@
           ${p.classification ? `<div class="inline-block px-2.5 py-1 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-800/40 font-mono text-xs">${esc(p.classification)}</div>` : ''}
           ${p.founder_or_family ? `<p><strong class="text-white">Familia / Historia:</strong> ${esc(p.founder_or_family)}</p>` : ''}
           ${p.main_varieties && p.main_varieties.length ? `<p><strong class="text-white">Variedades:</strong> ${esc(p.main_varieties.join(', '))}</p>` : ''}
-          ${p.terroir_philosophy ? `<div class="p-4 rounded-2xl bg-white/5 border border-white/10"><strong class="text-amber-300 font-mono text-xs block mb-1 uppercase">Filosofía de Terroir</strong>${esc(p.terroir_philosophy)}</div>` : ''}
+          ${terroirText ? `<div class="p-4 rounded-2xl bg-white/5 border border-white/10"><strong class="text-amber-300 font-mono text-xs block mb-1 uppercase">Filosofía de Terroir</strong>${esc(terroirText)}</div>` : ''}
           ${cuveesHtml ? `<div><strong class="text-white font-mono text-xs uppercase block mb-2">Cuvées Emblemáticas</strong><div class="space-y-2">${cuveesHtml}</div></div>` : ''}
         `;
         document.getElementById('iconic-modal').classList.remove('hidden');
@@ -1537,7 +1539,8 @@
         const filtered = list.filter(p => {
           if (activeCountry !== 'ALL' && normCountry(p.country) !== activeCountry) return false;
           if (!q) return true;
-          const hay = [p.name, p.country, p.region, p.village, p.classification, (p.flagship_cuvees || []).map(c => c.name || c).join(' ')].join(' ').toLowerCase();
+          const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+          const hay = [p.id, p.name, p.country, p.region, p.subregion, p.village, p.classification, cuveesArr.map(c => (c.name || c) + ' ' + (c.style || '')).join(' ')].join(' ').toLowerCase();
           return hay.includes(q);
         });
 
@@ -1584,7 +1587,9 @@
           return;
         }
         grid.innerHTML = pageItems.map(p => {
-          const cuvees = Array.isArray(p.flagship_cuvees) ? p.flagship_cuvees.slice(0, 2).map(c => c.name || c).join(' · ') : '';
+          const cuveesArr = p.flagship_cuvees || p.signature_cuvees || [];
+          const cuvees = cuveesArr.slice(0, 2).map(c => c.name || c).join(' · ');
+          const terroirText = p.terroir_philosophy || p.viticulture_and_terroir || '';
           return `
             <div onclick="window.openIconicModal('${esc(p.id)}')" class="cursor-pointer p-4 rounded-2xl bg-[#12141c] border border-white/10 hover:border-amber-500/50 transition-all space-y-2 flex flex-col justify-between">
               <div class="space-y-2">
@@ -1592,9 +1597,9 @@
                   <h4 class="text-sm font-bold font-serif-wine text-white">${esc(p.name)}</h4>
                   <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-950/60 text-amber-300 border border-amber-800/40 shrink-0">${esc(normCountry(p.country))}</span>
                 </div>
-                <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.village ? ' · ' + esc(p.village) : ''}</div>
+                <div class="text-[11px] font-mono text-slate-400">${esc(p.region)}${p.subregion ? ' · ' + esc(p.subregion) : ''}${p.village ? ' · ' + esc(p.village) : ''}</div>
                 ${cuvees ? `<div class="text-[11px] text-amber-200/90 font-mono">🍷 ${esc(cuvees)}</div>` : ''}
-                ${p.terroir_philosophy ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(p.terroir_philosophy)}</p>` : ''}
+                ${terroirText ? `<p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">${esc(terroirText)}</p>` : ''}
               </div>
               <div class="text-[10px] font-mono text-amber-400 pt-1">${iconicLang === 'en' ? 'View full technical profile →' : 'Ver ficha técnica completa →'}</div>
             </div>
