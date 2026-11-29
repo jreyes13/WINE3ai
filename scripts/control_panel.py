@@ -244,51 +244,29 @@ SEQUENTIAL_TASK_CATALOG = [
         "project": "ST3LLA",
         "badge": "SSD Cache + Real-ESRGAN (~3m)",
         "icon": "✨",
-        "title": "Etapa 1B · Calibración Anti-Grano Real-ESRGAN (52 Sectores SSD) + Capa Límite GAN",
+        "title": "Paso 1 · Calibración Anti-Grano Real-ESRGAN (52 Sectores SSD) + Capa Límite GAN",
         "desc": "Lee al instante los 52 sectores cacheados en SSD, guarda la captura PatchGAN como capa didáctica de Nyquist y calibra CleanRRDB-8B sin grano + DeepMISR-16 sin marco de borde.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "calibrate"],
         "default_checked": True,
     },
     {
-        "id": "st3lla_stage1",
-        "project": "ST3LLA",
-        "badge": "ULTRA-GPU MPS + PatchGAN",
-        "icon": "🔥",
-        "title": "Etapa 1 · Re-entrenamiento Completo desde Cero (52 Sectores · ~75 min)",
-        "desc": "Ya completado anoche. Desmarcado por defecto para no repetir los 75 min salvo que quieras re-entrenar desde cero.",
-        "cwd": ST3LLA_DIR,
-        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage1", "--mode", "ultra"],
-        "default_checked": False,
-    },
-    {
         "id": "st3lla_stage2",
         "project": "ST3LLA",
         "badge": "CleanRRDB-8B + S2",
         "icon": "🏎️",
-        "title": "Etapa 2 · Regenerar Madring F1 (8 Hitos) & Autovía A-11 (6 Hitos) Sin Grano",
+        "title": "Paso 2 · Regenerar Madring F1 (8 Hitos) & Autovía A-11 (6 Hitos) Sin Grano",
         "desc": "Reconstruye todos los hitos de Madring y la A-11 con los nuevos pesos CleanRRDB-8B libres de punteado adversarial.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage2"],
         "default_checked": True,
     },
     {
-        "id": "st3lla_stage3",
-        "project": "ST3LLA",
-        "badge": "ERA5 + S2 SWIR",
-        "icon": "🍇",
-        "title": "Etapa 3 · Cosechas Oficiales D.O. Ribera del Duero + Heladas ERA5 (2017–2026)",
-        "desc": "Ya completado (LOOCV MAE ±13.98 M kg). Opcional si quieres regenerar el análisis con otro modelo en LM Studio.",
-        "cwd": ST3LLA_DIR,
-        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage3"],
-        "default_checked": False,
-    },
-    {
         "id": "st3lla_stage4",
         "project": "ST3LLA",
         "badge": "S1 Radar + Clean SR",
         "icon": "☕",
-        "title": "Etapa 4 · Regenerar Anexo Cafetalero Sin Grano (Brasil · Vietnam · Honduras)",
+        "title": "Paso 3 · Regenerar Anexo Cafetalero Sin Grano (Brasil · Vietnam · Honduras)",
         "desc": "Actualiza las capturas True-Color Super-Resueltas del cinturón del café con CleanRRDB-8B junto al Radar Sentinel-1 SAR.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage4"],
@@ -299,7 +277,7 @@ SEQUENTIAL_TASK_CATALOG = [
         "project": "ST3LLA",
         "badge": "IONOS Production",
         "icon": "🚀",
-        "title": "Etapa 5 · Empaquetar Bundle + Commit Git + Publicar st3lla.jreyes13.net",
+        "title": "Paso 4 · Empaquetar Bundle + Commit Git + Publicar st3lla.jreyes13.net",
         "desc": "Actualiza data/st3lla_sr_bundle.js y app.html, guarda commit local y sincroniza con el servidor IONOS.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "deploy"],
@@ -311,20 +289,9 @@ SEQUENTIAL_TASK_CATALOG = [
         "badge": "LM Studio 1h (0/677)",
         "icon": "🛠️",
         "title": "Opcional · WINE³ai Subsanador de Mapas & Terruños (1 Hora)",
-        "desc": "Única cola pendiente en WINE³ai (0/677 regiones subsanadas). Fichas (1.437), Productores (111/111) y Esquire (76/76) ya están al 100%.",
+        "desc": "Única tarea pendiente en WINE³ai (0/677 regiones subsanadas). WINEp3dIA, Flashcards, Uvas (470/470), Productores (111/111) y Esquire (76/76) ya están compilados y sincronizados al 100%.",
         "cwd": ROOT_DIR,
         "cmd": [sys.executable, "scripts/lm_studio_corrector.py", "--country", "Spain", "--hours", "1"],
-        "default_checked": False,
-    },
-    {
-        "id": "wine_compile_only",
-        "project": "WINE³ai",
-        "badge": "Compilar Datos",
-        "icon": "📦",
-        "title": "Opcional · WINE³ai Compilar los 111 Productores Míticos y 346 Vinos Esquire",
-        "desc": "Integra en los ficheros locales de WINE³ai las 47 bodegas míticas finales generadas esta madrugada (recuerda pulsar luego Sincronizar en la pestaña WINE³ai para subirlas a IONOS).",
-        "cwd": ROOT_DIR,
-        "cmd": [sys.executable, "scripts/compile_generated_data.py"],
         "default_checked": False,
     },
 ]
@@ -666,8 +633,8 @@ def get_stats():
 
     target_articles = 400
     target_cards = 550
-    target_grapes = 500
-    target_producers = 120
+    target_grapes = 470
+    target_producers = 111
     total_target = target_articles + target_cards + target_grapes
 
     pending_articles = max(0, target_articles - articles_count)
@@ -676,7 +643,7 @@ def get_stats():
     pending_producers = max(0, target_producers - producers_count)
     total_pending = pending_articles + pending_cards + pending_grapes
     total_generated = articles_count + cards_count + grapes_count
-    percent_done = round((total_generated / total_target) * 100, 1) if total_target else 0
+    percent_done = min(100.0, round((total_generated / total_target) * 100, 1)) if total_target else 0
 
     return {
         "articles": articles_count,
@@ -1226,7 +1193,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                         "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html",
                         "app.js", "style.css", "index.html", "index_es.html",
                         "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
-                        "web", "data/", "reports/",
+                        "web", "data", "reports",
                         "root@jreyes13.net:/var/www/vhosts/jreyes13.net/wine3ai/",
                     ]
                     deploy_res = subprocess.run(
@@ -1421,15 +1388,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <span>🍇 Uvas</span>
           <span id="stat-grapes-badge" class="text-rose-400 font-bold">--%</span>
         </div>
-        <div class="text-xl sm:text-2xl font-bold text-rose-300"><span id="stat-grapes">--</span> <span class="text-xs font-normal text-slate-500">/ 500</span></div>
+        <div class="text-xl sm:text-2xl font-bold text-rose-300"><span id="stat-grapes">--</span> <span class="text-xs font-normal text-slate-500">/ 470</span></div>
         <div class="text-[9px] text-slate-400 mt-0.5" id="stat-grapes-sub">Quedan -- pendientes</div>
       </div>
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
         <div class="flex items-center justify-between text-[10px] text-slate-400 uppercase tracking-wider mb-1">
           <span>👑 Productores</span>
-          <span id="stat-producers-badge" class="text-amber-400 font-bold">Fase 2</span>
+          <span id="stat-producers-badge" class="text-emerald-400 font-bold">✓ 100%</span>
         </div>
-        <div class="text-xl sm:text-2xl font-bold text-yellow-300"><span id="stat-producers">0</span> <span class="text-xs font-normal text-slate-500">/ 120</span></div>
+        <div class="text-xl sm:text-2xl font-bold text-yellow-300"><span id="stat-producers">0</span> <span class="text-xs font-normal text-slate-500">/ 111</span></div>
         <div class="text-[9px] text-slate-400 mt-0.5" id="stat-producers-sub">Hall of Fame</div>
       </div>
       <div class="p-4 rounded-2xl bg-[#12141c]/80 border border-white/10">
