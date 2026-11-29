@@ -36,7 +36,8 @@
       "1990"
     ],
     "sommelier_tip": "Servir a 16-17°C. Decantar durante 2 horas antes de servir. Maridaje con Ibérico de bellota curado o cordero asado.",
-    "updated_at": "2026-11-27T09:11:09.682545"
+    "updated_at": "2026-11-27T09:11:09.682545",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vega_Sicilia_%C3%9Anico_2000.jpg/960px-Vega_Sicilia_%C3%9Anico_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dominio_de_pingus": {
     "id": "dominio_de_pingus",
@@ -76,7 +77,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 17-19°C. Se recomienda decantar el vino al menos 60 minutos antes de servir para permitir la oxigenación completa y suavizar los taninos. Maridaje canónico: carnes rojas maduradas (ej. solomillo de buey) o quesos curados con notas ahumadas.",
-    "updated_at": "2026-11-27T23:40:18.052540"
+    "updated_at": "2026-11-27T23:40:18.052540",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DO_Ribera_del_Duero_location.svg/960px-DO_Ribera_del_Duero_location.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodegas_pesquera": {
     "id": "bodegas_pesquera",
@@ -116,7 +118,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Es imprescindible una decantación de al menos 60 minutos para que los aromas complejos se liberen completamente. Maridaje canónico: carnes rojas maduradas (ej. solomillo de vaca vieja) o platos con salsas a base de setas silvestres.",
-    "updated_at": "2026-11-27T23:41:16.383692"
+    "updated_at": "2026-11-27T23:41:16.383692",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DO_Ribera_del_Duero_location.svg/960px-DO_Ribera_del_Duero_location.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodegas_aalto": {
     "id": "bodegas_aalto",
@@ -196,7 +199,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 17°C y 19°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y la complejidad aromática emerja. Maridaje canónico: Cordero lechal asado con reducción de vino tinto o quesos curados de oveja.",
-    "updated_at": "2026-11-27T23:43:08.996843"
+    "updated_at": "2026-11-27T23:43:08.996843",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DO_Ribera_del_Duero_location.svg/960px-DO_Ribera_del_Duero_location.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "hacienda_monasterio": {
     "id": "hacienda_monasterio",
@@ -232,7 +236,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Requiere una decantación prolongada (mínimo 60 minutos) para que los taninos se suavicen y el bouquet desarrolle su complejidad terciaria. Maridaje canónico: carnes rojas ibéricas de caza mayor (venado, jabalí) o un cordero asado con reducción de vino tinto.",
-    "updated_at": "2026-11-27T23:44:07.864060"
+    "updated_at": "2026-11-27T23:44:07.864060",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Exterior_del_monasterio-monasterio_de_piedra-nuevalos-2010_%283%29.JPG/960px-Exterior_del_monasterio-monasterio_de_piedra-nuevalos-2010_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "marques_de_murrieta": {
     "id": "marques_de_murrieta",
@@ -268,7 +273,8 @@
       "2014"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 30 minutos para liberar sus aromas terciarios complejos. Maridaje canónico: carnes rojas añejas, caza mayor (ciervo o jabalí) o platos de cocción lenta con notas ahumadas.",
-    "updated_at": "2026-11-27T23:45:06.605292"
+    "updated_at": "2026-11-27T23:45:06.605292",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Vinos_Marqu%C3%A9s_de_Murrieta_%28Logro%C3%B1o%2C_Rioja_DOCa%29.jpg/960px-Vinos_Marqu%C3%A9s_de_Murrieta_%28Logro%C3%B1o%2C_Rioja_DOCa%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "la_rioja_alta": {
     "id": "la_rioja_alta",
@@ -351,7 +357,8 @@
       "Añada 2005"
     ],
     "sommelier_tip": "Servir a una temperatura de 16-18°C. Es imprescindible un decantado prolongado (mínimo 45 minutos) para que los aromas terciarios se liberen completamente. Maridaje canónico: platos de caza mayor o quesos curados y ahumados, donde la estructura tánica pueda dialogar con la grasa.",
-    "updated_at": "2026-11-27T23:47:12.729139"
+    "updated_at": "2026-11-27T23:47:12.729139",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Haro_-_Bodegas_L%C3%B3pez_de_Heredia_Vi%C3%B1a_Tondonia_1.JPG/960px-Haro_-_Bodegas_L%C3%B3pez_de_Heredia_Vi%C3%B1a_Tondonia_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "cvne_imperial": {
     "id": "cvne_imperial",
@@ -387,7 +394,8 @@
       "2000"
     ],
     "sommelier_tip": "Servir a 22-24°C. Es imprescindible una decantación de al menos 60 minutos para permitir la oxigenación y liberar los aromas terciarios complejos (cuero, grafito). Maridaje canónico: Cordero asado con reducción de vino tinto o quesos curados de oveja.",
-    "updated_at": "2026-11-27T23:48:13.895432"
+    "updated_at": "2026-11-27T23:48:13.895432",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/CVNE_Escudo_Color.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "bodegas_muga": {
     "id": "bodegas_muga",
@@ -428,7 +436,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 16-18°C. Requiere una decantación prolongada (mínimo 30 minutos) para liberar sus complejos aromas terciarios. Maridaje canónico: carnes rojas maduradas, caza mayor o platos de influencia mediterránea con salsas complejas.",
-    "updated_at": "2026-11-27T23:49:13.177756"
+    "updated_at": "2026-11-27T23:49:13.177756",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Mugs_unfiltered_Rioja.jpg/960px-Mugs_unfiltered_Rioja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "marques_de_riscal": {
     "id": "marques_de_riscal",
@@ -469,7 +478,8 @@
       "Añada 2010"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 45 minutos para que los aromas terciarios (cuero, tabaco) se desarrollen plenamente. Maridaje canónico: carnes rojas estofadas con setas o cordero asado con reducción de vino tinto.",
-    "updated_at": "2026-11-27T23:50:14.869198"
+    "updated_at": "2026-11-27T23:50:14.869198",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cork_of_2015_Marqu%C3%A9s_de_Riscal_Rioja_Gran_Reserva.jpg/960px-Cork_of_2015_Marqu%C3%A9s_de_Riscal_Rioja_Gran_Reserva.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodega_contador": {
     "id": "bodega_contador",
@@ -509,7 +519,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Se recomienda una decantación gradual de al menos 30 minutos para permitir la apertura de sus notas minerales y especiadas. Maridaje canónico: carnes rojas ibéricas con toques ahumados (ej. cochinillo asado) o quesos curados de oveja.",
-    "updated_at": "2026-11-27T23:51:13.037964"
+    "updated_at": "2026-11-27T23:51:13.037964",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Three_Bordeaux_second_wines.jpg/960px-Three_Bordeaux_second_wines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "artadi": {
     "id": "artadi",
@@ -586,7 +597,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los aromas complejos se abran completamente. Maridaje canónico: carnes rojas de caza o platos mediterráneos potentes con notas ahumadas.",
-    "updated_at": "2026-11-27T23:53:07.622361"
+    "updated_at": "2026-11-27T23:53:07.622361",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/C%C3%A9sar_Palacios_17102026_%283%29.jpg/960px-C%C3%A9sar_Palacios_17102026_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "clos_mogador": {
     "id": "clos_mogador",
@@ -621,7 +633,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 30 minutos para que los taninos se suavicen y el bouquet mineral emerja completamente. Maridaje canónico: carnes rojas ibéricas maduradas (ej. chuletón de cochinillo) o quesos curados con notas ahumadas.",
-    "updated_at": "2026-11-27T23:54:05.696491"
+    "updated_at": "2026-11-27T23:54:05.696491",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gratallops_-_Clos_Mogador.JPG/960px-Gratallops_-_Clos_Mogador.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "clos_erasmus": {
     "id": "clos_erasmus",
@@ -656,7 +669,8 @@
       "2021"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que la complejidad mineral se desarrolle plenamente. Maridaje canónico: carnes de caza potentes (venado, jabalí) o quesos curados con notas ahumadas.",
-    "updated_at": "2026-11-27T23:55:02.365349"
+    "updated_at": "2026-11-27T23:55:02.365349",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bernard_Malamud_portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "mas_doix": {
     "id": "mas_doix",
@@ -690,7 +704,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 45 minutos para que los aromas complejos (pizarra, frutos negros maduros) se desarrollen plenamente. Maridaje canónico: carnes rojas potentes con notas ahumadas o quesos curados de oveja.",
-    "updated_at": "2026-11-27T23:56:09.509096"
+    "updated_at": "2026-11-27T23:56:09.509096",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/E._coli_Bacteria_%287316101966%29.jpg/960px-E._coli_Bacteria_%287316101966%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "espectacle_montsant": {
     "id": "espectacle_montsant",
@@ -730,7 +745,8 @@
       "2021"
     ],
     "sommelier_tip": "Servir a 16-18°C. Se recomienda una decantación de al menos 45 minutos para liberar sus taninos y aromas complejos. Maridaje canónico: carnes rojas ibéricas curadas (ej. Ibérico de Bellota) o platos de caza mayor con reducción de vino tinto.",
-    "updated_at": "2026-11-27T23:57:05.950657"
+    "updated_at": "2026-11-27T23:57:05.950657",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Plaza_de_Armas%2C_Arequipa_2006.jpg/960px-Plaza_de_Armas%2C_Arequipa_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "recaredo": {
     "id": "recaredo",
@@ -770,7 +786,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir entre 7°C y 9°C. Se recomienda una decantación corta para airear los aromas de levadura y panadería, aunque no es estrictamente necesaria. Maridaje canónico: mariscos frescos (ostras, langostinos) o aperitivos a base de embutidos curados.",
-    "updated_at": "2026-11-27T23:58:02.867420"
+    "updated_at": "2026-11-27T23:58:02.867420",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Xarel_lo_Cava_grapes.jpg/960px-Xarel_lo_Cava_grapes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "gramona": {
     "id": "gramona",
@@ -810,7 +827,8 @@
       "2021"
     ],
     "sommelier_tip": "Servir entre 7°C y 9°C. Abrir con un decantador de burbujas (o en copa) para permitir la liberación del perfil aromático complejo. Maridaje canónico: Tapas gourmet, mariscos frescos o platos a base de cerdo ibérico.",
-    "updated_at": "2026-11-27T23:58:59.555262"
+    "updated_at": "2026-11-27T23:58:59.555262",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Xarel_lo_Cava_grapes.jpg/960px-Xarel_lo_Cava_grapes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "equipo_navazos": {
     "id": "equipo_navazos",
@@ -847,7 +865,8 @@
       "Vinos con notas de añadas excepcionales en el envejecimiento"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Se recomienda una decantación muy breve para 'despertar' los aromas, pero sin agitar excesivamente para no perturbar la capa de sedimentos históricos. Maridaje canónico: carnes rojas curadas (ibéricos), quesos azules intensos o postres a base de frutos secos y chocolate negro.",
-    "updated_at": "2026-11-28T00:00:10.231426"
+    "updated_at": "2026-11-28T00:00:10.231426",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Perron_Wine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "valdespino": {
     "id": "valdespino",
@@ -891,7 +910,8 @@
       "Cosechas históricas que definen el perfil del Sherry clásico."
     ],
     "sommelier_tip": "Servir siempre a temperatura ambiente fresca (10-12°C). Se recomienda una decantación corta para permitir la oxigenación de los estilos Amontillado y Oloroso. Maridaje canónico: Jamón ibérico de bellota con queso curado de oveja o almendras tostadas.",
-    "updated_at": "2026-11-28T00:01:10.214628"
+    "updated_at": "2026-11-28T00:01:10.214628",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/A.R._Valdespino_y_Hno._Vinos_y_co%C3%B1ac_Jerez_affiche%2C_non_identifi%C3%A9.jpg/960px-A.R._Valdespino_y_Hno._Vinos_y_co%C3%B1ac_Jerez_affiche%2C_non_identifi%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodegas_tradicion": {
     "id": "bodegas_tradicion",
@@ -935,7 +955,8 @@
       "Añada 1975 (Ejemplo de equilibrio entre flor y oxidación)"
     ],
     "sommelier_tip": "Servir el Fino a una temperatura óptima de 8-10°C para preservar su frescura aromática. El Amontillado es ideal con mariscos curados o quesos azules intensos. Se recomienda decantar ligeramente antes del servicio para permitir la liberación de los aromas complejos desarrollados en solera.",
-    "updated_at": "2026-11-28T00:02:08.466392"
+    "updated_at": "2026-11-28T00:02:08.466392",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%28Jerez_de_la_Frontera%29_DSC_0560_%286271831479%29_%28cropped%29.jpg/960px-%28Jerez_de_la_Frontera%29_DSC_0560_%286271831479%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodegas_barbadillo": {
     "id": "bodegas_barbadillo",
@@ -974,7 +995,8 @@
       "Cualquier añada marcada por fuerte influencia de brisa marina"
     ],
     "sommelier_tip": "Servir entre 8°C y 10°C. La decantación debe ser breve (máximo 30 minutos) para preservar la efervescencia natural. Maridaje canónico: mariscos frescos de roca, ceviches o platos delicados con notas cítricas.",
-    "updated_at": "2026-11-28T00:03:15.852544"
+    "updated_at": "2026-11-28T00:03:15.852544",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Aranda_de_Duero_Aerea.jpg/960px-Aranda_de_Duero_Aerea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "descendientes_j_palacios": {
     "id": "descendientes_j_palacios",
@@ -1008,7 +1030,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Se recomienda una decantación suave de 30 minutos para permitir la apertura de sus notas minerales complejas. Maridaje canónico: carnes rojas ibéricas con toques ahumados (ej. secreto ibérico) o platos de caza mayor.",
-    "updated_at": "2026-11-28T00:04:15.770941"
+    "updated_at": "2026-11-28T00:04:15.770941",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/PALACIO_LEGISLATIVO_01.JPG/960px-PALACIO_LEGISLATIVO_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "rafael_palacios": {
     "id": "rafael_palacios",
@@ -1048,7 +1071,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir a una temperatura fresca (12-14°C). Se recomienda una decantación corta para abrir los aromas minerales. Maridaje canónico: Pescados de roca gallegos, mariscos cocidos o carnes blancas de caza menor.",
-    "updated_at": "2026-11-28T00:05:22.994936"
+    "updated_at": "2026-11-28T00:05:22.994936",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rafa_Palacios_candidatu_Asturies.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "pazo_senorans": {
     "id": "pazo_senorans",
@@ -1086,7 +1110,8 @@
       "Añada 2022"
     ],
     "sommelier_tip": "Servir entre 9°C y 10°C. Se recomienda una decantación muy breve (máximo 30 minutos) para airear la mineralidad sin perder frescura. Maridaje canónico: Mariscos frescos de roca, ceviches o pescados blancos a la plancha con notas cítricas.",
-    "updated_at": "2026-11-28T00:06:14.043092"
+    "updated_at": "2026-11-28T00:06:14.043092",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Pazo_Se%C3%B1orans.jpg/960px-Pazo_Se%C3%B1orans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "gerardo_mendez": {
     "id": "gerardo_mendez",
@@ -1124,7 +1149,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Se recomienda una decantación muy breve para airear la complejidad, pero sin perder el filo salino. Maridaje canónico: Ostiones frescos de la ría o mariscos blancos (percebes, nécoras) con notas cítricas.",
-    "updated_at": "2026-11-28T00:07:03.601223"
+    "updated_at": "2026-11-28T00:07:03.601223",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Azulejos_Parque_Eduardo_VII-2.jpg/960px-Azulejos_Parque_Eduardo_VII-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "teso_la_monja": {
     "id": "teso_la_monja",
@@ -1164,7 +1190,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir a 17-19°C. Se recomienda una decantación de al menos 30 minutos para liberar sus aromas complejos y taninos. Maridaje canónico: carnes rojas maduradas (ej. cordero asado o chuletón ibérico) con notas ahumadas.",
-    "updated_at": "2026-11-28T00:07:52.518327"
+    "updated_at": "2026-11-28T00:07:52.518327",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Iglesia_parroquial_de_Nuestra_Se%C3%B1ora_de_Bel%C3%A9n._Algodre._Zamora_01.jpg/960px-Iglesia_parroquial_de_Nuestra_Se%C3%B1ora_de_Bel%C3%A9n._Algodre._Zamora_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_margaux": {
     "id": "chateau_margaux",
@@ -1201,7 +1228,8 @@
       "Añada 2012"
     ],
     "sommelier_tip": "Servir entre 26°C y 28°C. Requiere una decantación prolongada (mínimo 45 minutos) para que se liberen sus complejos aromas florales y terciarios. Maridaje canónico: carnes rojas de caza o platos con salsas complejas a base de setas silvestres.",
-    "updated_at": "2026-11-28T00:08:40.014498"
+    "updated_at": "2026-11-28T00:08:40.014498",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Margaux_exterior.jpg/960px-Margaux_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_latour": {
     "id": "chateau_latour",
@@ -1242,7 +1270,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir entre 7°C y 10°C. Es imprescindible una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y el bouquet se abra completamente. Maridaje canónico: carnes rojas añejadas, costillas de buey a la brasa o platos con notas profundas de trufa negra.",
-    "updated_at": "2026-11-28T00:09:31.836639"
+    "updated_at": "2026-11-28T00:09:31.836639",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ch%C3%A2teau_La_Tour.jpg/960px-Ch%C3%A2teau_La_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_lafite_rothschild": {
     "id": "chateau_lafite_rothschild",
@@ -1279,7 +1308,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir entre 24°C y 26°C. Requiere una decantación prolongada (mínimo 30 minutos) para liberar sus aromas complejos de grafito, cuero y mineralidad. Maridaje canónico: carnes rojas añejadas con notas ahumadas o platos de caza mayor (venado, jabalí).",
-    "updated_at": "2026-11-28T00:10:16.811099"
+    "updated_at": "2026-11-28T00:10:16.811099",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ch%C3%A2teau_Lafite-Rothschild.jpg/960px-Ch%C3%A2teau_Lafite-Rothschild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_mouton_rothschild": {
     "id": "chateau_mouton_rothschild",
@@ -1320,7 +1350,8 @@
       "2000"
     ],
     "sommelier_tip": "Servir a 7-10°C. Requiere una decantación prolongada (mínimo 30 minutos) para que los taninos se suavicen y el bouquet se desarrolle completamente. Maridaje canónico: carnes rojas de caza o platos con salsas complejas basadas en reducción de vino tinto.",
-    "updated_at": "2026-11-28T00:11:07.980772"
+    "updated_at": "2026-11-28T00:11:07.980772",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg/960px-Jardin_de_Ch%C3%A2teau_de_Mouton-Rothschild%2C_Pauillac._2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_leoville_las_cases": {
     "id": "chateau_leoville_las_cases",
@@ -1356,7 +1387,8 @@
       "Añada 2015"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Es imprescindible una decantación de al menos 30 minutos para permitir que los taninos se suavicen y que el bouquet complejo se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas a la brasa con reducción de vino tinto (ej. un *Boeuf Bourguignon* o costillas de cordero).",
-    "updated_at": "2026-11-28T00:12:48.465207"
+    "updated_at": "2026-11-28T00:12:48.465207",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lynch_Bages_1970%3B_Leoville-Las-Cases_1970_in_decanters.jpg/960px-Lynch_Bages_1970%3B_Leoville-Las-Cases_1970_in_decanters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_palmer": {
     "id": "chateau_palmer",
@@ -1396,7 +1428,8 @@
       "Añada 2010"
     ],
     "sommelier_tip": "Servir entre 13°C y 15°C. Requiere una decantación prolongada (mínimo 45 minutos) para liberar sus capas de complejidad tánica y aromática. Maridaje canónico: carnes rojas maduradas a la brasa, caza mayor o platos con salsas complejas basadas en setas.",
-    "updated_at": "2026-11-28T00:13:39.708352"
+    "updated_at": "2026-11-28T00:13:39.708352",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ch%C3%A2teau_Palmer_2015.jpg/960px-Ch%C3%A2teau_Palmer_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_cos_destournel": {
     "id": "chateau_cos_destournel",
@@ -1436,7 +1469,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 24°C y 26°C. Se recomienda una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y la complejidad aromática emerja. Maridaje canónico: carnes rojas de caza mayor (venado, jabalí) o un *filet mignon* con reducción de vino tinto.",
-    "updated_at": "2026-11-28T00:14:33.567140"
+    "updated_at": "2026-11-28T00:14:33.567140",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_07.jpg/960px-Vinbieno_Ch%C3%A2teau_Cos_d%27Estournel_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_montrose": {
     "id": "chateau_montrose",
@@ -1476,7 +1510,8 @@
       "Añada 2000"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y la complejidad aromática emerja completamente. Maridaje canónico: carnes rojas maduradas, cordero asado con reducción de vino tinto o quesos azules potentes.",
-    "updated_at": "2026-11-28T00:15:20.745300"
+    "updated_at": "2026-11-28T00:15:20.745300",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ch%C3%A2teau_Montrose_1981.jpg/960px-Ch%C3%A2teau_Montrose_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_pichon_longueville_comtesse": {
     "id": "chateau_pichon_longueville_comtesse",
@@ -1517,7 +1552,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir entre 28°C y 30°C. Es imprescindible un decantado de al menos 90 minutos para permitir que los taninos se suavicen y que las capas aromáticas se integren completamente. Maridaje canónico: carnes rojas añejadas, caza mayor (venado o ciervo) o platos con salsas complejas a base de reducción de vino tinto.",
-    "updated_at": "2026-11-28T00:16:17.942651"
+    "updated_at": "2026-11-28T00:16:17.942651",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Pichon01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "chateau_dyquem": {
     "id": "chateau_dyquem",
@@ -1553,7 +1589,8 @@
       "1896"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Requiere una decantación lenta de al menos 30 minutos para que los aromas complejos (miel, higo, melocotón confitado) se desarrollen plenamente. Maridaje canónico: quesos fuertes y maduros como el Roquefort o un postre rico en frutos secos.",
-    "updated_at": "2026-11-28T00:17:10.753701"
+    "updated_at": "2026-11-28T00:17:10.753701",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Yquem_73.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "chateau_petrus": {
     "id": "chateau_petrus",
@@ -1588,7 +1625,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir a una temperatura de 17-18°C. Es imprescindible un decantado prolongado (mínimo 45 minutos) para que los taninos se suavicen y la complejidad aromática se revele. Maridaje canónico: carnes rojas añejadas, como el buey o el cordero asado con setas silvestres.",
-    "updated_at": "2026-11-28T00:18:01.202049"
+    "updated_at": "2026-11-28T00:18:01.202049",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/P%C3%A9trus_%28ch%C3%A2teau%29_02.jpg/960px-P%C3%A9trus_%28ch%C3%A2teau%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_cheval_blanc": {
     "id": "chateau_cheval_blanc",
@@ -1628,7 +1666,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los aromas terciarios de roble, cuero y tabaco se abran completamente. Maridaje canónico: carnes rojas añejadas con notas ahumadas o quesos fuertes como el Roquefort.",
-    "updated_at": "2026-11-28T00:18:52.160640"
+    "updated_at": "2026-11-28T00:18:52.160640",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ch%C3%A2teau_Cheval-Blanc.jpg/960px-Ch%C3%A2teau_Cheval-Blanc.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_le_pin": {
     "id": "chateau_le_pin",
@@ -1663,7 +1702,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 17°C y 19°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y el bouquet complejo se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas a la brasa con notas ahumadas, o quesos de pasta azul intensos.",
-    "updated_at": "2026-11-28T00:20:32.046245"
+    "updated_at": "2026-11-28T00:20:32.046245",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Three_Bordeaux_second_wines.jpg/960px-Three_Bordeaux_second_wines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_lafleur": {
     "id": "chateau_lafleur",
@@ -1699,7 +1739,8 @@
       2015
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y el bouquet se abra completamente. Maridaje canónico: carnes rojas de caza mayor (venado, jabalí) o quesos azules intensos.",
-    "updated_at": "2026-11-28T00:21:18.167737"
+    "updated_at": "2026-11-28T00:21:18.167737",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lascombes-grand_%26_second.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "chateau_angelus": {
     "id": "chateau_angelus",
@@ -1735,7 +1776,8 @@
       "2015"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y el bouquet desarrolle su complejidad terciaria. Maridaje canónico: platos de caza mayor estofados o quesos azules curados.",
-    "updated_at": "2026-11-28T00:22:06.529562"
+    "updated_at": "2026-11-28T00:22:06.529562",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ch%C3%A2teau_Ang%C3%A9lus_J1_1992.jpg/960px-Ch%C3%A2teau_Ang%C3%A9lus_J1_1992.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_de_la_romanee_conti": {
     "id": "domaine_de_la_romanee_conti",
@@ -1780,7 +1822,8 @@
       "2015"
     ],
     "sommelier_tip": "Servir a 16-18°C. Requiere una decantación gradual de al menos 3 horas para que los aromas terciarios (tierra, setas) se desarrollen plenamente. Maridaje canónico: platos de caza menor (perdiz, faisán), trufas negras o quesos azules muy maduros.",
-    "updated_at": "2026-11-28T00:23:54.722052"
+    "updated_at": "2026-11-28T00:23:54.722052",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Vosne-Roman%C3%A9e%2C_le_Domaine_de_la_Roman%C3%A9e-Conti.jpg/960px-Vosne-Roman%C3%A9e%2C_le_Domaine_de_la_Roman%C3%A9e-Conti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_leroy": {
     "id": "domaine_leroy",
@@ -1819,7 +1862,8 @@
       "Añada 2017"
     ],
     "sommelier_tip": "Servir entre 18°C y 20°C. Requiere una decantación prolongada (mínimo 30 minutos) para que los aromas complejos se abran completamente, revelando notas terciarias de sotobosque, tierra húmeda y especias. Maridaje canónico: platos de caza menor o carnes rojas muy delicadas con reducción de setas silvestres.",
-    "updated_at": "2026-11-28T00:24:44.270730"
+    "updated_at": "2026-11-28T00:24:44.270730",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Chateau_Cestas3%28reduced%29.jpg/960px-Chateau_Cestas3%28reduced%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_armand_rousseau": {
     "id": "domaine_armand_rousseau",
@@ -1857,7 +1901,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir a 26-28°C. Se recomienda un decantado de al menos 3 horas para que los aromas terciarios se desarrollen plenamente. Maridaje canónico: platos de caza mayor (venado, jabalí) o carnes rojas cocinadas lentamente con notas terrosas y setas.",
-    "updated_at": "2026-11-28T00:25:30.808573"
+    "updated_at": "2026-11-28T00:25:30.808573",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Clos_de_Beze.JPG/960px-Clos_de_Beze.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_georges_roumier": {
     "id": "domaine_georges_roumier",
@@ -1896,7 +1941,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir a 22-24°C. Requiere una decantación de al menos 60 minutos para que los aromas terciarios se abran completamente. Maridaje canónico: platos de caza menor (perdiz, faisán) o carnes rojas magras con notas terrosas como el boletus.",
-    "updated_at": "2026-11-28T00:26:20.588775"
+    "updated_at": "2026-11-28T00:26:20.588775",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Rudy_Kurniawan_4-7-21_ICE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "domaine_dujac": {
     "id": "domaine_dujac",
@@ -1932,7 +1978,8 @@
       "2008"
     ],
     "sommelier_tip": "Servir entre 13°C y 15°C. Requiere una decantación de al menos 45 minutos para que los aromas terciarios (tierra, setas) se desarrollen plenamente. Maridaje canónico: carnes rojas magras con notas terrosas o platos de caza menor.",
-    "updated_at": "2026-11-28T00:27:09.217618"
+    "updated_at": "2026-11-28T00:27:09.217618",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ici_commence_le_Chambertin.JPG/960px-Ici_commence_le_Chambertin.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_comte_georges_de_vogue": {
     "id": "domaine_comte_georges_de_vogue",
@@ -1967,7 +2014,8 @@
       "Añada 2015"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los aromas florales y minerales se desplieguen completamente. Maridaje canónico: platos de caza delicados (perdiz, faisán) o carnes blancas con salsas a base de setas silvestres.",
-    "updated_at": "2026-11-28T00:28:02.523539"
+    "updated_at": "2026-11-28T00:28:02.523539",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Rudy_Kurniawan_4-7-21_ICE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "domaine_leflaive": {
     "id": "domaine_leflaive",
@@ -2007,7 +2055,8 @@
       "2008"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Requiere una decantación suave de al menos 30 minutos para que los aromas minerales se abran completamente. Maridaje canónico: Pescados blancos delicados (como la turbot) o aves de corral de crianza noble.",
-    "updated_at": "2026-11-28T00:28:53.514711"
+    "updated_at": "2026-11-28T00:28:53.514711",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Vignoble_Gevrey_Chambertin.JPG/960px-Vignoble_Gevrey_Chambertin.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_coche_dury": {
     "id": "domaine_coche_dury",
@@ -2047,7 +2096,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Requiere una decantación prolongada (mínimo 30 minutos) para que la complejidad mineral se desarrolle plenamente. Maridaje canónico: Risotto de setas silvestres o un pato confitado con reducción de vino blanco.",
-    "updated_at": "2026-11-28T00:29:40.654525"
+    "updated_at": "2026-11-28T00:29:40.654525",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Coche_Dury_Volnay_Premiere_Cru.jpg/960px-Coche_Dury_Volnay_Premiere_Cru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_des_comtes_lafon": {
     "id": "domaine_des_comtes_lafon",
@@ -2086,7 +2136,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Requiere una decantación prolongada (mínimo 30 minutos) para que los aromas terciarios de roble, mantequilla y nuez se desarrollen plenamente. Maridaje canónico: Risotto de setas silvestres o un plato de carnes blancas selladas con reducción de vino blanco.",
-    "updated_at": "2026-11-28T00:30:33.008273"
+    "updated_at": "2026-11-28T00:30:33.008273",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chardonnay.jpg/960px-Chardonnay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_bonneau_du_martray": {
     "id": "domaine_bonneau_du_martray",
@@ -2126,7 +2177,8 @@
       "Añada 2015"
     ],
     "sommelier_tip": "Servir entre 14°C y 16°C. Requiere una decantación de al menos 30 minutos para que los aromas complejos se desarrollen plenamente. Maridaje canónico: platos de caza menor (perdiz, faisán) o un risotto cremoso con setas silvestres.",
-    "updated_at": "2026-11-28T00:31:26.071221"
+    "updated_at": "2026-11-28T00:31:26.071221",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bonneau_du_Martray_-_Corton_Charlemagne.jpg/960px-Bonneau_du_Martray_-_Corton_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "jean_louis_chave": {
     "id": "jean_louis_chave",
@@ -2165,7 +2217,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Requiere una decantación prolongada (mínimo 30 minutos) para que los aromas complejos se abran completamente. Maridaje canónico: carnes rojas de caza mayor (venado, jabalí) o platos potentes con notas ahumadas y especiadas.",
-    "updated_at": "2026-11-28T00:32:15.834326"
+    "updated_at": "2026-11-28T00:32:15.834326",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hermitage_from_Tournon_P1420064.JPG/960px-Hermitage_from_Tournon_P1420064.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_de_beaucastel": {
     "id": "chateau_de_beaucastel",
@@ -2206,7 +2259,8 @@
       "2009"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Es imprescindible una decantación prolongada (mínimo 3 horas) para que los taninos se suavicen y la complejidad aromática se desarrolle plenamente. Maridaje canónico: carnes de caza potentes (venado, jabalí), estofados ricos en especias o quesos curados de pasta dura.",
-    "updated_at": "2026-11-28T00:33:14.786458"
+    "updated_at": "2026-11-28T00:33:14.786458",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Beaucastel90.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "chateau_rayas": {
     "id": "chateau_rayas",
@@ -2247,7 +2301,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 17-19°C. Se recomienda un decantado prolongado (mínimo 30 minutos) para liberar sus capas aromáticas complejas. Maridaje canónico: platos robustos con notas ahumadas, como cordero asado con reducción de vino tinto o caza mayor.",
-    "updated_at": "2026-11-28T00:34:08.061337"
+    "updated_at": "2026-11-28T00:34:08.061337",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/P1280055_-_Ch%C3%A2teauneuf_du_pape.JPG/960px-P1280055_-_Ch%C3%A2teauneuf_du_pape.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "etienne_guigal": {
     "id": "etienne_guigal",
@@ -2291,7 +2346,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir entre 24°C y 26°C. Requiere una decantación de al menos 30 minutos para que los aromas complejos (pimienta, especias) se desarrollen plenamente. Maridaje canónico: carnes rojas cocinadas lentamente con notas ahumadas o caza mayor (ej. venado estofado).",
-    "updated_at": "2026-11-28T00:35:06.953328"
+    "updated_at": "2026-11-28T00:35:06.953328",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Guigal_La_Mouline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "champagne_krug": {
     "id": "champagne_krug",
@@ -2332,7 +2388,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Es imprescindible una decantación lenta (mínimo 30 minutos) para permitir la oxigenación completa de sus capas complejas, lo que realza las notas tostadas y el perfil mineral. Maridaje canónico: Mariscos delicados con salsas a base de mantequilla noisette o postres complejos con caramelo salado.",
-    "updated_at": "2026-11-28T00:36:00.767803"
+    "updated_at": "2026-11-28T00:36:00.767803",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Johann-Joseph_Krug.jpg/960px-Johann-Joseph_Krug.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "champagne_salon": {
     "id": "champagne_salon",
@@ -2365,7 +2422,8 @@
       "2014"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Se recomienda una decantación corta (30 minutos) para permitir que los aromas de lías se integren sin perder la frescura inicial. Maridaje canónico: Pescados blancos delicados, ostras frescas o cocina francesa minimalista con mantequilla noisette.",
-    "updated_at": "2026-11-28T00:36:46.513921"
+    "updated_at": "2026-11-28T00:36:46.513921",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Salon_d%27Automne%2C_1903%2C_catalogue_cover.jpg/960px-Salon_d%27Automne%2C_1903%2C_catalogue_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "champagne_louis_roederer": {
     "id": "champagne_louis_roederer",
@@ -2402,7 +2460,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir a 7-8°C. Se recomienda una decantación corta (máximo 30 minutos) para permitir que los aromas de levadura y la mineralidad se abran completamente. Maridaje canónico: Ceviches sofisticados, ostras frescas o platos de pescado blanco con notas cítricas.",
-    "updated_at": "2026-11-28T00:37:35.127578"
+    "updated_at": "2026-11-28T00:37:35.127578",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gamme_BD.jpg/960px-Gamme_BD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "champagne_jacques_selosse": {
     "id": "champagne_jacques_selosse",
@@ -2441,7 +2500,8 @@
       "Añada 2019"
     ],
     "sommelier_tip": "Servir entre 8°C y 10°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los aromas de la autólisis se desarrollen completamente. Maridaje canónico: Pescados blancos delicados con notas salinas o mariscos crudos, donde el perfil mineral del vino complemente la brisa marina.",
-    "updated_at": "2026-11-28T00:38:26.965450"
+    "updated_at": "2026-11-28T00:38:26.965450",
+    "image_url": "https://upload.wikimedia.org/wikipedia/fr/9/96/Logo_Champagne_Jacques_Selosse.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "didier_dagueneau": {
     "id": "didier_dagueneau",
@@ -2479,7 +2539,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 11°C y 13°C. Se recomienda una decantación breve para liberar los aromas de pedernal. Maridaje canónico: platos de pescado blanco delicado (ej. lenguados) o quesos frescos de cabra con notas herbáceas.",
-    "updated_at": "2026-11-28T00:39:16.744859"
+    "updated_at": "2026-11-28T00:39:16.744859",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dageneau_Pouilly_Fume.JPG/960px-Dageneau_Pouilly_Fume.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_haut_brion": {
     "id": "chateau_haut_brion",
@@ -2517,7 +2578,8 @@
       "2010"
     ],
     "sommelier_tip": "Servir entre 18°C y 20°C. Requiere una decantación prolongada (mínimo 30 minutos) para liberar sus notas complejas de grafito, cuero y pizarra. Maridaje canónico: Foie Gras con mermelada de higos o platos de caza mayor.",
-    "updated_at": "2026-11-29T01:32:23.008860"
+    "updated_at": "2026-11-29T01:32:23.008860",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Pessac_Ch%C3%A2teau_Haut-Brion.jpg/960px-Pessac_Ch%C3%A2teau_Haut-Brion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_ausone": {
     "id": "chateau_ausone",
@@ -2553,7 +2615,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 17°C y 19°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y el bouquet desarrolle su complejidad terciaria. Maridaje canónico: carnes rojas añejadas con notas ahumadas (ej. costillas de buey a la parrilla o un gibón).",
-    "updated_at": "2026-11-29T01:33:16.585149"
+    "updated_at": "2026-11-29T01:33:16.585149",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Saint-Emilion_ch%C3%A2teau_Ausone.jpg/960px-Saint-Emilion_ch%C3%A2teau_Ausone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "chateau_pavie": {
     "id": "chateau_pavie",
@@ -2590,7 +2653,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir a 16-18°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y la complejidad aromática se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas (ej. venado o buey) con notas ahumadas, o quesos azules potentes.",
-    "updated_at": "2026-11-29T01:34:15.153111"
+    "updated_at": "2026-11-29T01:34:15.153111",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ch%C3%A2teau_Pavie_1990_J1.jpg/960px-Ch%C3%A2teau_Pavie_1990_J1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "domaine_huet": {
     "id": "domaine_huet",
@@ -2629,7 +2693,8 @@
       "2009"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Requiere una decantación de al menos 30 minutos para que la acidez se abra y revele sus capas minerales. Maridaje canónico: platos de mariscos delicados (ostras, vieiras) o quesos azules potentes con notas ácidas.",
-    "updated_at": "2026-11-29T01:35:08.216294"
+    "updated_at": "2026-11-29T01:35:08.216294",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg/960px-Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "trimbach": {
     "id": "trimbach",
@@ -2670,7 +2735,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 10°C y 12°C. Es fundamental la decantación lenta para permitir que los aromas complejos se desarrollen plenamente. Maridaje canónico: Riesling con platos de cocina asiática o mariscos delicados; Gewürztraminer con especias, curries o quesos fuertes.",
-    "updated_at": "2026-11-29T01:35:59.902359"
+    "updated_at": "2026-11-29T01:35:59.902359",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vue_du_centre-ville_de_Ribeauvill%C3%A9_-_Haut-Rhin.JPG/960px-Vue_du_centre-ville_de_Ribeauvill%C3%A9_-_Haut-Rhin.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "giacomo_conterno": {
     "id": "giacomo_conterno",
@@ -2710,7 +2776,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y el bouquet se abra completamente. Maridaje canónico: platos de caza mayor (venado, jabalí), o un risotto rico con trufas negras frescas.",
-    "updated_at": "2026-11-29T01:36:51.401377"
+    "updated_at": "2026-11-29T01:36:51.401377",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Giacomo_Conterno-barbera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "bruno_giacosa": {
     "id": "bruno_giacosa",
@@ -2749,7 +2816,8 @@
       "2013"
     ],
     "sommelier_tip": "Servir a una temperatura de 18-20°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y el bouquet floral/terciario se desarrolle plenamente. Maridaje canónico: platos robustos del norte de Italia, como *tajarin* con trufa negra o carnes rojas cocinadas lentamente.",
-    "updated_at": "2026-11-29T01:37:47.495500"
+    "updated_at": "2026-11-29T01:37:47.495500",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bruno_Giacosa_3bottles.jpg/960px-Bruno_Giacosa_3bottles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "angelo_gaja": {
     "id": "angelo_gaja",
@@ -2788,7 +2856,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Es imprescindible una decantación prolongada (mínimo 30 minutos) para que los taninos se suavicen y el bouquet floral emerja. Maridaje canónico: carnes rojas de caza mayor (venado, jabalí) o platos de pasta rellena con trufas negras.",
-    "updated_at": "2026-11-29T01:38:45.470777"
+    "updated_at": "2026-11-29T01:38:45.470777",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gaja_Sperss_1994.jpg/960px-Gaja_Sperss_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bartolo_mascarello": {
     "id": "bartolo_mascarello",
@@ -2857,7 +2926,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 18-20°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y el bouquet floral/terroso emerja. Maridaje canónico: platos robustos con notas de caza mayor, trufas negras o un risotto cremoso con reducción de vino tinto.",
-    "updated_at": "2026-11-29T01:40:30.554177"
+    "updated_at": "2026-11-29T01:40:30.554177",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/La_bocca_sulla_strada_%281941%29_Giuseppe_Rinaldi_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "tenuta_san_guido": {
     "id": "tenuta_san_guido",
@@ -2893,7 +2963,8 @@
       "Añada 2013"
     ],
     "sommelier_tip": "Servir a temperatura de 18-20°C. Requiere una decantación prolongada (mínimo 45 minutos) para liberar sus capas aromáticas complejas. Maridaje canónico: carnes rojas maduradas, gibón o platos con notas ahumadas y especiadas.",
-    "updated_at": "2026-11-29T01:41:19.877774"
+    "updated_at": "2026-11-29T01:41:19.877774",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sassicaia_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "tenuta_dell_ornellaia": {
     "id": "tenuta_dell_ornellaia",
@@ -2929,7 +3000,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir a 22-24°C. Se recomienda una decantación de al menos 60 minutos para permitir la integración de los taninos y aromas complejos. Maridaje canónico: carnes rojas maduradas, cordero asado con reducción de vino tinto o quesos curados de pasta dura.",
-    "updated_at": "2026-11-29T01:42:12.436180"
+    "updated_at": "2026-11-29T01:42:12.436180",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Ornellaia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "antinori_tignanello": {
     "id": "antinori_tignanello",
@@ -2970,7 +3042,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 17°C y 19°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y la complejidad aromática emerja completamente. Maridaje canónico: carnes rojas de caza o platos toscanos con salsas complejas a base de setas.",
-    "updated_at": "2026-11-29T01:43:04.641351"
+    "updated_at": "2026-11-29T01:43:04.641351",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2003_Antinori_Tiganello.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "biondi_santi": {
     "id": "biondi_santi",
@@ -3009,7 +3082,8 @@
       "2014"
     ],
     "sommelier_tip": "Servir entre 18°C y 20°C. Requiere una decantación prolongada (mínimo 30 minutos) para que los taninos se suavicen y libere su complejidad aromática. Maridaje canónico: carnes rojas de caza potentes o platos de pasta con ragús intensos.",
-    "updated_at": "2026-11-29T01:43:58.345043"
+    "updated_at": "2026-11-29T01:43:58.345043",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Franco_Biondi_Santi.jpg/960px-Franco_Biondi_Santi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "soldera_case_basse": {
     "id": "soldera_case_basse",
@@ -3043,7 +3117,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir a 22-24°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y el bouquet complejo se desarrolle plenamente. Maridaje canónico: carnes rojas de caza potentes o platos toscanos con ragús intensos.",
-    "updated_at": "2026-11-29T01:44:42.978716"
+    "updated_at": "2026-11-29T01:44:42.978716",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gianfranco_Soldera_and_Kerin_O%27Keefe.jpg/960px-Gianfranco_Soldera_and_Kerin_O%27Keefe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "montevertine": {
     "id": "montevertine",
@@ -3079,7 +3154,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Es imprescindible una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y el bouquet se desarrolle completamente. Maridaje canónico: carnes rojas de caza mayor (venado, jabalí) o platos toscanos con salsas complejas a base de setas.",
-    "updated_at": "2026-11-29T01:45:38.672089"
+    "updated_at": "2026-11-29T01:45:38.672089",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Alberto_Manfredi_nel_suo_studio.jpg/960px-Alberto_Manfredi_nel_suo_studio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "giuseppe_quintarelli": {
     "id": "giuseppe_quintarelli",
@@ -3115,7 +3191,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir a una temperatura de 16-18°C. Requiere una decantación lenta y prolongada (mínimo 30 minutos) para que los aromas complejos se desarrollen plenamente. Maridaje canónico: carnes rojas maduradas, caza mayor (venado o jabalí), o platos de risotto con trufas negras.",
-    "updated_at": "2026-11-29T01:46:33.957378"
+    "updated_at": "2026-11-29T01:46:33.957378",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Stefano_Quintarelli_-_Blogfest_2012.JPG/960px-Stefano_Quintarelli_-_Blogfest_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "romano_dal_forno": {
     "id": "romano_dal_forno",
@@ -3151,7 +3228,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Es imprescindible una decantación prolongada (mínimo 45 minutos) para airear los taninos y liberar sus aromas complejos. Maridaje canónico: carnes rojas de caza (venado, jabalí), risotto con trufas o quesos curados de pasta dura.",
-    "updated_at": "2026-11-29T01:47:31.288125"
+    "updated_at": "2026-11-29T01:47:31.288125",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/San_Nazaro_Verona.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "josko_gravner": {
     "id": "josko_gravner",
@@ -3185,7 +3263,8 @@
       "2022"
     ],
     "sommelier_tip": "Servir entre 12°C y 14°C. Se recomienda una decantación breve para airear los componentes salinos. Maridaje canónico: Pescados blancos de roca, mariscos delicados (ej. vieiras) o platos de pasta con salsas a base de cítricos y mantequilla.",
-    "updated_at": "2026-11-29T01:48:25.988990"
+    "updated_at": "2026-11-29T01:48:25.988990",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gianni-berengo-gardin-books.jpg/960px-Gianni-berengo-gardin-books.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "tenuta_delle_terre_nere": {
     "id": "tenuta_delle_terre_nere",
@@ -3226,7 +3305,8 @@
       "2021"
     ],
     "sommelier_tip": "Servir el Etna Rosso entre 16°C y 18°C. Requiere una decantación de al menos 30 minutos para que los aromas terrosos y minerales se desarrollen plenamente. Maridaje canónico: carnes rojas de caza (cervo, jabalí) o platos con notas ahumadas.",
-    "updated_at": "2026-11-29T01:49:21.324498"
+    "updated_at": "2026-11-29T01:49:21.324498",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Fiasco_di_vino_rosso_da_tavola_Monteriggioni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "opus_one": {
     "id": "opus_one",
@@ -3263,7 +3343,8 @@
       "2011"
     ],
     "sommelier_tip": "Servir a 22-24°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los aromas de las distintas variedades se abran y el tanino suavice. Maridaje canónico: carnes rojas añejadas, cordero asado con reducción de vino tinto o caza mayor.",
-    "updated_at": "2026-11-29T01:50:14.632346"
+    "updated_at": "2026-11-29T01:50:14.632346",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Opus-One-Szmurlo.jpg/960px-Opus-One-Szmurlo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "screaming_eagle": {
     "id": "screaming_eagle",
@@ -3298,7 +3379,8 @@
       "2016"
     ],
     "sommelier_tip": "Servir a 7-9°C. Requiere una decantación prolongada (mínimo 3 horas) para que los taninos se suavicen y la complejidad aromática emerja completamente. Maridaje canónico: carnes rojas añejadas, costillas de cordero o platos con notas terrosas y especiadas.",
-    "updated_at": "2026-11-29T01:51:09.927100"
+    "updated_at": "2026-11-29T01:51:09.927100",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Southern_Indiana_wordmark.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "harlan_estate": {
     "id": "harlan_estate",
@@ -3339,7 +3421,8 @@
       "Añada 2019"
     ],
     "sommelier_tip": "Servir entre 7°C y 10°C. Se recomienda una decantación prolongada (mínimo 3 horas) para permitir la integración de los taninos y el aroma del roble. Maridaje canónico: carnes rojas añejadas, costillas de res con reducción de vino tinto o platos gourmet con trufa negra.",
-    "updated_at": "2026-11-29T01:52:06.105063"
+    "updated_at": "2026-11-29T01:52:06.105063",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Harlan_Estate_Label.jpg/960px-Harlan_Estate_Label.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "ridge_vineyards": {
     "id": "ridge_vineyards",
@@ -3379,7 +3462,8 @@
       "Añada 2003"
     ],
     "sommelier_tip": "Servir a una temperatura de 22-24°C. Es imprescindible un decantado gradual y prolongado (mínimo 60 minutos) para que los taninos se suavicen y el bouquet mineral emerja. Maridaje canónico: carnes rojas añejadas, caza mayor o platos con salsas complejas a base de reducción de vino tinto.",
-    "updated_at": "2026-11-29T01:52:55.796810"
+    "updated_at": "2026-11-29T01:52:55.796810",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ridge-Vineyards-Logo-small.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "heitz_cellar": {
     "id": "heitz_cellar",
@@ -3415,7 +3499,8 @@
       "Añada 2019"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Requiere una decantación de al menos 30 minutos para permitir que los aromas marinos y la complejidad del roble se integren completamente. Maridaje canónico: carnes rojas añejadas con notas ahumadas o platos de pescado graso (como el salmón) acompañados de un toque cítrico.",
-    "updated_at": "2026-11-29T01:53:47.385812"
+    "updated_at": "2026-11-29T01:53:47.385812",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oporto_terraced_vineyards.jpg/960px-Oporto_terraced_vineyards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dominus_estate": {
     "id": "dominus_estate",
@@ -3456,7 +3541,8 @@
       "2015"
     ],
     "sommelier_tip": "Servir entre 7°C y 10°C. Se recomienda una decantación de al menos 90 minutos para permitir la oxigenación completa, lo cual es vital para liberar sus complejos aromas terciarios. Maridaje canónico: carnes rojas maduradas (ej. costillas de buey a baja temperatura) o platos con notas umami intensas.",
-    "updated_at": "2026-11-29T01:54:40.987651"
+    "updated_at": "2026-11-29T01:54:40.987651",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Achille_benouville%2C_veduta_di_una_villa_romana%2C_1844.JPG/960px-Achille_benouville%2C_veduta_di_una_villa_romana%2C_1844.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "colgin_cellars": {
     "id": "colgin_cellars",
@@ -3493,7 +3579,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir entre 7°C y 10°C. Requiere una decantación prolongada (mínimo 90 minutos) para que los taninos se suavicen y la complejidad aromática se despliegue completamente. Maridaje canónico: Cordero asado con reducción de vino tinto o foie gras sellado.",
-    "updated_at": "2026-11-29T01:55:30.386700"
+    "updated_at": "2026-11-29T01:55:30.386700",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NZ-StonyBatter3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "domaine_serene": {
     "id": "domaine_serene",
@@ -3531,7 +3618,8 @@
       "Añada 2021"
     ],
     "sommelier_tip": "Servir a una temperatura de 14-16°C. Se recomienda un decantado lento y paciente para permitir que los aromas terrosos y las notas de cereza silvestre se abran completamente. Maridaje canónico: platos con setas silvestres (truffles), caza menor o carnes de res magras a la parrilla.",
-    "updated_at": "2026-11-29T01:56:26.519035"
+    "updated_at": "2026-11-29T01:56:26.519035",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Amaterra%2C_Oregon_%282025%29_-_04.jpg/960px-Amaterra%2C_Oregon_%282025%29_-_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "penfolds_grange": {
     "id": "penfolds_grange",
@@ -3567,7 +3655,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir entre 24°C y 26°C. Es imprescindible una decantación prolongada (mínimo 90 minutos) para que los aromas complejos se desarrollen plenamente. Maridaje canónico: carnes rojas de caza o cordero asado con reducción de vino tinto potente, o un plato de chocolate negro y frutos secos.",
-    "updated_at": "2026-11-29T01:57:18.955271"
+    "updated_at": "2026-11-29T01:57:18.955271",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/STS131-E-12044_-_View_of_South_Australia.jpg/960px-STS131-E-12044_-_View_of_South_Australia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "henschke": {
     "id": "henschke",
@@ -3607,7 +3696,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir entre 24°C y 26°C. Se recomienda una decantación de al menos 90 minutos para permitir la integración de los taninos y aromas complejos. Maridaje canónico: carnes rojas maduradas (ej. buey o cordero) con notas ahumadas, o platos de caza mayor.",
-    "updated_at": "2026-11-29T01:58:12.534631"
+    "updated_at": "2026-11-29T01:58:12.534631",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/BibliothecaAlbertina_Leipzig.jpg/960px-BibliothecaAlbertina_Leipzig.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "torbreck": {
     "id": "torbreck",
@@ -3648,7 +3738,8 @@
       "2020"
     ],
     "sommelier_tip": "Servir a 26-28°C. Requiere una decantación prolongada (mínimo 45 minutos) para que los taninos se suavicen y la complejidad aromática emerja. Maridaje canónico: Cordero asado con reducción de vino tinto o caza mayor (venado).",
-    "updated_at": "2026-11-29T01:59:04.615646"
+    "updated_at": "2026-11-29T01:59:04.615646",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Australian_Wine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "cloudy_bay": {
     "id": "cloudy_bay",
@@ -3687,7 +3778,8 @@
       "Añada 2021"
     ],
     "sommelier_tip": "Servir el Sauvignon Blanc entre 9°C y 11°C. Se recomienda una decantación breve para airear los aromas, pero sin perder la vivacidad. Maridaje canónico: Ceviches de mar blanco o platos ligeros con notas cítricas.",
-    "updated_at": "2026-11-29T01:59:52.125199"
+    "updated_at": "2026-11-29T01:59:52.125199",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cloudy_Bay_-_Marlborough.jpg/960px-Cloudy_Bay_-_Marlborough.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "felton_road": {
     "id": "felton_road",
@@ -3723,7 +3815,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir entre 14°C y 16°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y la complejidad aromática se desarrolle plenamente. Maridaje canónico: carnes rojas magras con notas ahumadas (ej. lomo de venado en reducción de vino tinto) o platos de caza mayor.",
-    "updated_at": "2026-11-29T02:00:46.322781"
+    "updated_at": "2026-11-29T02:00:46.322781",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/BannockburnHotel.jpg/960px-BannockburnHotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "catena_zapata": {
     "id": "catena_zapata",
@@ -3764,7 +3857,8 @@
       "2019"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Se recomienda una decantación de al menos 90 minutos para permitir que los taninos se suavicen y la complejidad aromática se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas (ej. buey a la parrilla) o platos con notas terrosas como setas silvestres.",
-    "updated_at": "2026-11-29T02:01:43.524518"
+    "updated_at": "2026-11-29T02:01:43.524518",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/ALTURA_Argentina_Wine_Tourism_-_Bodega_Catena_Zapata_-_panoramio.jpg/960px-ALTURA_Argentina_Wine_Tourism_-_Bodega_Catena_Zapata_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "bodega_noemia": {
     "id": "bodega_noemia",
@@ -3803,7 +3897,8 @@
       "Añada 2023"
     ],
     "sommelier_tip": "Servir a una temperatura de 14-16°C. Se recomienda decantar durante al menos 45 minutos para permitir la integración de los taninos y aromas terciarios. Maridaje canónico: carnes rojas magras, caza (venado) o platos de pasta rellena con setas silvestres.",
-    "updated_at": "2026-11-29T02:02:32.268147"
+    "updated_at": "2026-11-29T02:02:32.268147",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Argentina_R%C3%ADo_Negro_location_map.svg/960px-Argentina_R%C3%ADo_Negro_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "cheval_des_andes": {
     "id": "cheval_des_andes",
@@ -3839,7 +3934,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir a una temperatura de 18-20°C. Requiere un decantado mínimo de 45 minutos para que las capas aromáticas se integren completamente. Maridaje canónico: carnes rojas maduradas (ej. buey o cordero) con notas ahumadas, o platos de caza mayor.",
-    "updated_at": "2026-11-29T02:03:22.514939"
+    "updated_at": "2026-11-29T02:03:22.514939",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/LVMH_Exhibition_Stand_VivaTech_2024.jpg/960px-LVMH_Exhibition_Stand_VivaTech_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "almaviva": {
     "id": "almaviva",
@@ -3874,7 +3970,8 @@
       "Añada 2020"
     ],
     "sommelier_tip": "Servir entre 22°C y 24°C. Se recomienda una decantación de al menos 90 minutos para permitir la integración de los taninos y el roble. Maridaje canónico: carnes rojas maduradas (ej. costillar de cordero o buey a la parrilla) con notas ahumadas, o platos de caza mayor.",
-    "updated_at": "2026-11-29T02:04:17.123409"
+    "updated_at": "2026-11-29T02:04:17.123409",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Conchaytoro.jpg/960px-Conchaytoro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "vinedo_chadwick": {
     "id": "vinedo_chadwick",
@@ -3910,7 +4007,8 @@
       "2021"
     ],
     "sommelier_tip": "Servir a 22-24°C. Requiere una decantación prolongada (mínimo 60 minutos) para liberar sus capas de complejidad aromática y suavizar la estructura tánica. Maridaje canónico: Cordero Asado con reducción de vino tinto y setas silvestres.",
-    "updated_at": "2026-11-29T02:05:03.146417"
+    "updated_at": "2026-11-29T02:05:03.146417",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Chile_Antiguo_en_la_Capitan%C3%ADa_General_de_Chile.svg/960px-Chile_Antiguo_en_la_Capitan%C3%ADa_General_de_Chile.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "sena": {
     "id": "sena",
@@ -3946,7 +4044,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir a una temperatura óptima de 16-18°C. Se recomienda decantar el vino al menos 45 minutos antes del servicio para permitir la oxigenación completa y suavizar los taninos. Maridaje canónico: carnes rojas maduradas (ej. lomo Wellington) o quesos curados con notas ahumadas.",
-    "updated_at": "2026-11-29T02:05:52.918996"
+    "updated_at": "2026-11-29T02:05:52.918996",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Chile_Antiguo_en_la_Capitan%C3%ADa_General_de_Chile.svg/960px-Chile_Antiguo_en_la_Capitan%C3%ADa_General_de_Chile.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "quinta_do_noval": {
     "id": "quinta_do_noval",
@@ -3982,7 +4081,8 @@
       "2014"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Es imprescindible un decantado prolongado (mínimo 30 minutos) para que los aromas complejos se liberen completamente. Maridaje canónico: quesos curados de oveja o chocolate negro con notas de frutos secos.",
-    "updated_at": "2026-11-29T02:06:42.635728"
+    "updated_at": "2026-11-29T02:06:42.635728",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Port_wine.jpg/960px-Port_wine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "taylors_port": {
     "id": "taylors_port",
@@ -4024,7 +4124,8 @@
       "2017"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Se recomienda una decantación breve para airear los aromas complejos de las uvas maduras. Maridaje canónico: postres intensos a base de chocolate negro, frutos secos caramelizados o carnes rojas curadas (ej. caza mayor).",
-    "updated_at": "2026-11-29T02:07:38.469393"
+    "updated_at": "2026-11-29T02:07:38.469393",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor%27s_Port.jpg/960px-Taylor%27s_Port.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "casa_ferreirinha": {
     "id": "casa_ferreirinha",
@@ -4066,7 +4167,8 @@
       "Añada 2018"
     ],
     "sommelier_tip": "Servir entre 18°C y 20°C. Es imprescindible una decantación prolongada (mínimo 30 minutos) para que los taninos se suavicen y la complejidad aromática emerja. Maridaje canónico: carnes rojas de caza o platos potentes con notas ahumadas, como el cordero asado al estilo portugués.",
-    "updated_at": "2026-11-29T02:08:35.915543"
+    "updated_at": "2026-11-29T02:08:35.915543",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Alto_Douro_Vinhateiro_visto_de_um_comboio.jpg/960px-Alto_Douro_Vinhateiro_visto_de_um_comboio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "egon_muller": {
     "id": "egon_muller",
@@ -4100,7 +4202,8 @@
       "2013"
     ],
     "sommelier_tip": "Servir a una temperatura ligeramente fresca (10-12°C) para realzar la acidez sin apagar los aromas de pasa. Se recomienda decantar suavemente 45 minutos antes del servicio para que el perfil botrizado se abra completamente. Maridaje canónico: postres intensos con notas salinas o especiadas (ej. queso azul fuerte, chocolate negro con pimienta).",
-    "updated_at": "2026-11-29T02:09:31.533754"
+    "updated_at": "2026-11-29T02:09:31.533754",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/VDP_Trier_auction_inauguration.jpg/960px-VDP_Trier_auction_inauguration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "joh_jos_prum": {
     "id": "joh_jos_prum",
@@ -4139,7 +4242,8 @@
       "2018"
     ],
     "sommelier_tip": "Servir entre 9°C y 11°C. Se recomienda una decantación muy breve para 'despertar' la mineralidad sin perder frescura. Maridaje canónico: Pescados blancos delicados (ej. lenguado a la mantequilla) o cocina asiática con notas de cítricos y especias.",
-    "updated_at": "2026-11-29T02:10:27.896162"
+    "updated_at": "2026-11-29T02:10:27.896162",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/J.J.Pr%C3%BCm%2C_Mosel_%284935157541%29.jpg/960px-J.J.Pr%C3%BCm%2C_Mosel_%284935157541%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "klaus_peter_keller": {
     "id": "klaus_peter_keller",
@@ -4180,7 +4284,8 @@
       "Añada 2013"
     ],
     "sommelier_tip": "Servir los Rieslings en una temperatura fresca (9-10°C) para realzar su acidez y notas minerales. La decantación es mínima, solo si el vino tiene más de diez años. Maridaje canónico: Cocina alemana o centroeuropea con componentes picantes (curry, mostaza fuerte), donde la acidez del Riesling actúa como un contrapunto refrescante.",
-    "updated_at": "2026-11-29T02:11:28.041014"
+    "updated_at": "2026-11-29T02:11:28.041014",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/VDP-Schild1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "klein_constantia": {
     "id": "klein_constantia",
@@ -4220,7 +4325,8 @@
       "Cualquier añada con alta madurez botrizada"
     ],
     "sommelier_tip": "Servir el Vin de Constance entre 10°C y 12°C. Requiere una decantación prolongada para liberar sus capas aromáticas complejas (miel, flores blancas, notas salinas). Maridaje canónico: Foie gras con mermeladas de frutos rojos o quesos azules intensos.",
-    "updated_at": "2026-11-29T02:12:23.589632"
+    "updated_at": "2026-11-29T02:12:23.589632",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Klein_Constantia_Entrance.JPG/960px-Klein_Constantia_Entrance.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "sadie_family": {
     "id": "sadie_family",
@@ -4257,6 +4363,7 @@
       "Añada 2022"
     ],
     "sommelier_tip": "Servir entre 16°C y 18°C. Requiere una decantación de al menos 45 minutos para que los taninos se suavicen y el bouquet complejo se desarrolle plenamente. Maridaje canónico: carnes rojas maduradas, cordero asado o platos con notas ahumadas (ej. costillas de res a la parrilla).",
-    "updated_at": "2026-11-29T02:13:17.475104"
+    "updated_at": "2026-11-29T02:13:17.475104",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/DWTS_New_Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   }
 }
