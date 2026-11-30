@@ -143,6 +143,10 @@ def main():
     for feat in gj.get("features", []):
         props = feat.get("properties", {})
         rid = props.get("id")
+        ccode = (props.get("country_code") or "").upper()
+        cname = (props.get("country") or "").lower()
+        if ccode != "ES" and cname not in ("españa", "spain"):
+            continue
         if rid not in corrected:
             continue
         vcount = count_vertices(feat.get("geometry"))

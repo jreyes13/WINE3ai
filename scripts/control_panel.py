@@ -242,58 +242,47 @@ def query_lm_studio(prompt, system_prompt=None, max_tokens=1500):
 
 SEQUENTIAL_TASK_CATALOG = [
     {
+        "id": "wine_corrector_world_overnight",
+        "project": "WINE³ai",
+        "badge": "Overnight LM Studio (601 pendientes)",
+        "icon": "🌍",
+        "title": "Noche · Subsanador Mundial de Mapas & Terruños (Hasta las 06:45)",
+        "desc": "España ya está al 100% (76/76). Procesa durante la noche las 601 apelaciones internacionales pendientes (Francia, Italia, Portugal, Alemania, EE.UU., Argentina...) a ~37s/región.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/lm_studio_corrector.py", "--end", "06:45"],
+        "default_checked": True,
+    },
+    {
+        "id": "wine_compile_dawn",
+        "project": "WINE³ai",
+        "badge": "Auto-Compilación",
+        "icon": "📦",
+        "title": "Amanecer · Compilar Catálogo y Regiones Subsanadas de WINE³ai",
+        "desc": "Al terminar la tanda nocturna a las 06:45, compila automáticamente todas las nuevas regiones subsanadas en los ficheros listos para producción.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/compile_generated_data.py"],
+        "default_checked": True,
+    },
+    {
         "id": "st3lla_calibrate",
         "project": "ST3LLA",
-        "badge": "SSD Cache + Real-ESRGAN (~3m)",
+        "badge": "✓ Ya completado",
         "icon": "✨",
-        "title": "Paso 1 · Calibración Anti-Grano Real-ESRGAN (52 Sectores SSD) + Capa Límite GAN",
-        "desc": "Lee al instante los 52 sectores cacheados en SSD, guarda la captura PatchGAN como capa didáctica de Nyquist y calibra CleanRRDB-8B sin grano + DeepMISR-16 sin marco de borde.",
+        "title": "Opcional · ST3LLA Recalibración Anti-Grano Real-ESRGAN",
+        "desc": "Ya completado y desplegado en https://st3lla.jreyes13.net. Desmarcado por defecto.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "calibrate"],
-        "default_checked": True,
-    },
-    {
-        "id": "st3lla_stage2",
-        "project": "ST3LLA",
-        "badge": "CleanRRDB-8B + S2",
-        "icon": "🏎️",
-        "title": "Paso 2 · Regenerar Madring F1 (8 Hitos) & Autovía A-11 (6 Hitos) Sin Grano",
-        "desc": "Reconstruye todos los hitos de Madring y la A-11 con los nuevos pesos CleanRRDB-8B libres de punteado adversarial.",
-        "cwd": ST3LLA_DIR,
-        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage2"],
-        "default_checked": True,
-    },
-    {
-        "id": "st3lla_stage4",
-        "project": "ST3LLA",
-        "badge": "S1 Radar + Clean SR",
-        "icon": "☕",
-        "title": "Paso 3 · Regenerar Anexo Cafetalero Sin Grano (Brasil · Vietnam · Honduras)",
-        "desc": "Actualiza las capturas True-Color Super-Resueltas del cinturón del café con CleanRRDB-8B junto al Radar Sentinel-1 SAR.",
-        "cwd": ST3LLA_DIR,
-        "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "stage4"],
-        "default_checked": True,
+        "default_checked": False,
     },
     {
         "id": "st3lla_deploy",
         "project": "ST3LLA",
-        "badge": "IONOS Production",
+        "badge": "✓ Ya desplegado",
         "icon": "🚀",
-        "title": "Paso 4 · Empaquetar Bundle + Commit Git + Publicar st3lla.jreyes13.net",
-        "desc": "Actualiza data/st3lla_sr_bundle.js y app.html, guarda commit local y sincroniza con el servidor IONOS.",
+        "title": "Opcional · ST3LLA Republicar en st3lla.jreyes13.net",
+        "desc": "Ya desplegado en vivo. Desmarcado por defecto.",
         "cwd": ST3LLA_DIR,
         "cmd": [ST3LLA_PYTHON, "scripts/copernicus/st3lla_sequential_pipeline.py", "--stage", "deploy"],
-        "default_checked": True,
-    },
-    {
-        "id": "wine_corrector_1h",
-        "project": "WINE³ai",
-        "badge": "LM Studio 1h (0/677)",
-        "icon": "🛠️",
-        "title": "Opcional · WINE³ai Subsanador de Mapas & Terruños (1 Hora)",
-        "desc": "Única tarea pendiente en WINE³ai (0/677 regiones subsanadas). WINEp3dIA, Flashcards, Uvas (470/470), Productores (111/111) y Esquire (76/76) ya están compilados y sincronizados al 100%.",
-        "cwd": ROOT_DIR,
-        "cmd": [sys.executable, "scripts/lm_studio_corrector.py", "--country", "Spain", "--hours", "1"],
         "default_checked": False,
     },
 ]
@@ -1064,6 +1053,10 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 cmd += ["--limit", "10"]
             elif mode == "hours_1":
                 cmd += ["--hours", "1"]
+            elif mode == "hours_7":
+                cmd += ["--hours", "7"]
+            elif mode == "end_0730":
+                cmd += ["--end", "07:30"]
             elif mode == "end_1615":
                 cmd += ["--end", "16:15"]
 
@@ -1624,16 +1617,17 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <div>
             <label class="block text-xs font-mono text-slate-400 mb-1.5">Filtro de País:</label>
             <select id="corrector-country" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
-              <option value="Spain" selected>🇪🇸 España (DOP / IGP / Pagos)</option>
-              <option value="">🌍 Todos los Países</option>
+              <option value="" selected>🌍 Todos los Países (31 pendientes)</option>
+              <option value="Spain">🇪🇸 España (DOP / IGP / Pagos)</option>
             </select>
           </div>
           <div>
             <label class="block text-xs font-mono text-slate-400 mb-1.5">Tiempo Límite:</label>
             <select id="corrector-preset" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-amber-400">
-              <option value="end_1615" selected>💼 Hasta 16:15</option>
-              <option value="indefinite">♾️ Indefinido</option>
+              <option value="indefinite" selected>♾️ Indefinido (Hasta completar el 100%)</option>
               <option value="hours_1">⏱️ 1 Hora</option>
+              <option value="end_1615">💼 Hasta 16:15</option>
+              <option value="end_0645">🌙 Hasta 06:45 (Overnight)</option>
               <option value="hours_3">⏱️ 3 Horas</option>
             </select>
           </div>
@@ -1716,8 +1710,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             <label class="block text-xs font-mono text-slate-400 mb-1.5">Modo / Límite:</label>
             <select id="exam-preset" class="w-full px-3 py-2.5 rounded-xl bg-black/50 border border-white/15 text-white font-mono text-xs focus:outline-none focus:border-indigo-400">
               <option value="indefinite" selected>♾️ Generar todas las pendientes (hasta 427)</option>
-              <option value="limit_10">🧪 Prueba rápida (10 preguntas)</option>
+              <option value="end_0730">🌙 Toda la noche (hasta las 07:30)</option>
+              <option value="hours_7">⏱️ 7 Horas</option>
               <option value="hours_1">⏱️ 1 Hora</option>
+              <option value="limit_10">🧪 Prueba rápida (10 preguntas)</option>
               <option value="end_1615">💼 Hasta las 16:15</option>
             </select>
           </div>
