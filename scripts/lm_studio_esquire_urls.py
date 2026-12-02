@@ -63,21 +63,40 @@ def fetch_article_text(url):
     cleaned = html.unescape(cleaned)
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in cleaned.splitlines()]
     text = "\n".join(ln for ln in lines if len(ln) > 25)
-    return title, text[:12000]
+    return title, text[:60000]
+
+
+def chunk_text(text, chunk_size=1200):
+    """Divide textos largos en bloques manejables para LM Studio."""
+    chunks, buf, size = [], [], 0
+    for ln in text.splitlines():
+        if size + len(ln) > chunk_size and buf:
+            chunks.append("\n".join(buf))
+            buf, size = [], 0
+        buf.append(ln)
+        size += len(ln) + 1
+    if buf:
+        chunks.append("\n".join(buf))
+    return chunks
 
 
 def extract_wines_from_text(title, url, text):
-    """Usa LM Studio local para extraer vinos recomendados en formato Radar."""
+    """Usa LM Studio local por bloques para extraer vinos sin timeouts."""
     system_prompt = (
         "Eres un sumiller experto. Extrae TODOS los vinos, espumosos, vermuts o generosos "
-        "recomendados en este artículo de Santi Rivas / Esquire. "
+        "recomendados en este fragmento de artículo de Santi Rivas / Esquire. "
         "Responde EXCLUSIVAMENTE con un JSON válido: {\"wines\": [...]}."
     )
-    prompt = f"""ARTÍCULO: {title}
+    all_wines = []
+    had_success = False
+    chunks = chunk_text(text)
+    for idx, part in enumerate(chunks, 1):
+        print(f"    -> bloque {idx}/{len(chunks)} ({len(part)} chars)...", flush=True)
+        prompt = f"""ARTÍCULO: {title}
 URL: {url}
 
-TEXTO:
-{text}
+FRAGMENTO:
+{part}
 
 Devuelve un JSON con esta estructura exacta (si un dato no sale, pon "No especificado"):
 {{
@@ -95,15 +114,19 @@ Devuelve un JSON con esta estructura exacta (si un dato no sale, pon "No especif
     }}
   ]
 }}"""
-    raw = query_lm(prompt, system_prompt=system_prompt, max_tokens=3500, temperature=0.15)
-    if not raw:
-        return []
-    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.DOTALL)
-    txt = m.group(1) if m else raw[raw.find("{"):raw.rfind("}") + 1]
-    try:
-        return json.loads(txt).get("wines", [])
-    except Exception:
-        return []
+        raw = query_lm(prompt, system_prompt=system_prompt, max_tokens=1500, temperature=0.15)
+        if not raw:
+            continue
+        m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.DOTALL)
+        txt = m.group(1) if m else raw[raw.find("{"):raw.rfind("}") + 1]
+        try:
+            wines = json.loads(txt).get("wines", [])
+            if isinstance(wines, list):
+                all_wines.extend(wines)
+                had_success = True
+        except Exception:
+            continue
+    return all_wines, had_success
 
 
 def main():
@@ -142,7 +165,7 @@ def main():
             continue
 
         t0 = time.time()
-        extracted = extract_wines_from_text(title, url, text)
+        extracted, had_success = extract_wines_from_text(title, url, text)
         added = 0
         for idx, w in enumerate(extracted):
             key = (str(w.get("wine_name", "")).lower().strip(), str(w.get("winery", "")).lower().strip())
@@ -157,8 +180,9 @@ def main():
             data["wines"].append(w)
             added += 1
 
-        processed.add(uid)
-        data["processed_ids"] = list(processed)
+        if had_success:
+            processed.add(uid)
+            data["processed_ids"] = list(processed)
         with open(OUT_FILE, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
         print(f"    ✓ {title}: +{added} vinos nuevos ({time.time() - t0:.1f}s | Total: {len(data['wines'])})")
