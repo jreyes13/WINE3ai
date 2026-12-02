@@ -83,6 +83,17 @@
           <p class="text-sm text-slate-300 leading-relaxed">
             Archivo acumulativo semanal con los vinos, vermuts, champagnes, generosos y rarezas recomendados por <strong>Santi Rivas</strong> en <em>Club Esquire Drinks</em>, estructurados automáticamente mediante inferencia local offline.
           </p>
+          <div class="flex flex-wrap gap-2 pt-2 text-xs font-mono">
+            <a href="https://www.esquire.com/es/club-esquire-drinks/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-pink-500/20 hover:bg-pink-500/30 text-pink-200 border border-pink-500/35 transition-all">
+              <span>🥂</span> <span>Club Esquire Drinks</span> <span class="opacity-70">↗</span>
+            </a>
+            <a href="https://www.esquire.com/es/donde-comer-beber/a69835791/mejores-vinos-2025-santi-rivas/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-500/30 transition-all">
+              <span>🏆</span> <span>Mejores Vinos 2025</span> <span class="opacity-70">↗</span>
+            </a>
+            <a href="https://www.esquire.com/es/donde-comer-beber/a74436571/recomendacion-vino-santi-rivas-debate/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 border border-white/15 transition-all">
+              <span>💬</span> <span>Artículos &amp; Debate</span> <span class="opacity-70">↗</span>
+            </a>
+          </div>
         </div>
 
         <div class="grid grid-cols-3 gap-3 shrink-0 font-mono">
@@ -266,7 +277,10 @@
             </div>
 
             <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-2 text-[10px] font-mono text-slate-500">
-              <span class="truncate" title="${esc(w.newsletter_subject)}">📰 ${esc(w.newsletter_subject || '')}</span>
+              ${w.source_url
+                ? `<a href="${esc(w.source_url)}" target="_blank" rel="noopener noreferrer" class="truncate text-pink-300/80 hover:text-pink-200 transition-colors" title="${esc(w.newsletter_subject)}">📰 ${esc(w.newsletter_subject || 'Artículo Esquire')} ↗</a>`
+                : `<span class="truncate" title="${esc(w.newsletter_subject)}">📰 ${esc(w.newsletter_subject || '')}</span>`
+              }
               <span class="shrink-0">${esc(dateShort)}</span>
             </div>
           </article>
