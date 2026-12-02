@@ -31,10 +31,14 @@ def get_active_model():
             data = json.loads(resp.read().decode("utf-8"))
             models = [m.get("id", "") for m in data.get("data", []) if "embedding" not in m.get("id", "").lower()]
             if models:
+                for preferred in ("google/gemma-4-e4b", "gemma-4", "gemma"):
+                    for mid in models:
+                        if preferred in mid.lower():
+                            return mid
                 return models[0]
     except Exception:
         pass
-    return "qwen/qwen3.5-9b"
+    return "google/gemma-4-e4b"
 
 def query_lm(prompt, system_prompt=None, model=None, max_tokens=5000, temperature=0.2, return_usage=False):
     if not model:
