@@ -180,10 +180,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   }
   .poster {
     width: 1189mm; height: 841mm;
-    padding: 12mm 14mm 10mm 14mm;
+    padding: 10mm 14mm 8mm 14mm;
     display: grid;
-    grid-template-rows: 56mm 1fr 12mm;
-    gap: 5mm;
+    grid-template-rows: 48mm 1fr 18mm;
+    gap: 4mm;
   }
 
   /* ---------- HEADER ---------- */
@@ -204,16 +204,43 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   .formula span { color: #B08D4B; }
   .formula-sub { font-size: 4.8mm; color: #475569; font-weight: 600; margin-top: 1.2mm; line-height: 1.35; }
 
-  /* ---------- BODY ---------- */
-  .body { display: grid; grid-template-columns: 1fr 310mm; gap: 8mm; min-height: 0; }
+  /* ---------- BODY (Full-width 13x9 + 3 Pure Periodic Table) ---------- */
+  .body { display: grid; grid-template-columns: 1fr; min-height: 0; }
 
   .table-grid {
     display: grid;
-    grid-template-columns: 14mm 54mm repeat(9, 1fr);
-    grid-template-rows: 14mm 42mm repeat(9, 1fr);
-    gap: 2.2mm;
+    grid-template-columns: 14mm 48mm repeat(13, 1fr);
+    grid-template-rows: 12mm 34mm repeat(9, 1fr) 8mm repeat(3, 1fr);
+    gap: 1.9mm;
     min-height: 0;
   }
+  .fdivider {
+    background: linear-gradient(90deg, rgba(168,85,247,0.14), rgba(249,115,22,0.14), rgba(6,182,212,0.14));
+    border: 0.4mm dashed #8b5cf6;
+    border-radius: 2mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.4mm;
+    font-weight: 900;
+    color: #5b21b6;
+    letter-spacing: 0.4mm;
+  }
+  .bottom-key {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6mm;
+    background: #fff;
+    border: 0.4mm solid #cbd5e1;
+    border-radius: 2.5mm;
+    padding: 2.2mm 5mm;
+    font-size: 4.2mm;
+    color: #1e293b;
+  }
+  .bottom-key b { color: #0f172a; }
+  .key-pills { display: flex; align-items: center; gap: 4.5mm; flex-wrap: wrap; }
+  .key-pill { display: inline-flex; align-items: center; gap: 1.5mm; font-weight: 700; }
   .wband {
     border-radius: 2mm; color: #fff; font-weight: 900; font-size: 5.6mm;
     display: flex; align-items: center; justify-content: center; letter-spacing: 0.4mm;
@@ -375,48 +402,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <section class="body">
     <div class="table-grid" id="grid"></div>
-
-    <aside class="side">
-      <div class="box">
-        <h3>__ANAT_TITLE__</h3>
-        <div class="anat">
-          <div class="tile">
-            <div class="t-top"><span class="t-z">5</span><span class="t-origin">🇪🇸 74 DOs</span><span class="t-mass">4.0</span></div>
-            <div class="t-symbol" style="font-size:24mm !important;">Te</div>
-            <div class="t-name">Tempranillo</div>
-            <div class="t-val"><span class="vb ac">Ac 3</span><span class="vb tn">Tn 4</span><span class="vb cp">Cp 4</span></div>
-            <div class="t-aromas"><span>🍒 13</span><span>🪵 52</span><span>🌿 35</span></div>
-            <div class="t-chem">Beta-damascenona, Ciclona</div>
-          </div>
-          <ol>
-            __ANAT_LIST__
-          </ol>
-        </div>
-      </div>
-
-      __TOP_CHART__
-
-      <div class="box climates">
-        <h3>__CLIMATES_TITLE__</h3>
-        __CLIMATES_BODY__
-      </div>
-
-      <div class="box aromas-box">
-        <h3>__AROMAS_TITLE__</h3>
-        <div class="aromas-cols" id="aromas"></div>
-      </div>
-
-      <div class="box dyn">
-        <h3>__DYN_TITLE__</h3>
-        __DYN_BODY__
-      </div>
-    </aside>
   </section>
 
-  <footer class="foot">
-    <div>__FOOT_LEFT__</div>
-    <div>__FOOT_RIGHT__<span id="ed"></span></div>
-  </footer>
+  <div class="bottom-key">
+    <div class="key-pills">__ANAT_KEY__</div>
+    <div style="text-align:right; color:#475569; font-weight:600;">__FOOT_LEFT__ · __FOOT_RIGHT__<span id="ed"></span></div>
+  </div>
 </div>
 
 <script src="../data/aromas_nez_du_vin.js"></script>
@@ -430,7 +421,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   const AR = window.AROMAS_NEZ_DU_VIN || [];
   const GV = window.GRAPE_VARIETIES_DATA || [];
   const grid = document.getElementById('grid');
-  const climateCol = { C1: '#0ea5e9', C2: '#10b981', C3: '#f59e0b' };
+  const climateCol = { C1: '#0ea5e9', C2: '#10b981', C3: '#f59e0b', S1: '#a855f7', S2: '#f97316', S3: '#06b6d4' };
   const macroCol = { W1: '#ca8a04', W2: '#991b1b', W3: '#7c3aed' };
   const add = (cls, col, row, html, style) => {
     const d = document.createElement('div');
@@ -447,18 +438,28 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     return '🍇';
   };
 
-  // Corner + macro bands
+  // Corner + macro bands (W1=4 cols, W2=5 cols, W3=4 cols)
   add('corner', '1 / 3', '1 / 3', '__CORNER_TEXT__');
+  const wSpans = [
+    { id: 'W1', col: '3 / span 4' },
+    { id: 'W2', col: '7 / span 5' },
+    { id: 'W3', col: '12 / span 4' }
+  ];
   D.macroCategories.forEach((m, i) => {
     const title = isEs ? m.title_es : m.title_en;
-    add('wband', `${3 + i * 3} / span 3`, '1', title, { background: macroCol[m.id] });
+    add('wband', wSpans[i].col, '1', title, { background: macroCol[m.id] });
   });
-  D.macroClimates.forEach((c, i) => {
+  D.macroClimates.slice(0, 3).forEach((c, i) => {
     const title = (isEs ? c.title_es : c.title_en).split(',')[0];
     add('cband', '1', `${3 + i * 3} / span 3`, title, { background: climateCol[c.id] });
   });
+  // F-block divider + vertical label
+  add('fdivider', '1 / span 15', '12', isEs
+    ? '⚗️ BLOQUE F · SERIES ESPECIALES DE TERRUÑO &amp; GENÉTICA (α Ancestrales &amp; Criollas · β Volcánicas &amp; Extremas · γ Cruces Nobles &amp; PIWI)'
+    : '⚗️ F-BLOCK · SPECIAL TERROIR &amp; GENETIC SERIES (α Ancestral &amp; Heritage · β Volcanic &amp; Extreme · γ Noble Crosses &amp; PIWI)');
+  add('cband', '1', '13 / span 3', isEs ? 'SERIES α / β / γ' : 'α / β / γ SERIES', { background: '#6d28d9' });
 
-  // Group headers
+  // Group headers (G1..G13 -> cols 3..15)
   D.groups.forEach(g => {
     const title = isEs ? g.title_es : g.title_en;
     const sub = isEs ? g.subtitle_es : g.subtitle_en;
@@ -467,13 +468,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     el.style.setProperty('--c', g.color);
   });
 
-  // Period headers
+  // Period headers (P1..P9 -> rows 3..11; P10..P12 -> rows 13..15)
   (D.periods || []).forEach(p => {
     const name = isEs ? p.climate_es : p.climate_en;
     const badge = isEs ? p.badge_es : p.badge_en;
-    const el = add('phead', '2', `${p.period + 2}`,
+    const rowIdx = p.period >= 10 ? p.period + 3 : p.period + 2;
+    const el = add('phead', '2', `${rowIdx}`,
       `<div class="pnum">P${p.period} · ${p.macro}</div><div class="picon">${p.icon}</div><div class="pname">${name}</div><div class="pbadge">${badge}</div>`);
-    el.style.setProperty('--c', climateCol[p.macro]);
+    el.style.setProperty('--c', climateCol[p.macro] || '#6d28d9');
   });
 
   // Tiles
@@ -481,7 +483,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const g = D.groups.find(x => x.group === el.group);
     const gv = GV.find(x => x.id === el.id || x.name.toLowerCase() === el.name.toLowerCase());
     let origin = flagFor(el.country);
-    const regSuffix = isEs ? 'DOs' : 'DOs';
+    const regSuffix = 'DOs';
     if (gv && gv.countries_breakdown && gv.countries_breakdown.length) {
       origin = `${gv.countries_breakdown[0].flag || origin} ${gv.total_regions} ${regSuffix}`;
     }
@@ -489,7 +491,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     let val;
     if (el.color === 'red') {
       val = `<span class="vb ac">Ac ${ac}</span><span class="vb tn">Tn ${el.tannin || 3}</span><span class="vb cp">Cp ${body}</span>`;
-    } else if (el.group === 9 || (el.sweetness && el.sweetness > 2)) {
+    } else if (el.group === 13 || (el.sweetness && el.sweetness > 2)) {
       val = `<span class="vb ac">Ac ${ac}</span><span class="vb az">Az ${el.sweetness || 4}</span><span class="vb cp">Cp ${body}</span>`;
     } else {
       val = `<span class="vb ac">Ac ${ac}</span><span class="vb cp">Cp ${body}</span>`;
@@ -498,7 +500,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       const a = AR.find(x => x.number === n); return a ? `<span>${a.icon} ${n}</span>` : '';
     }).join('');
     const chem = (el.key_compounds || '').split(',').slice(0, 2).join(', ');
-    const t = add('tile', `${el.group + 2}`, `${el.period + 2}`, `
+    const rowIdx = el.period >= 10 ? el.period + 3 : el.period + 2;
+    const t = add('tile', `${el.group + 2}`, `${rowIdx}`, `
       <div class="t-top"><span class="t-z">${el.atomicNumber}</span><span class="t-origin">${origin}</span><span class="t-mass">${el.atomicMass.toFixed(1)}</span></div>
       <div class="t-symbol">${el.symbol}</div>
       <div class="t-name">${el.name}</div>
@@ -507,26 +510,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <div class="t-chem">${chem}</div>`);
     t.style.setProperty('--c', g ? g.color : '#64748b');
   });
-
-  // Aroma index
-  const fams = isEs ? [
-    ['fruity', '🍏 Frutales (1–23)'], ['floral', '🌸 Florales (24–29)'],
-    ['vegetal_spicy', '🌿 Vegetales & Especiados (30–44)'], ['animal', '👞 Animales (45–47)'],
-    ['roasted', '🪵 Tostados & Torrefactos (48–54)']
-  ] : [
-    ['fruity', '🍏 Fruity Notes (1–23)'], ['floral', '🌸 Floral Notes (24–29)'],
-    ['vegetal_spicy', '🌿 Vegetal & Spicy Notes (30–44)'], ['animal', '👞 Animal Notes (45–47)'],
-    ['roasted', '🪵 Roasted & Smoky Notes (48–54)']
-  ];
-
-  const box = document.getElementById('aromas');
-  box.innerHTML = fams.map(([k, label]) =>
-    `<div class="fam">${label}</div>` +
-    AR.filter(a => a.family === k).map(a => {
-      const aName = isEs ? a.name_es : (a.name_en || a.name_es);
-      return `<div class="ar"><b>${a.number}</b>${a.icon} ${aName} <i>${(a.molecule || '').split(',')[0]}</i></div>`;
-    }).join('')
-  ).join('');
 
   const dateLocale = isEs ? 'es-ES' : 'en-US';
   document.getElementById('ed').textContent = new Date().toLocaleDateString(dateLocale, { month: 'long', year: 'numeric' });
@@ -542,12 +525,25 @@ def generate_poster_html(lang='es'):
 
     page_title = "Tabla Periódica del Vino WINE³ai — Póster DIN-A0" if is_es else "The Periodic Table of Wine WINE³ai — DIN-A0 Poster"
     h1_title = "Tabla Periódica del Vino &amp; Terruño" if is_es else "The Periodic Table of Wine &amp; Terroir"
-    h1_sub = "81 variedades de uva ordenadas por estilo (columnas) y clima (filas) · calibradas con los 54 aromas de <i>Le Nez du Vin</i>" if is_es else "81 grape varieties arranged by style (columns) and climate (rows) · calibrated with the 54 aromas of <i>Le Nez du Vin</i>"
-    formula_head = "3 Estilos <span>×</span> 3 Climas <span>×</span> 9 = 81" if is_es else "3 Styles <span>×</span> 3 Climates <span>×</span> 9 = 81"
-    formula_sub = ("W¹ Blancos · W² Tintos · W³ Método &amp; Singulares<br>C¹ Fresco/Atlántico · C² Templado/Continental · C³ Cálido/Mediterráneo"
+    h1_sub = "156 variedades de uva (13×9 + 3 Series α/β/γ) ordenadas por estilo, clima y terruño · calibradas con los 54 aromas de <i>Le Nez du Vin</i>" if is_es else "156 grape varieties (13×9 + 3 Series α/β/γ) arranged by style, climate &amp; terroir · calibrated with the 54 aromas of <i>Le Nez du Vin</i>"
+    formula_head = "13 <span>×</span> 9 + 3 = 156" if is_es else "13 <span>×</span> 9 + 3 = 156"
+    formula_sub = ("W¹ Blancos (G1–G4) · W² Tintos (G5–G9) · W³ Método &amp; Singulares (G10–G13)<br>C¹–C³ Climas (P1–P9) + Series α Ancestrales · β Volcánicas · γ Cruces/PIWI"
                    if is_es else
-                   "W¹ Whites · W² Reds · W³ Method &amp; Heritage Terroir<br>C¹ Cool/Atlantic · C² Temperate/Continental · C³ Warm/Mediterranean")
+                   "W¹ Whites (G1–G4) · W² Reds (G5–G9) · W³ Method &amp; Heritage (G10–G13)<br>C¹–C³ Climates (P1–P9) + α Ancestral · β Volcanic · γ Crosses/PIWI Series")
     corner_text = "ESTILO →<br>╲<br>↓ CLIMA" if is_es else "STYLE →<br>╲<br>↓ CLIMATE"
+    anat_key = (
+        "<span class='key-pill'><b>Z (1–156):</b> Nº Atómico</span>"
+        "<span class='key-pill'><b>🏳️ DOs:</b> Origen y Denominaciones</span>"
+        "<span class='key-pill'><b>⚖️ Masa (1–5):</b> Cuerpo/Extracto</span>"
+        "<span class='key-pill'><b>Valencias:</b> Ac Acidez · Tn Tanino · Cp Cuerpo · Az Dulzor</span>"
+        "<span class='key-pill'><b>👃 1–54:</b> Aromas <i>Le Nez du Vin</i></span>"
+        if is_es else
+        "<span class='key-pill'><b>Z (1–156):</b> Atomic No.</span>"
+        "<span class='key-pill'><b>🏳️ DOs:</b> Origin &amp; Appellations</span>"
+        "<span class='key-pill'><b>⚖️ Mass (1–5):</b> Body/Extract</span>"
+        "<span class='key-pill'><b>Valences:</b> Ac Acidity · Tn Tannin · Cp Body · Az Sweetness</span>"
+        "<span class='key-pill'><b>👃 1–54:</b> <i>Le Nez du Vin</i> Aromas</span>"
+    )
 
     anat_title = "🔬 ANATOMÍA ENOLÓGICA DE CADA CASILLA" if is_es else "🔬 OENOLOGICAL ANATOMY OF EACH TILE"
     anat_list = ("""
@@ -611,6 +607,7 @@ def generate_poster_html(lang='es'):
         '__FORMULA_HEAD__': formula_head,
         '__FORMULA_SUB__': formula_sub,
         '__CORNER_TEXT__': corner_text,
+        '__ANAT_KEY__': anat_key,
         '__ANAT_TITLE__': anat_title,
         '__ANAT_LIST__': anat_list,
         '__TOP_CHART__': top_chart,
