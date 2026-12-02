@@ -9615,3 +9615,190 @@ Study Cards: Merged 0 new cards (Total: 587).
 Grape Varieties: Enriched 241 varieties.
 Done!
 ✓ Compilación a ficheros de producción completada con éxito.
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-27 00:33:55
+🛑 FINALIZACIÓN PROGRAMADA : INDEFINIDA (Modo continuo hasta detención manual)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-27 00:33:55] Worker running. Scheduled end: INDEFINIDO (Detención Manual). Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1061/1450] Nero d Avola [Variedad de Uva]
+   Estado: ✓ ÉXITO (106.3s)
+   📊 Tokens LM Studio : 2,583 tokens (Prompt: 384 | Gen: 2,199 | Razonamiento: 1,798)
+   📈 Acumulado sesión : 2,583 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1121/1450] Len de l El [Variedad de Uva]
+   Estado: ✓ ÉXITO (174.5s)
+   📊 Tokens LM Studio : 4,092 tokens (Prompt: 382 | Gen: 3,710 | Razonamiento: 3,322)
+   📈 Acumulado sesión : 6,675 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1306/1450] Borba [Variedad de Uva]
+   Estado: ✓ ÉXITO (190.9s)
+   📊 Tokens LM Studio : 4,537 tokens (Prompt: 380 | Gen: 4,157 | Razonamiento: 3,781)
+   📈 Acumulado sesión : 11,212 tokens locales | Fichas nuevas: 3
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1338/1450] Verdelho Tinto [Variedad de Uva]
+   Estado: ✓ ÉXITO (191.6s)
+   📊 Tokens LM Studio : 4,561 tokens (Prompt: 384 | Gen: 4,177 | Razonamiento: 3,785)
+   📈 Acumulado sesión : 15,773 tokens locales | Fichas nuevas: 4
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1382/1450] Incrocio Manzoni 6.0.13 [Variedad de Uva]
+   Estado: ✓ ÉXITO (167.3s)
+   📊 Tokens LM Studio : 4,057 tokens (Prompt: 398 | Gen: 3,659 | Razonamiento: 3,292)
+   📈 Acumulado sesión : 19,830 tokens locales | Fichas nuevas: 5
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1423/1450] Uva Rara [Variedad de Uva]
+   Estado: ✓ ÉXITO (131.9s)
+   📊 Tokens LM Studio : 3,247 tokens (Prompt: 382 | Gen: 2,865 | Razonamiento: 2,504)
+   📈 Acumulado sesión : 23,077 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+[LM Studio Warning] Response hit max_tokens limit (5000) and was truncated.
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1432/1450] Arbois (Menu Pineau) [Variedad de Uva]
+   Estado: ⚠️ FALLO / REINTENTO (225.6s)
+   📊 Tokens LM Studio : 5,389 tokens (Prompt: 389 | Gen: 5,000 | Razonamiento: 4,891)
+   📈 Acumulado sesión : 28,466 tokens locales | Fichas nuevas: 6
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1440/1450] Bouysselet [Variedad de Uva]
+   Estado: ✓ ÉXITO (151.0s)
+   📊 Tokens LM Studio : 3,813 tokens (Prompt: 384 | Gen: 3,429 | Razonamiento: 3,034)
+   📈 Acumulado sesión : 32,279 tokens locales | Fichas nuevas: 7
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1447/1450] Clairette Rose [Variedad de Uva]
+   Estado: ✓ ÉXITO (143.2s)
+   📊 Tokens LM Studio : 3,655 tokens (Prompt: 382 | Gen: 3,273 | Razonamiento: 2,877)
+   📈 Acumulado sesión : 35,934 tokens locales | Fichas nuevas: 8
+──────────────────────────────────────────────────────────────────────────────
+
+
+==============================================================================
+🎉 GENERACIÓN NOCTURNA COMPLETADA CON ÉXITO
+==============================================================================
+⏰ HORA DE FINALIZACIÓN       : 2026-11-27 00:58:56
+⏱️ TIEMPO TOTAL TRANSCURRIDO  : 0:25:00
+📋 FICHAS NUEVAS GENERADAS     : 8
+   ├─ Artículos WINEp3dIA      : 403 acumulados
+   ├─ Flashcards de Estudio    : 564 acumuladas
+   └─ Perfiles de Uva          : 468 acumulados
+📊 TOKENS LM STUDIO INVERTIDOS : 35,934 tokens locales
+   ├─ Prompt tokens            : 3,465
+   ├─ Generation tokens        : 32,469
+   └─ Reasoning (Pensamiento)  : 29,284
+💰 GASTO EN LA NUBE            : 0€ (0 tokens externos consumidos)
+==============================================================================
+
+[2026-11-27 00:58:56] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+⚡ Compilando automáticamente en los ficheros de producción de WINE³ai...
+Compiling overnight generated content into production files safely...
+Winepedia: Merged 0 new articles (Total: 427).
+Study Cards: Merged 0 new cards (Total: 587).
+Grape Varieties: Enriched 242 varieties.
+Done!
+✓ Compilación a ficheros de producción completada con éxito.
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-27 22:03:49
+🛑 FINALIZACIÓN PROGRAMADA : INDEFINIDA (Modo continuo hasta detención manual)
+💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+[2026-11-27 22:03:49] Worker running. Scheduled end: INDEFINIDO (Detención Manual). Catalog: 1450 items.
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+▶ INICIANDO COLA 3: Perfiles de Variedades de Uva (500 variedades)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1061/1450] Nero d Avola [Variedad de Uva]
+   Estado: ✓ ÉXITO (39.7s)
+   📊 Tokens LM Studio : 1,621 tokens (Prompt: 386 | Gen: 1,235 | Razonamiento: 825)
+   📈 Acumulado sesión : 1,621 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #1432/1450] Arbois (Menu Pineau) [Variedad de Uva]
+   Estado: ✓ ÉXITO (40.3s)
+   📊 Tokens LM Studio : 1,635 tokens (Prompt: 389 | Gen: 1,246 | Razonamiento: 815)
+   📈 Acumulado sesión : 3,256 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+
+
+==============================================================================
+🎉 GENERACIÓN NOCTURNA COMPLETADA CON ÉXITO
+==============================================================================
+⏰ HORA DE FINALIZACIÓN       : 2026-11-27 22:05:14
+⏱️ TIEMPO TOTAL TRANSCURRIDO  : 0:01:24
+📋 FICHAS NUEVAS GENERADAS     : 2
+   ├─ Artículos WINEp3dIA      : 403 acumulados
+   ├─ Flashcards de Estudio    : 564 acumuladas
+   └─ Perfiles de Uva          : 470 acumulados
+📊 TOKENS LM STUDIO INVERTIDOS : 3,256 tokens locales
+   ├─ Prompt tokens            : 775
+   ├─ Generation tokens        : 2,481
+   └─ Reasoning (Pensamiento)  : 1,640
+💰 GASTO EN LA NUBE            : 0€ (0 tokens externos consumidos)
+==============================================================================
+
+[2026-11-27 22:05:14] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+⚡ Compilando automáticamente en los ficheros de producción de WINE³ai...
+Compiling overnight generated content into production files safely...
+Winepedia: Merged 0 new articles (Total: 427).
+Study Cards: Merged 0 new cards (Total: 589).
+Grape Varieties: Enriched 242 varieties.
+Iconic Producers: Compiled 1 producers.
+Esquire Drinks (Santi Rivas): Compiled 6 curious wines.
+Done!
+✓ Compilación a ficheros de producción completada con éxito.
+[2026-11-27 23:39:12] Worker running. Scheduled end: 2026-11-28 00:39:12. Catalog: 1450 items.
+[2026-11-27 23:39:12] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
+[2026-11-29 01:31:23] Worker running. Scheduled end: 2026-11-29 02:31:23. Catalog: 1450 items.
+[2026-11-29 01:31:23] Executive report written to /Users/jreyes13/GitHub/WINE3ai/OVERNIGHT_REPORT.md
