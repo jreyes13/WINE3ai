@@ -360,18 +360,11 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           <span class="text-2xl">🛡️</span>
           <div>
             <h4 class="text-lg font-bold font-serif-wine text-white" id="bottle-result-title">Auditoría de Botella & Carta</h4>
-            <span class="text-xs font-mono text-slate-400">Verificado contra el Canon Canónico de Terruño</span>
+            <span id="bottle-result-meta" class="text-xs font-mono text-slate-400">Lectura asistida por IA · revisa siempre la etiqueta</span>
           </div>
         </div>
 
-        <div class="space-y-3 text-xs font-mono">
-          <div class="p-4 rounded-xl bg-emerald-950/40 border border-emerald-800/40 text-emerald-200">
-            <strong>✓ Identificación:</strong> Bodega Pago de Carraovejas · D.O. Ribera del Duero · Tinto Fino (Tempranillo), Cabernet Sauvignon, Merlot.
-          </div>
-          <div class="p-4 rounded-xl bg-amber-950/40 border border-amber-800/40 text-amber-200">
-            <strong>⚠️ Detección de Errores en Carta:</strong> En algunas cartas figura erróneamente como monovarietal de Tempranillo; el pliego oficial de Carraovejas certifica coupage con variedades bordelesas.
-          </div>
-        </div>
+        <div id="bottle-result-body" class="space-y-3 text-xs font-mono"></div>
       </div>
     </section>
 
@@ -495,18 +488,91 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           reader.onload = function(evt) {
             bottlePrevImg.src = evt.target.result;
             bottlePrevContainer.classList.remove('hidden');
+            bottleDataUrl = null;
+            downscaleImage(evt.target.result, 1600, function(url) { bottleDataUrl = url; });
           };
           reader.readAsDataURL(file);
         }
       });
 
+      // ---- SebastIAn Vision: lectura real de etiqueta vía api/sebastian.php (Gemini o LM Studio) ----
+      var bottleDataUrl = null;
+      var SEBASTIAN_API = window.SEBASTIAN_API || 'api/sebastian.php';
+      var bottleResultBody = document.getElementById('bottle-result-body');
+      var bottleResultMeta = document.getElementById('bottle-result-meta');
+
+      function downscaleImage(src, maxSide, done) {
+        var img = new Image();
+        img.onload = function() {
+          var scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+          var c = document.createElement('canvas');
+          c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+          done(c.toDataURL('image/jpeg', 0.85));
+        };
+        img.onerror = function() { done(src); };
+        img.src = src;
+      }
+
+      function resultRow(kind, label, text) {
+        var styles = {
+          ok: 'bg-emerald-950/40 border-emerald-800/40 text-emerald-200',
+          warn: 'bg-amber-950/40 border-amber-800/40 text-amber-200',
+          err: 'bg-rose-950/40 border-rose-800/40 text-rose-200'
+        };
+        var row = document.createElement('div');
+        row.className = 'p-4 rounded-xl border ' + styles[kind];
+        var strong = document.createElement('strong');
+        strong.textContent = label + ' ';
+        row.appendChild(strong);
+        row.appendChild(document.createTextNode(text)); // textContent: nunca HTML del modelo
+        bottleResultBody.appendChild(row);
+      }
+
+      function showBottleResult() {
+        bottleResultBox.classList.remove('hidden');
+        bottleResultBox.scrollIntoView({ behavior: 'smooth' });
+      }
+
       btnAnalyzeBottle.addEventListener('click', function() {
-        btnAnalyzeBottle.innerHTML = "<span>⏳</span> <span>Verificando contra registros oficiales...</span>";
-        setTimeout(function() {
-          btnAnalyzeBottle.innerHTML = "<span>✓</span> <span>Etiqueta auditada</span>";
-          bottleResultBox.classList.remove('hidden');
-          bottleResultBox.scrollIntoView({ behavior: 'smooth' });
-        }, 700);
+        if (!bottleDataUrl) {
+          bottleResultBody.innerHTML = '';
+          resultRow('warn', '📷', 'Primero sube o fotografía una etiqueta.');
+          showBottleResult();
+          return;
+        }
+        btnAnalyzeBottle.disabled = true;
+        btnAnalyzeBottle.innerHTML = "<span>⏳</span> <span>SebastIAn está leyendo la etiqueta...</span>";
+        fetch(SEBASTIAN_API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ mode: 'label', image: bottleDataUrl, lang: document.documentElement.lang === 'en' ? 'en' : 'es' })
+        })
+          .then(function(r) { return r.json().catch(function() { return { ok: false, error: 'HTTP ' + r.status }; }); })
+          .then(function(res) {
+            bottleResultBody.innerHTML = '';
+            if (!res.ok) {
+              resultRow('err', '✗', (res.error || 'Servicio no disponible') + ' — SebastIAn Vision necesita el servidor de WINE³ai (no funciona en GitHub Pages ni con file://).');
+              return;
+            }
+            var d = res.data || {};
+            var ident = [d.producer, d.wine_name, d.vintage, d.appellation, d.country].filter(Boolean).join(' · ');
+            resultRow('ok', '✓ Identificación:', ident || 'No se pudo leer con claridad.');
+            if (d.grapes && d.grapes.length) resultRow('ok', '🍇 Variedades:', d.grapes.join(', '));
+            (d.warnings || []).forEach(function(w) { resultRow('warn', '⚠️ Aviso:', w); });
+            if (!(d.warnings || []).length) resultRow('ok', '🛡️ Coherencia:', 'Sin incoherencias detectadas en la etiqueta.');
+            bottleResultMeta.textContent = 'Leído por ' + (res.provider || '?') + ':' + (res.model || '?') +
+              ' · confianza ' + Math.round((d.confidence || 0) * 100) + '% · revisa siempre la etiqueta';
+          })
+          .catch(function() {
+            bottleResultBody.innerHTML = '';
+            resultRow('err', '✗', 'Sin conexión con SebastIAn Vision.');
+          })
+          .then(function() {
+            btnAnalyzeBottle.disabled = false;
+            btnAnalyzeBottle.innerHTML = "<span>🔍</span> <span>Analizar Etiqueta y Validar Ficha</span>";
+            showBottleResult();
+          });
       });
 
       // Theme toggle

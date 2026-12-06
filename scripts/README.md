@@ -2,7 +2,7 @@
 
 > **English version available:** [README.en.md](file:///Users/jreyes13/GitHub/wine3ai/scripts/README.en.md)  
 > **Directorio:** `/scripts/`  
-> **Filosofía del Sistema:** 100% Local, Privacidad Total, **0 Tokens Externos** (Inferencia exclusiva mediante LM Studio local en `http://127.0.0.1:1234/v1`).
+> **Filosofía del Sistema:** generación 100 % local con LM Studio (`http://127.0.0.1:1234/v1`); Gemini sólo para verificación con fuentes, visión y PDFs largos (ver sección 7).
 
 ---
 
@@ -199,3 +199,17 @@ Para garantizar la ejecución sin errores:
 2.  **Modelo cargado:** Modelo recomendado `qwen/qwen3.5-9b` (o compatible con ventana de contexto >= 8192 tokens).
 3.  **Configuración de tokens:** En modelos con modo "Thinking" (cadena de razonamiento CoT), asegúrate de que el límite de tokens (`max_tokens`) sea de al menos 1200 a 2500 para evitar que la respuesta se corte antes de volcar la conclusión.
 4.  **Cero costes:** Toda la inferencia transcurre exclusivamente en la memoria unificada / GPU del Mac.
+
+---
+
+## 7. Colaboración LM Studio + Gemini (diciembre 2026)
+
+| Script | Propósito |
+| :--- | :--- |
+| `llm.py` | Router común: LM Studio (local) y Gemini (API) con la misma interfaz, salida JSON validada, visión y grounding. Configuración en `config/llm.json`. |
+| `schemas.py` | Esquemas JSON de artículos, fichas, perfiles de uva, verificación y lectura de etiquetas + validador sin dependencias. |
+| `verify_with_gemini.py` | Verifica con Gemini + Google Search los checkpoints generados, añade `provenance` y fuentes reales, y envía discrepancias a `reports/verification_queue.json`. |
+| `build_web_regions.py` | Simplifica la geometría maestra a `data/wine_regions.min.js` (76,8 MB → 12 MB). |
+| `sebastian_dev_server.py` | Sirve la web en local y emula `api/sebastian.php` (SebastIAn Vision) con LM Studio o Gemini. |
+
+`lm_studio.py` se mantiene como capa de compatibilidad sobre `llm.py`. Ver también `AGENTS.md` en la raíz.

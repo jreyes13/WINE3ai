@@ -1,9 +1,0 @@
-RIBERA DEL DUERO
-
-Provincia de Burgos: Adrada de Haza, La Aguilera, Anguix, Aranda de Duero, Baños de Valdearados, Berlangas de Roa, Boada de Roa, Campillo de Aranda, Castrillo de la Vega, La Cueva de Roa, Fresnillo de las Dueñas, Fuentecén, Fuentelcésped, Fuentelisendo, Fuentemolinos, Fuentenebro, Fuentespina, Gumiel de Hizán, Gumiel del Mercado, Guzmán, Haza, Hontangas, Hontona de Valdearados, La Horra, Hoyales de Roa, Mambrilla de Castrejón, Milagros, Moradillo de Roa, Nava de Roa, Olmedillo de Roa, Pardilla, Pedrosa de Duero, Peñaranda de Duero, Quemada, Quintana del Pidio, Quintanamanvirgo, Roa de Duero, San Juan del Monte, San Martin de Rubiales, Santa Cruz de la Salceda, La Sequera de Haza, Sotillo de la Ribera, Torregalindo, Vadocondes, Valcabado de Roa, Valdezate, La Vid, Villaescuesa de Roa, Villalba de Duero, Villalvilla de Gumiel, Villanueva de Gumiel, Zazuar, Caleruega, Terradillos de Esgueva, Tórtoles de Esgueva, Tubilla del Lago, Valdeande, Villatuelda, Villovela de Esgueva.
-
-Provincia de Segovia: Aldehomo, Honrubia de la Cuesta, Montejo de la Vega de la Serrezuela, Villaverde de Montejo.
-
-Provincia de Soria: San Esteban de Gormaz, Aldea de San Esteban, Atauta, Inés, Matanza de Soría, Olmillos, Pedraja de San Esteban, Peñalba de San Esteban, Quintanilla de Tres Barríos, Rejas de San Esteban, Soto de San Esteban, Velilla de San Esteban y Villálvaro, Langa de Duero, Castillejo de Robledo, Miño de San Esteban, Alcubilla de Avellaneda, Alcoba de la Torre, Alcubilla del Marqués.
-
-Provincia de Valladolid: Bocos de Duero, Canalejas de Peñaflel, Castrillo de Duero, Curiel de Duero, Fompedraza, Manzanillo, Olivares de Duero, Olmos de Peñafiel, Peñafiel, Pesquera de Duero, Piñel de Abajo, Piñel de Arriba, Quintanilla de Arriba, Quintanilla de Onésimo, Rábano, Roturas, Torre de Peñafiel, Valvuena de Duero, Valdearcos de la Vega.

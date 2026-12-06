@@ -1,0 +1,5 @@
+# Sólo se expone sebastian.php; nada de listados ni ficheros auxiliares
+Options -Indexes
+<FilesMatch "^(?!sebastian\.php$).*$">
+    Require all denied
+</FilesMatch>

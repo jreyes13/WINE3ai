@@ -22,3 +22,15 @@ logs/
 DOWNs/FRANCE/inao_shapefile/
 DOWNs/FRANCE/inao_delim_aire_geo.zip
 scratch/
+
+# Secretos locales
+.env
+
+# Datos brutos de descarga (shapefiles, PDFs oficiales): se guardan fuera de git
+DOWNs/
+
+# Copia espejo antigua de la web: la raíz del repo es la única fuente
+web/
+
+# Intermedios del verificador
+*.json.tmp

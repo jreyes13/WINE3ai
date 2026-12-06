@@ -80,6 +80,22 @@ def load_js_array(rel_path, var_name):
 # Backwards-compatible alias
 load_js_via_jsc = load_js_array
 
+def upsert_by_id(existing, new_items):
+    """Añade registros nuevos y sustituye los existentes cuando el nuevo trae `provenance`
+    (p. ej. tras pasar por scripts/verify_with_gemini.py). Devuelve (añadidos, actualizados)."""
+    index = {item.get("id"): i for i, item in enumerate(existing)}
+    added = updated = 0
+    for item in new_items:
+        key = item.get("id")
+        if key not in index:
+            index[key] = len(existing)
+            existing.append(item)
+            added += 1
+        elif item.get("provenance") and item.get("provenance") != existing[index[key]].get("provenance"):
+            existing[index[key]] = item
+            updated += 1
+    return added, updated
+
 def merge_winepedia():
     gen_file = os.path.join(GEN_DIR, "winepedia_articles.json")
     if not os.path.exists(gen_file):
@@ -94,13 +110,7 @@ def merge_winepedia():
         print("Warning: could not load existing articles from data/winepedia_articles.js; aborting to prevent overwrite.")
         return 0
 
-    existing_ids = set(a.get("id") for a in existing_articles)
-    added = 0
-    for a in new_articles:
-        if a.get("id") not in existing_ids:
-            existing_articles.append(a)
-            existing_ids.add(a.get("id"))
-            added += 1
+    added, updated = upsert_by_id(existing_articles, new_articles)
 
     js_code = """// WINE³ai — WINEp3dIA: Base de Datos Enciclopédica y Artículos de Referencia
 // Fuentes analíticas: WSET Nivel 3, Court of Master Sommeliers (CMS), ASI
@@ -128,7 +138,7 @@ def merge_winepedia():
         with open(web_dest, "w", encoding="utf-8") as f:
             f.write(js_code)
 
-    print(f"Winepedia: Merged {added} new articles (Total: {len(existing_articles)}).")
+    print(f"Winepedia: Merged {added} new, updated {updated} verified articles (Total: {len(existing_articles)}).")
     return added
 
 def merge_cards():
@@ -145,13 +155,7 @@ def merge_cards():
         print("Warning: could not load existing cards from data/study_cards.js; aborting to prevent overwrite.")
         return 0
 
-    existing_ids = set(c.get("id") for c in existing_cards)
-    added = 0
-    for c in new_cards:
-        if c.get("id") not in existing_ids:
-            existing_cards.append(c)
-            existing_ids.add(c.get("id"))
-            added += 1
+    added, updated = upsert_by_id(existing_cards, new_cards)
 
     js_code = """// WINE³ai — Banco Canónico de Fichas de Examen & Cata Deductiva
 // Estructurado estrictamente bajo los 3 grandes cánones internacionales:
@@ -172,7 +176,7 @@ window.STUDY_CARDS = """ + json.dumps(existing_cards, ensure_ascii=False, indent
         with open(web_dest, "w", encoding="utf-8") as f:
             f.write(js_code)
 
-    print(f"Study Cards: Merged {added} new cards (Total: {len(existing_cards)}).")
+    print(f"Study Cards: Merged {added} new, updated {updated} verified cards (Total: {len(existing_cards)}).")
     return added
 
 def merge_grapes():
@@ -201,6 +205,8 @@ def merge_grapes():
                 v["sommelier_note_es"] = p["sommelier_note_es"]
             if "sommelier_note_en" in p:
                 v["sommelier_note_en"] = p["sommelier_note_en"]
+            if p.get("provenance"):
+                v["provenance"] = p["provenance"]
             updated += 1
 
     with open(dest_file, "w", encoding="utf-8") as f:
