@@ -45,8 +45,20 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
   - `/sebastian.html` redirige con un 301 (`.htaccess` de la raíz);
   - `api/sebastian.php` se reescribe internamente a `api/sebastianus.php`, para que los POST sigan llegando (`api/.htaccess`).
 
-  No crees ficheros nuevos con el nombre antiguo. «SebastIAn» y «SebastIAne» se mantienen sólo como personajes de la
-  tríada en el roadmap.
+  No crees ficheros nuevos con el nombre antiguo.
+- **Identidad (decisión del usuario, 7 de diciembre de 2026)**: **SebastIAnus** es el nombre principal y la voz neutra.
+  **SebastIAn** es la variante masculina y **SebastIAne**, la femenina: la «Tríada Canónica» de ROADMAP.md, Fase 5.
+  Cambian el tono y el trato, pero no los datos.
+- **Voces (implementado)**:
+  - `libs/persona.js` guarda la voz en `localStorage['wine3ai_persona']` y la lee de `?voz=`.
+  - La web `sebastianus.html` tiene un selector bajo el título.
+  - En la app se elige con el botón del avatar, en la cabecera.
+  - Con cuenta, la voz se guarda en `users.persona` mediante `account.update`.
+  - `/sebastian.html` y `/sebastiane.html` redirigen (302) a `sebastianus.html?voz=…`.
+  - Los tres servidores aceptan `persona` (`sebastianus`, `sebastian` o `sebastiane`) y la devuelven en la respuesta.
+    Si llega un valor no válido, usan la neutra.
+  - Los textos de presentación de cada voz son idénticos en `api/sebastianus.php`, `mobile/server/api/lib/gemini.php` y
+    `scripts/sebastianus_dev_server.py` (`PERSONAS`). Si cambias uno, cambia los tres.
 
 ## 3. IA en producción (Gemini)
 

@@ -102,12 +102,13 @@ fs.copyFileSync(path.join(WWW, 'index.html'), path.join(WWW, 'index_es.html'));
 // ---------------------------------------------------------------- 4. Reescritura de HTML
 const HEAD_INJECT = '\n  <link rel="stylesheet" href="vendor/tailwind.css">\n  <link rel="stylesheet" href="vendor/fonts.css">\n' +
   '  <link rel="stylesheet" href="css/app-shell.css">\n  <script src="js/config.js"></script>\n  <script src="js/app-shell.js"></script>\n' +
-  '  <script src="libs/progress.js"></script>\n  <script src="js/api.js"></script>\n';
+  '  <script src="libs/progress.js"></script>\n  <script src="libs/persona.js"></script>\n  <script src="js/api.js"></script>\n';
 for (const page of PAGES) {
   const file = path.join(WWW, page);
   let html = fs.readFileSync(file, 'utf8');
   html = html
     .replace(/<script src="https:\/\/cdn\.tailwindcss\.com[^"]*"><\/script>\s*/g, '')
+    .replace(/<script src="libs\/persona\.js[^"]*"><\/script>\s*/g, '')   // ya va en HEAD_INJECT
     .replace(/<script>\s*tailwind\.config\s*=[\s\S]*?<\/script>\s*/g, '')
     .replace(/<link rel="preconnect"[^>]*fonts\.(googleapis|gstatic)\.com[^>]*>\s*/g, '')
     .replace(/<link[^>]*href="https:\/\/fonts\.googleapis\.com\/[^"]*"[^>]*>\s*/g, '');

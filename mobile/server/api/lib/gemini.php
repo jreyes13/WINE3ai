@@ -30,6 +30,20 @@ const MENU_SCHEMA = [
     'required' => ['wines', 'picks', 'advice'],
 ];
 
+/** Voces de SebastIAnus (neutra, masculina, femenina). Mismo texto en api/sebastianus.php y scripts/sebastianus_dev_server.py. */
+const PERSONAS = [
+    'sebastianus' => ['name' => 'SebastIAnus', 'intro' => 'Eres SebastIAnus, la voz neutra y canónica de WINE³ai: sabiduría clásica y científica, objetiva y atemporal, con ecos del tratado latino (Columela, Plinio). Al hablar de ti no uses marcas de género.'],
+    'sebastian' => ['name' => 'SebastIAn', 'intro' => 'Eres SebastIAn, sumiller mentor clásico: maestro de sala y protocolo, con el trato cálido y elegante de un maître. Hablas de ti en masculino.'],
+    'sebastiane' => ['name' => 'SebastIAne', 'intro' => 'Eres SebastIAne, head sommelier contemporánea: analítica, vanguardista y apasionada de la cata deductiva y del terruño. Hablas de ti en femenino.'],
+];
+
+/** Voz pedida en la petición; si no viene, la guardada en la cuenta; si no, la neutra. */
+function persona(?array $user): string {
+    $p = input()['persona'] ?? '';
+    if (!is_string($p) || !isset(PERSONAS[$p])) { $p = (string)($user['persona'] ?? ''); }
+    return isset(PERSONAS[$p]) ? $p : 'sebastianus';
+}
+
 function idioma(): string { return 'Idioma: ' . (lang() === 'es' ? 'español' : 'English') . '.'; }
 
 function clip(string $s, int $n): string { return mb_substr(trim($s), 0, $n); }
@@ -97,12 +111,13 @@ function ai_label(): array {
     $user = current_user();
     $quota = charge_ai($user);
     [$mime, $b64] = read_image();
-    $system = 'Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
+    $persona = persona($user);
+    $system = PERSONAS[$persona]['intro'] . ' Tarea: lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
             . 'deja cadena vacía si no se lee. En "warnings" señala incoherencias (añada imposible, D.O. que no corresponde a la región, '
             . 'variedades no autorizadas en esa denominación, faltas de ortografía en productor o uva). ' . idioma();
     [$data, $model] = gemini_json([['role' => 'user', 'parts' => [['text' => 'Analiza esta etiqueta y responde con el JSON.'],
         ['inline_data' => ['mime_type' => $mime, 'data' => $b64]]]]], $system, LABEL_SCHEMA, 1200);
-    return ['mode' => 'label', 'data' => $data, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
+    return ['mode' => 'label', 'persona' => $persona, 'data' => $data, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
 }
 
 function ai_menu(): array {
@@ -110,7 +125,8 @@ function ai_menu(): array {
     $quota = charge_ai($user);
     [$mime, $b64] = read_image();
     $dish = str_in('dish', 200);
-    $system = 'Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
+    $persona = persona($user);
+    $system = PERSONAS[$persona]['intro'] . ' Tarea, con criterio CMS y ASI: lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
             . '(nombre, precio tal como aparece o cadena vacía, estilo breve). En "picks" recomienda de 1 a 3 vinos DE ESA CARTA '
             . ($dish !== '' ? 'para el plato indicado' : 'con buena relación calidad-precio y variedad de estilos')
             . ', explicando el porqué en una o dos frases (peso, acidez, tanino, intensidad aromática). "advice": un consejo de servicio breve. '
@@ -118,7 +134,7 @@ function ai_menu(): array {
     $prompt = $dish !== '' ? 'Plato: ' . $dish . '. Elige de esta carta.' : 'Recomiéndame de esta carta.';
     [$data, $model] = gemini_json([['role' => 'user', 'parts' => [['text' => $prompt],
         ['inline_data' => ['mime_type' => $mime, 'data' => $b64]]]]], $system, MENU_SCHEMA, 2500);
-    return ['mode' => 'menu', 'data' => $data, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
+    return ['mode' => 'menu', 'persona' => $persona, 'data' => $data, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
 }
 
 /** Pregunta con contexto de WINE³ai. Con sesión, el historial sale de la base de datos y la respuesta se guarda. */
@@ -157,7 +173,8 @@ function ai_ask(): array {
         $sources[] = ['n' => $i + 1, 'title' => $title, 'id' => clip((string)($c['id'] ?? ''), 120)];
     }
     $contents[] = ['role' => 'user', 'parts' => [['text' => $ctx !== '' ? "Contexto de WINE³ai:\n" . $ctx . 'Pregunta: ' . $msg : $msg]]];
-    $system = 'Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
+    $persona = persona($user);
+    $system = PERSONAS[$persona]['intro'] . ' Estilo: rigor (WSET, CMS, ASI), cercanía y brevedad (máx. 200 palabras). '
             . 'Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; si no cubre la pregunta, '
             . 'responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. Sólo temas de vino, viticultura, enología, '
             . 'maridaje y servicio. Responde en texto plano, sin Markdown. ' . idioma();
@@ -172,5 +189,5 @@ function ai_ask(): array {
         q('INSERT INTO messages (conversation_id, role, text, sources) VALUES (?, ?, ?, ?)', [$convId, 'model', $text, json_encode($sources, JSON_UNESCAPED_UNICODE)]);
         q('UPDATE conversations SET updated_at = UTC_TIMESTAMP() WHERE id = ?', [$convId]);
     }
-    return ['mode' => 'ask', 'text' => $text, 'conversation_id' => $convId ?: null, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
+    return ['mode' => 'ask', 'persona' => $persona, 'text' => $text, 'conversation_id' => $convId ?: null, 'provider' => 'gemini', 'model' => $model, 'quota' => $quota];
 }

@@ -5,8 +5,9 @@
  *
  *   auth.email.start {email}         auth.email.verify {email, code}     auth.apple {id_token, name?}
  *   auth.google {id_token}           auth.logout                         me
- *   account.delete {confirm:"DELETE"}
+ *   account.update {persona?: sebastianus|sebastian|sebastiane, ui_lang?}   account.delete {confirm:"DELETE"}
  *   ask {message, context[], history[]?, conversation_id?}   label {image}   menu {image, dish?}
+ *     (las tres admiten persona?; si falta, se usa la de la cuenta o la neutra; la respuesta la devuelve)
  *   conversations.list / .get {id} / .delete {id}
  *   cellar.list / .save {wine, notes?, rating?, source?, id?} / .delete {id}
  *   study.get / study.save {items: {clave: "json"}}
@@ -23,7 +24,7 @@ require __DIR__ . '/lib/userdata.php';
 const ROUTES = [
     'auth.email.start' => 'auth_email_start', 'auth.email.verify' => 'auth_email_verify',
     'auth.apple' => 'auth_apple', 'auth.google' => 'auth_google', 'auth.logout' => 'auth_logout',
-    'me' => 'account_me', 'account.delete' => 'account_delete',
+    'me' => 'account_me', 'account.update' => 'account_update', 'account.delete' => 'account_delete',
     'ask' => 'ai_ask', 'label' => 'ai_label', 'menu' => 'ai_menu',
     'conversations.list' => 'conversations_list', 'conversations.get' => 'conversations_get', 'conversations.delete' => 'conversations_delete',
     'cellar.list' => 'cellar_list', 'cellar.save' => 'cellar_save', 'cellar.delete' => 'cellar_delete',

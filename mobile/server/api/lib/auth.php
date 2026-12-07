@@ -11,6 +11,7 @@ const CODE_MAX_ATTEMPTS = 5;
 
 function public_user(array $u): array {
     return ['id' => (int)$u['id'], 'email' => $u['email'], 'name' => $u['name'], 'lang' => $u['lang'],
+            'persona' => $u['persona'] ?? 'sebastianus',
             'providers' => array_values(array_filter(['email' => $u['email_verified'] ? 'email' : null,
                 'apple' => $u['apple_sub'] ? 'apple' : null, 'google' => $u['google_sub'] ? 'google' : null]))];
 }
@@ -153,6 +154,22 @@ function account_me(): array {
     $subject = $u ? 'u:' . $u['id'] : 'ip:' . client_ip_hash();
     return ['user' => $u ? public_user($u) : null,
             'quota' => ['used' => peek($subject, gmdate('Y-m-d')), 'limit' => $u ? $quota['user_per_day'] : $quota['anon_per_day']]];
+}
+
+/** Preferencias de la cuenta: voz (persona) e idioma. */
+function account_update(): array {
+    $u = require_user();
+    $in = input();
+    if (array_key_exists('persona', $in)) {
+        $p = is_string($in['persona']) ? $in['persona'] : '';
+        if (!isset(PERSONAS[$p])) { fail(400, 'Voz no válida'); }
+        q('UPDATE users SET persona = ? WHERE id = ?', [$p, $u['id']]);
+    }
+    if (array_key_exists('ui_lang', $in)) {
+        q('UPDATE users SET lang = ? WHERE id = ?', [$in['ui_lang'] === 'en' ? 'en' : 'es', $u['id']]);
+    }
+    $fresh = q('SELECT * FROM users WHERE id = ?', [$u['id']])->fetch();
+    return ['user' => public_user($fresh)];
 }
 
 /** Borra la cuenta y TODOS sus datos (cascada). Exigido por App Store (5.1.1(v)) y Google Play. */

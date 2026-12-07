@@ -131,11 +131,17 @@
         <span>🍷</span> <span>Asistente Inteligente de Sala & Maridaje Molecular</span>
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4 font-serif-wine">
-        Pocket Sommelier <span class="text-white">Sebast<span class="text-[#B08D4B] font-black underline decoration-rose-500/60 decoration-4">IA</span>n</span>
+        Pocket Sommelier <span class="text-white" id="persona-hero">Sebast<span class="text-[#B08D4B] font-black underline decoration-rose-500/60 decoration-4">IA</span>nus</span>
       </h1>
       <p class="text-slate-300 text-sm sm:text-base leading-relaxed" id="hero-desc">
         Sumiller digital de precisión. Selecciona tu plato, sube fotos de la carta de comida y vinos para cruzar opciones reales, o analiza botellas y detecta errores de carta al instante.
       </p>
+      <!-- Voz del sumiller: SebastIAnus (neutra), SebastIAn (masculina), SebastIAne (femenina) — libs/persona.js -->
+      <div class="mt-6" role="radiogroup" aria-labelledby="persona-label">
+        <p id="persona-label" class="text-[11px] font-mono uppercase tracking-widest text-slate-500 mb-2">Elige tu sumiller</p>
+        <div id="persona-picker" class="flex flex-wrap items-center justify-center gap-2 text-xs"></div>
+        <p id="persona-desc" class="text-xs text-slate-400 mt-2"></p>
+      </div>
     </div>
 
     <!-- Mode Selector Tabs: 1. Maridaje Directo | 2. Escáner de Cartas (Fotos) | 3. Identificador de Botellas -->
@@ -391,6 +397,7 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
   <script src="data/pairing_rules.js?v=20261110_v3"></script>
   <script src="libs/sommelier_engine.js?v=20261110_v3"></script>
   <script src="libs/sommelier_ui.js?v=20261118_v4"></script>
+  <script src="libs/persona.js?v=20261207"></script>
 
   <script>
     (function() {
@@ -542,11 +549,12 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           return;
         }
         btnAnalyzeBottle.disabled = true;
-        btnAnalyzeBottle.innerHTML = "<span>⏳</span> <span>SebastIAnus está leyendo la etiqueta...</span>";
+        btnAnalyzeBottle.textContent = '⏳ ' + personaName() + (isEnglishNow() ? ' is reading the label…' : ' está leyendo la etiqueta…');
         fetch(SEBASTIANUS_API, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ mode: 'label', image: bottleDataUrl, lang: document.documentElement.lang === 'en' ? 'en' : 'es' })
+          body: JSON.stringify({ mode: 'label', image: bottleDataUrl, lang: document.documentElement.lang === 'en' ? 'en' : 'es',
+                                persona: window.WINE3AI_PERSONA ? window.WINE3AI_PERSONA.get() : 'sebastianus' })
         })
           .then(function(r) { return r.json().catch(function() { return { ok: false, error: 'HTTP ' + r.status }; }); })
           .then(function(res) {
@@ -602,6 +610,42 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
       var btnEn = document.getElementById('btn-lang-en');
       var isEnglish = localStorage.getItem('wine3ai_lang') === 'en';
 
+      // ---- Voz del sumiller ----
+      function isEnglishNow() { return localStorage.getItem('wine3ai_lang') === 'en'; }
+      window.personaName = function () { return window.WINE3AI_PERSONA ? window.WINE3AI_PERSONA.info().name : 'SebastIAnus'; };
+      window.isEnglishNow = isEnglishNow;
+      function renderPersona() {
+        var P = window.WINE3AI_PERSONA;
+        if (!P) { return; }
+        var cur = P.get(), en = isEnglishNow(), info = P.info(cur);
+        // nombre del héroe: «Sebast» + «IA» destacado + resto (n / nus / ne)
+        var hero = document.getElementById('persona-hero');
+        var ia = hero.querySelector('span');
+        hero.textContent = '';
+        hero.appendChild(document.createTextNode('Sebast'));
+        hero.appendChild(ia);
+        hero.appendChild(document.createTextNode(info.name.slice(8)));
+        document.title = info.name + ' — Pocket Sommelier | WINE³ai';
+        document.getElementById('persona-label').textContent = en ? 'Choose your sommelier' : 'Elige tu sumiller';
+        document.getElementById('persona-desc').textContent = P.text(cur, en ? 'en' : 'es').desc;
+        var box = document.getElementById('persona-picker');
+        box.textContent = '';
+        P.IDS.forEach(function (id) {
+          var p = P.LIST[id], on = id === cur;
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('role', 'radio');
+          b.setAttribute('aria-checked', on ? 'true' : 'false');
+          b.className = 'px-3.5 py-2 rounded-xl border font-semibold transition-all flex items-center gap-2 ' +
+            (on ? 'bg-rose-950 text-rose-200 border-rose-700/70' : 'bg-white/5 text-slate-300 border-white/10 hover:text-white');
+          b.textContent = p.emoji + ' ' + p.name + ' · ' + P.text(id, en ? 'en' : 'es').role;
+          b.addEventListener('click', function () { P.set(id); });
+          box.appendChild(b);
+        });
+      }
+      window.addEventListener('wine3ai:persona', renderPersona);
+      renderPersona();
+
       function setLanguage(lang) {
         isEnglish = lang === 'en';
         localStorage.setItem('wine3ai_lang', lang);
@@ -628,6 +672,7 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           document.getElementById('lbl-presets').textContent = "Platos de referencia:";
           document.getElementById('toggle-menu-label').textContent = "¿Tienes el texto de la carta de vinos? Pégalo aquí ▼";
         }
+        renderPersona();
       }
 
       if (btnEs && btnEn) {

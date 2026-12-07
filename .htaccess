@@ -7,7 +7,9 @@
     </FilesMatch>
 </IfModule>
 
-# La página de SebastIAn pasó a llamarse sebastianus.html
+# SebastIAnus es la página (voz neutra). Los enlaces de las otras voces abren la misma página con esa voz elegida
+# (libs/persona.js lee ?voz=): SebastIAn (masculina) y SebastIAne (femenina).
 <IfModule mod_alias.c>
-    Redirect permanent /sebastian.html /sebastianus.html
+    Redirect 302 /sebastian.html /sebastianus.html?voz=sebastian
+    Redirect 302 /sebastiane.html /sebastianus.html?voz=sebastiane
 </IfModule>

@@ -42,6 +42,7 @@
       if (state.token) { headers.Authorization = 'Bearer ' + state.token; }
       body = body || {};
       body.lang = SB.lang();
+      if (/^(ask|label|menu)$/.test(action) && root.WINE3AI_PERSONA) { body.persona = root.WINE3AI_PERSONA.get(); }
       return fetch(BASE + '?a=' + encodeURIComponent(action), {
         method: 'POST', headers: headers, body: JSON.stringify(body), signal: ctrl ? ctrl.signal : undefined
       }).then(function (r) {
@@ -57,7 +58,22 @@
   function emit() { try { root.dispatchEvent(new CustomEvent('sebastianus:auth', { detail: state.user })); } catch (e) { /* noop */ } }
 
   function signedIn(j) {
-    return store(j.token, j.user).then(function () { emit(); syncStudy(true); return j.user; });
+    return store(j.token, j.user).then(function () { syncPersona(j.user); emit(); syncStudy(true); return j.user; });
+  }
+
+  // ---------------------------------------------------------------- voz (persona)
+  // La cuenta manda si ya eligió una voz distinta de la neutra; si no, se sube la del dispositivo.
+  function syncPersona(user) {
+    var P = root.WINE3AI_PERSONA;
+    if (!P || !user) { return; }
+    if (user.persona && user.persona !== P.DEFAULT) { if (user.persona !== P.get()) { P.set(user.persona); } }
+    else if (P.get() !== (user.persona || P.DEFAULT)) { call('account.update', { persona: P.get() }).catch(function () {}); }
+  }
+  function setPersona(id) {
+    var P = root.WINE3AI_PERSONA;
+    id = P.set(id);
+    if (!state.token) { return Promise.resolve(id); }
+    return call('account.update', { persona: id }).then(function (j) { if (j.user) { store(state.token, j.user); } return id; });
   }
 
   // ---------------------------------------------------------------- login social
@@ -131,7 +147,8 @@
       }).then(emit);
     },
     deleteAccount: function () { return call('account.delete', { confirm: 'DELETE' }).then(function () { return store(null, null); }).then(emit); },
-    refresh: function () { return call('me').then(function (j) { if (j.user) { store(state.token, j.user); } else if (state.token) { store(null, null); } emit(); return j; }); },
+    setPersona: setPersona,
+    refresh: function () { return call('me').then(function (j) { if (j.user) { store(state.token, j.user); syncPersona(j.user); } else if (state.token) { store(null, null); } emit(); return j; }); },
     syncStudy: syncStudy
   };
   load().then(function () { if (state.token) { syncStudy(true); } });

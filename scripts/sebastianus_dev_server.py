@@ -28,20 +28,29 @@ sys.path.insert(0, ROOT)
 from scripts.llm import complete, generate_json  # noqa: E402
 from scripts.schemas import LABEL_SCAN, WINE_LIST_PICK  # noqa: E402
 
-LABEL_SYSTEM = (
-    "Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve "
+# Voces de SebastIAnus (neutra, masculina, femenina). Mismo texto en api/sebastianus.php y mobile/server/api/lib/gemini.php.
+PERSONAS = {
+    "sebastianus": ("SebastIAnus", "Eres SebastIAnus, la voz neutra y canónica de WINE³ai: sabiduría clásica y científica, "
+                    "objetiva y atemporal, con ecos del tratado latino (Columela, Plinio). Al hablar de ti no uses marcas de género."),
+    "sebastian": ("SebastIAn", "Eres SebastIAn, sumiller mentor clásico: maestro de sala y protocolo, con el trato cálido "
+                  "y elegante de un maître. Hablas de ti en masculino."),
+    "sebastiane": ("SebastIAne", "Eres SebastIAne, head sommelier contemporánea: analítica, vanguardista y apasionada de "
+                   "la cata deductiva y del terruño. Hablas de ti en femenino."),
+}
+LABEL_TASK = (
+    " Tarea: lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve "
     "o se deduce con seguridad; deja cadena vacía si no se lee. En 'warnings' señala incoherencias "
     "(añada imposible, D.O. que no corresponde, variedades no autorizadas, faltas de ortografía). "
     "Responde exclusivamente con el JSON."
 )
-ASK_SYSTEM = (
-    "Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 "
+ASK_TASK = (
+    " Estilo: rigor (WSET, CMS, ASI), cercanía y brevedad (máx. 200 "
     "palabras). Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; "
     "si no cubre la pregunta, responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. "
     "Sólo temas de vino. Responde en texto plano, sin Markdown."
 )
-MENU_SYSTEM = (
-    "Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En 'wines' transcribe los "
+MENU_TASK = (
+    " Tarea, con criterio CMS y ASI: lee la carta de vinos de la foto. En 'wines' transcribe los "
     "vinos legibles (nombre, precio tal cual o cadena vacía, estilo breve). En 'picks' recomienda de 1 a 3 vinos "
     "DE ESA CARTA explicando el porqué en una o dos frases. 'advice': un consejo de servicio breve. "
     "No inventes vinos que no estén en la carta."
@@ -76,6 +85,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self._json(400, {"ok": False, "error": "JSON inválido"})
         lang = "en" if body.get("lang") == "en" else "es"
         idioma = " Idioma: " + ("English." if lang == "en" else "español.")
+        persona = body.get("persona") if body.get("persona") in PERSONAS else "sebastianus"
+        pname, intro = PERSONAS[persona]
 
         mode = body.get("mode")
         if mode in ("label", "menu"):
@@ -86,16 +97,16 @@ class Handler(SimpleHTTPRequestHandler):
             mime = header[5:].split(";")[0]
             if mode == "label":
                 prompt, schema, system, tokens = ("Analiza esta etiqueta y responde con el JSON.", LABEL_SCAN,
-                                                  LABEL_SYSTEM, 1200)
+                                                  intro + LABEL_TASK, 1200)
             else:
                 dish = str(body.get("dish", "")).strip()[:200]
                 prompt = ("Plato: %s. Elige de esta carta." % dish) if dish else "Recomiéndame de esta carta."
-                schema, system, tokens = WINE_LIST_PICK, MENU_SYSTEM, 2500
+                schema, system, tokens = WINE_LIST_PICK, intro + MENU_TASK, 2500
             data, res = generate_json(prompt, schema, system=system + idioma, task="vision", retries=1,
                                       images=[{"mime_type": mime, "data": b64}], max_tokens=tokens)
             if data is None:
                 return self._json(502, {"ok": False, "error": (res.error if res else None) or "Respuesta ilegible"})
-            return self._json(200, {"ok": True, "mode": mode, "data": data,
+            return self._json(200, {"ok": True, "mode": mode, "persona": persona, "data": data,
                                     "provider": res.provider, "model": res.model})
 
         if mode == "ask":
@@ -110,13 +121,13 @@ class Handler(SimpleHTTPRequestHandler):
                 prompt = "Contexto de WINE³ai:\n" + frag + "Pregunta: " + msg
             hist = [h for h in (body.get("history") or [])[-6:] if isinstance(h, dict) and h.get("text")]
             if hist:
-                convo = "\n".join(("Usuario: " if h.get("role") != "model" else "SebastIAnus: ") + str(h["text"])[:600]
+                convo = "\n".join(("Usuario: " if h.get("role") != "model" else pname + ": ") + str(h["text"])[:600]
                                   for h in hist)
                 prompt = "Conversación previa:\n" + convo + "\n\n" + prompt
-            res = complete(prompt, system=ASK_SYSTEM + idioma, task="default", max_tokens=900)
+            res = complete(prompt, system=intro + ASK_TASK + idioma, task="default", max_tokens=900)
             if not res.ok:
                 return self._json(502, {"ok": False, "error": res.error})
-            return self._json(200, {"ok": True, "mode": "ask", "text": res.text,
+            return self._json(200, {"ok": True, "mode": "ask", "persona": persona, "text": res.text,
                                     "provider": res.provider, "model": res.model})
 
         return self._json(400, {"ok": False, "error": 'mode debe ser "label", "menu" o "ask"'})

@@ -32,7 +32,8 @@
       cellar: 'Mi bodega', history: 'Mis conversaciones', newChat: 'Nueva conversación', saveCellar: 'Guardar en Mi bodega', saved: 'Guardado ✓',
       emptyCellar: 'Aún no has guardado vinos. Lee una etiqueta o una carta y pulsa «Guardar en Mi bodega».', emptyHistory: 'Aún no tienes conversaciones guardadas.',
       notes: 'Notas de cata', rating: 'Puntuación (0-100)', save: 'Guardar', remove: 'Eliminar', queries: 'Consultas hoy', loginToSave: 'Inicia sesión para guardar.',
-      loginCta: 'Iniciar sesión para seguir'
+      loginCta: 'Iniciar sesión para seguir',
+      voice: 'Elige tu sumiller', voiceWhy: 'Cambia el tono y el trato; los datos y el rigor son los mismos.', shareVoice: 'Compartir este sumiller'
     },
     en: {
       subtitle: 'WINE³ai sommelier', hello: "Hi! I'm SebastIAnus.",
@@ -55,7 +56,8 @@
       cellar: 'My cellar', history: 'My conversations', newChat: 'New conversation', saveCellar: 'Save to My cellar', saved: 'Saved ✓',
       emptyCellar: 'No wines yet. Read a label or a wine list and tap "Save to My cellar".', emptyHistory: 'No saved conversations yet.',
       notes: 'Tasting notes', rating: 'Score (0-100)', save: 'Save', remove: 'Delete', queries: 'Questions today', loginToSave: 'Sign in to save.',
-      loginCta: 'Sign in to continue'
+      loginCta: 'Sign in to continue',
+      voice: 'Choose your sommelier', voiceWhy: 'It changes the tone and manner; facts and rigour stay the same.', shareVoice: 'Share this sommelier'
     }
   };
   var SUGGEST = {
@@ -67,7 +69,10 @@
   var MODULE_FOR = { art: 'winepedia.html', card: 'flashcards.html', grape: 'grapes.html', prod: 'iconic.html', reg: 'map.html', pair: 'sebastianus.html' };
 
   var $ = function (id) { return document.getElementById(id); };
-  var t = function (k) { return I18N[lang][k] || I18N.es[k] || k; };
+  var P = window.WINE3AI_PERSONA;
+  function pName() { return P ? P.info().name : 'SebastIAnus'; }
+  // Los textos dicen «SebastIAnus»; se muestra el nombre de la voz elegida
+  var t = function (k) { return String(I18N[lang][k] || I18N.es[k] || k).replace(/SebastIAnus/g, pName()); };
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) { e.className = cls; }
@@ -89,6 +94,40 @@
       b.type = 'button';
       b.addEventListener('click', function () { ask(q); });
       box.appendChild(b);
+    });
+  }
+
+  // ------------------------------------------------------------------ voz
+  function applyPersona() {
+    if (!P) { return; }
+    var p = P.info();
+    $('persona-btn').textContent = p.emoji;
+    $('persona-name').textContent = p.name;
+    document.title = p.name + ' · WINE³ai';
+    applyLang();
+  }
+  function openPersona() {
+    if (!P) { return; }
+    openSheet('SebastIAnus', t('voice'), function (body) {
+      body.appendChild(el('p', 'text-sm text-slate-400', t('voiceWhy')));
+      P.IDS.forEach(function (id) {
+        var p = P.LIST[id], txt = P.text(id, lang), on = id === P.get();
+        var b = btn('sheet-link w-full text-left mt-2' + (on ? ' ring-1 ring-amber-400/60' : ''), '', function () {
+          API.setPersona(id).catch(function () {});
+          SB.haptic('LIGHT'); closeSheet();
+        });
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.appendChild(el('span', 'text-2xl', p.emoji));
+        var col = el('span', 'flex flex-col');
+        col.appendChild(el('span', 'text-white font-semibold', p.name + ' · ' + txt.role));
+        col.appendChild(el('span', 'text-xs text-slate-400', txt.desc));
+        b.appendChild(col);
+        body.appendChild(b);
+      });
+      body.appendChild(btn('w-full mt-5 py-2 text-sm text-slate-400 underline', '↗ ' + t('shareVoice'), function () {
+        var url = 'https://sebastianus.jreyes13.net/?voz=' + P.get();
+        SB.share(pName(), url).catch(function () {});
+      }));
     });
   }
 
@@ -545,6 +584,9 @@
     $('scan-menu').addEventListener('click', scanMenu);
     $('more-btn').addEventListener('click', openMore);
     $('account-btn').addEventListener('click', openAccount);
+    $('persona-btn').addEventListener('click', openPersona);
+    window.addEventListener('wine3ai:persona', applyPersona);
+    applyPersona();
     window.addEventListener('sebastianus:auth', accountBadge);
     API.ready().then(function () { accountBadge(); if (API.signedIn()) { API.refresh().catch(function () {}); } });
     document.querySelectorAll('[data-close]').forEach(function (n) { n.addEventListener('click', closeSheet); });

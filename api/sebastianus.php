@@ -134,12 +134,22 @@ function read_image(array $in): array {
 }
 function clip(string $s, int $n): string { return mb_substr(trim($s), 0, $n); }
 
+/** Voces de SebastIAnus. Mismo texto en mobile/server/api/lib/gemini.php y scripts/sebastianus_dev_server.py. */
+const PERSONAS = [
+    'sebastianus' => ['name' => 'SebastIAnus', 'intro' => 'Eres SebastIAnus, la voz neutra y canónica de WINE³ai: sabiduría clásica y científica, objetiva y atemporal, con ecos del tratado latino (Columela, Plinio). Al hablar de ti no uses marcas de género.'],
+    'sebastian' => ['name' => 'SebastIAn', 'intro' => 'Eres SebastIAn, sumiller mentor clásico: maestro de sala y protocolo, con el trato cálido y elegante de un maître. Hablas de ti en masculino.'],
+    'sebastiane' => ['name' => 'SebastIAne', 'intro' => 'Eres SebastIAne, head sommelier contemporánea: analítica, vanguardista y apasionada de la cata deductiva y del terruño. Hablas de ti en femenino.'],
+];
+$persona = (string)(is_string($in['persona'] ?? null) ? $in['persona'] : '');
+if (!isset(PERSONAS[$persona])) { $persona = 'sebastianus'; }
+
+
 $idioma = 'Idioma: ' . ($lang === 'es' ? 'español' : 'English') . '.';
 $generation = ['temperature' => 0.2, 'maxOutputTokens' => 1200];
 $contents = [];
 if ($mode === 'label') {
     [$mime, $b64] = read_image($in);
-    $system = 'Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
+    $system = PERSONAS[$persona]['intro'] . ' Tarea: lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
             . 'deja cadena vacía si no se lee. En "warnings" señala incoherencias (añada imposible, D.O. que no corresponde a la región, '
             . 'variedades no autorizadas en esa denominación, faltas de ortografía en productor o uva). ' . $idioma;
     $parts = [['text' => 'Analiza esta etiqueta y responde con el JSON.'], ['inline_data' => ['mime_type' => $mime, 'data' => $b64]]];
@@ -148,7 +158,7 @@ if ($mode === 'label') {
 } elseif ($mode === 'menu') {
     [$mime, $b64] = read_image($in);
     $dish = clip((string)($in['dish'] ?? ''), MAX_DISH_LEN);
-    $system = 'Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
+    $system = PERSONAS[$persona]['intro'] . ' Tarea, con criterio CMS y ASI: lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
             . '(nombre, precio tal como aparece o cadena vacía, estilo breve). En "picks" recomienda de 1 a 3 vinos DE ESA CARTA '
             . ($dish !== '' ? 'para el plato indicado' : 'con buena relación calidad-precio y variedad de estilos')
             . ', explicando el porqué en una o dos frases (peso, acidez, tanino, intensidad aromática). "advice": un consejo de servicio breve. '
@@ -161,7 +171,7 @@ if ($mode === 'label') {
 } elseif ($mode === 'ask') {
     $msg = trim((string)($in['message'] ?? ''));
     if ($msg === '' || mb_strlen($msg) > MAX_MESSAGE_LEN) { reply(400, ['ok' => false, 'error' => 'Pregunta vacía o demasiado larga']); }
-    $system = 'Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
+    $system = PERSONAS[$persona]['intro'] . ' Estilo: rigor (WSET, CMS, ASI), cercanía y brevedad (máx. 200 palabras). '
             . 'Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; si no cubre la pregunta, '
             . 'responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. Sólo temas de vino, viticultura, enología, '
             . 'maridaje y servicio. Responde en texto plano, sin Markdown. ' . $idioma;
@@ -223,7 +233,7 @@ $text = '';
 foreach (($data['candidates'][0]['content']['parts'] ?? []) as $p) {
     if (empty($p['thought'])) { $text .= $p['text'] ?? ''; }
 }
-$meta = ['provider' => 'gemini', 'model' => $data['modelVersion'] ?? $model];
+$meta = ['persona' => $persona, 'provider' => 'gemini', 'model' => $data['modelVersion'] ?? $model];
 
 if ($mode === 'label' || $mode === 'menu') {
     $parsed = json_decode(trim($text), true);

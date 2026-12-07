@@ -10,6 +10,7 @@ CREATE TABLE IF NOT EXISTS users (
   apple_sub     VARCHAR(255) NULL,
   google_sub    VARCHAR(255) NULL,
   lang          CHAR(2) NOT NULL DEFAULT 'es',
+  persona       VARCHAR(12) NOT NULL DEFAULT 'sebastianus',   -- voz: sebastianus (neutra), sebastian, sebastiane
   created_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   last_login_at DATETIME NULL,
   UNIQUE KEY uq_email (email),
@@ -86,3 +87,6 @@ CREATE TABLE IF NOT EXISTS usage_counters (
   n       INT UNSIGNED NOT NULL DEFAULT 0,
   PRIMARY KEY (subject, bucket)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Migraciones (bases creadas con una versión anterior de este fichero):
+-- 2026-12-07  ALTER TABLE users ADD COLUMN IF NOT EXISTS persona VARCHAR(12) NOT NULL DEFAULT 'sebastianus' AFTER lang;

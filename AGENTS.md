@@ -46,7 +46,7 @@ no crees clientes HTTP nuevos.
 8. Interfaz y contenido bilingües (ES/EN). Respuestas y commits del equipo en español.
 9. Texto que devuelve un modelo se pinta con `textContent`, nunca con `innerHTML`.
 10. **App móvil**: `mobile/www/` se genera con `cd mobile && npm run build` a partir de la raíz; no se edita a mano.
-    Lo propio de la app vive en `mobile/src/`. El contrato de `api/sebastianus.php` (modos `ask`, `label` y `menu`)
+    Lo propio de la app vive en `mobile/src/`. El contrato de `api/sebastianus.php` (modos `ask`, `label` y `menu`, con el campo opcional `persona`)
     debe ser idéntico en `scripts/sebastianus_dev_server.py` y en `mobile/server/api/lib/gemini.php`. Detalles en `mobile/README.md`.
 11. **Dos dominios**: `wine3ai.jreyes13.net` es el núcleo de conocimiento (la web de la raíz y su proxy anónimo);
     `sebastianus.jreyes13.net` es la app con cuentas (`mobile/server/`, PHP 8.1+ y MySQL). Su configuración vive en
