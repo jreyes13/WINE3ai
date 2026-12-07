@@ -10,7 +10,7 @@
 | Pieza | Estado |
 |---|---|
 | Router LLM (`scripts/llm.py`: LM Studio + Gemini), verificación con fuentes, mapa ligero | ✅ Commit `6c6ff49` en la rama `mejoras/llm-gemini-lmstudio` (sin merge ni push) |
-| App SebastIAnus (`mobile/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · ⚠️ **sin commit** |
+| App SebastIAnus (`mobile/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · commit `cad69da` |
 | `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastian.php`) | ✅ Desplegado y respondiendo con Gemini |
 | `sebastianus.jreyes13.net` (app web + API de cuentas + MySQL) | ✅ Desplegado; preguntas a la IA funcionando |
 | Login por email | ⚠️ Funciona, pero los correos pueden ir a spam (ver §5) |
@@ -18,9 +18,8 @@
 | Login con Apple | ⚠️ Código listo (sólo iOS); falta activarlo en el App ID y firmar |
 | Publicación en App Store / Google Play | ❌ Pendiente |
 
-Cambios locales sin commit: `AGENTS.md`, `api/sebastian.php`, `exam.html`, `flashcards.html`,
-`scripts/schemas.py`, `scripts/sebastian_dev_server.py`, `libs/progress.js`, `mobile/`, `ESTADO.md`.
-**No hagas commit, merge ni push sin que lo pida el usuario.**
+Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad69da`), **sin merge a `main` ni push**.
+**No hagas merge ni push sin que lo pida el usuario.**
 
 ## 2. Arquitectura en producción
 
@@ -103,7 +102,7 @@ Si algo falla, mira el `error_log` del dominio (§2).
   falla, la consulta se cuenta igualmente. Hay que devolver el cupo cuando falla, o cobrar sólo tras una respuesta correcta.
   Revisa también los contadores del proxy anónimo.
 - [ ] Opcional: un proveedor de reserva con Claude (clave en `private/`; nunca en el repo ni en el navegador).
-- [ ] Commit en español de todo lo pendiente, y merge de la rama, **sólo cuando el usuario lo pida**.
+- [ ] Merge de la rama a `main` y push, **sólo cuando el usuario lo pida**.
 - [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastian_dev_server.py` y `mobile/server/api/lib/gemini.php` (AGENTS.md, regla 10).
 
 ## 6. Notas prácticas para agentes
