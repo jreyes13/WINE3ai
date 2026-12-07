@@ -1,5 +1,5 @@
 /* SebastIAnus — buscador local sobre el saber de WINE³ai (BM25, sin conexión).
- * Índice generado por mobile/build.mjs en knowledge/index.json:
+ * Índice generado por sebastianus/build.mjs en knowledge/index.json:
  *   docs[] = { t: tipo, id, ti: título ES, te: título EN, k: claves, es: texto ES, en: texto EN }
  */
 (function (root) {

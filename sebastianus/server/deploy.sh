@@ -1,10 +1,10 @@
 #!/bin/bash
-# SebastIAnus — despliega la versión web de la app (mobile/www) y la API (mobile/server/api)
+# SebastIAnus — despliega la versión web de la app (sebastianus/www) y la API (sebastianus/server/api)
 # en sebastianus.jreyes13.net. Usa las mismas variables que el panel de control de WINE³ai.
 #
-#   mobile/server/deploy.sh --dry-run     # enseña qué se copiaría, sin tocar nada
-#   mobile/server/deploy.sh               # build + copia + permisos
-#   mobile/server/deploy.sh --no-build    # copia el www/ que ya existe
+#   sebastianus/server/deploy.sh --dry-run     # enseña qué se copiaría, sin tocar nada
+#   sebastianus/server/deploy.sh               # build + copia + permisos
+#   sebastianus/server/deploy.sh --no-build    # copia el www/ que ya existe
 #
 # Nunca copia config.php, schema.sql ni este script: la configuración vive en
 # /var/www/vhosts/jreyes13.net/private/sebastianus.config.php, fuera del webroot.

@@ -8,7 +8,8 @@
     "build": "node build.mjs",
     "sync": "node build.mjs && npx cap sync",
     "ios": "node build.mjs && npx cap sync ios && npx cap open ios",
-    "android": "node build.mjs && npx cap sync android && npx cap open android"
+    "android": "node build.mjs && npx cap sync android && npx cap open android",
+    "postinstall": "node tools/patch-capacitor.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.1.0",

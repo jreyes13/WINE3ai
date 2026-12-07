@@ -1,7 +1,7 @@
 /* WINE³ai — voz del sumiller: SebastIAnus (neutra, por defecto), SebastIAn (masculina) o SebastIAne (femenina).
  * Se guarda en localStorage['wine3ai_persona'] y emite 'wine3ai:persona'. La elige también el enlace:
  *   sebastianus.html?voz=sebastiane   (y /sebastian.html y /sebastiane.html redirigen con ?voz=…)
- * Los servidores (api/sebastianus.php, mobile/server/api, scripts/sebastianus_dev_server.py) reciben «persona»
+ * Los servidores (api/sebastianus.php, sebastianus/server/api, scripts/sebastianus_dev_server.py) reciben «persona»
  * con estos mismos identificadores y ajustan el tono; los datos y el rigor son los mismos para las tres.
  */
 (function (root) {

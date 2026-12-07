@@ -2,7 +2,7 @@
 
 > Última revisión: **7 de diciembre de 2026**. Quien cambie algo de lo que aquí se cuenta, actualiza este fichero
 > en el mismo cambio. Las reglas de trabajo están en [AGENTS.md](AGENTS.md); el despliegue, en
-> [mobile/server/DEPLOY.md](mobile/server/DEPLOY.md); la app, en [mobile/README.md](mobile/README.md).
+> [sebastianus/server/DEPLOY.md](sebastianus/server/DEPLOY.md); la app, en [sebastianus/README.md](sebastianus/README.md).
 > Este fichero no se publica en la web (el despliegue usa una lista blanca de ficheros).
 
 ## 1. Resumen
@@ -10,7 +10,7 @@
 | Pieza | Estado |
 |---|---|
 | Router LLM (`scripts/llm.py`: LM Studio + Gemini), verificación con fuentes, mapa ligero | ✅ Commit `6c6ff49` en la rama `mejoras/llm-gemini-lmstudio` (sin merge ni push) |
-| App SebastIAnus (`mobile/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · commit `cad69da` |
+| App SebastIAnus (`sebastianus/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · commit `cad69da` |
 | `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastianus.php`) | ✅ Desplegado y respondiendo con Gemini |
 | `sebastianus.jreyes13.net` (app web + API de cuentas + MySQL) | ✅ Desplegado; preguntas a la IA funcionando |
 | Login por email | ⚠️ Funciona, pero los correos pueden ir a spam (ver §5) |
@@ -32,9 +32,9 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
 | Dominio | Webroot | PHP | Qué hay |
 |---|---|---|---|
 | `wine3ai.jreyes13.net` | `/var/www/vhosts/jreyes13.net/wine3ai/` | 8.3 FPM | La web de la raíz del repo y `api/sebastianus.php`, sin cuentas |
-| `sebastianus.jreyes13.net` | `/var/www/vhosts/jreyes13.net/sebastianus/` | 8.3 FPM | `mobile/www/` en la raíz y `mobile/server/api/` en `api/` |
+| `sebastianus.jreyes13.net` | `/var/www/vhosts/jreyes13.net/sebastianus/` | 8.3 FPM | `sebastianus/www/` en la raíz y `sebastianus/server/api/` en `api/` |
 
-- Base de datos MariaDB `sebastianus`, con usuario `sebastianus` y 8 tablas (`mobile/server/schema.sql`).
+- Base de datos MariaDB `sebastianus`, con usuario `sebastianus` y 8 tablas (`sebastianus/server/schema.sql`).
 - Certificado Let's Encrypt de `sebastianus` válido hasta el 7 de marzo de 2027, con redirección a HTTPS.
 - Logs de errores: `/var/www/vhosts/system/<dominio>/logs/error_log`. Busca `[sebastianus-proxy]` o `[sebastianus]`.
 - El WAF (ModSecurity/COMODO) responde 403 a un POST sin cuerpo. La app siempre envía cuerpo; para probar con curl, usa `-d '{}'`.
@@ -46,6 +46,14 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
   - `api/sebastian.php` se reescribe internamente a `api/sebastianus.php`, para que los POST sigan llegando (`api/.htaccess`).
 
   No crees ficheros nuevos con el nombre antiguo.
+- **Estructura de la app (renombrada por el usuario el 7 de diciembre de 2026; no vuelvas a los nombres antiguos ni crees enlaces)**:
+  - `sebastianus/` (antes `mobile/`);
+  - iOS: `sebastianus/ios/SebastIAnus/SebastIAnus.xcodeproj`, con el target y esquema `SebastIAnus` y las fuentes en `ios/SebastIAnus/SebastIAnus/`;
+  - Android: el módulo `:SebastIAnus` en `sebastianus/android/SebastIAnus/` (APK `SebastIAnus-debug.apk`).
+
+  Capacitor 9 tiene fijas en su código las rutas `ios/App/App`, `App.xcodeproj` y `android/app`. Para que `npx cap …` respete
+  estos nombres, `sebastianus/tools/patch-capacitor.mjs` las cambia en `node_modules/@capacitor/cli` (lo ejecuta el `postinstall`
+  de npm). Si al actualizar Capacitor el script falla, adáptalo; nunca renombres las carpetas.
 - **Identidad (decisión del usuario, 7 de diciembre de 2026)**: **SebastIAnus** es el nombre principal y la voz neutra.
   **SebastIAn** es la variante masculina y **SebastIAne**, la femenina: la «Tríada Canónica» de ROADMAP.md, Fase 5.
   Cambian el tono y el trato, pero no los datos.
@@ -57,7 +65,7 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
   - `/sebastian.html` y `/sebastiane.html` redirigen (302) a `sebastianus.html?voz=…`.
   - Los tres servidores aceptan `persona` (`sebastianus`, `sebastian` o `sebastiane`) y la devuelven en la respuesta.
     Si llega un valor no válido, usan la neutra.
-  - Los textos de presentación de cada voz son idénticos en `api/sebastianus.php`, `mobile/server/api/lib/gemini.php` y
+  - Los textos de presentación de cada voz son idénticos en `api/sebastianus.php`, `sebastianus/server/api/lib/gemini.php` y
     `scripts/sebastianus_dev_server.py` (`PERSONAS`). Si cambias uno, cambia los tres.
 
 ## 3. IA en producción (Gemini)
@@ -65,7 +73,7 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
 - Ambos servidores prueban los modelos en orden y pasan al siguiente si reciben 429, 5xx o 404, o si no hay respuesta a tiempo:
   `gemini-3.5-flash` → `gemini-flash-latest` → `gemini-3.5-flash-lite` → `gemini-flash-lite-latest`.
   Cada intento espera como mucho 30 s, y el conjunto no pasa de 50 s. El código está en `api/sebastianus.php` (`MODELS`) y en
-  `mobile/server/api/lib/gemini.php` (`GEMINI_FALLBACKS`). `gemini_model` de la configuración va primero.
+  `sebastianus/server/api/lib/gemini.php` (`GEMINI_FALLBACKS`). `gemini_model` de la configuración va primero.
 - Comprobado el 7 de diciembre de 2026:
 
   | Modelos | Resultado con la clave actual |
@@ -89,9 +97,9 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
    - Con cuenta (por email): revisa también la carpeta de spam. Después prueba Mi bodega, Historial, el progreso de estudio
      y, al final, Cuenta → Borrar cuenta.
 2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastianus.html`, y también las flashcards y el examen.
-3. **App nativa de Android**: `mobile/android/app/build/outputs/apk/debug/app-debug.apk` apunta a producción.
+3. **App nativa de Android**: `sebastianus/android/SebastIAnus/build/outputs/apk/debug/SebastIAnus-debug.apk` apunta a producción.
    Instálala por USB (`adb install -r …`) o copiando el APK al teléfono.
-4. **App nativa en el iPhone**: abre `mobile/ios/App/App.xcodeproj` en Xcode, elige tu equipo en Signing y ejecútala en el teléfono.
+4. **App nativa en el iPhone**: abre `sebastianus/ios/SebastIAnus/SebastIAnus.xcodeproj` en Xcode (target y esquema **SebastIAnus**), elige tu equipo en Signing y ejecútala en el teléfono. En Android Studio abre la carpeta `sebastianus/android` (proyecto **SebastIAnus**).
    El botón de Apple necesita la cuenta de pago de Apple Developer y la capacidad «Sign in with Apple» activada en el App ID.
 
 Si algo falla, mira el `error_log` del dominio (§2).
@@ -109,21 +117,21 @@ Si algo falla, mira el `error_log` del dominio (§2).
   - Opcional: un registro DMARC (`_dmarc`, `v=DMARC1; p=none; rua=mailto:…`).
 - [ ] **Google OAuth**: crear los clientes Web, iOS (`net.jreyes13.sebastianus`) y Android (con el SHA-1) en Google Cloud Console, en el mismo
   proyecto que la clave de Gemini. Rellenar `google_audiences` y `google_web_client_id` en `sebastianus.config.php`.
-  Después: `export SEBASTIANUS_GOOGLE_WEB_CLIENT_ID=… SEBASTIANUS_GOOGLE_IOS_CLIENT_ID=…`, `cd mobile && npm run build && npx cap sync`
-  y `mobile/server/deploy.sh`.
+  Después: `export SEBASTIANUS_GOOGLE_WEB_CLIENT_ID=… SEBASTIANUS_GOOGLE_IOS_CLIENT_ID=…`, `cd sebastianus && npm run build && npx cap sync`
+  y `sebastianus/server/deploy.sh`.
 - [ ] **Apple**: activar «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`, configurar el equipo de firma, y preparar las fichas e iconos para las tiendas.
 - [ ] **Facturación de Gemini** antes del lanzamiento (§3).
-- [ ] **Correo de contacto** en `mobile/src/privacy.html`, y si se quiere, el país del servidor (no está verificado que sea la UE).
+- [ ] **Correo de contacto** en `sebastianus/src/privacy.html`, y si se quiere, el país del servidor (no está verificado que sea la UE).
 - [ ] Actualizaciones de seguridad del VPS (`apt list --upgradable`).
 
 ### Lo puede hacer un agente (Claude Code o Gemini CLI)
 
-- [ ] **Bug**: `charge_ai` (`mobile/server/api/lib/bootstrap.php`), llamado desde `ai_label`/`ai_menu`/`ai_ask` en `gemini.php`, descuenta el cupo **antes** de llamar a Gemini. Si la llamada
+- [ ] **Bug**: `charge_ai` (`sebastianus/server/api/lib/bootstrap.php`), llamado desde `ai_label`/`ai_menu`/`ai_ask` en `gemini.php`, descuenta el cupo **antes** de llamar a Gemini. Si la llamada
   falla, la consulta se cuenta igualmente. Hay que devolver el cupo cuando falla, o cobrar sólo tras una respuesta correcta.
   Revisa también los contadores del proxy anónimo.
 - [ ] Opcional: un proveedor de reserva con Claude (clave en `private/`; nunca en el repo ni en el navegador).
 - [ ] Merge de la rama a `main` y push, **sólo cuando el usuario lo pida**.
-- [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastianus_dev_server.py` y `mobile/server/api/lib/gemini.php` (AGENTS.md, regla 10).
+- [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastianus_dev_server.py` y `sebastianus/server/api/lib/gemini.php` (AGENTS.md, regla 10).
 
 ## 6. Notas prácticas para agentes
 
@@ -133,7 +141,7 @@ Si algo falla, mira el `error_log` del dominio (§2).
   dentro de una terminal en la que ya esté abierta la sesión SSH.
 - Despliegue:
   - wine3ai: panel de control → «Sincronización completa», o, para un solo fichero, `rsync` + `chown jreyes169:psaserv` + `chmod 644`.
-  - sebastianus: `mobile/server/deploy.sh` (opciones `--dry-run` y `--no-build`).
+  - sebastianus: `sebastianus/server/deploy.sh` (opciones `--dry-run` y `--no-build`).
   - Antes de cualquiera de los dos: `python3 scripts/validate_syntax.py`.
 - Comprobación rápida de la IA en producción:
   ```bash

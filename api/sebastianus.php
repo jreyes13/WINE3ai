@@ -134,7 +134,7 @@ function read_image(array $in): array {
 }
 function clip(string $s, int $n): string { return mb_substr(trim($s), 0, $n); }
 
-/** Voces de SebastIAnus. Mismo texto en mobile/server/api/lib/gemini.php y scripts/sebastianus_dev_server.py. */
+/** Voces de SebastIAnus. Mismo texto en sebastianus/server/api/lib/gemini.php y scripts/sebastianus_dev_server.py. */
 const PERSONAS = [
     'sebastianus' => ['name' => 'SebastIAnus', 'intro' => 'Eres SebastIAnus, la voz neutra y canónica de WINE³ai: sabiduría clásica y científica, objetiva y atemporal, con ecos del tratado latino (Columela, Plinio). Al hablar de ti no uses marcas de género.'],
     'sebastian' => ['name' => 'SebastIAn', 'intro' => 'Eres SebastIAn, sumiller mentor clásico: maestro de sala y protocolo, con el trato cálido y elegante de un maître. Hablas de ti en masculino.'],

@@ -12,8 +12,8 @@ usando el router común (scripts/llm.py). Así puedes probar SebastIAnus:
         GEMINI_API_KEY=... python3 scripts/sebastianus_dev_server.py
 
 Abre http://127.0.0.1:8732/sebastianus.html
-App SebastIAnus en el navegador:  (cd mobile && npm run build) y luego
-        python3 scripts/sebastianus_dev_server.py --root mobile/www   →  http://127.0.0.1:8732/
+App SebastIAnus en el navegador:  (cd sebastianus && npm run build) y luego
+        python3 scripts/sebastianus_dev_server.py --root sebastianus/www   →  http://127.0.0.1:8732/
 """
 
 import argparse
@@ -28,7 +28,7 @@ sys.path.insert(0, ROOT)
 from scripts.llm import complete, generate_json  # noqa: E402
 from scripts.schemas import LABEL_SCAN, WINE_LIST_PICK  # noqa: E402
 
-# Voces de SebastIAnus (neutra, masculina, femenina). Mismo texto en api/sebastianus.php y mobile/server/api/lib/gemini.php.
+# Voces de SebastIAnus (neutra, masculina, femenina). Mismo texto en api/sebastianus.php y sebastianus/server/api/lib/gemini.php.
 PERSONAS = {
     "sebastianus": ("SebastIAnus", "Eres SebastIAnus, la voz neutra y canónica de WINE³ai: sabiduría clásica y científica, "
                     "objetiva y atemporal, con ecos del tratado latino (Columela, Plinio). Al hablar de ti no uses marcas de género."),
@@ -58,7 +58,7 @@ MENU_TASK = (
 MAX_BODY = 6 * 1024 * 1024
 
 
-SERVE_DIR = ROOT  # --root mobile/www sirve la app SebastIAnus empaquetada
+SERVE_DIR = ROOT  # --root sebastianus/www sirve la app SebastIAnus empaquetada
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -136,7 +136,7 @@ class Handler(SimpleHTTPRequestHandler):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=8732)
-    ap.add_argument("--root", default="", help="carpeta a servir (p. ej. mobile/www); por defecto la raíz del repo")
+    ap.add_argument("--root", default="", help="carpeta a servir (p. ej. sebastianus/www); por defecto la raíz del repo")
     a = ap.parse_args()
     global SERVE_DIR
     if a.root:

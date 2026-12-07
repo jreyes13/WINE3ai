@@ -2,13 +2,13 @@
 /**
  * SebastIAnus — empaquetador de la web de WINE³ai para la app (Capacitor)
  * ======================================================================
- * Copia la web estática de la raíz del repo a mobile/www y la deja lista para
+ * Copia la web estática de la raíz del repo a sebastianus/www y la deja lista para
  * funcionar SIN CONEXIÓN dentro de iOS/Android:
  *   - Tailwind compilado (sustituye al CDN), fuentes y MapLibre/Leaflet en local.
- *   - Portada propia de SebastIAnus (mobile/src) y capa común app-shell.js.
+ *   - Portada propia de SebastIAnus (sebastianus/src) y capa común app-shell.js.
  *   - Índice de conocimiento (knowledge/index.json) para el chat con WINE³ai.
  *
- * Uso:  cd mobile && npm run build      (luego: npx cap sync)
+ * Uso:  cd sebastianus && npm run build      (luego: npx cap sync)
  * La raíz del repo sigue siendo la fuente de verdad: no edites nada en www/.
  */
 import fs from 'node:fs';
@@ -181,7 +181,7 @@ log('Tailwind compilado');
 // ---------------------------------------------------------------- 7. iOS: URL scheme de Google Sign-In
 // El SDK de Google vuelve a la app por el client ID invertido (com.googleusercontent.apps.XXXX).
 {
-  const plist = path.join(MOBILE, 'ios/App/App/Info.plist');
+  const plist = path.join(MOBILE, 'ios/SebastIAnus/SebastIAnus/Info.plist');
   const iosId = process.env.SEBASTIANUS_GOOGLE_IOS_CLIENT_ID || '';
   if (iosId && fs.existsSync(plist)) {
     const scheme = iosId.split('.').reverse().join('.');

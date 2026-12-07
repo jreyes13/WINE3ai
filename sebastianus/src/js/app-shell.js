@@ -6,7 +6,7 @@
   var native = !!(cap && cap.isNativePlatform && cap.isNativePlatform());
   var api = null;
   try { api = localStorage.getItem('sebastianus_api'); } catch (e) { /* sin almacenamiento */ }
-  // En el navegador local (scripts/sebastianus_dev_server.py --root mobile/www) se usa el proxy del propio servidor.
+  // En el navegador local (scripts/sebastianus_dev_server.py --root sebastianus/www) se usa el proxy del propio servidor.
   var localDev = !native && /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
   window.SEBASTIANUS_API = api || (localDev ? 'api/sebastianus.php' : DEFAULT_API);
   var plugins = (cap && cap.Plugins) || {};

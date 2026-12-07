@@ -13,7 +13,7 @@ Dos dominios:
 | Dominio | Papel | Código |
 |---|---|---|
 | `wine3ai.jreyes13.net` | Núcleo de conocimiento: la web de WINE³ai y su proxy anónimo `api/sebastianus.php` | raíz del repo |
-| `sebastianus.jreyes13.net` | La app: API de cuentas y de IA (`/api/`), y la versión web de la app | `mobile/server/` y `mobile/www/` |
+| `sebastianus.jreyes13.net` | La app: API de cuentas y de IA (`/api/`), y la versión web de la app | `sebastianus/server/` y `sebastianus/www/` |
 
 Gemini sólo se usa desde el servidor. La clave nunca viaja a la app.
 
@@ -30,10 +30,19 @@ Gemini sólo se usa desde el servidor. La clave nunca viaja a la app.
 
 La raíz del repo sigue siendo la fuente de verdad: si cambias la web o los datos, vuelve a ejecutar `npm run build`.
 
+## Nombres nativos
+
+El proyecto nativo se llama **SebastIAnus** en las dos plataformas:
+- iOS: `ios/SebastIAnus/SebastIAnus.xcodeproj`, con el target y esquema `SebastIAnus`;
+- Android: el módulo `:SebastIAnus` en `android/SebastIAnus/`.
+
+Capacitor espera `App` y `app`, así que `tools/patch-capacitor.mjs` (que se ejecuta solo con `npm install`) adapta `@capacitor/cli`.
+Si `npx cap sync` crea una carpeta `App` o `app`, el parche no se ha aplicado: ejecuta `node tools/patch-capacitor.mjs`.
+
 ## Comandos
 
 ```bash
-cd mobile
+cd sebastianus
 npm install                 # una vez
 npm run build               # empaqueta la web en www/
 npx cap sync                # copia www/ y los plugins a iOS y Android
@@ -45,7 +54,7 @@ Probar en el navegador con el servidor local (LM Studio o Gemini mediante `scrip
 
 ```bash
 npm run build
-python3 ../scripts/sebastianus_dev_server.py --root mobile/www      # → http://127.0.0.1:8732/
+python3 ../scripts/sebastianus_dev_server.py --root sebastianus/www      # → http://127.0.0.1:8732/
 ```
 
 Probar las cuentas en local (PHP de Homebrew, MariaDB y un `config.php` de pruebas fuera del repo).
@@ -65,7 +74,7 @@ Variables de `npm run build` (se escriben en `www/js/config.js`; todas son públ
 | `SEBASTIANUS_API` | `https://sebastianus.jreyes13.net/api/` |
 | `WINE3AI_PROXY` | `https://wine3ai.jreyes13.net/api/sebastianus.php` |
 | `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` | vacío: sin botón de Google |
-| `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID` | vacío. Si se da, el build añade su URL scheme a `ios/App/App/Info.plist` |
+| `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID` | vacío. Si se da, el build añade su URL scheme a `ios/SebastIAnus/SebastIAnus/Info.plist` |
 
 Android por línea de comandos (el plugin de cámara exige JDK 21: `brew install openjdk@21`):
 
@@ -77,7 +86,7 @@ JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home ./gradl
 
 ## Login con Apple y Google
 
-- **Apple (sólo iOS).** El proyecto ya lleva el entitlement `com.apple.developer.applesignin` (`ios/App/App/App.entitlements`). En developer.apple.com activa «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`. El servidor acepta tokens cuya audiencia sea ese bundle ID. En Android no se ofrece: el plugin necesitaría un servidor de retorno y Google Play no lo exige.
+- **Apple (sólo iOS).** El proyecto ya lleva el entitlement `com.apple.developer.applesignin` (`ios/SebastIAnus/SebastIAnus/App.entitlements`). En developer.apple.com activa «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`. El servidor acepta tokens cuya audiencia sea ese bundle ID. En Android no se ofrece: el plugin necesitaría un servidor de retorno y Google Play no lo exige.
 - **Google.** En Google Cloud Console crea tres clientes OAuth: *Web* (su ID es `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` y va en `google_web_client_id` y `google_audiences` del servidor), *iOS* con el bundle ID (`SEBASTIANUS_GOOGLE_IOS_CLIENT_ID`; añádelo también a `google_audiences`) y *Android* con el paquete `net.jreyes13.sebastianus` y la huella SHA-1 de cada clave de firma (la de depuración y la de «Play App Signing»). Después: `npm run build && npx cap sync`.
 - Los proveedores que no usamos (Facebook y Twitter) están desactivados en `capacitor.config.json` para no incluir sus SDK.
 

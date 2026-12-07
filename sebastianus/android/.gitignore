@@ -93,9 +93,12 @@ lint/tmp/
 capacitor-cordova-android-plugins
 
 # Copied web assets
-app/src/main/assets/public
+SebastIAnus/src/main/assets/public
 
 # Generated Config files
-app/src/main/assets/capacitor.config.json
-app/src/main/assets/capacitor.plugins.json
-app/src/main/res/xml/config.xml
+SebastIAnus/src/main/assets/capacitor.config.json
+SebastIAnus/src/main/assets/capacitor.plugins.json
+SebastIAnus/src/main/res/xml/config.xml
+
+# Ajustes locales de Android Studio
+.idea/

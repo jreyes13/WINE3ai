@@ -20,7 +20,7 @@ El contenido se genera con LLMs desde `scripts/` y se compila a `data/*.js`.
 | Verificación factual con fuentes reales (Google Search) | Gemini | `scripts/verify_with_gemini.py` |
 | Visión: etiquetas y cartas (SebastIAnus Vision) | Gemini (prod.) / LM Studio VL (local) | `api/sebastianus.php`, `scripts/sebastianus_dev_server.py` |
 | Extracción de PDFs normativos (pliegos, cahiers des charges) | Gemini (contexto largo) | `scripts/llm.py`, tarea `extract` |
-| App SebastIAnus (iOS/Android/web): chat con contexto de WINE³ai, etiquetas, cartas y cuentas (Mi bodega, historial, estudio) | Gemini vía la API de `sebastianus.jreyes13.net` | `mobile/` (Capacitor) y `mobile/server/` (PHP + MySQL) |
+| App SebastIAnus (iOS/Android/web): chat con contexto de WINE³ai, etiquetas, cartas y cuentas (Mi bodega, historial, estudio) | Gemini vía la API de `sebastianus.jreyes13.net` | `sebastianus/` (Capacitor) y `sebastianus/server/` (PHP + MySQL) |
 | Cambios de código, refactors, revisión | Claude Code / Gemini CLI | este repo |
 
 La asignación tarea → proveedor vive en `config/llm.json` (sobrescribible con
@@ -45,17 +45,17 @@ no crees clientes HTTP nuevos.
    `python3 scripts/validate_syntax.py`.
 8. Interfaz y contenido bilingües (ES/EN). Respuestas y commits del equipo en español.
 9. Texto que devuelve un modelo se pinta con `textContent`, nunca con `innerHTML`.
-10. **App móvil**: `mobile/www/` se genera con `cd mobile && npm run build` a partir de la raíz; no se edita a mano.
-    Lo propio de la app vive en `mobile/src/`. El contrato de `api/sebastianus.php` (modos `ask`, `label` y `menu`, con el campo opcional `persona`)
-    debe ser idéntico en `scripts/sebastianus_dev_server.py` y en `mobile/server/api/lib/gemini.php`. Detalles en `mobile/README.md`.
+10. **App móvil**: `sebastianus/www/` se genera con `cd sebastianus && npm run build` a partir de la raíz; no se edita a mano.
+    Lo propio de la app vive en `sebastianus/src/`. El contrato de `api/sebastianus.php` (modos `ask`, `label` y `menu`, con el campo opcional `persona`)
+    debe ser idéntico en `scripts/sebastianus_dev_server.py` y en `sebastianus/server/api/lib/gemini.php`. Detalles en `sebastianus/README.md`.
 11. **Dos dominios**: `wine3ai.jreyes13.net` es el núcleo de conocimiento (la web de la raíz y su proxy anónimo);
-    `sebastianus.jreyes13.net` es la app con cuentas (`mobile/server/`, PHP 8.1+ y MySQL). Su configuración vive en
+    `sebastianus.jreyes13.net` es la app con cuentas (`sebastianus/server/`, PHP 8.1+ y MySQL). Su configuración vive en
     `private/sebastianus.config.php` del servidor, nunca en el repo. Toda consulta SQL usa parámetros enlazados.
-    Despliegue en `mobile/server/DEPLOY.md`.
+    Despliegue en `sebastianus/server/DEPLOY.md`.
 
 12. **Claves**: nunca se piden ni se pegan en el chat de un agente. El usuario las escribe en el servidor
     (`/var/www/vhosts/jreyes13.net/private/`). Para comprobarlas, muestra sólo la longitud o el prefijo.
-13. **IA en producción**: `api/sebastianus.php` y `mobile/server/api/lib/gemini.php` prueban varios modelos de Gemini
+13. **IA en producción**: `api/sebastianus.php` y `sebastianus/server/api/lib/gemini.php` prueban varios modelos de Gemini
     en orden (lista y motivos en ESTADO.md §3), con un límite total de 50 s porque nginx corta a los 60 s.
 
 ## Comandos útiles
@@ -68,6 +68,6 @@ python3 scripts/compile_generated_data.py             # checkpoints → producci
 python3 scripts/build_web_regions.py                  # capa ligera del mapa
 python3 scripts/sebastianus_dev_server.py               # SebastIAnus local en :8732
 ./scripts/start_panel.sh                              # panel en http://localhost:3169
-cd mobile && npm run build && npx cap sync            # app SebastIAnus (iOS/Android)
-mobile/server/deploy.sh --dry-run                     # API y web de sebastianus.jreyes13.net
+cd sebastianus && npm run build && npx cap sync            # app SebastIAnus (iOS/Android)
+sebastianus/server/deploy.sh --dry-run                     # API y web de sebastianus.jreyes13.net
 ```
