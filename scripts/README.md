@@ -210,6 +210,6 @@ Para garantizar la ejecución sin errores:
 | `schemas.py` | Esquemas JSON de artículos, fichas, perfiles de uva, verificación y lectura de etiquetas + validador sin dependencias. |
 | `verify_with_gemini.py` | Verifica con Gemini + Google Search los checkpoints generados, añade `provenance` y fuentes reales, y envía discrepancias a `reports/verification_queue.json`. |
 | `build_web_regions.py` | Simplifica la geometría maestra a `data/wine_regions.min.js` (76,8 MB → 12 MB). |
-| `sebastian_dev_server.py` | Sirve la web en local y emula `api/sebastian.php` (SebastIAn Vision) con LM Studio o Gemini. |
+| `sebastianus_dev_server.py` | Sirve la web en local y emula `api/sebastianus.php` (SebastIAnus Vision) con LM Studio o Gemini. |
 
 `lm_studio.py` se mantiene como capa de compatibilidad sobre `llm.py`. Ver también `AGENTS.md` en la raíz.

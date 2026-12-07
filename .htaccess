@@ -6,3 +6,8 @@
         Header set Expires 0
     </FilesMatch>
 </IfModule>
+
+# La página de SebastIAn pasó a llamarse sebastianus.html
+<IfModule mod_alias.c>
+    Redirect permanent /sebastian.html /sebastianus.html
+</IfModule>

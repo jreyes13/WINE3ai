@@ -1,14 +1,14 @@
 /* SebastIAnus — capa común inyectada en todas las páginas de WINE³ai dentro de la app. */
 (function () {
   'use strict';
-  var DEFAULT_API = window.SEBASTIANUS_DEFAULT_API || 'https://wine3ai.jreyes13.net/api/sebastian.php';
+  var DEFAULT_API = window.SEBASTIANUS_DEFAULT_API || 'https://wine3ai.jreyes13.net/api/sebastianus.php';
   var cap = window.Capacitor;
   var native = !!(cap && cap.isNativePlatform && cap.isNativePlatform());
   var api = null;
   try { api = localStorage.getItem('sebastianus_api'); } catch (e) { /* sin almacenamiento */ }
-  // En el navegador local (scripts/sebastian_dev_server.py --root mobile/www) se usa el proxy del propio servidor.
+  // En el navegador local (scripts/sebastianus_dev_server.py --root mobile/www) se usa el proxy del propio servidor.
   var localDev = !native && /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
-  window.SEBASTIAN_API = api || (localDev ? 'api/sebastian.php' : DEFAULT_API);
+  window.SEBASTIANUS_API = api || (localDev ? 'api/sebastianus.php' : DEFAULT_API);
   var plugins = (cap && cap.Plugins) || {};
 
   window.SB = {

@@ -12,7 +12,7 @@ Dos dominios:
 
 | Dominio | Papel | Código |
 |---|---|---|
-| `wine3ai.jreyes13.net` | Núcleo de conocimiento: la web de WINE³ai y su proxy anónimo `api/sebastian.php` | raíz del repo |
+| `wine3ai.jreyes13.net` | Núcleo de conocimiento: la web de WINE³ai y su proxy anónimo `api/sebastianus.php` | raíz del repo |
 | `sebastianus.jreyes13.net` | La app: API de cuentas y de IA (`/api/`), y la versión web de la app | `mobile/server/` y `mobile/www/` |
 
 Gemini sólo se usa desde el servidor. La clave nunca viaja a la app.
@@ -45,7 +45,7 @@ Probar en el navegador con el servidor local (LM Studio o Gemini mediante `scrip
 
 ```bash
 npm run build
-python3 ../scripts/sebastian_dev_server.py --root mobile/www      # → http://127.0.0.1:8732/
+python3 ../scripts/sebastianus_dev_server.py --root mobile/www      # → http://127.0.0.1:8732/
 ```
 
 Probar las cuentas en local (PHP de Homebrew, MariaDB y un `config.php` de pruebas fuera del repo).
@@ -63,7 +63,7 @@ Variables de `npm run build` (se escriben en `www/js/config.js`; todas son públ
 | Variable | Por defecto |
 |---|---|
 | `SEBASTIANUS_API` | `https://sebastianus.jreyes13.net/api/` |
-| `WINE3AI_PROXY` | `https://wine3ai.jreyes13.net/api/sebastian.php` |
+| `WINE3AI_PROXY` | `https://wine3ai.jreyes13.net/api/sebastianus.php` |
 | `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` | vacío: sin botón de Google |
 | `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID` | vacío. Si se da, el build añade su URL scheme a `ios/App/App/Info.plist` |
 

@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-WINE³ai — Servidor local de desarrollo para SebastIAn
+WINE³ai — Servidor local de desarrollo para SebastIAnus
 =====================================================
 
-Sirve la web estática y emula `api/sebastian.php` con el MISMO contrato, pero
-usando el router común (scripts/llm.py). Así puedes probar SebastIAn:
+Sirve la web estática y emula `api/sebastianus.php` con el MISMO contrato, pero
+usando el router común (scripts/llm.py). Así puedes probar SebastIAnus:
 
   - 100 % local con un modelo de visión en LM Studio (p. ej. qwen2.5-vl):
-        WINE3AI_TASK_VISION=lmstudio WINE3AI_TASK_DEFAULT=lmstudio python3 scripts/sebastian_dev_server.py
+        WINE3AI_TASK_VISION=lmstudio WINE3AI_TASK_DEFAULT=lmstudio python3 scripts/sebastianus_dev_server.py
   - o con Gemini (por defecto para visión, si GEMINI_API_KEY está definida):
-        GEMINI_API_KEY=... python3 scripts/sebastian_dev_server.py
+        GEMINI_API_KEY=... python3 scripts/sebastianus_dev_server.py
 
-Abre http://127.0.0.1:8732/sebastian.html
+Abre http://127.0.0.1:8732/sebastianus.html
 App SebastIAnus en el navegador:  (cd mobile && npm run build) y luego
-        python3 scripts/sebastian_dev_server.py --root mobile/www   →  http://127.0.0.1:8732/
+        python3 scripts/sebastianus_dev_server.py --root mobile/www   →  http://127.0.0.1:8732/
 """
 
 import argparse
@@ -29,19 +29,19 @@ from scripts.llm import complete, generate_json  # noqa: E402
 from scripts.schemas import LABEL_SCAN, WINE_LIST_PICK  # noqa: E402
 
 LABEL_SYSTEM = (
-    "Eres SebastIAn, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve "
+    "Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve "
     "o se deduce con seguridad; deja cadena vacía si no se lee. En 'warnings' señala incoherencias "
     "(añada imposible, D.O. que no corresponde, variedades no autorizadas, faltas de ortografía). "
     "Responde exclusivamente con el JSON."
 )
 ASK_SYSTEM = (
-    "Eres SebastIAn, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 "
+    "Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 "
     "palabras). Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; "
     "si no cubre la pregunta, responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. "
     "Sólo temas de vino. Responde en texto plano, sin Markdown."
 )
 MENU_SYSTEM = (
-    "Eres SebastIAn, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En 'wines' transcribe los "
+    "Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En 'wines' transcribe los "
     "vinos legibles (nombre, precio tal cual o cadena vacía, estilo breve). En 'picks' recomienda de 1 a 3 vinos "
     "DE ESA CARTA explicando el porqué en una o dos frases. 'advice': un consejo de servicio breve. "
     "No inventes vinos que no estén en la carta."
@@ -65,7 +65,7 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(raw)
 
     def do_POST(self):
-        if self.path.split("?")[0] != "/api/sebastian.php":
+        if self.path.split("?")[0] not in ("/api/sebastianus.php", "/api/sebastian.php"):   # el segundo, por compatibilidad
             return self._json(404, {"ok": False, "error": "No encontrado"})
         length = int(self.headers.get("Content-Length") or 0)
         if length > MAX_BODY:
@@ -110,7 +110,7 @@ class Handler(SimpleHTTPRequestHandler):
                 prompt = "Contexto de WINE³ai:\n" + frag + "Pregunta: " + msg
             hist = [h for h in (body.get("history") or [])[-6:] if isinstance(h, dict) and h.get("text")]
             if hist:
-                convo = "\n".join(("Usuario: " if h.get("role") != "model" else "SebastIAn: ") + str(h["text"])[:600]
+                convo = "\n".join(("Usuario: " if h.get("role") != "model" else "SebastIAnus: ") + str(h["text"])[:600]
                                   for h in hist)
                 prompt = "Conversación previa:\n" + convo + "\n\n" + prompt
             res = complete(prompt, system=ASK_SYSTEM + idioma, task="default", max_tokens=900)
@@ -131,8 +131,8 @@ def main():
     if a.root:
         SERVE_DIR = os.path.abspath(os.path.join(ROOT, a.root))
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
-    page = "index.html" if a.root else "sebastian.html"
-    print(f"SebastIAn dev → http://127.0.0.1:{a.port}/{page}")
+    page = "index.html" if a.root else "sebastianus.html"
+    print(f"SebastIAnus dev → http://127.0.0.1:{a.port}/{page}")
     srv.serve_forever()
 
 

@@ -11,7 +11,7 @@
 |---|---|
 | Router LLM (`scripts/llm.py`: LM Studio + Gemini), verificación con fuentes, mapa ligero | ✅ Commit `6c6ff49` en la rama `mejoras/llm-gemini-lmstudio` (sin merge ni push) |
 | App SebastIAnus (`mobile/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · commit `cad69da` |
-| `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastian.php`) | ✅ Desplegado y respondiendo con Gemini |
+| `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastianus.php`) | ✅ Desplegado y respondiendo con Gemini |
 | `sebastianus.jreyes13.net` (app web + API de cuentas + MySQL) | ✅ Desplegado; preguntas a la IA funcionando |
 | Login por email | ⚠️ Funciona, pero los correos pueden ir a spam (ver §5) |
 | Login con Google | ❌ Faltan los clientes OAuth |
@@ -31,20 +31,28 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
 
 | Dominio | Webroot | PHP | Qué hay |
 |---|---|---|---|
-| `wine3ai.jreyes13.net` | `/var/www/vhosts/jreyes13.net/wine3ai/` | 8.3 FPM | La web de la raíz del repo y `api/sebastian.php`, sin cuentas |
+| `wine3ai.jreyes13.net` | `/var/www/vhosts/jreyes13.net/wine3ai/` | 8.3 FPM | La web de la raíz del repo y `api/sebastianus.php`, sin cuentas |
 | `sebastianus.jreyes13.net` | `/var/www/vhosts/jreyes13.net/sebastianus/` | 8.3 FPM | `mobile/www/` en la raíz y `mobile/server/api/` en `api/` |
 
 - Base de datos MariaDB `sebastianus`, con usuario `sebastianus` y 8 tablas (`mobile/server/schema.sql`).
 - Certificado Let's Encrypt de `sebastianus` válido hasta el 7 de marzo de 2027, con redirección a HTTPS.
-- Logs de errores: `/var/www/vhosts/system/<dominio>/logs/error_log`. Busca `[sebastian]` o `[sebastianus]`.
+- Logs de errores: `/var/www/vhosts/system/<dominio>/logs/error_log`. Busca `[sebastianus-proxy]` o `[sebastianus]`.
 - El WAF (ModSecurity/COMODO) responde 403 a un POST sin cuerpo. La app siempre envía cuerpo; para probar con curl, usa `-d '{}'`.
 - nginx corta las peticiones a los **60 s**.
+- **Nombres**: el producto se llama **SebastIAnus** en todas partes: la página `sebastianus.html`, el endpoint
+  `api/sebastianus.php` y el servidor local `scripts/sebastianus_dev_server.py`. Los nombres antiguos siguen funcionando
+  por compatibilidad:
+  - `/sebastian.html` redirige con un 301 (`.htaccess` de la raíz);
+  - `api/sebastian.php` se reescribe internamente a `api/sebastianus.php`, para que los POST sigan llegando (`api/.htaccess`).
+
+  No crees ficheros nuevos con el nombre antiguo. «SebastIAn» y «SebastIAne» se mantienen sólo como personajes de la
+  tríada en el roadmap.
 
 ## 3. IA en producción (Gemini)
 
 - Ambos servidores prueban los modelos en orden y pasan al siguiente si reciben 429, 5xx o 404, o si no hay respuesta a tiempo:
   `gemini-3.5-flash` → `gemini-flash-latest` → `gemini-3.5-flash-lite` → `gemini-flash-lite-latest`.
-  Cada intento espera como mucho 30 s, y el conjunto no pasa de 50 s. El código está en `api/sebastian.php` (`MODELS`) y en
+  Cada intento espera como mucho 30 s, y el conjunto no pasa de 50 s. El código está en `api/sebastianus.php` (`MODELS`) y en
   `mobile/server/api/lib/gemini.php` (`GEMINI_FALLBACKS`). `gemini_model` de la configuración va primero.
 - Comprobado el 7 de diciembre de 2026:
 
@@ -68,7 +76,7 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
    - Sin cuenta: preguntas (10 al día), foto de una etiqueta y foto de una carta.
    - Con cuenta (por email): revisa también la carpeta de spam. Después prueba Mi bodega, Historial, el progreso de estudio
      y, al final, Cuenta → Borrar cuenta.
-2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastian.html`, y también las flashcards y el examen.
+2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastianus.html`, y también las flashcards y el examen.
 3. **App nativa de Android**: `mobile/android/app/build/outputs/apk/debug/app-debug.apk` apunta a producción.
    Instálala por USB (`adb install -r …`) o copiando el APK al teléfono.
 4. **App nativa en el iPhone**: abre `mobile/ios/App/App.xcworkspace` en Xcode, elige tu equipo en Signing y ejecútala en el teléfono.
@@ -103,7 +111,7 @@ Si algo falla, mira el `error_log` del dominio (§2).
   Revisa también los contadores del proxy anónimo.
 - [ ] Opcional: un proveedor de reserva con Claude (clave en `private/`; nunca en el repo ni en el navegador).
 - [ ] Merge de la rama a `main` y push, **sólo cuando el usuario lo pida**.
-- [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastian_dev_server.py` y `mobile/server/api/lib/gemini.php` (AGENTS.md, regla 10).
+- [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastianus_dev_server.py` y `mobile/server/api/lib/gemini.php` (AGENTS.md, regla 10).
 
 ## 6. Notas prácticas para agentes
 
@@ -117,7 +125,7 @@ Si algo falla, mira el `error_log` del dominio (§2).
   - Antes de cualquiera de los dos: `python3 scripts/validate_syntax.py`.
 - Comprobación rápida de la IA en producción:
   ```bash
-  curl -s -X POST https://wine3ai.jreyes13.net/api/sebastian.php -H 'Content-Type: application/json' -d '{"mode":"ask","message":"¿Qué es el velo de flor?"}'
+  curl -s -X POST https://wine3ai.jreyes13.net/api/sebastianus.php -H 'Content-Type: application/json' -d '{"mode":"ask","message":"¿Qué es el velo de flor?"}'
   curl -s -X POST 'https://sebastianus.jreyes13.net/api/?a=ask' -H 'Content-Type: application/json' -d '{"message":"¿Qué es el velo de flor?","lang":"es"}'
   ```
   Cada prueba en sebastianus consume cupo anónimo, 10 al día por IP.

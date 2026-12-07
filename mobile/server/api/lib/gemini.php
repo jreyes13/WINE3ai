@@ -1,6 +1,6 @@
 <?php
 /**
- * SebastIAnus — llamadas a Gemini (modos ask, label y menu). Mismo contrato que api/sebastian.php de WINE³ai,
+ * SebastIAnus — llamadas a Gemini (modos ask, label y menu). Mismo contrato que api/sebastianus.php de WINE³ai,
  * más: cupo por usuario y, con sesión, historial guardado en la base de datos.
  */
 declare(strict_types=1);
@@ -97,7 +97,7 @@ function ai_label(): array {
     $user = current_user();
     $quota = charge_ai($user);
     [$mime, $b64] = read_image();
-    $system = 'Eres SebastIAn, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
+    $system = 'Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
             . 'deja cadena vacía si no se lee. En "warnings" señala incoherencias (añada imposible, D.O. que no corresponde a la región, '
             . 'variedades no autorizadas en esa denominación, faltas de ortografía en productor o uva). ' . idioma();
     [$data, $model] = gemini_json([['role' => 'user', 'parts' => [['text' => 'Analiza esta etiqueta y responde con el JSON.'],
@@ -110,7 +110,7 @@ function ai_menu(): array {
     $quota = charge_ai($user);
     [$mime, $b64] = read_image();
     $dish = str_in('dish', 200);
-    $system = 'Eres SebastIAn, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
+    $system = 'Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
             . '(nombre, precio tal como aparece o cadena vacía, estilo breve). En "picks" recomienda de 1 a 3 vinos DE ESA CARTA '
             . ($dish !== '' ? 'para el plato indicado' : 'con buena relación calidad-precio y variedad de estilos')
             . ', explicando el porqué en una o dos frases (peso, acidez, tanino, intensidad aromática). "advice": un consejo de servicio breve. '
@@ -157,7 +157,7 @@ function ai_ask(): array {
         $sources[] = ['n' => $i + 1, 'title' => $title, 'id' => clip((string)($c['id'] ?? ''), 120)];
     }
     $contents[] = ['role' => 'user', 'parts' => [['text' => $ctx !== '' ? "Contexto de WINE³ai:\n" . $ctx . 'Pregunta: ' . $msg : $msg]]];
-    $system = 'Eres SebastIAn, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
+    $system = 'Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
             . 'Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; si no cubre la pregunta, '
             . 'responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. Sólo temas de vino, viticultura, enología, '
             . 'maridaje y servicio. Responde en texto plano, sin Markdown. ' . idioma();

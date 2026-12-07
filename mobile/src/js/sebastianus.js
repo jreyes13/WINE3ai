@@ -24,7 +24,7 @@
       menuDishPh: 'p. ej. cordero asado, sushi, quesos azules…', menuShoot: 'Fotografiar la carta', menuPicks: 'Mi recomendación',
       menuFound: 'Vinos detectados', more: 'Más de WINE³ai', share: 'Compartir', openModule: 'Abrir en WINE³ai',
       noCamera: 'No se pudo obtener la imagen.', error: 'Algo ha fallado', exam: 'Examen tipo test', iconic: 'Productores icónicos',
-      radar: 'Radar de vinos', tools: 'Herramientas clásicas de SebastIAn', privacy: 'Privacidad y avisos',
+      radar: 'Radar de vinos', tools: 'Herramientas clásicas de SebastIAnus', privacy: 'Privacidad y avisos',
       account: 'Tu cuenta', signIn: 'Iniciar sesión', signInWhy: 'Con tu cuenta guardas Mi bodega, tus conversaciones y tu progreso de estudio en todos tus dispositivos, y tienes más consultas al día.',
       email: 'Tu email', sendCode: 'Enviarme un código', codeSent: 'Te hemos enviado un código de 6 dígitos a', code: 'Código', verify: 'Entrar',
       orWith: 'o continúa con', apple: 'Continuar con Apple', google: 'Continuar con Google', signOut: 'Cerrar sesión',
@@ -47,7 +47,7 @@
       menuDishPh: 'e.g. roast lamb, sushi, blue cheese…', menuShoot: 'Photograph the list', menuPicks: 'My recommendation',
       menuFound: 'Wines found', more: 'More from WINE³ai', share: 'Share', openModule: 'Open in WINE³ai',
       noCamera: 'Could not get the image.', error: 'Something went wrong', exam: 'Multiple-choice exam', iconic: 'Iconic producers',
-      radar: 'Wine radar', tools: "SebastIAn's classic tools", privacy: 'Privacy & notices',
+      radar: 'Wine radar', tools: "SebastIAnus's classic tools", privacy: 'Privacy & notices',
       account: 'Your account', signIn: 'Sign in', signInWhy: 'With an account you keep My cellar, your conversations and your study progress across devices, and get more questions per day.',
       email: 'Your email', sendCode: 'Email me a code', codeSent: 'We sent a 6-digit code to', code: 'Code', verify: 'Sign in',
       orWith: 'or continue with', apple: 'Continue with Apple', google: 'Continue with Google', signOut: 'Sign out',
@@ -64,7 +64,7 @@
     en: ['What is flor yeast?', 'Rioja vs Ribera del Duero', 'Which wine with roast lamb?',
       'What does Grenache taste like?', 'Tell me about Vega Sicilia', 'What is malolactic fermentation?']
   };
-  var MODULE_FOR = { art: 'winepedia.html', card: 'flashcards.html', grape: 'grapes.html', prod: 'iconic.html', reg: 'map.html', pair: 'sebastian.html' };
+  var MODULE_FOR = { art: 'winepedia.html', card: 'flashcards.html', grape: 'grapes.html', prod: 'iconic.html', reg: 'map.html', pair: 'sebastianus.html' };
 
   var $ = function (id) { return document.getElementById(id); };
   var t = function (k) { return I18N[lang][k] || I18N.es[k] || k; };
@@ -516,7 +516,7 @@
   function openMore() {
     openSheet('WINE³ai', t('more'), function (body) {
       [['#cellar', '🍾', t('cellar')], ['#history', '💬', t('history')], ['exam.html', '📝', t('exam')], ['iconic.html', '🏛️', t('iconic')], ['radar.html', '📡', t('radar')],
-        ['sebastian.html', '🧪', t('tools')], ['privacy.html', 'ⓘ', t('privacy')]].forEach(function (m) {
+        ['sebastianus.html', '🧪', t('tools')], ['privacy.html', 'ⓘ', t('privacy')]].forEach(function (m) {
         var a = el('a', 'sheet-link');
         a.href = m[0];
         if (m[0] === '#cellar') { a.addEventListener('click', function (e) { e.preventDefault(); openCellar(); }); }

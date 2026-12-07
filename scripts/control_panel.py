@@ -1262,7 +1262,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 subprocess.run([
                     git_bin, "add",
                     "data/", "reports/", "scripts/", "config/", "api/",
-                    "winepedia.html", "flashcards.html", "sebastian.html",
+                    "winepedia.html", "flashcards.html", "sebastianus.html",
                     "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html", "app.js", "style.css",
                     "index.html", "index_es.html", "grapes.html", "grapes.js", "grapes.css",
                     "OVERNIGHT_REPORT.md", "ROADMAP_TASKS.md"
@@ -1287,7 +1287,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 remote = f"{DEPLOY_USER}@{DEPLOY_HOST}"
                 if rsync_bin and ssh_bin and os.path.exists(DEPLOY_KEY):
                     deploy_items = [
-                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html",
+                        "winepedia.html", "flashcards.html", "sebastianus.html", "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html",
                         "app.js", "style.css", "index.html", "index_es.html", "sw.js", "manifest.json", ".htaccess",
                         "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
                         "assets", "libs", "data", "reports", "api",

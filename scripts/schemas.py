@@ -99,7 +99,7 @@ VERIFICATION = {
     "additionalProperties": False,
 }
 
-# Lectura de etiqueta / carta (SebastIAn Vision)
+# Lectura de etiqueta / carta (SebastIAnus Vision)
 LABEL_SCAN = {
     "title": "label_scan",
     "type": "object",

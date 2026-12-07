@@ -1,5 +1,12 @@
-# Sólo se expone sebastian.php; nada de listados ni ficheros auxiliares
+# Sólo se expone sebastianus.php; nada de listados ni ficheros auxiliares
 Options -Indexes
-<FilesMatch "^(?!sebastian\.php$).*$">
+<FilesMatch "^(?!sebastian(us)?\.php$).*$">
     Require all denied
 </FilesMatch>
+
+# Compatibilidad: el endpoint se llamaba sebastian.php. Reescritura interna (no redirección)
+# para que los POST de páginas o apps antiguas sigan funcionando.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^sebastian\.php$ sebastianus.php [L]
+</IfModule>

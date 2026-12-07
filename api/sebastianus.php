@@ -1,21 +1,21 @@
 <?php
 /**
- * WINE³ai — Proxy de SebastIAn hacia Google Gemini
+ * WINE³ai — Proxy de SebastIAnus hacia Google Gemini
  * ================================================
  * La web es estática: la clave de Gemini NUNCA viaja al navegador. Este proxy la
  * lee del servidor y expone dos modos con límites de uso:
  *
- *   POST api/sebastian.php  {"mode":"label", "image":"data:image/jpeg;base64,..."}
+ *   POST api/sebastianus.php  {"mode":"label", "image":"data:image/jpeg;base64,..."}
  *        → lectura de etiqueta (productor, añada, D.O., uvas, avisos) en JSON
- *   POST api/sebastian.php  {"mode":"ask", "message":"¿Qué es la FML?", "lang":"es"}
- *        → respuesta breve de SebastIAn; admite "context" ([{title,text}] del saber de WINE³ai) e "history"
- *   POST api/sebastian.php  {"mode":"menu", "image":"data:...", "dish":"cordero asado"}
+ *   POST api/sebastianus.php  {"mode":"ask", "message":"¿Qué es la FML?", "lang":"es"}
+ *        → respuesta breve de SebastIAnus; admite "context" ([{title,text}] del saber de WINE³ai) e "history"
+ *   POST api/sebastianus.php  {"mode":"menu", "image":"data:...", "dish":"cordero asado"}
  *        → vinos de la carta y 1-3 recomendaciones para el plato
  *
  * Clave (por orden): variable de entorno GEMINI_API_KEY, o fichero FUERA del webroot:
  *   /var/www/vhosts/<dominio>/private/wine3ai_gemini.key   (ruta configurable abajo)
  *
- * Contrato idéntico al servidor local scripts/sebastian_dev_server.py (LM Studio/Gemini).
+ * Contrato idéntico al servidor local scripts/sebastianus_dev_server.py (LM Studio/Gemini).
  */
 
 declare(strict_types=1);
@@ -82,7 +82,7 @@ if (!bump_counter('ip:' . $ip, 3600, MAX_PER_IP_HOUR)) {
     reply(429, ['ok' => false, 'error' => 'Demasiadas consultas; prueba dentro de una hora.']);
 }
 if (!bump_counter('global', 86400, MAX_GLOBAL_DAY)) {
-    reply(503, ['ok' => false, 'error' => 'Cupo diario de SebastIAn agotado.']);
+    reply(503, ['ok' => false, 'error' => 'Cupo diario de SebastIAnus agotado.']);
 }
 
 // ------------------------------ Entrada ------------------------------
@@ -93,7 +93,7 @@ $mode = $in['mode'] ?? '';
 $lang = ($in['lang'] ?? 'es') === 'en' ? 'en' : 'es';
 
 $apiKey = getenv('GEMINI_API_KEY') ?: (is_readable(KEY_FILE) ? trim((string)file_get_contents(KEY_FILE)) : '');
-if ($apiKey === '') { reply(503, ['ok' => false, 'error' => 'SebastIAn Vision no está configurado en este servidor.']); }
+if ($apiKey === '') { reply(503, ['ok' => false, 'error' => 'SebastIAnus Vision no está configurado en este servidor.']); }
 
 $LABEL_SCHEMA = [
     'type' => 'object',
@@ -139,7 +139,7 @@ $generation = ['temperature' => 0.2, 'maxOutputTokens' => 1200];
 $contents = [];
 if ($mode === 'label') {
     [$mime, $b64] = read_image($in);
-    $system = 'Eres SebastIAn, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
+    $system = 'Eres SebastIAnus, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve o se deduce con seguridad; '
             . 'deja cadena vacía si no se lee. En "warnings" señala incoherencias (añada imposible, D.O. que no corresponde a la región, '
             . 'variedades no autorizadas en esa denominación, faltas de ortografía en productor o uva). ' . $idioma;
     $parts = [['text' => 'Analiza esta etiqueta y responde con el JSON.'], ['inline_data' => ['mime_type' => $mime, 'data' => $b64]]];
@@ -148,7 +148,7 @@ if ($mode === 'label') {
 } elseif ($mode === 'menu') {
     [$mime, $b64] = read_image($in);
     $dish = clip((string)($in['dish'] ?? ''), MAX_DISH_LEN);
-    $system = 'Eres SebastIAn, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
+    $system = 'Eres SebastIAnus, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En "wines" transcribe los vinos legibles '
             . '(nombre, precio tal como aparece o cadena vacía, estilo breve). En "picks" recomienda de 1 a 3 vinos DE ESA CARTA '
             . ($dish !== '' ? 'para el plato indicado' : 'con buena relación calidad-precio y variedad de estilos')
             . ', explicando el porqué en una o dos frases (peso, acidez, tanino, intensidad aromática). "advice": un consejo de servicio breve. '
@@ -161,7 +161,7 @@ if ($mode === 'label') {
 } elseif ($mode === 'ask') {
     $msg = trim((string)($in['message'] ?? ''));
     if ($msg === '' || mb_strlen($msg) > MAX_MESSAGE_LEN) { reply(400, ['ok' => false, 'error' => 'Pregunta vacía o demasiado larga']); }
-    $system = 'Eres SebastIAn, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
+    $system = 'Eres SebastIAnus, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 palabras). '
             . 'Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; si no cubre la pregunta, '
             . 'responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. Sólo temas de vino, viticultura, enología, '
             . 'maridaje y servicio. Responde en texto plano, sin Markdown. ' . $idioma;
@@ -211,12 +211,12 @@ foreach (MODELS as $model) {
     $resp = curl_exec($ch);
     $status = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
     if ($resp !== false && $status === 200) { break; }
-    error_log('[sebastian] Gemini ' . $model . ' HTTP ' . $status . ' ' . curl_error($ch));
+    error_log('[sebastianus-proxy] Gemini ' . $model . ' HTTP ' . $status . ' ' . curl_error($ch));
     if (!in_array($status, RETRY_STATUS, true)) { break; }   // clave inválida o petición mala: no insistir
 }
 
 if ($resp === false || $status !== 200) {
-    reply(502, ['ok' => false, 'error' => 'SebastIAn no pudo consultar el modelo ahora mismo.']);
+    reply(502, ['ok' => false, 'error' => 'SebastIAnus no pudo consultar el modelo ahora mismo.']);
 }
 $data = json_decode($resp, true);
 $text = '';

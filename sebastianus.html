@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SebastIAn — Pocket Sommelier con Inteligencia Artificial | WINE³ai</title>
-  <meta name="description" content="SebastIAn: Asistente de sala y sumillería molecular con Inteligencia Artificial. Maridajes en 3 presupuestos, escáner OCR multi-foto de cartas de vino y comida, e identificación de botellas.">
+  <title>SebastIAnus — Pocket Sommelier con Inteligencia Artificial | WINE³ai</title>
+  <meta name="description" content="SebastIAnus: Asistente de sala y sumillería molecular con Inteligencia Artificial. Maridajes en 3 presupuestos, escáner OCR multi-foto de cartas de vino y comida, e identificación de botellas.">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261119_v2">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#5E1C37">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="SebastIAn">
+  <meta name="apple-mobile-web-app-title" content="SebastIAnus">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -100,8 +100,8 @@
         <a href="flashcards.html" class="text-slate-300 hover:text-rose-300 transition-colors flex items-center gap-1.5">
           <span>🎴</span> <span>Flashcards</span>
         </a>
-        <a href="sebastian.html" class="text-rose-400 font-bold border-b border-rose-400 pb-0.5 flex items-center gap-1.5">
-          <span>🍷</span> <span>Sebast<strong class="text-amber-400">IA</strong>n</span>
+        <a href="sebastianus.html" class="text-rose-400 font-bold border-b border-rose-400 pb-0.5 flex items-center gap-1.5">
+          <span>🍷</span> <span>Sebast<strong class="text-amber-400">IA</strong>nus</span>
         </a>
         <a href="roadmap.html" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5">
           <span>🧭</span> <span>Roadmap</span>
@@ -495,9 +495,9 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
         }
       });
 
-      // ---- SebastIAn Vision: lectura real de etiqueta vía api/sebastian.php (Gemini o LM Studio) ----
+      // ---- SebastIAnus Vision: lectura real de etiqueta vía api/sebastianus.php (Gemini o LM Studio) ----
       var bottleDataUrl = null;
-      var SEBASTIAN_API = window.SEBASTIAN_API || 'api/sebastian.php';
+      var SEBASTIANUS_API = window.SEBASTIANUS_API || 'api/sebastianus.php';
       var bottleResultBody = document.getElementById('bottle-result-body');
       var bottleResultMeta = document.getElementById('bottle-result-meta');
 
@@ -542,8 +542,8 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           return;
         }
         btnAnalyzeBottle.disabled = true;
-        btnAnalyzeBottle.innerHTML = "<span>⏳</span> <span>SebastIAn está leyendo la etiqueta...</span>";
-        fetch(SEBASTIAN_API, {
+        btnAnalyzeBottle.innerHTML = "<span>⏳</span> <span>SebastIAnus está leyendo la etiqueta...</span>";
+        fetch(SEBASTIANUS_API, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ mode: 'label', image: bottleDataUrl, lang: document.documentElement.lang === 'en' ? 'en' : 'es' })
@@ -552,7 +552,7 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           .then(function(res) {
             bottleResultBody.innerHTML = '';
             if (!res.ok) {
-              resultRow('err', '✗', (res.error || 'Servicio no disponible') + ' — SebastIAn Vision necesita el servidor de WINE³ai (no funciona en GitHub Pages ni con file://).');
+              resultRow('err', '✗', (res.error || 'Servicio no disponible') + ' — SebastIAnus Vision necesita el servidor de WINE³ai (no funciona en GitHub Pages ni con file://).');
               return;
             }
             var d = res.data || {};
@@ -566,7 +566,7 @@ Vega Sicilia Valbuena 5º 2018 .. 160€" class="w-full bg-black/60 border borde
           })
           .catch(function() {
             bottleResultBody.innerHTML = '';
-            resultRow('err', '✗', 'Sin conexión con SebastIAn Vision.');
+            resultRow('err', '✗', 'Sin conexión con SebastIAnus Vision.');
           })
           .then(function() {
             btnAnalyzeBottle.disabled = false;

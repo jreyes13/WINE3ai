@@ -1,6 +1,6 @@
-# 🗺️ WINE³ai & SebastIAn — Mapa de Ruta y Estado del Proyecto (Roadmap)
+# 🗺️ WINE³ai & SebastIAnus — Mapa de Ruta y Estado del Proyecto (Roadmap)
 
-> **Misión:** Crear la plataforma de conocimiento enológico y sumillería molecular más rigurosa, visual y accesible del mundo, integrando cartografía GIS, ampelografía genética, enciclopedia técnica canónica y el asistente inteligente **SebastIAn**.
+> **Misión:** Crear la plataforma de conocimiento enológico y sumillería molecular más rigurosa, visual y accesible del mundo, integrando cartografía GIS, ampelografía genética, enciclopedia técnica canónica y el asistente inteligente **SebastIAnus**.
 
 ---
 
@@ -10,7 +10,7 @@
 Pilar I:   WINE³ Maps (GIS & Köppen)       [████████████████████] 100% COMPLETADO
 Pilar II:  Ampelografía & Tabla Periódica  [████████████████████] 100% COMPLETADO (460 uvas enriquecidas)
 Pilar III: WINEp3dIA & Flashcards          [████████████████████] 100% COMPLETADO (967 fichas canónicas)
-Agente:    SebastIAn (Pocket Sommelier)    [██████████░░░░░░░░░░]  50% ALPHA ACTIVA
+Agente:    SebastIAnus (Pocket Sommelier)    [██████████░░░░░░░░░░]  50% ALPHA ACTIVA
 ```
 
 ---
@@ -59,12 +59,12 @@ Agente:    SebastIAn (Pocket Sommelier)    [██████████░░
 
 ---
 
-### 📱 FASE 5: SebastIAn Passport — Perfiles, Gamificación y Niveles — *En Diseño*
+### 📱 FASE 5: SebastIAnus Passport — Perfiles, Gamificación y Niveles — *En Diseño*
 - [ ] **Identidad Adaptable del Sumiller (La Tríada Canónica de Avatares):**
   - 🤵 **SebastIAn (Masculino):** Sumiller mentor clásico, maestro de sala y protocolo de gala.
   - 👩‍💼 **SebastIAne (Femenino):** Head Sommelier contemporánea, analítica, vanguardista y apasionada de la cata deductiva.
   - 🏛️ **SebastIAnus (Neutro):** La voz latina y canónica del tratado clásico (Columella, Plinio, Vitis vinifera); sabiduría pura, científica, objetiva y atemporal.
-- [ ] **SebastIAn ID y Registro de Usuario:**
+- [ ] **SebastIAnus ID y Registro de Usuario:**
   - Identificador único canónico (ej. `#SEB-8492` o `@carlos_somm`) para compartir.
   - Inicio de sesión ligero y seguro (Google Sign-In / Passkeys).
 - [ ] **Sistema de Rangos y Niveles de Sumillería:**
@@ -78,11 +78,11 @@ Agente:    SebastIAn (Pocket Sommelier)    [██████████░░
   - Fecha y puntuación del último examen/test realizado.
   - Cuaderno de catas personal (*Tasting Journal*) con registro de notas WSET SAT y CMS.
   - Gráfico radar de competencias (Ampelografía, Geografía, Maridaje, Química, Servicio).
-  - *SebastIAn Passport Card:* Tarjeta digital pública compartible con código QR.
+  - *SebastIAnus Passport Card:* Tarjeta digital pública compartible con código QR.
 
 ---
 
-### 👁️ FASE 6: SebastIAn Vision & Distribución Nativa (iOS / Android) — *En Diseño*
+### 👁️ FASE 6: SebastIAnus Vision & Distribución Nativa (iOS / Android) — *En Diseño*
 - [ ] **Arquitectura Híbrida de Inferencia (0 € en local + Visión Multimodal con Gemini Flash):**
   - Base de datos, fichas, notas y flashcards funcionando **100% Offline** en el dispositivo móvil.
   - Conexión a la API de **Google Gemini 2.0 Flash** exclusivamente para visión multimodal ultrarrápida (0.8s por análisis).

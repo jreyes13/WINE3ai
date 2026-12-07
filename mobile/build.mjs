@@ -23,7 +23,7 @@ const WWW = path.join(MOBILE, 'www');
 const NM = path.join(MOBILE, 'node_modules');
 
 const PAGES = ['map.html', 'grapes.html', 'winepedia.html', 'flashcards.html', 'exam.html',
-  'iconic.html', 'radar.html', 'sebastian.html'];
+  'iconic.html', 'radar.html', 'sebastianus.html'];
 const ROOT_FILES = ['app.js', 'grapes.js', 'grapes.css', 'style.css'];
 const DATA_SKIP = new Set(['wine_regions.geojson', 'wine_regions.min.geojson', 'world_climate_zones.geojson',
   'iconic_producers.json']);
@@ -88,7 +88,7 @@ cpDir(path.join(MOBILE, 'src'), WWW, (s) => !s.endsWith('tailwind.in.css'));
 //   SEBASTIANUS_API=http://127.0.0.1:8740/api/ npm run build
 const APP_CONFIG = {
   api: process.env.SEBASTIANUS_API || 'https://sebastianus.jreyes13.net/api/',
-  wine3aiProxy: process.env.WINE3AI_PROXY || 'https://wine3ai.jreyes13.net/api/sebastian.php',
+  wine3aiProxy: process.env.WINE3AI_PROXY || 'https://wine3ai.jreyes13.net/api/sebastianus.php',
   googleWebClientId: process.env.SEBASTIANUS_GOOGLE_WEB_CLIENT_ID || '',
   googleIosClientId: process.env.SEBASTIANUS_GOOGLE_IOS_CLIENT_ID || '',
   appleServicesId: process.env.SEBASTIANUS_APPLE_SERVICES_ID || 'net.jreyes13.sebastianus.web',

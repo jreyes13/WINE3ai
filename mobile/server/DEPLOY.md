@@ -2,7 +2,7 @@
 
 | Dominio | Qué se publica | Dónde (en el VPS) | Cómo |
 |---|---|---|---|
-| `wine3ai.jreyes13.net` | La web de WINE³ai y el proxy anónimo `api/sebastian.php` | `/var/www/vhosts/jreyes13.net/wine3ai/` | Panel de control → «Sincronización completa» (rsync) |
+| `wine3ai.jreyes13.net` | La web de WINE³ai y el proxy anónimo `api/sebastianus.php` | `/var/www/vhosts/jreyes13.net/wine3ai/` | Panel de control → «Sincronización completa» (rsync) |
 | `sebastianus.jreyes13.net` | La versión web de la app (`mobile/www/`) y la API de cuentas (`mobile/server/api/` → `api/`) | `/var/www/vhosts/jreyes13.net/sebastianus/` | `mobile/server/deploy.sh` |
 
 Los secretos van en `/var/www/vhosts/jreyes13.net/private/`, fuera de cualquier webroot, y nunca en el repo.
@@ -15,7 +15,7 @@ Los secretos van en `/var/www/vhosts/jreyes13.net/private/`, fuera de cualquier 
    nano /var/www/vhosts/jreyes13.net/private/wine3ai_gemini.key      # pega la clave, una línea
    ```
 2. Desde el Mac: `python3 scripts/validate_syntax.py` y después «Sincronización completa» en el panel (`./scripts/start_panel.sh`).
-3. Comprobar: `curl -s -X POST https://wine3ai.jreyes13.net/api/sebastian.php -H 'Content-Type: application/json' -d '{"mode":"ask","message":"¿Qué es el velo de flor?"}'`
+3. Comprobar: `curl -s -X POST https://wine3ai.jreyes13.net/api/sebastianus.php -H 'Content-Type: application/json' -d '{"mode":"ask","message":"¿Qué es el velo de flor?"}'`
 
 ## 2. sebastianus.jreyes13.net (la app)
 
