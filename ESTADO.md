@@ -1,0 +1,124 @@
+# ESTADO.md — Dónde está el proyecto (para personas y agentes)
+
+> Última revisión: **7 de diciembre de 2026**. Quien cambie algo de lo que aquí se cuenta, actualiza este fichero
+> en el mismo cambio. Las reglas de trabajo están en [AGENTS.md](AGENTS.md); el despliegue, en
+> [mobile/server/DEPLOY.md](mobile/server/DEPLOY.md); la app, en [mobile/README.md](mobile/README.md).
+> Este fichero no se publica en la web (el despliegue usa una lista blanca de ficheros).
+
+## 1. Resumen
+
+| Pieza | Estado |
+|---|---|
+| Router LLM (`scripts/llm.py`: LM Studio + Gemini), verificación con fuentes, mapa ligero | ✅ Commit `6c6ff49` en la rama `mejoras/llm-gemini-lmstudio` (sin merge ni push) |
+| App SebastIAnus (`mobile/`, Capacitor 9, iOS + Android + web) | ✅ Compila en iOS y Android · ⚠️ **sin commit** |
+| `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastian.php`) | ✅ Desplegado y respondiendo con Gemini |
+| `sebastianus.jreyes13.net` (app web + API de cuentas + MySQL) | ✅ Desplegado; preguntas a la IA funcionando |
+| Login por email | ⚠️ Funciona, pero los correos pueden ir a spam (ver §5) |
+| Login con Google | ❌ Faltan los clientes OAuth |
+| Login con Apple | ⚠️ Código listo (sólo iOS); falta activarlo en el App ID y firmar |
+| Publicación en App Store / Google Play | ❌ Pendiente |
+
+Cambios locales sin commit: `AGENTS.md`, `api/sebastian.php`, `exam.html`, `flashcards.html`,
+`scripts/schemas.py`, `scripts/sebastian_dev_server.py`, `libs/progress.js`, `mobile/`, `ESTADO.md`.
+**No hagas commit, merge ni push sin que lo pida el usuario.**
+
+## 2. Arquitectura en producción
+
+- VPS de IONOS con Plesk Obsidian, Ubuntu 22.04, IP `212.227.90.9`. DNS en IONOS (no en Plesk).
+- SSH: `ssh -i ~/.ssh/id_ionos_vps root@jreyes13.net`. Los ficheros web pertenecen a `jreyes169:psaserv`.
+- Secretos en `/var/www/vhosts/jreyes13.net/private/` (fuera de cualquier webroot, permisos 640):
+  - `wine3ai_gemini.key`: clave de Gemini del proxy anónimo, en una sola línea.
+  - `sebastianus.config.php`: base de datos, `gemini_api_key`, `gemini_model`, `secret`, `mail_from` e IDs de Google.
+
+| Dominio | Webroot | PHP | Qué hay |
+|---|---|---|---|
+| `wine3ai.jreyes13.net` | `/var/www/vhosts/jreyes13.net/wine3ai/` | 8.3 FPM | La web de la raíz del repo y `api/sebastian.php`, sin cuentas |
+| `sebastianus.jreyes13.net` | `/var/www/vhosts/jreyes13.net/sebastianus/` | 8.3 FPM | `mobile/www/` en la raíz y `mobile/server/api/` en `api/` |
+
+- Base de datos MariaDB `sebastianus`, con usuario `sebastianus` y 8 tablas (`mobile/server/schema.sql`).
+- Certificado Let's Encrypt de `sebastianus` válido hasta el 7 de marzo de 2027, con redirección a HTTPS.
+- Logs de errores: `/var/www/vhosts/system/<dominio>/logs/error_log`. Busca `[sebastian]` o `[sebastianus]`.
+- El WAF (ModSecurity/COMODO) responde 403 a un POST sin cuerpo. La app siempre envía cuerpo; para probar con curl, usa `-d '{}'`.
+- nginx corta las peticiones a los **60 s**.
+
+## 3. IA en producción (Gemini)
+
+- Ambos servidores prueban los modelos en orden y pasan al siguiente si reciben 429, 5xx o 404, o si no hay respuesta a tiempo:
+  `gemini-3.5-flash` → `gemini-flash-latest` → `gemini-3.5-flash-lite` → `gemini-flash-lite-latest`.
+  Cada intento espera como mucho 30 s, y el conjunto no pasa de 50 s. El código está en `api/sebastian.php` (`MODELS`) y en
+  `mobile/server/api/lib/gemini.php` (`GEMINI_FALLBACKS`). `gemini_model` de la configuración va primero.
+- Comprobado el 7 de diciembre de 2026:
+
+  | Modelos | Resultado con la clave actual |
+  |---|---|
+  | `gemini-3.5-flash` (sirve `gemini-3.6-flash`), `gemini-3.5-flash-lite`, `gemini-flash-lite-latest` | Responden (200) |
+  | `gemini-flash-latest`, `gemini-3.7-flash`, `gemini-3.8-flash` | Saturados (503) |
+  | `gemini-2.5-*` | Retirados (404) |
+  | `gemini-omni-*` | Sin cuota (429) |
+- **La clave está en el nivel gratuito de Google AI Studio.** Los límites son por proyecto y modelo, y algunos usuarios
+  reportan unas 20 peticiones al día en los *flash*. Los cupos diarios se reinician a las 9:00 (hora de España).
+  Las cifras reales están en AI Studio → Usage / Rate limits.
+  En el nivel gratuito, Google puede usar las peticiones para mejorar sus productos. **Antes de abrir la app al público,
+  hay que activar la facturación** (nivel 1) y una alerta de presupuesto, y revisar `privacy.html`.
+- Cupos propios: proxy anónimo con 30 consultas por hora por IP y 800 al día en total; sebastianus con 10 al día sin cuenta y 150 con cuenta.
+- Claude (API de Anthropic) es una alternativa posible como proveedor de reserva. Se paga por uso, aparte de la suscripción, y no está implementado.
+
+## 4. Cómo probar ahora desde el móvil
+
+1. **App web**: abre `https://sebastianus.jreyes13.net/` en Safari o Chrome. Para instalarla, usa «Añadir a pantalla de inicio».
+   - Sin cuenta: preguntas (10 al día), foto de una etiqueta y foto de una carta.
+   - Con cuenta (por email): revisa también la carpeta de spam. Después prueba Mi bodega, Historial, el progreso de estudio
+     y, al final, Cuenta → Borrar cuenta.
+2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastian.html`, y también las flashcards y el examen.
+3. **App nativa de Android**: `mobile/android/app/build/outputs/apk/debug/app-debug.apk` apunta a producción.
+   Instálala por USB (`adb install -r …`) o copiando el APK al teléfono.
+4. **App nativa en el iPhone**: abre `mobile/ios/App/App.xcworkspace` en Xcode, elige tu equipo en Signing y ejecútala en el teléfono.
+   El botón de Apple necesita la cuenta de pago de Apple Developer y la capacidad «Sign in with Apple» activada en el App ID.
+
+Si algo falla, mira el `error_log` del dominio (§2).
+
+## 5. Pendiente
+
+### Lo tiene que hacer el usuario, porque requiere claves o consolas
+
+- [ ] **Correo (DNS de IONOS)**. Ahora los códigos salen del VPS, pero:
+  - El SPF (`v=spf1 include:_spf-eu.ionos.com ~all`) no incluye el VPS. Hay que añadir `ip4:212.227.90.9`.
+  - Plesk firma con DKIM, pero el registro `default._domainkey.jreyes13.net` **no está publicado** en el DNS de IONOS. Saca el valor en el servidor:
+    `openssl rsa -in /etc/domainkeys/jreyes13.net/default -pubout | grep -v '^-' | tr -d '\n'`
+    y crea en IONOS un TXT con nombre `default._domainkey` y valor `v=DKIM1; k=rsa; p=<ese valor>`.
+  - El DNS inverso de `212.227.90.9` apunta a `vinoduero.eu`. Valora cambiarlo (en el panel de IONOS) o configurar el envío por un relay SMTP.
+  - Opcional: un registro DMARC (`_dmarc`, `v=DMARC1; p=none; rua=mailto:…`).
+- [ ] **Google OAuth**: crear los clientes Web, iOS (`net.jreyes13.sebastianus`) y Android (con el SHA-1) en Google Cloud Console, en el mismo
+  proyecto que la clave de Gemini. Rellenar `google_audiences` y `google_web_client_id` en `sebastianus.config.php`.
+  Después: `export SEBASTIANUS_GOOGLE_WEB_CLIENT_ID=… SEBASTIANUS_GOOGLE_IOS_CLIENT_ID=…`, `cd mobile && npm run build && npx cap sync`
+  y `mobile/server/deploy.sh`.
+- [ ] **Apple**: activar «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`, configurar el equipo de firma, y preparar las fichas e iconos para las tiendas.
+- [ ] **Facturación de Gemini** antes del lanzamiento (§3).
+- [ ] **Correo de contacto** en `mobile/src/privacy.html`, y si se quiere, el país del servidor (no está verificado que sea la UE).
+- [ ] Actualizaciones de seguridad del VPS (`apt list --upgradable`).
+
+### Lo puede hacer un agente (Claude Code o Gemini CLI)
+
+- [ ] **Bug**: `charge_ai` (`mobile/server/api/lib/bootstrap.php`), llamado desde `ai_label`/`ai_menu`/`ai_ask` en `gemini.php`, descuenta el cupo **antes** de llamar a Gemini. Si la llamada
+  falla, la consulta se cuenta igualmente. Hay que devolver el cupo cuando falla, o cobrar sólo tras una respuesta correcta.
+  Revisa también los contadores del proxy anónimo.
+- [ ] Opcional: un proveedor de reserva con Claude (clave en `private/`; nunca en el repo ni en el navegador).
+- [ ] Commit en español de todo lo pendiente, y merge de la rama, **sólo cuando el usuario lo pida**.
+- [ ] Tras cada cambio en `api/`: mantener el contrato idéntico en `scripts/sebastian_dev_server.py` y `mobile/server/api/lib/gemini.php` (AGENTS.md, regla 10).
+
+## 6. Notas prácticas para agentes
+
+- **Las claves no se pegan en el chat** de ningún agente. El usuario las escribe directamente en el servidor con `nano`.
+  Para comprobarlas sin verlas, muestra sólo la longitud, el prefijo o el número de `CAMBIAR` restantes.
+- En el chat de Claude Code, los comandos con `!` se ejecutan **en el Mac**. Para trabajar en el servidor hay que escribir
+  dentro de una terminal en la que ya esté abierta la sesión SSH.
+- Despliegue:
+  - wine3ai: panel de control → «Sincronización completa», o, para un solo fichero, `rsync` + `chown jreyes169:psaserv` + `chmod 644`.
+  - sebastianus: `mobile/server/deploy.sh` (opciones `--dry-run` y `--no-build`).
+  - Antes de cualquiera de los dos: `python3 scripts/validate_syntax.py`.
+- Comprobación rápida de la IA en producción:
+  ```bash
+  curl -s -X POST https://wine3ai.jreyes13.net/api/sebastian.php -H 'Content-Type: application/json' -d '{"mode":"ask","message":"¿Qué es el velo de flor?"}'
+  curl -s -X POST 'https://sebastianus.jreyes13.net/api/?a=ask' -H 'Content-Type: application/json' -d '{"message":"¿Qué es el velo de flor?","lang":"es"}'
+  ```
+  Cada prueba en sebastianus consume cupo anónimo, 10 al día por IP.

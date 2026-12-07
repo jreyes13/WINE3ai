@@ -12,6 +12,8 @@ usando el router común (scripts/llm.py). Así puedes probar SebastIAn:
         GEMINI_API_KEY=... python3 scripts/sebastian_dev_server.py
 
 Abre http://127.0.0.1:8732/sebastian.html
+App SebastIAnus en el navegador:  (cd mobile && npm run build) y luego
+        python3 scripts/sebastian_dev_server.py --root mobile/www   →  http://127.0.0.1:8732/
 """
 
 import argparse
@@ -24,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from scripts.llm import complete, generate_json  # noqa: E402
-from scripts.schemas import LABEL_SCAN  # noqa: E402
+from scripts.schemas import LABEL_SCAN, WINE_LIST_PICK  # noqa: E402
 
 LABEL_SYSTEM = (
     "Eres SebastIAn, sumiller experto. Lee la etiqueta de vino de la foto. Extrae SOLO lo que se ve "
@@ -33,15 +35,26 @@ LABEL_SYSTEM = (
     "Responde exclusivamente con el JSON."
 )
 ASK_SYSTEM = (
-    "Eres SebastIAn, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 150 "
-    "palabras). Si no estás seguro de un dato, dilo. Sólo temas de vino."
+    "Eres SebastIAn, el sumiller de WINE³ai: riguroso (WSET, CMS, ASI), cercano y breve (máx. 200 "
+    "palabras). Si recibes «Contexto de WINE³ai», apóyate en él y cita los fragmentos que uses con [n]; "
+    "si no cubre la pregunta, responde con tu conocimiento y dilo. Si no estás seguro de un dato, dilo. "
+    "Sólo temas de vino. Responde en texto plano, sin Markdown."
+)
+MENU_SYSTEM = (
+    "Eres SebastIAn, sumiller experto (CMS, ASI). Lee la carta de vinos de la foto. En 'wines' transcribe los "
+    "vinos legibles (nombre, precio tal cual o cadena vacía, estilo breve). En 'picks' recomienda de 1 a 3 vinos "
+    "DE ESA CARTA explicando el porqué en una o dos frases. 'advice': un consejo de servicio breve. "
+    "No inventes vinos que no estén en la carta."
 )
 MAX_BODY = 6 * 1024 * 1024
 
 
+SERVE_DIR = ROOT  # --root mobile/www sirve la app SebastIAnus empaquetada
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
-        super().__init__(*a, directory=ROOT, **kw)
+        super().__init__(*a, directory=SERVE_DIR, **kw)
 
     def _json(self, status, body):
         raw = json.dumps(body, ensure_ascii=False).encode("utf-8")
@@ -64,39 +77,62 @@ class Handler(SimpleHTTPRequestHandler):
         lang = "en" if body.get("lang") == "en" else "es"
         idioma = " Idioma: " + ("English." if lang == "en" else "español.")
 
-        if body.get("mode") == "label":
+        mode = body.get("mode")
+        if mode in ("label", "menu"):
             img = str(body.get("image", ""))
             header, _, b64 = img.partition(",")
             if not header.startswith("data:image/") or ";base64" not in header or not b64:
                 return self._json(400, {"ok": False, "error": "Imagen no válida"})
             mime = header[5:].split(";")[0]
-            data, res = generate_json("Analiza esta etiqueta y responde con el JSON.", LABEL_SCAN,
-                                      system=LABEL_SYSTEM + idioma, task="vision", retries=1,
-                                      images=[{"mime_type": mime, "data": b64}], max_tokens=1200)
+            if mode == "label":
+                prompt, schema, system, tokens = ("Analiza esta etiqueta y responde con el JSON.", LABEL_SCAN,
+                                                  LABEL_SYSTEM, 1200)
+            else:
+                dish = str(body.get("dish", "")).strip()[:200]
+                prompt = ("Plato: %s. Elige de esta carta." % dish) if dish else "Recomiéndame de esta carta."
+                schema, system, tokens = WINE_LIST_PICK, MENU_SYSTEM, 2500
+            data, res = generate_json(prompt, schema, system=system + idioma, task="vision", retries=1,
+                                      images=[{"mime_type": mime, "data": b64}], max_tokens=tokens)
             if data is None:
                 return self._json(502, {"ok": False, "error": (res.error if res else None) or "Respuesta ilegible"})
-            return self._json(200, {"ok": True, "mode": "label", "data": data,
+            return self._json(200, {"ok": True, "mode": mode, "data": data,
                                     "provider": res.provider, "model": res.model})
 
-        if body.get("mode") == "ask":
+        if mode == "ask":
             msg = str(body.get("message", "")).strip()
             if not msg or len(msg) > 1500:
                 return self._json(400, {"ok": False, "error": "Pregunta vacía o demasiado larga"})
-            res = complete(msg, system=ASK_SYSTEM + idioma, task="default", max_tokens=600)
+            prompt = msg
+            ctx = [c for c in (body.get("context") or [])[:8] if isinstance(c, dict)]
+            if ctx:
+                frag = "".join("[%d] %s\n%s\n\n" % (i + 1, str(c.get("title", ""))[:200], str(c.get("text", ""))[:1500])
+                               for i, c in enumerate(ctx))[:8000]
+                prompt = "Contexto de WINE³ai:\n" + frag + "Pregunta: " + msg
+            hist = [h for h in (body.get("history") or [])[-6:] if isinstance(h, dict) and h.get("text")]
+            if hist:
+                convo = "\n".join(("Usuario: " if h.get("role") != "model" else "SebastIAn: ") + str(h["text"])[:600]
+                                  for h in hist)
+                prompt = "Conversación previa:\n" + convo + "\n\n" + prompt
+            res = complete(prompt, system=ASK_SYSTEM + idioma, task="default", max_tokens=900)
             if not res.ok:
                 return self._json(502, {"ok": False, "error": res.error})
             return self._json(200, {"ok": True, "mode": "ask", "text": res.text,
                                     "provider": res.provider, "model": res.model})
 
-        return self._json(400, {"ok": False, "error": 'mode debe ser "label" o "ask"'})
+        return self._json(400, {"ok": False, "error": 'mode debe ser "label", "menu" o "ask"'})
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=8732)
+    ap.add_argument("--root", default="", help="carpeta a servir (p. ej. mobile/www); por defecto la raíz del repo")
     a = ap.parse_args()
+    global SERVE_DIR
+    if a.root:
+        SERVE_DIR = os.path.abspath(os.path.join(ROOT, a.root))
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
-    print(f"SebastIAn dev → http://127.0.0.1:{a.port}/sebastian.html")
+    page = "index.html" if a.root else "sebastian.html"
+    print(f"SebastIAn dev → http://127.0.0.1:{a.port}/{page}")
     srv.serve_forever()
 
 

@@ -114,6 +114,23 @@ LABEL_SCAN = {
     "additionalProperties": False,
 }
 
+_MENU_WINE = {"type": "object", "properties": {"name": {"type": "string", "minLength": 1}, "price": {"type": "string"},
+                                              "style": {"type": "string"}},
+              "required": ["name", "price", "style"]}
+_MENU_PICK = {"type": "object", "properties": {"name": {"type": "string", "minLength": 1}, "price": {"type": "string"},
+                                              "reason": {"type": "string", "minLength": 1}},
+              "required": ["name", "price", "reason"]}
+WINE_LIST_PICK = {
+    "title": "wine_list_pick",
+    "type": "object",
+    "properties": {
+        "wines": {"type": "array", "items": _MENU_WINE},
+        "picks": {"type": "array", "items": _MENU_PICK},
+        "advice": {"type": "string"},
+    },
+    "required": ["wines", "picks", "advice"],
+}
+
 SCHEMAS = {
     "winepedia_articles": WINEPEDIA_ARTICLE,
     "study_cards": STUDY_CARD,

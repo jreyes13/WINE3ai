@@ -1,0 +1,37 @@
+{
+  "appId": "net.jreyes13.sebastianus",
+  "appName": "SebastIAnus",
+  "webDir": "www",
+  "backgroundColor": "#0b0d13",
+  "ios": {
+    "contentInset": "never",
+    "scheme": "SebastIAnus"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#0b0d13",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0b0d13",
+      "overlaysWebView": false
+    },
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "apple": true,
+        "facebook": false,
+        "twitter": false
+      },
+      "logLevel": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SebastIAnus</string>
+    <string name="title_activity_main">SebastIAnus</string>
+    <string name="package_name">net.jreyes13.sebastianus</string>
+    <string name="custom_url_scheme">net.jreyes13.sebastianus</string>
+</resources>

@@ -1,0 +1,12 @@
+/* SebastIAnus — capa común de la app (zonas seguras, botón de vuelta, sin rebote) */
+:root { --sb-safe-top: env(safe-area-inset-top, 0px); --sb-safe-bottom: env(safe-area-inset-bottom, 0px); }
+html, body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+body.sb-app { padding-top: var(--sb-safe-top); }
+body.sb-app header.sticky, body.sb-app header.fixed { top: var(--sb-safe-top) !important; }
+.sb-home-btn {
+  position: fixed; z-index: 9999; left: 14px; bottom: calc(14px + var(--sb-safe-bottom));
+  display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
+  background: linear-gradient(135deg, #72122c, #9b183b); color: #fff; font: 600 13px/1 'Plus Jakarta Sans', system-ui, sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.15); text-decoration: none;
+}
+.sb-home-btn:active { transform: scale(.96); }

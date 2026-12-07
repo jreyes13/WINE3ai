@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d13">
+  <title>SebastIAnus · WINE³ai</title>
+  <link rel="stylesheet" href="vendor/tailwind.css">
+  <link rel="stylesheet" href="vendor/fonts.css">
+  <link rel="stylesheet" href="css/app-shell.css">
+  <link rel="stylesheet" href="css/sebastianus.css">
+  <script src="js/config.js"></script>
+  <script src="js/app-shell.js"></script>
+  <script src="libs/progress.js"></script>
+  <script src="js/api.js"></script>
+</head>
+<body class="bg-[#0b0d13] text-slate-200 antialiased">
+  <div id="app" class="flex flex-col h-[100dvh]">
+
+    <!-- Cabecera -->
+    <header class="flex items-center justify-between px-4 pt-3 pb-2 border-b border-white/5">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-wine-700 to-amber-600 grid place-items-center text-xl shadow-lg shadow-wine-900/60">🍷</div>
+        <div>
+          <h1 class="font-serif-wine text-lg font-bold tracking-wide text-white leading-none">SebastIAnus</h1>
+          <p id="subtitle" class="text-[11px] text-slate-400 font-mono mt-1" data-i18n="subtitle">Sumiller de WINE³ai</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="lang-btn" class="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-mono font-semibold" aria-label="Idioma / Language">EN</button>
+        <button id="account-btn" class="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold max-w-[120px] truncate" aria-label="Cuenta / Account">👤</button>
+      </div>
+    </header>
+
+    <!-- Conversación -->
+    <main id="chat" class="flex-1 overflow-y-auto px-4 py-4 space-y-4" aria-live="polite">
+      <section id="welcome" class="space-y-4">
+        <div class="somm-card rounded-3xl p-5 bg-gradient-to-br from-wine-900/70 to-[#141823] border border-wine-700/30">
+          <p class="text-white font-semibold text-[15px]" data-i18n="hello">¡Hola! Soy SebastIAnus.</p>
+          <p class="text-slate-300 text-sm mt-1.5 leading-relaxed" data-i18n="intro">Pregúntame de vino: respondo apoyándome en la enciclopedia, las uvas, las denominaciones y los productores de WINE³ai. También leo etiquetas y cartas de vinos con la cámara.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <button id="scan-label" class="action-tile">
+            <span class="text-2xl">📷</span>
+            <span class="font-semibold text-white text-sm" data-i18n="scanLabel">Leer etiqueta</span>
+            <span class="text-[11px] text-slate-400" data-i18n="scanLabelHint">Productor, añada, D.O. y avisos</span>
+          </button>
+          <button id="scan-menu" class="action-tile">
+            <span class="text-2xl">📜</span>
+            <span class="font-semibold text-white text-sm" data-i18n="scanMenu">Leer carta</span>
+            <span class="text-[11px] text-slate-400" data-i18n="scanMenuHint">Elige el mejor vino para tu plato</span>
+          </button>
+        </div>
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-slate-500 font-mono mb-2" data-i18n="try">Prueba a preguntar</p>
+          <div id="suggestions" class="flex flex-wrap gap-2"></div>
+        </div>
+      </section>
+      <div id="messages" class="space-y-4"></div>
+    </main>
+
+    <!-- Entrada -->
+    <form id="ask-form" class="px-3 pt-2 pb-2 border-t border-white/5 bg-[#0b0d13]">
+      <div class="flex items-end gap-2">
+        <textarea id="ask-input" rows="1" maxlength="1500" class="flex-1 resize-none rounded-2xl bg-white/5 border border-white/10 px-4 py-3 text-[15px] text-white placeholder-slate-500 focus:outline-none focus:border-wine-500" placeholder="Pregunta a SebastIAnus…" data-i18n-placeholder="placeholder"></textarea>
+        <button id="ask-send" type="submit" class="shrink-0 w-12 h-12 rounded-2xl bg-gradient-to-br from-wine-600 to-wine-700 text-white text-lg grid place-items-center disabled:opacity-40" aria-label="Enviar">➤</button>
+      </div>
+    </form>
+
+    <!-- Barra de módulos WINE³ai -->
+    <nav class="tabbar grid grid-cols-5 border-t border-white/5 bg-[#0e111a]">
+      <a href="map.html" class="tab"><span>🗺️</span><small data-i18n="tabMap">Mapa</small></a>
+      <a href="grapes.html" class="tab"><span>🍇</span><small data-i18n="tabGrapes">Uvas</small></a>
+      <a href="winepedia.html" class="tab"><span>📖</span><small>WINEp3dIA</small></a>
+      <a href="flashcards.html" class="tab"><span>🎓</span><small data-i18n="tabStudy">Estudio</small></a>
+      <button id="more-btn" class="tab"><span>⋯</span><small data-i18n="tabMore">Más</small></button>
+    </nav>
+  </div>
+
+  <!-- Hoja inferior reutilizable (fuentes, más módulos, carta) -->
+  <div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <p id="sheet-kicker" class="text-[11px] uppercase tracking-widest text-amber-400 font-mono"></p>
+          <h2 id="sheet-title" class="text-white font-semibold text-lg leading-snug"></h2>
+        </div>
+        <button class="w-9 h-9 shrink-0 rounded-full bg-white/10 text-white" data-close aria-label="Cerrar">✕</button>
+      </div>
+      <div id="sheet-body" class="text-sm text-slate-300 leading-relaxed space-y-3 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <input id="file-fallback" type="file" accept="image/*" capture="environment" class="hidden">
+  <script src="js/knowledge.js"></script>
+  <script src="js/sebastianus.js"></script>
+</body>
+</html>
