@@ -91,7 +91,7 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
 2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastianus.html`, y también las flashcards y el examen.
 3. **App nativa de Android**: `mobile/android/app/build/outputs/apk/debug/app-debug.apk` apunta a producción.
    Instálala por USB (`adb install -r …`) o copiando el APK al teléfono.
-4. **App nativa en el iPhone**: abre `mobile/ios/App/App.xcworkspace` en Xcode, elige tu equipo en Signing y ejecútala en el teléfono.
+4. **App nativa en el iPhone**: abre `mobile/ios/App/App.xcodeproj` en Xcode, elige tu equipo en Signing y ejecútala en el teléfono.
    El botón de Apple necesita la cuenta de pago de Apple Developer y la capacidad «Sign in with Apple» activada en el App ID.
 
 Si algo falla, mira el `error_log` del dominio (§2).
