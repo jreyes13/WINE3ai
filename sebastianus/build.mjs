@@ -22,6 +22,11 @@ const ROOT = path.dirname(MOBILE);
 const WWW = path.join(MOBILE, 'www');
 const NM = path.join(MOBILE, 'node_modules');
 
+// Clientes OAuth de Google (proyecto de Google Cloud de WINE³ai). Los client IDs no son secretos: viajan en la app.
+// El servidor acepta además el de Android (google_audiences en sebastianus.config.php). Se pueden sustituir por entorno.
+const GOOGLE_WEB_CLIENT_ID = process.env.SEBASTIANUS_GOOGLE_WEB_CLIENT_ID ?? '361163525456-c03e8q4j7uuopkmdg6t37j68nnsde4gm.apps.googleusercontent.com';
+const GOOGLE_IOS_CLIENT_ID = process.env.SEBASTIANUS_GOOGLE_IOS_CLIENT_ID ?? '361163525456-cn4cqdd3ji420q9hsllcnhppdapbfgvk.apps.googleusercontent.com';
+
 const PAGES = ['map.html', 'grapes.html', 'winepedia.html', 'flashcards.html', 'exam.html',
   'iconic.html', 'radar.html', 'sebastianus.html'];
 const ROOT_FILES = ['app.js', 'grapes.js', 'grapes.css', 'style.css'];
@@ -89,8 +94,8 @@ cpDir(path.join(MOBILE, 'src'), WWW, (s) => !s.endsWith('tailwind.in.css'));
 const APP_CONFIG = {
   api: process.env.SEBASTIANUS_API || 'https://sebastianus.jreyes13.net/api/',
   wine3aiProxy: process.env.WINE3AI_PROXY || 'https://wine3ai.jreyes13.net/api/sebastianus.php',
-  googleWebClientId: process.env.SEBASTIANUS_GOOGLE_WEB_CLIENT_ID || '',
-  googleIosClientId: process.env.SEBASTIANUS_GOOGLE_IOS_CLIENT_ID || '',
+  googleWebClientId: GOOGLE_WEB_CLIENT_ID,
+  googleIosClientId: GOOGLE_IOS_CLIENT_ID,
   appleServicesId: process.env.SEBASTIANUS_APPLE_SERVICES_ID || 'net.jreyes13.sebastianus.web',
   appleRedirectUrl: process.env.SEBASTIANUS_APPLE_REDIRECT_URL || 'https://sebastianus.jreyes13.net/',
 };
@@ -182,7 +187,7 @@ log('Tailwind compilado');
 // El SDK de Google vuelve a la app por el client ID invertido (com.googleusercontent.apps.XXXX).
 {
   const plist = path.join(MOBILE, 'ios/SebastIAnus/SebastIAnus/Info.plist');
-  const iosId = process.env.SEBASTIANUS_GOOGLE_IOS_CLIENT_ID || '';
+  const iosId = GOOGLE_IOS_CLIENT_ID;
   if (iosId && fs.existsSync(plist)) {
     const scheme = iosId.split('.').reverse().join('.');
     let xml = fs.readFileSync(plist, 'utf8');

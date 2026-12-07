@@ -1,4 +1,0 @@
-rootProject.name = 'SebastIAnus'
-include ':SebastIAnus'
-
-apply from: 'capacitor.settings.gradle'

@@ -25,7 +25,7 @@ Gemini sólo se usa desde el servidor. La clave nunca viaja a la app.
 | `server/` | API de SebastIAnus en PHP 8.1+ y MySQL/MariaDB: `api/index.php` (router `?a=acción`), `api/lib/`, `schema.sql` y `config.example.php` |
 | `build.mjs` | Empaquetador: copia la web de la raíz del repo a `www/`, sustituye los CDN por copias locales (Tailwind compilado, fuentes, MapLibre y Leaflet) y genera el índice de conocimiento |
 | `www/` | Resultado del empaquetado (no se versiona; **no edites aquí**) |
-| `ios/`, `android/` | Proyectos nativos (Xcode y Android Studio) |
+| `ios/SebastIAnus/`, `SebastIAnus/` | Proyectos nativos (Xcode y Android Studio) |
 | `assets/` | Logos de origen para los iconos y la pantalla de arranque (`npx @capacitor/assets generate`) |
 
 La raíz del repo sigue siendo la fuente de verdad: si cambias la web o los datos, vuelve a ejecutar `npm run build`.
@@ -34,10 +34,10 @@ La raíz del repo sigue siendo la fuente de verdad: si cambias la web o los dato
 
 El proyecto nativo se llama **SebastIAnus** en las dos plataformas:
 - iOS: `ios/SebastIAnus/SebastIAnus.xcodeproj`, con el target y esquema `SebastIAnus`;
-- Android: el módulo `:SebastIAnus` en `android/SebastIAnus/`.
+- Android: el proyecto de Gradle `SebastIAnus/` (abre esa carpeta en Android Studio) con el módulo estándar `:app`; Capacitor lo encuentra por `android.path` en `capacitor.config.json`.
 
-Capacitor espera `App` y `app`, así que `tools/patch-capacitor.mjs` (que se ejecuta solo con `npm install`) adapta `@capacitor/cli`.
-Si `npx cap sync` crea una carpeta `App` o `app`, el parche no se ha aplicado: ejecuta `node tools/patch-capacitor.mjs`.
+En iOS Capacitor espera `App`, así que `tools/patch-capacitor.mjs` (que se ejecuta solo con `npm install`) adapta `@capacitor/cli`.
+Si `npx cap sync` crea una carpeta `ios/App`, el parche no se ha aplicado: ejecuta `node tools/patch-capacitor.mjs`.
 
 ## Comandos
 
@@ -73,13 +73,13 @@ Variables de `npm run build` (se escriben en `www/js/config.js`; todas son públ
 |---|---|
 | `SEBASTIANUS_API` | `https://sebastianus.jreyes13.net/api/` |
 | `WINE3AI_PROXY` | `https://wine3ai.jreyes13.net/api/sebastianus.php` |
-| `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` | vacío: sin botón de Google |
-| `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID` | vacío. Si se da, el build añade su URL scheme a `ios/SebastIAnus/SebastIAnus/Info.plist` |
+| `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` | el cliente Web de producción (`361163525456-c03e8q4j…`); cadena vacía: sin botón de Google |
+| `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID` | el cliente iOS de producción (`361163525456-cn4cqdd3…`); el build añade su URL scheme a `ios/SebastIAnus/SebastIAnus/Info.plist` |
 
 Android por línea de comandos (el plugin de cámara exige JDK 21: `brew install openjdk@21`):
 
 ```bash
-cd android
+cd SebastIAnus
 JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home ./gradlew assembleDebug \
   -Porg.gradle.java.installations.paths=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
 ```
@@ -87,7 +87,8 @@ JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home ./gradl
 ## Login con Apple y Google
 
 - **Apple (sólo iOS).** El proyecto ya lleva el entitlement `com.apple.developer.applesignin` (`ios/SebastIAnus/SebastIAnus/App.entitlements`). En developer.apple.com activa «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`. El servidor acepta tokens cuya audiencia sea ese bundle ID. En Android no se ofrece: el plugin necesitaría un servidor de retorno y Google Play no lo exige.
-- **Google.** En Google Cloud Console crea tres clientes OAuth: *Web* (su ID es `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` y va en `google_web_client_id` y `google_audiences` del servidor), *iOS* con el bundle ID (`SEBASTIANUS_GOOGLE_IOS_CLIENT_ID`; añádelo también a `google_audiences`) y *Android* con el paquete `net.jreyes13.sebastianus` y la huella SHA-1 de cada clave de firma (la de depuración y la de «Play App Signing»). Después: `npm run build && npx cap sync`.
+- **Google.** En Google Cloud Console crea tres clientes OAuth: *Web* (su ID es `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` y va en `google_web_client_id` y `google_audiences` del servidor), *iOS* con el bundle ID (`SEBASTIANUS_GOOGLE_IOS_CLIENT_ID`; añádelo también a `google_audiences`) y *Android* con el paquete `net.jreyes13.sebastianus` y la huella SHA-1 de cada clave de firma (la de depuración y la de «Play App Signing»). Después: `npm run build && npx cap sync`. Ya están creados (ver `ESTADO.md`); sus ficheros descargados van en `SebastIAnus/google/`, que no se versiona. El APK sale en `SebastIAnus/app/build/outputs/apk/debug/app-debug.apk`.
+- Si Gradle falla con «Failed to exec spawn helper» tras actualizar Android Studio, para los daemons: `./gradlew --stop`.
 - Los proveedores que no usamos (Facebook y Twitter) están desactivados en `capacitor.config.json` para no incluir sus SDK.
 
 ## Antes de publicar en las tiendas

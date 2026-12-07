@@ -14,7 +14,7 @@
 | `wine3ai.jreyes13.net` (web + proxy anónimo `api/sebastianus.php`) | ✅ Desplegado y respondiendo con Gemini |
 | `sebastianus.jreyes13.net` (app web + API de cuentas + MySQL) | ✅ Desplegado; preguntas a la IA funcionando |
 | Login por email | ⚠️ Funciona, pero los correos pueden ir a spam (ver §5) |
-| Login con Google | ❌ Faltan los clientes OAuth |
+| Login con Google | ⚠️ Configurado (clientes Web, iOS y Android); el selector de cuentas de Google abre en iOS y Android, falta completar un login real |
 | Login con Apple | ⚠️ Código listo (sólo iOS); falta activarlo en el App ID y firmar |
 | Publicación en App Store / Google Play | ❌ Pendiente |
 
@@ -49,10 +49,11 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
 - **Estructura de la app (renombrada por el usuario el 7 de diciembre de 2026; no vuelvas a los nombres antiguos ni crees enlaces)**:
   - `sebastianus/` (antes `mobile/`);
   - iOS: `sebastianus/ios/SebastIAnus/SebastIAnus.xcodeproj`, con el target y esquema `SebastIAnus` y las fuentes en `ios/SebastIAnus/SebastIAnus/`;
-  - Android: el módulo `:SebastIAnus` en `sebastianus/android/SebastIAnus/` (APK `SebastIAnus-debug.apk`).
+  - Android: el proyecto de Gradle `sebastianus/SebastIAnus/` (`rootProject.name = 'SebastIAnus'`) con el módulo estándar `:app`
+    (APK `sebastianus/SebastIAnus/app/build/outputs/apk/debug/app-debug.apk`). Capacitor lo encuentra por `android.path` en `capacitor.config.json`.
 
-  Capacitor 9 tiene fijas en su código las rutas `ios/App/App`, `App.xcodeproj` y `android/app`. Para que `npx cap …` respete
-  estos nombres, `sebastianus/tools/patch-capacitor.mjs` las cambia en `node_modules/@capacitor/cli` (lo ejecuta el `postinstall`
+  Capacitor 9 tiene fijas en su código las rutas `ios/App/App` y `App.xcodeproj`. Para que `npx cap …` respete
+  los nombres de iOS, `sebastianus/tools/patch-capacitor.mjs` las cambia en `node_modules/@capacitor/cli` (lo ejecuta el `postinstall`
   de npm). Si al actualizar Capacitor el script falla, adáptalo; nunca renombres las carpetas.
 - **Identidad (decisión del usuario, 7 de diciembre de 2026)**: **SebastIAnus** es el nombre principal y la voz neutra.
   **SebastIAn** es la variante masculina y **SebastIAne**, la femenina: la «Tríada Canónica» de ROADMAP.md, Fase 5.
@@ -97,9 +98,9 @@ Todo está commiteado en la rama `mejoras/llm-gemini-lmstudio` (`6c6ff49` y `cad
    - Con cuenta (por email): revisa también la carpeta de spam. Después prueba Mi bodega, Historial, el progreso de estudio
      y, al final, Cuenta → Borrar cuenta.
 2. **Web de conocimiento**: abre `https://wine3ai.jreyes13.net/sebastianus.html`, y también las flashcards y el examen.
-3. **App nativa de Android**: `sebastianus/android/SebastIAnus/build/outputs/apk/debug/SebastIAnus-debug.apk` apunta a producción.
+3. **App nativa de Android**: `sebastianus/SebastIAnus/app/build/outputs/apk/debug/app-debug.apk` apunta a producción.
    Instálala por USB (`adb install -r …`) o copiando el APK al teléfono.
-4. **App nativa en el iPhone**: abre `sebastianus/ios/SebastIAnus/SebastIAnus.xcodeproj` en Xcode (target y esquema **SebastIAnus**), elige tu equipo en Signing y ejecútala en el teléfono. En Android Studio abre la carpeta `sebastianus/android` (proyecto **SebastIAnus**).
+4. **App nativa en el iPhone**: abre `sebastianus/ios/SebastIAnus/SebastIAnus.xcodeproj` en Xcode (target y esquema **SebastIAnus**), elige tu equipo en Signing y ejecútala en el teléfono. En Android Studio abre la carpeta `sebastianus/SebastIAnus` (proyecto **SebastIAnus**, módulo `app`).
    El botón de Apple necesita la cuenta de pago de Apple Developer y la capacidad «Sign in with Apple» activada en el App ID.
 
 Si algo falla, mira el `error_log` del dominio (§2).
@@ -115,10 +116,14 @@ Si algo falla, mira el `error_log` del dominio (§2).
     y crea en IONOS un TXT con nombre `default._domainkey` y valor `v=DKIM1; k=rsa; p=<ese valor>`.
   - El DNS inverso de `212.227.90.9` apunta a `vinoduero.eu`. Valora cambiarlo (en el panel de IONOS) o configurar el envío por un relay SMTP.
   - Opcional: un registro DMARC (`_dmarc`, `v=DMARC1; p=none; rua=mailto:…`).
-- [ ] **Google OAuth**: crear los clientes Web, iOS (`net.jreyes13.sebastianus`) y Android (con el SHA-1) en Google Cloud Console, en el mismo
-  proyecto que la clave de Gemini. Rellenar `google_audiences` y `google_web_client_id` en `sebastianus.config.php`.
-  Después: `export SEBASTIANUS_GOOGLE_WEB_CLIENT_ID=… SEBASTIANUS_GOOGLE_IOS_CLIENT_ID=…`, `cd sebastianus && npm run build && npx cap sync`
-  y `sebastianus/server/deploy.sh`.
+- [x] **Google OAuth**: clientes Web (`…c03e8q4j…`), iOS (`…cn4cqdd3…`) y Android (`…adjsu4eh…`) creados en el proyecto `361163525456`.
+  Los tres están en `google_audiences` del servidor; los IDs Web e iOS son los valores por defecto de `sebastianus/build.mjs`
+  (públicos; se pueden sobrescribir con `SEBASTIANUS_GOOGLE_WEB_CLIENT_ID` y `SEBASTIANUS_GOOGLE_IOS_CLIENT_ID`).
+  Los JSON descargados están en `sebastianus/SebastIAnus/google/`, que **no se versiona** (el del cliente Web lleva `client_secret`).
+  - [ ] Hacer un login real con una cuenta de Google en iOS y Android y comprobar que el servidor acepta el token.
+  - [ ] El cliente Android debe tener el paquete `net.jreyes13.sebastianus` y la SHA-1 de depuración
+    `A7:EE:DB:86:DE:1E:FF:9B:94:A8:0C:63:0F:CA:6A:15:5E:5C:48:3E`; al publicar, añade la de «Play App Signing».
+  - La versión web (`sebastianus.jreyes13.net`) no muestra el botón de Google: el plugin sólo funciona en nativo.
 - [ ] **Apple**: activar «Sign in with Apple» en el App ID `net.jreyes13.sebastianus`, configurar el equipo de firma, y preparar las fichas e iconos para las tiendas.
 - [ ] **Facturación de Gemini** antes del lanzamiento (§3).
 - [ ] **Correo de contacto** en `sebastianus/src/privacy.html`, y si se quiere, el país del servidor (no está verificado que sea la UE).
