@@ -3859,19 +3859,19 @@
     "badge_color": "amber",
     "title_es": "Brettanomyces: 4-Etilfenol y 4-Etilguayacol: Mecanismo y Relevancia Enológica",
     "title_en": "Brettanomyces: 4-Ethylphenol and 4-Ethylguaiacol: Mechanism and Enological Significance",
-    "summary_es": "La levadura Brettanomyces produce fenoles volátiles que definen defectos como 'sudor de caballo'. Su desarrollo depende críticamente del pH, SO2 libre y temperatura durante la crianza.",
-    "summary_en": "The yeast Brettanomyces produces volatile phenols defining defects like 'horse sweat'. Its development critically depends on pH, free SO2, and temperature during aging.",
-    "content_es": "Brettanomyces bruxellensis metaboliza precursores fenólicos (ácidos fenilacéticos) en 4-etilfenol y 4-etilguayacol mediante la enzima alcohol deshidrogenasa. El 4-etilfenol aporta notas de establo, mientras que el guayacol evoca cuero rancio o especias. La presencia de SO2 libre es crucial para inhibir el crecimiento bacteriano y proteger los precursores. Un pH bajo (<3.4) limita la actividad enzimática, y temperaturas elevadas (>15°C) aceleran la fermentación indeseada.",
-    "content_en": "Brettanomyces bruxellensis metabolizes phenolic precursors (phenylacetic acid) into 4-ethylphenol and 4-ethylguaiacol via alcohol dehydrogenase. 4-Ethylphenol contributes stable notes, while guaiacol evokes leathery or spicy aromas. Free SO2 presence is crucial to inhibit growth and protect precursors. A low pH (<3.4) limits enzymatic activity, and elevated temperatures (>15°C) accelerate undesired fermentation.",
+    "summary_es": "La levadura Brettanomyces bruxellensis transforma ácidos hidroxicinámicos en 4-etilfenol (establo, cuero) y 4-etilguayacol (clavo, ahumado). Su control requiere ajustar el SO2 molecular tras la FML, pH bajo y crianza fresca.",
+    "summary_en": "Brettanomyces bruxellensis converts hydroxycinnamic acids into 4-ethylphenol (barnyard, leather) and 4-ethylguaiacol (clove, smoke). Control relies on post-MLF molecular SO2, low pH, and cool cellar temperatures.",
+    "content_es": "Brettanomyces bruxellensis metaboliza ácidos hidroxicinámicos naturales del mosto (ácido p-cumárico y ácido ferúlico) en dos pasos enzimáticos: primero la cinamato descarboxilasa los convierte en 4-vinilfenol y 4-vinilguayacol, y después la vinilfenol reductasa los reduce a 4-etilfenol y 4-etilguayacol. El 4-etilfenol aporta notas animales de establo, cuero y sudor de caballo (umbral ~400–600 µg/L en tintos), mientras que el 4-etilguayacol evoca clavo especiado y humo (~50–100 µg/L). El SO2 libre/molecular es la barrera principal frente a su proliferación, pero debe ajustarse una vez finalizada la fermentación maloláctica (FML) para no inhibir a Oenococcus oeni. Un pH bajo (<3.4), higiene estricta en barricas usadas y temperaturas de bodega frescas (<15 °C) limitan su desarrollo.",
+    "content_en": "Brettanomyces bruxellensis metabolizes natural hydroxycinnamic acids (p-coumaric and ferulic acids) in two enzymatic steps: cinnamate decarboxylase yields 4-vinylphenol and 4-vinylguaiacol, which vinylphenol reductase reduces to 4-ethylphenol and 4-ethylguaiacol. 4-ethylphenol drives barnyard, saddle leather, and horse-sweat aromas, whereas 4-ethylguaiacol contributes spicy clove and smoke. Molecular SO2 is the primary antimicrobial defense, adjusted only after malolactic fermentation (MLF) completes so Oenococcus oeni is not inhibited. Low pH (<3.4), barrel sanitation, and cool cellar temperatures (<15 °C) restrict growth.",
     "key_takeaways_es": [
-      "El 4-etilguayacol es más persistente que el 4-etilfenol en la nariz.",
-      "El SO2 libre debe ser alto al inicio de la fermentación maloláctica.",
-      "La temperatura de crianza debe mantenerse baja para evitar proliferación."
+      "El 4-etilfenol (establo/cuero) y el 4-etilguayacol (clavo/humo) proceden de los ácidos p-cumárico y ferúlico.",
+      "El SO2 molecular debe ajustarse tras completar la FML (un SO2 alto al inicio inhibiría las bacterias lácticas).",
+      "pH bajo (<3.4), limpieza de barricas y temperatura fresca (<15 °C) frenan a Brettanomyces."
     ],
     "key_takeaways_en": [
-      "4-Ethylguaiacol is more persistent than 4-ethylphenol in the nose.",
-      "Free SO2 must be high at the start of malolactic fermentation.",
-      "Aging temperature must remain low to avoid proliferation."
+      "4-ethylphenol (barnyard/leather) and 4-ethylguaiacol (clove/smoke) derive from p-coumaric and ferulic acids.",
+      "Adjust molecular SO2 after MLF finishes; high SO2 at the start of MLF inhibits lactic acid bacteria.",
+      "Low pH (<3.4), strict barrel hygiene, and cool aging (<15 °C) prevent Brett spoilage."
     ],
     "related_grapes": [
       "Cabernet Sauvignon",
@@ -3885,7 +3885,11 @@
       "defecto brettanomyces fenoles",
       "enologia",
       "terruño"
-    ]
+    ],
+    "provenance": {
+      "status": "verificado",
+      "verified_by": "audit_tecnica_2026-12-16"
+    }
   },
   {
     "id": "defecto_reduccion_h2s_mercaptanos",
@@ -5768,19 +5772,19 @@
     "badge_color": "rose",
     "title_es": "Acidez Volátil y Acetato de Etilo en Sala: Mecanismo y Relevancia Enológica",
     "title_en": "Acidez Volátil y Acetato de Etilo en Sala: Mechanism and Enological Significance",
-    "summary_es": "La acidez volátil, principalmente ácido acético, y el acetato de etilo son defectos críticos derivados de la fermentación maloláctica incontrolada o contaminación bacteriana, diferenciándose claramente del ácido tartárico estable.",
-    "summary_en": "Volatile acidity, primarily acetic acid, and ethyl acetate are critical flaws derived from uncontrolled malolactic fermentation or bacterial contamination, clearly distinguished from stable tartaric acid.",
-    "content_es": "La formación de acidez volátil ocurre principalmente durante la fermentación maloláctica o por contaminación bacteriana posterior. Las bacterias *Acetobacter* oxidan el etanol residual en ácido acético, mientras que las levaduras pueden producir acetato de etilo como subproducto metabólico. El perfil olfativo se divide entre la nota agria del vinagre (ácido acético) y la nota dulce-disolvente (acetato de etilo).",
+    "summary_es": "La acidez volátil (principalmente ácido acético) y el acetato de etilo se originan por bacterias acéticas (Acetobacter) o metabolismo anómalo de levaduras, con umbrales sensoriales muy distintos a los ácidos fijos.",
+    "summary_en": "Volatile acidity (mainly acetic acid) and ethyl acetate stem from Acetobacter oxidation or stressed yeast metabolism, with distinct sensory thresholds compared to fixed acidity.",
+    "content_es": "Todo vino sano contiene una pequeña fracción natural de acidez volátil (0.3–0.5 g/L expresada en ácido acético). Cuando las bacterias Acetobacter oxidan etanol en presencia de oxígeno, el ácido acético supera el umbral de percepción sensorial (~0.7–1.2 g/L según estilo), aportando aroma punzante a vinagre y sensación ardiente en boca (límite legal UE: 1.08 g/L en blancos/rosados y 1.20 g/L en tintos). En paralelo, la esterificación con etanol genera acetato de etilo, que en dosis bajas suma complejidad pero por encima de ~150–200 mg/L huele a quitaesmalte o disolvente.",
     "content_en": "The formation of volatile acidity occurs primarily during malolactic fermentation or subsequent bacterial contamination. *Acetobacter* bacteria oxidize residual ethanol into acetic acid, while yeasts may produce ethyl acetate as a metabolic byproduct. The olfactory profile is divided between the sharp vinegar note (acetic acid) and the sweet-solvent note (ethyl acetate).",
     "key_takeaways_es": [
-      "Umbral de percepción >0.2 g/L indica defecto según CMS",
-      "Diferencia química: Ácido fijo vs. Volátil en análisis sensorial",
-      "Control: Higiene y temperatura son claves para prevenir"
+      "Umbral de percepción en vino: ~0.7–1.2 g/L para ácido acético (el sano suele tener 0.3–0.5 g/L) y >150 mg/L para acetato de etilo.",
+      "Diferencia sensorial: ácido acético = vinagre y ardor; acetato de etilo = disolvente / quitaesmalte.",
+      "Prevención: control estricto de oxígeno (depósitos llenos), SO2 molecular adecuado e higiene en bodega."
     ],
     "key_takeaways_en": [
-      "Perception threshold >0.2 g/L indicates flaw per CMS",
-      "Chemical difference: Fixed vs. Volatile Acid in sensory analysis",
-      "Control: Hygiene and temperature are key to prevention"
+      "Sensory threshold: ~0.7–1.2 g/L for acetic acid (healthy wine typically has 0.3–0.5 g/L) and >150 mg/L for ethyl acetate.",
+      "Sensory split: acetic acid smells of vinegar; ethyl acetate smells of nail-polish remover / solvent.",
+      "Prevention relies on oxygen exclusion (topped-up vessels), adequate molecular SO2, and cellar hygiene."
     ],
     "related_grapes": [
       "Riesling",
@@ -5794,7 +5798,11 @@
       "cms wine flaws volatile acidity",
       "enologia",
       "terruño"
-    ]
+    ],
+    "provenance": {
+      "status": "verificado",
+      "verified_by": "audit_tecnica_2026-12-16"
+    }
   },
   {
     "id": "cms_wine_flaws_brettanomyces",
@@ -15260,12 +15268,12 @@
     "title_en": "Tokaj Aszú and Tokaji Eszencia: The Metric of Puttonyos and Botrytis: Mechanism and Enological Significance",
     "summary_es": "Análisis técnico del impacto de Botrytis cinerea en Furmint y Hárslevelű, definiendo la métrica histórica de los Puttonyos y los niveles de azúcar residual superiores a 450 g/L en Eszencia.",
     "summary_en": "Technical analysis of Botrytis cinerea impact on Furmint and Hárslevelű, defining the historical Puttonyos metric and residual sugar levels exceeding 450 g/L in Eszencia.",
-    "content_es": "El Tokaj representa el paradigma de la enología dulce oxidativa. La uva aszú (Furmint y Hárslevelű) se deshidrata por Botrytis cinerea en la confluencia del Bodrog y Tisza, concentrando azúcares y ácidos málicos. El sistema Puttonyos cuantifica la proporción de uvas aszú añadidas a mosto seco (3-6 puttonyos), determinando el grado de dulzor y acidez residual. La Tokaji Eszencia es un subproducto exclusivo, obtenido del jugo libre de prensado de uvas botritizadas, alcanzando >450 g/L de azúcar residual, lo que exige una crianza prolongada en barrica para estabilizar la estructura.",
+    "content_es": "Tokaj representa el paradigma de la enología dulce botritizada. Las uvas aszú (principalmente Furmint y Hárslevelű) se deshidratan por Botrytis cinerea en la confluencia de los ríos Bodrog y Tisza, concentrando azúcares, extracto y glicerol. Históricamente el sistema Puttonyos medía cuántas espuertas de pasta aszú se añadían a un barril Gönci de 136 L (3 a 6 puttonyos). Desde la reforma normativa de 2013 se abolieron las categorías de 3 y 4 puttonyos: hoy todo Tokaji Aszú exige un mínimo de 120 g/L de azúcar residual (equivalente a 5 Puttonyos; 6 Puttonyos equivale a >=150 g/L, mención opcional). Por encima está la Tokaji Eszencia, obtenida únicamente del mosto flor por auto-prensado gravitacional de las bayas aszú, con >=450 g/L de azúcar residual y una fermentación lentísima que suele quedar entre 1,5% y 5% alc.",
     "content_en": "Tokaj represents the paradigm of oxidative sweet winemaking. Aszú grapes (Furmint and Hárslevelű) dehydrate via Botrytis cinerea at the confluence of the Bodrog and Tisza, concentrating sugars and malic acids. The Puttonyos system quantifies the proportion of aszú grapes added to dry must (3-6 puttonyos), determining sweetness and residual acidity levels. Tokaji Eszencia is an exclusive byproduct obtained from free-run juice of botrytized grapes, reaching >450 g/L residual sugar, requiring prolonged barrel aging to stabilize the structure.",
     "key_takeaways_es": [
-      "Los Puttonyos definen la proporción de uva aszú en el mosto base, estableciendo el perfil de dulzor.",
-      "La Eszencia es jugo libre con >450 g/L azúcar residual, sin prensado mecánico.",
-      "El terroir del Bodrog y Tisza permite la deshidratación óptima por Botrytis cinerea."
+      "Desde 2013 no existen 3 ni 4 Puttonyos: todo Tokaji Aszú exige >=120 g/L de azúcar residual (5–6 Puttonyos).",
+      "La Tokaji Eszencia procede solo del jugo libre sin prensado mecánico y supera los 450 g/L de azúcar residual.",
+      "La niebla matinal de los ríos Bodrog y Tisza y las tardes secas favorecen la podredumbre noble en Furmint."
     ],
     "key_takeaways_en": [
       "Puttonyos defines the proportion of aszú grapes in the base must, establishing sweetness profile.",
@@ -15284,7 +15292,11 @@
       "regiones hungria tokaj aszu eszencia",
       "enologia",
       "terruño"
-    ]
+    ],
+    "provenance": {
+      "status": "verificado",
+      "verified_by": "audit_tecnica_2026-12-16"
+    }
   },
   {
     "id": "ava_usa_willamette_valley_sub_avas_jory",
