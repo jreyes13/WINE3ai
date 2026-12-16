@@ -457,10 +457,9 @@ Responde SOLO un JSON array: [{{"group":1,"period":1,"id":"...","name":"...","co
     )
     js_content = header + json.dumps(output_obj, indent=2, ensure_ascii=False) + ";\n"
 
-    for dest in ["data/periodic_table_grapes.js", "web/data/periodic_table_grapes.js"]:
-        with open(os.path.join(ROOT, dest), "w", encoding="utf-8") as f:
-            f.write(js_content)
-    print(f"Successfully wrote 156 elements to data/periodic_table_grapes.js and web/data/periodic_table_grapes.js!")
+    with open(os.path.join(ROOT, "data/periodic_table_grapes.js"), "w", encoding="utf-8") as f:
+        f.write(js_content)
+    print("Successfully wrote 156 elements to data/periodic_table_grapes.js!")
 
 if __name__ == "__main__":
     main()

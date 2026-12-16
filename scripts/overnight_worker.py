@@ -34,7 +34,9 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)
 sys.path.append(PROJECT_ROOT)
 
-from scripts.lm_studio import query_lm, get_active_model, DEFAULT_TIMEOUT, LM_STUDIO_BASE_URL
+from scripts.lm_studio import query_lm  # noqa: F401 (compatibilidad)
+from scripts.llm import generate_json, provenance
+from scripts.schemas import WINEPEDIA_ARTICLE, STUDY_CARD, GRAPE_PROFILE
 
 LOG_FILE = os.path.join(PROJECT_ROOT, "logs", "overnight_generation.log")
 GENERATED_DIR = os.path.join(PROJECT_ROOT, "data", "generated")
@@ -1355,13 +1357,11 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con esta estructura:
 }}
 Responde SOLO con el código JSON."""
 
-    raw, usage = query_lm(
-        prompt, 
-        system_prompt="Eres un Master Sommelier y enólogo doctorado. Mantén tu razonamiento interno breve y conciso (máximo 250 palabras). Responde única y exclusivamente con el JSON solicitado.",
-        max_tokens=5000,
-        return_usage=True
-    )
-    return extract_json(raw), usage
+    data, res = generate_json(prompt, schema=WINEPEDIA_ARTICLE, system="Eres un Master Sommelier y enólogo doctorado. Mantén tu razonamiento interno breve y conciso (máximo 250 palabras). Responde única y exclusivamente con el JSON solicitado.",
+                              task="generate", max_tokens=5000)
+    if data is not None:
+        data["provenance"] = provenance(res, verified=False)
+    return data, (res.usage if res else {})
 
 def generate_study_card(item, card_index):
     prompt = f"""Genera una ficha de estudio y cata deductiva de alta precisión para el canon {item['standard']}.
@@ -1378,18 +1378,15 @@ Devuelve EXCLUSIVAMENTE un objeto JSON bilingüe válido con esta estructura:
   "answer_es": "Deducción técnica completa y argumentada estructurada con puntos clave en español.",
   "answer_en": "Thorough technical deduction structured with key bullet points in English.",
   "solution_es": "Consejo práctico de sumiller en sala o clave mnemotécnica en español.",
-  "solution_en": "Practical floor sommelier advice or mnemonic exam key in English.",
-  "citation": "Canon oficial {item['standard']} & The Oxford Companion to Wine"
+  "solution_en": "Practical floor sommelier advice or mnemonic exam key in English."
 }}
 Responde SOLO con el JSON."""
 
-    raw, usage = query_lm(
-        prompt, 
-        system_prompt="Eres examinador oficial de Master Sommelier y WSET Diploma. Razonamiento interno breve y conciso (máximo 250 palabras). Responde exclusivamente con el JSON.",
-        max_tokens=5000,
-        return_usage=True
-    )
-    return extract_json(raw), usage
+    data, res = generate_json(prompt, schema=STUDY_CARD, system="Eres examinador oficial de Master Sommelier y WSET Diploma. Razonamiento interno breve y conciso (máximo 250 palabras). Responde exclusivamente con el JSON.",
+                              task="generate", max_tokens=5000)
+    if data is not None:
+        data["provenance"] = provenance(res, verified=False)
+    return data, (res.usage if res else {})
 
 def generate_grape_profile(grape_name):
     prompt = f"""Genera la ficha organoléptica y ampelográfica exhaustiva para la variedad de uva '{grape_name}'.
@@ -1412,13 +1409,11 @@ Devuelve EXCLUSIVAMENTE un objeto JSON válido con esta estructura:
 }}
 Responde SOLO con el JSON."""
 
-    raw, usage = query_lm(
-        prompt, 
-        system_prompt="Eres un ampelógrafo y Master of Wine. Razonamiento interno breve y conciso (máximo 200 palabras). Responde exclusivamente con el JSON.",
-        max_tokens=5000,
-        return_usage=True
-    )
-    return extract_json(raw), usage
+    data, res = generate_json(prompt, schema=GRAPE_PROFILE, system="Eres un ampelógrafo y Master of Wine. Razonamiento interno breve y conciso (máximo 200 palabras). Responde exclusivamente con el JSON.",
+                              task="generate", max_tokens=5000)
+    if data is not None:
+        data["provenance"] = provenance(res, verified=False)
+    return data, (res.usage if res else {})
 
 def print_card_banner(idx, total_in_catalog, title, category, elapsed, usage, success=True):
     pt = usage.get("prompt_tokens", 0)
@@ -1518,13 +1513,13 @@ def main():
     else:
         duration_planned = end_dt - start_dt
         print(f"🛑 FINALIZACIÓN PROGRAMADA : {end_dt.strftime('%Y-%m-%d %H:%M:%S')} (Duración: {duration_planned})", flush=True)
-    active_model = get_active_model()
+    from scripts.llm import lmstudio_base, lmstudio_active_model, load_config
+    lm_cfg = load_config()["providers"]["lmstudio"]
     if platform.system() == "Darwin" and platform.machine() == "arm64":
         accel_label = "Apple Metal GPU (Inferencia Local en Mac)"
     else:
-        accel_label = f"LM Studio Local ({platform.system()} · modo rápido sin thinking · timeout {DEFAULT_TIMEOUT}s)"
-
-    print(f"💻 MOTOR LOCAL             : LM Studio ({LM_STUDIO_BASE_URL}) · {active_model}", flush=True)
+        accel_label = f"LM Studio Local ({platform.system()} · modo rápido sin thinking)"
+    print(f"💻 MOTOR LOCAL             : LM Studio ({lmstudio_base(lm_cfg)}) · {lmstudio_active_model()}", flush=True)
     print(f"⚡ ACELERACIÓN              : {accel_label}", flush=True)
     print(f"💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)", flush=True)
     print(f"📋 CATÁLOGO DISPONIBLE     : {total_catalog} fichas en cola:", flush=True)

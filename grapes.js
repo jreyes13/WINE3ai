@@ -974,7 +974,7 @@ async function ensureFullRegionsLoaded() {
         data = window.SPAIN_WINE_DATA;
       } else {
         try {
-          const resp = await fetch('data/wine_regions.geojson');
+          const resp = await fetch('data/wine_regions.min.geojson');
           if (resp.ok) {
             data = await resp.json();
           }
@@ -984,7 +984,7 @@ async function ensureFullRegionsLoaded() {
         if (!data) {
           await new Promise((resolve) => {
             const script = document.createElement('script');
-            script.src = 'data/wine_regions.js';
+            script.src = 'data/wine_regions.min.js';
             script.onload = resolve;
             script.onerror = resolve;
             document.head.appendChild(script);

@@ -1,0 +1,8 @@
+node_modules/
+www/
+ios/SebastIAnus/SebastIAnus/public/
+SebastIAnus/app/src/main/assets/public/
+
+# Credenciales OAuth descargadas de Google Cloud (el JSON web lleva client_secret): nunca al repo
+SebastIAnus/google/
+client_secret*.json

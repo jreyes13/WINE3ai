@@ -1,0 +1,13 @@
+SebastIAnus/build
+SebastIAnus/Pods
+SebastIAnus/output
+SebastIAnus/SebastIAnus/public
+DerivedData
+xcuserdata
+
+# Cordova plugins for Capacitor
+capacitor-cordova-ios-plugins
+
+# Generated Config files
+SebastIAnus/SebastIAnus/capacitor.config.json
+SebastIAnus/SebastIAnus/config.xml

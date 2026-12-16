@@ -1,0 +1,12 @@
+# SebastIAnus API: sólo index.php es accesible; lib/ nunca se sirve.
+Options -Indexes
+<FilesMatch "\.(php|sql|json|md)$">
+  Require all denied
+</FilesMatch>
+<Files "index.php">
+  Require all granted
+</Files>
+RedirectMatch 404 ^/api/lib/
+# Pasa la cabecera Authorization a PHP (Apache + PHP-FPM la descarta por defecto)
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+DirectoryIndex index.php

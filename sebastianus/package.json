@@ -1,0 +1,38 @@
+{
+  "name": "sebastianus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SebastIAnus — app móvil de WINE³ai (iOS y Android, Capacitor)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "sync": "node build.mjs && npx cap sync",
+    "ios": "node build.mjs && npx cap sync ios && npx cap open ios",
+    "android": "node build.mjs && npx cap sync android && npx cap open android",
+    "postinstall": "node tools/patch-capacitor.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/camera": "^9.0.0",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.1.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2",
+    "@capgo/capacitor-social-login": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.0",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "leaflet": "^1.9.4",
+    "maplibre-gl": "^4.7.1",
+    "maplibre-gl-3": "npm:maplibre-gl@^3.6.2",
+    "tailwindcss": "^3.4.19"
+  }
+}

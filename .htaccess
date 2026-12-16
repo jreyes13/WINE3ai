@@ -6,3 +6,10 @@
         Header set Expires 0
     </FilesMatch>
 </IfModule>
+
+# SebastIAnus es la página (voz neutra). Los enlaces de las otras voces abren la misma página con esa voz elegida
+# (libs/persona.js lee ?voz=): SebastIAn (masculina) y SebastIAne (femenina).
+<IfModule mod_alias.c>
+    Redirect 302 /sebastian.html /sebastianus.html?voz=sebastian
+    Redirect 302 /sebastiane.html /sebastianus.html?voz=sebastiane
+</IfModule>

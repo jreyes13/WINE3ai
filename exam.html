@@ -84,6 +84,7 @@
   </footer>
 
   <script src="data/exam_questions.js"></script>
+  <script src="libs/progress.js"></script>
   <script>
     const BANK = Array.isArray(window.EXAM_QUESTIONS) ? window.EXAM_QUESTIONS : [];
     let lang = 'es';
@@ -157,6 +158,7 @@
       const q = quiz[idx];
       const correct = q.correct_index;
       if (chosen === correct) score++;
+      if (window.WINE3AI_PROGRESS) { WINE3AI_PROGRESS.examAnswer(q.id, chosen === correct); }
 
       document.querySelectorAll('#q-options button').forEach(btn => {
         const i = parseInt(btn.dataset.opt, 10);

@@ -5,18 +5,18 @@ WINE³ai — Aplicador de Regiones Subsanadas (677 regiones)
 =========================================================
 Vuelca los datos técnicos subsanados por LM Studio desde
 reports/corrected_regions.json hacia data/wine_regions.geojson,
-data/wine_regions.js y web/data/wine_regions.js sin sobrescribir
+data/wine_regions.min.js (vía build_web_regions.py) sin sobrescribir
 listas municipales oficiales ya completas.
 """
 
 import json
+import subprocess
+import sys
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORR_FILE = os.path.join(ROOT, "reports", "corrected_regions.json")
 GEOJSON_FILE = os.path.join(ROOT, "data", "wine_regions.geojson")
-JS_FILE = os.path.join(ROOT, "data", "wine_regions.js")
-WEB_JS_FILE = os.path.join(ROOT, "web", "data", "wine_regions.js")
 
 
 def _join_grapes(grapes_obj, keys):
@@ -116,12 +116,8 @@ def main():
     with open(GEOJSON_FILE, "w", encoding="utf-8") as f:
         json.dump(gj, f, ensure_ascii=False)
 
-    js_txt = "window.WINE_REGIONS_GEOJSON = " + json.dumps(gj, ensure_ascii=False) + ";\n"
-    with open(JS_FILE, "w", encoding="utf-8") as f:
-        f.write(js_txt)
-    if os.path.exists(os.path.dirname(WEB_JS_FILE)):
-        with open(WEB_JS_FILE, "w", encoding="utf-8") as f:
-            f.write(js_txt)
+    # Capa ligera para la web (wine_regions.min.js / .min.geojson)
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "build_web_regions.py")], check=False)
 
     print(
         f"✓ {enriched} regiones enriquecidas en wine_regions.geojson / .js "

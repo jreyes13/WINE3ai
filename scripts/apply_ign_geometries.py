@@ -12,6 +12,8 @@ y data/wine_regions.js usando los municipios oficiales de reports/corrected_regi
 import os
 import re
 import json
+import subprocess
+import sys
 import struct
 import unicodedata
 
@@ -25,8 +27,6 @@ SHP_PATH = IGN_BASE + ".shp"
 DBF_PATH = IGN_BASE + ".dbf"
 CORR_FILE = os.path.join(ROOT, "reports", "corrected_regions.json")
 GEOJSON_FILE = os.path.join(ROOT, "data", "wine_regions.geojson")
-JS_FILE = os.path.join(ROOT, "data", "wine_regions.js")
-WEB_JS_FILE = os.path.join(ROOT, "web", "data", "wine_regions.js")
 
 
 def norm_name(s):
@@ -176,12 +176,8 @@ def main():
     if updated > 0:
         with open(GEOJSON_FILE, "w", encoding="utf-8") as f:
             json.dump(gj, f, ensure_ascii=False)
-        js_txt = "window.WINE_REGIONS_GEOJSON = " + json.dumps(gj, ensure_ascii=False) + ";\n"
-        with open(JS_FILE, "w", encoding="utf-8") as f:
-            f.write(js_txt)
-        if os.path.exists(os.path.dirname(WEB_JS_FILE)):
-            with open(WEB_JS_FILE, "w", encoding="utf-8") as f:
-                f.write(js_txt)
+        # Capa ligera para la web (wine_regions.min.js / .min.geojson)
+        subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "build_web_regions.py")], check=False)
         print(f"\nCompletado: {updated} regiones españolas actualizadas con límites reales del IGN ({matched_munis_total} municipios).")
     else:
         print("\nNinguna región española con geometría tosca requirió actualización.")

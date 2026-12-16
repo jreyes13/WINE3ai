@@ -56,15 +56,31 @@ REPORTS_DIR = os.path.join(ROOT_DIR, "reports")
 LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234")
 LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
 
-# Independent ST3LLA Paths & Sequential Queue Log
-ST3LLA_DIR = "/Users/jreyes13/GitHub/st3lla"
-ST3LLA_PYTHON = os.path.join(ST3LLA_DIR, ".venv", "bin", "python")
+# ST3LLA (proyecto independiente) — integración OPCIONAL.
+# Se activa con la variable ST3LLA_DIR o, por compatibilidad, si existe la ruta histórica.
+_ST3LLA_LEGACY = os.path.expanduser("~/GitHub/st3lla")
+ST3LLA_DIR = os.environ.get("ST3LLA_DIR") or (_ST3LLA_LEGACY if os.path.isdir(_ST3LLA_LEGACY) else "")
+ST3LLA_ENABLED = bool(ST3LLA_DIR) and os.path.isdir(ST3LLA_DIR)
+ST3LLA_PYTHON = os.path.join(ST3LLA_DIR, ".venv", "bin", "python") if ST3LLA_ENABLED else sys.executable
 if not os.path.exists(ST3LLA_PYTHON):
     ST3LLA_PYTHON = sys.executable
-ST3LLA_MASTER_JSON = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "st3lla_master_data.json")
-ST3LLA_REPORTS_DIR = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "reports")
-os.makedirs(os.path.join(ST3LLA_DIR, "logs"), exist_ok=True)
-LOG_FILE_SEQ_QUEUE = os.path.join(ST3LLA_DIR, "logs", "sequential_queue.log")
+ST3LLA_MASTER_JSON = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "st3lla_master_data.json") if ST3LLA_ENABLED else ""
+ST3LLA_REPORTS_DIR = os.path.join(ST3LLA_DIR, "data", "st3lla_sr", "reports") if ST3LLA_ENABLED else ""
+if ST3LLA_ENABLED:
+    os.makedirs(os.path.join(ST3LLA_DIR, "logs"), exist_ok=True)
+    LOG_FILE_SEQ_QUEUE = os.path.join(ST3LLA_DIR, "logs", "sequential_queue.log")
+else:
+    LOG_FILE_SEQ_QUEUE = os.path.join(ROOT_DIR, "logs", "sequential_queue.log")
+
+# Despliegue (rsync + ssh). Configurable por entorno; ver .env.example
+DEPLOY_USER = os.environ.get("WINE3AI_DEPLOY_USER", "root")
+DEPLOY_HOST = os.environ.get("WINE3AI_DEPLOY_HOST", "jreyes13.net")
+DEPLOY_PATH = os.environ.get("WINE3AI_DEPLOY_PATH", "/var/www/vhosts/jreyes13.net/wine3ai/")
+DEPLOY_KEY = os.path.expanduser(os.environ.get("WINE3AI_DEPLOY_KEY", "~/.ssh/id_ionos_vps"))
+DEPLOY_OWNER = os.environ.get("WINE3AI_DEPLOY_OWNER", "jreyes169:psaserv")
+# accept-new: confía en el host la primera vez y RECHAZA si su clave cambia después
+# (protege frente a suplantación, a diferencia de StrictHostKeyChecking=no).
+SSH_OPTS = ["-i", DEPLOY_KEY, "-o", "StrictHostKeyChecking=accept-new", "-o", "BatchMode=yes"]
 
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <defs>
@@ -253,6 +269,28 @@ SEQUENTIAL_TASK_CATALOG = [
         "default_checked": True,
     },
     {
+        "id": "gemini_verify",
+        "project": "WINE³ai",
+        "badge": "Gemini",
+        "icon": "🔎",
+        "title": "Verificación cruzada · Gemini + Google Search (2 h)",
+        "desc": "Contrasta con fuentes reales las fichas generadas por LM Studio, añade procedencia y envía las discrepancias a reports/verification_queue.json. Requiere GEMINI_API_KEY.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/verify_with_gemini.py", "--collection", "all", "--hours", "2"],
+        "default_checked": bool(os.environ.get("GEMINI_API_KEY")),
+    },
+    {
+        "id": "build_web_regions",
+        "project": "WINE³ai",
+        "badge": "GIS",
+        "icon": "🗺️",
+        "title": "Capa ligera del mapa · Simplificar wine_regions para la web",
+        "desc": "Regenera data/wine_regions.min.js / .min.geojson desde la geometría maestra.",
+        "cwd": ROOT_DIR,
+        "cmd": [sys.executable, "scripts/build_web_regions.py"],
+        "default_checked": False,
+    },
+    {
         "id": "wine_compile_dawn",
         "project": "WINE³ai",
         "badge": "Auto-Compilación",
@@ -286,6 +324,9 @@ SEQUENTIAL_TASK_CATALOG = [
         "default_checked": False,
     },
 ]
+
+if not ST3LLA_ENABLED:
+    SEQUENTIAL_TASK_CATALOG = [t for t in SEQUENTIAL_TASK_CATALOG if t.get("project") != "ST3LLA"]
 
 TASK_BY_ID = {t["id"]: t for t in SEQUENTIAL_TASK_CATALOG}
 
@@ -781,7 +822,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
             })
         elif url.path == "/api/st3lla_stage_reports":
             out_md = []
-            for fn in sorted(glob.glob(os.path.join(ST3LLA_REPORTS_DIR, "stage*.md"))):
+            for fn in (sorted(glob.glob(os.path.join(ST3LLA_REPORTS_DIR, "stage*.md"))) if ST3LLA_ENABLED else []):
                 try:
                     with open(fn, "r", encoding="utf-8") as f:
                         out_md.append(f"<!-- {os.path.basename(fn)} -->\n" + f.read().strip())
@@ -1135,6 +1176,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
             self._send_json({"ok": ok, "result": result})
 
         elif url.path == "/api/stella/custom_coords":
+            if not ST3LLA_ENABLED:
+                self._send_json({"ok": False, "msg": "Integración ST3LLA desactivada (define ST3LLA_DIR)."})
+                return
             name = data.get("name", "Exploracion_ST3LLA")
             lat = float(data.get("lat", 40.4718))
             lon = float(data.get("lon", -3.6200))
@@ -1193,8 +1237,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     return
                 results.append("✓ Pre-flight: Sintaxis JS, JSON y Python verificada (0 errores).")
 
-                # 1. Compile generated data
-                subprocess.run(
+                # 1. Compile generated data (si falla, NO se commitea ni se despliega)
+                comp_res = subprocess.run(
                     [sys.executable, "scripts/compile_generated_data.py"],
                     cwd=ROOT_DIR,
                     capture_output=True,
@@ -1203,6 +1247,13 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     errors="replace",
                     env=sub_env,
                 )
+                if comp_res.returncode != 0:
+                    self._send_json({
+                        "ok": False,
+                        "msg": "🚨 DESPLIEGUE BLOQUEADO: la compilación de datos falló.",
+                        "details": (comp_res.stdout or "") + (comp_res.stderr or ""),
+                    })
+                    return
                 results.append("✓ Compilación local completada.")
 
                 # 2. Git commit
@@ -1210,8 +1261,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 git_bin = find_git_executable()
                 subprocess.run([
                     git_bin, "add",
-                    "data/", "web/", "reports/", "scripts/",
-                    "winepedia.html", "flashcards.html", "sebastian.html",
+                    "data/", "reports/", "scripts/", "config/", "api/",
+                    "winepedia.html", "flashcards.html", "sebastianus.html",
                     "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html", "app.js", "style.css",
                     "index.html", "index_es.html", "grapes.html", "grapes.js", "grapes.css",
                     "OVERNIGHT_REPORT.md", "ROADMAP_TASKS.md"
@@ -1230,20 +1281,25 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 else:
                     results.append("ℹ Git: Sin cambios pendientes para commitear.")
 
-                # 3. Rsync to IONOS VPS (cuando rsync y la clave SSH estén disponibles)
+                # 3. Rsync al VPS (cuando rsync y la clave SSH estén disponibles)
                 rsync_bin = shutil.which("rsync")
                 ssh_bin = shutil.which("ssh")
-                ssh_key = os.path.expanduser("~/.ssh/id_ionos_vps")
-                if rsync_bin and ssh_bin and os.path.exists(ssh_key):
+                remote = f"{DEPLOY_USER}@{DEPLOY_HOST}"
+                if rsync_bin and ssh_bin and os.path.exists(DEPLOY_KEY):
+                    deploy_items = [
+                        "winepedia.html", "flashcards.html", "sebastianus.html", "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html",
+                        "app.js", "style.css", "index.html", "index_es.html", "sw.js", "manifest.json", ".htaccess",
+                        "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
+                        "assets", "libs", "data", "reports", "api",
+                    ]
+                    deploy_items = [p for p in deploy_items if os.path.exists(os.path.join(ROOT_DIR, p))]
                     rsync_args = [
                         rsync_bin, "-avz",
-                        "-e", f"ssh -i {ssh_key} -o StrictHostKeyChecking=no",
-                        "winepedia.html", "flashcards.html", "sebastian.html", "map.html", "roadmap.html", "radar.html", "iconic.html", "exam.html",
-                        "app.js", "style.css", "index.html", "index_es.html",
-                        "grapes.html", "grapes.js", "grapes.css", "OVERNIGHT_REPORT.md",
-                        "web", "data", "reports",
-                        "root@jreyes13.net:/var/www/vhosts/jreyes13.net/wine3ai/",
-                    ]
+                        # Nunca publicar checkpoints, maestros pesados ni secretos
+                        "--exclude", "data/generated/", "--exclude", "data/raw/",
+                        "--exclude", "data/wine_regions.geojson", "--exclude", "*.log", "--exclude", ".env",
+                        "-e", "ssh " + " ".join(SSH_OPTS),
+                    ] + deploy_items + [f"{remote}:{DEPLOY_PATH}"]
                     deploy_res = subprocess.run(
                         rsync_args,
                         cwd=ROOT_DIR,
@@ -1255,22 +1311,23 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     )
                     deploy_details = deploy_res.stdout or deploy_res.stderr
                     if deploy_res.returncode == 0:
-                        results.append("✓ Sincronización con servidor IONOS (VPS) completada.")
+                        results.append(f"✓ Sincronización con {DEPLOY_HOST} completada (usuario {DEPLOY_USER}).")
                     else:
-                        results.append("⚠️ Rsync IONOS terminó con advertencias.")
+                        results.append("⚠️ Rsync terminó con errores (revisa detalles).")
 
-                    # 4. Set remote permissions
-                    perm_args = [
-                        ssh_bin, "-i", ssh_key, "-o", "StrictHostKeyChecking=no",
-                        "root@jreyes13.net",
-                        "find /var/www/vhosts/jreyes13.net/wine3ai -type f -exec chmod 644 {} + && "
-                        "find /var/www/vhosts/jreyes13.net/wine3ai -type d -exec chmod 755 {} + && "
-                        "chown -R jreyes169:psaserv /var/www/vhosts/jreyes13.net/wine3ai/",
-                    ]
-                    subprocess.run(perm_args, capture_output=True, text=True, encoding="utf-8", errors="replace", env=sub_env)
+                    # 4. Permisos remotos (chown sólo si se despliega como root)
+                    remote_cmd = (
+                        f"find {DEPLOY_PATH} -type f -exec chmod 644 {{}} + && "
+                        f"find {DEPLOY_PATH} -type d -exec chmod 755 {{}} +"
+                    )
+                    if DEPLOY_USER == "root" and DEPLOY_OWNER:
+                        remote_cmd += f" && chown -R {DEPLOY_OWNER} {DEPLOY_PATH}"
+                        results.append("⚠️ Desplegando como root: crea un usuario de despliegue y define WINE3AI_DEPLOY_USER.")
+                    subprocess.run([ssh_bin] + SSH_OPTS + [remote, remote_cmd],
+                                   capture_output=True, text=True, encoding="utf-8", errors="replace", env=sub_env)
                     results.append("✓ Permisos web (644/755) aplicados.")
                 else:
-                    results.append("ℹ Despliegue IONOS omitido en este equipo (requiere rsync y clave ~/.ssh/id_ionos_vps).")
+                    results.append(f"ℹ Despliegue omitido en este equipo (requiere rsync y la clave {DEPLOY_KEY}).")
 
                 self._send_json({
                     "ok": True,
