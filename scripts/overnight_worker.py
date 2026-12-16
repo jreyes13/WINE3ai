@@ -34,7 +34,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)
 sys.path.append(PROJECT_ROOT)
 
-from scripts.lm_studio import query_lm, get_active_model, DEFAULT_TIMEOUT
+from scripts.lm_studio import query_lm, get_active_model, DEFAULT_TIMEOUT, LM_STUDIO_BASE_URL
 
 LOG_FILE = os.path.join(PROJECT_ROOT, "logs", "overnight_generation.log")
 GENERATED_DIR = os.path.join(PROJECT_ROOT, "data", "generated")
@@ -1524,7 +1524,7 @@ def main():
     else:
         accel_label = f"LM Studio Local ({platform.system()} · modo rápido sin thinking · timeout {DEFAULT_TIMEOUT}s)"
 
-    print(f"💻 MOTOR LOCAL             : LM Studio (http://127.0.0.1:1234/v1) · {active_model}", flush=True)
+    print(f"💻 MOTOR LOCAL             : LM Studio ({LM_STUDIO_BASE_URL}) · {active_model}", flush=True)
     print(f"⚡ ACELERACIÓN              : {accel_label}", flush=True)
     print(f"💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)", flush=True)
     print(f"📋 CATÁLOGO DISPONIBLE     : {total_catalog} fichas en cola:", flush=True)

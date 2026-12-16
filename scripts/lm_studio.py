@@ -18,14 +18,16 @@ for _stream in (sys.stdout, sys.stderr):
         except Exception:
             pass
 
-LM_STUDIO_BASE_URL = os.environ.get("LM_STUDIO_BASE_URL", "http://127.0.0.1:1234/v1").rstrip("/")
+LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234").strip()
+LM_STUDIO_BASE_URL = os.environ.get("LM_STUDIO_BASE_URL", f"http://{LM_STUDIO_HOST}/v1").rstrip("/")
 LM_STUDIO_URL = f"{LM_STUDIO_BASE_URL}/chat/completions"
-DEFAULT_MODEL = os.environ.get("LM_STUDIO_MODEL", "qwen/qwen3.5-9b")
+DEFAULT_MODEL = os.environ.get("LM_STUDIO_MODEL", "").strip()
 DEFAULT_TIMEOUT = int(os.environ.get("LM_STUDIO_TIMEOUT", "900"))
+PREFERRED_MODELS = ("google/gemma-4-e4b", "gemma-4", "gemma")
 
-def get_active_model(fallback=DEFAULT_MODEL):
+def get_active_model(fallback="google/gemma-4-e4b"):
     """Detect the currently loaded chat LLM in LM Studio (skipping embedding models)."""
-    env_model = os.environ.get("LM_STUDIO_MODEL", "").strip()
+    env_model = os.environ.get("LM_STUDIO_MODEL", "").strip() or DEFAULT_MODEL
     if env_model:
         return env_model
     try:
@@ -38,6 +40,10 @@ def get_active_model(fallback=DEFAULT_MODEL):
             models = [m.get("id", "") for m in data.get("data", []) if m.get("id")]
             chat_models = [m for m in models if "embed" not in m.lower()]
             if chat_models:
+                for preferred in PREFERRED_MODELS:
+                    for mid in chat_models:
+                        if preferred in mid.lower():
+                            return mid
                 return chat_models[0]
             if models:
                 return models[0]

@@ -43,7 +43,8 @@ STATE_FILE = os.path.join(REPORTS_DIR, "audit_state.json")
 FINDINGS_FILE = os.path.join(REPORTS_DIR, "audit_findings.json")
 MARKDOWN_REPORT_FILE = os.path.join(REPORTS_DIR, "AUDIT_WINE_REGIONS_LMSTUDIO.md")
 
-LM_STUDIO_URL = "http://127.0.0.1:1234/v1"
+LM_STUDIO_HOST = os.environ.get("LM_STUDIO_HOST", "127.0.0.1:1234").strip()
+LM_STUDIO_URL = f"http://{LM_STUDIO_HOST}/v1"
 
 COUNTRY_ALIASES = {
     "spain": ["españa", "spain", "es"],
