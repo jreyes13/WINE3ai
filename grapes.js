@@ -1469,12 +1469,32 @@ function setupEventListeners() {
     });
   }
 
-  // View Mode Tabs (Periodic Table vs Catalog)
+  // View Mode Tabs (4 Modes, Rule of Three: active hides, other 3 visible)
   document.getElementById('tab-btn-periodic')?.addEventListener('click', () => {
     switchViewMode('periodic');
   });
   document.getElementById('tab-btn-catalog')?.addEventListener('click', () => {
     switchViewMode('catalog');
+  });
+  document.getElementById('tab-btn-aromas')?.addEventListener('click', () => {
+    switchViewMode('aromas');
+  });
+  document.getElementById('tab-btn-countries')?.addEventListener('click', () => {
+    switchViewMode('countries');
+  });
+
+  // Aroma Explorer Family Pills
+  document.querySelectorAll('.aroma-fam-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('.aroma-fam-pill').forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      renderAromasExplorer(pill.dataset.family || 'all');
+    });
+  });
+
+  // Countries & Blends Country Filter
+  document.getElementById('cb-country-select')?.addEventListener('change', (e) => {
+    renderCountriesBars(e.target.value);
   });
 
   // Aroma filter select (Le Nez du Vin)
@@ -1783,14 +1803,42 @@ function setLanguage(lang) {
   document.getElementById('footer-link-map').textContent = t.navMap;
 
   // Periodic Table & Aroma Elements translation
+  const isEs = lang === 'es';
   const elLblTabPeriodic = document.getElementById('lbl-tab-periodic');
-  if (elLblTabPeriodic) elLblTabPeriodic.textContent = t.lblTabPeriodic;
+  if (elLblTabPeriodic) elLblTabPeriodic.textContent = isEs ? 'Tabla Periódica WINE³' : 'WINE³ Periodic Table';
   const elLblTabCatalog = document.getElementById('lbl-tab-catalog');
-  if (elLblTabCatalog) elLblTabCatalog.textContent = t.lblTabCatalog;
+  if (elLblTabCatalog) elLblTabCatalog.textContent = isEs ? 'Catálogo Completo' : 'Full Catalog';
+  const elLblTabAromas = document.getElementById('lbl-tab-aromas');
+  if (elLblTabAromas) elLblTabAromas.textContent = isEs ? '54 Aromas' : '54 Aromas';
+  const elLblTabCountries = document.getElementById('lbl-tab-countries');
+  if (elLblTabCountries) elLblTabCountries.textContent = isEs ? 'Países & Blends' : 'Countries & Blends';
   const elBadgePeriodic = document.getElementById('badge-periodic-count');
-  if (elBadgePeriodic) elBadgePeriodic.textContent = t.badgePeriodicCount;
+  if (elBadgePeriodic) elBadgePeriodic.textContent = isEs ? '156 · 13×9+3' : '156 · 13×9+3';
   const elBadgeCatalog = document.getElementById('badge-catalog-count');
-  if (elBadgeCatalog) elBadgeCatalog.textContent = t.badgeCatalogCount;
+  if (elBadgeCatalog) elBadgeCatalog.textContent = isEs ? `${allGrapes.length || 718} Variedades` : `${allGrapes.length || 718} Varieties`;
+  const elBadgeCountries = document.getElementById('badge-countries-count');
+  if (elBadgeCountries) elBadgeCountries.textContent = isEs ? 'Regla de Tres' : 'Rule of Three';
+
+  const setTxt = (id, txt) => { const e = document.getElementById(id); if (e) e.textContent = txt; };
+  setTxt('lbl-aromas-explorer-title', isEs ? 'Atlas Sensorial · 54 Aromas de Le Nez du Vin' : 'Sensory Atlas · 54 Aromas of Le Nez du Vin');
+  setTxt('lbl-aromas-explorer-sub', isEs ? 'Moléculas aromáticas y sus variedades estrella. Haz clic en cualquier uva para abrir su ficha y mapa GIS.' : 'Aromatic molecules and their star grape varieties. Click any grape to open its profile and GIS map.');
+  setTxt('btn-afam-all', isEs ? 'Todos (54)' : 'All (54)');
+  setTxt('btn-afam-fruity', isEs ? '🍏 Frutales' : '🍏 Fruity');
+  setTxt('btn-afam-floral', isEs ? '🌸 Florales' : '🌸 Floral');
+  setTxt('btn-afam-veg', isEs ? '🌿 Vegetales & Especias' : '🌿 Vegetal & Spicy');
+  setTxt('btn-afam-animal', isEs ? '👞 Animales' : '👞 Animal');
+  setTxt('btn-afam-roasted', isEs ? '🪵 Tostados' : '🪵 Roasted');
+  setTxt('lbl-blends-title', isEs ? 'Blends Clásicos · La Regla de Tres' : 'Classic Blends · The Rule of Three');
+  setTxt('lbl-blends-sub', isEs ? 'Todo gran coupage equilibra tres roles: 1) Chispa y Fruta · 2) Estructura y Crianza · 3) Estabilidad, Balance y Aroma.' : 'Every great blend balances three roles: 1) Spark & Fruit · 2) Structure & Aging · 3) Stability, Balance & Aroma.');
+  setTxt('lbl-countries-top-title', isEs ? 'Países & Variedades Más Plantadas' : 'Countries & Most Planted Varieties');
+  setTxt('lbl-countries-top-sub', isEs ? 'Distribución global de las variedades con mayor presencia oficial en Denominaciones de Origen (DO/AOC/DOC/AVA).' : 'Global distribution of grape varieties with the largest official presence across Appellations of Origin (DO/AOC/DOC/AVA).');
+
+  if (activeViewMode === 'aromas') {
+    const activeFam = document.querySelector('.aroma-fam-pill.active')?.dataset.family || 'all';
+    renderAromasExplorer(activeFam);
+  } else if (activeViewMode === 'countries') {
+    renderCountriesAndBlends();
+  }
   const elLblAroma = document.getElementById('lbl-aroma-filter-title');
   if (elLblAroma) elLblAroma.textContent = t.lblAromaFilterTitle;
   const elLblClearAroma = document.getElementById('lbl-clear-aroma');
@@ -1828,15 +1876,33 @@ function setLanguage(lang) {
 
 function switchViewMode(mode) {
   activeViewMode = mode;
-  const isPeriodic = mode === 'periodic';
+  const modes = [
+    { key: 'periodic', tabId: 'tab-btn-periodic', wrapId: 'periodic-table-wrapper' },
+    { key: 'catalog', tabId: 'tab-btn-catalog', wrapId: 'variety-matrix-wrapper' },
+    { key: 'aromas', tabId: 'tab-btn-aromas', wrapId: 'aromas-explorer-wrapper' },
+    { key: 'countries', tabId: 'tab-btn-countries', wrapId: 'countries-blends-wrapper' }
+  ];
 
-  document.getElementById('tab-btn-periodic')?.classList.toggle('active', isPeriodic);
-  document.getElementById('tab-btn-catalog')?.classList.toggle('active', !isPeriodic);
+  // Rule of Three: hide the currently active tab so ONLY the other 3 tabs are visible
+  modes.forEach(m => {
+    const isActive = m.key === mode;
+    const tabEl = document.getElementById(m.tabId);
+    const wrapEl = document.getElementById(m.wrapId);
+    if (tabEl) {
+      tabEl.classList.toggle('active', isActive);
+      tabEl.style.display = isActive ? 'none' : '';
+    }
+    if (wrapEl) {
+      wrapEl.style.display = isActive ? 'block' : 'none';
+    }
+  });
 
-  const periodicWrap = document.getElementById('periodic-table-wrapper');
-  const catalogWrap = document.getElementById('variety-matrix-wrapper');
-  if (periodicWrap) periodicWrap.style.display = isPeriodic ? 'block' : 'none';
-  if (catalogWrap) catalogWrap.style.display = isPeriodic ? 'none' : 'block';
+  if (mode === 'aromas') {
+    const activeFam = document.querySelector('.aroma-fam-pill.active')?.dataset.family || 'all';
+    renderAromasExplorer(activeFam);
+  } else if (mode === 'countries') {
+    renderCountriesAndBlends();
+  }
 }
 
 function populateAromaFilter() {
@@ -1972,19 +2038,34 @@ function renderPeriodicTable() {
     grid.appendChild(colHeader);
   });
 
-  // 3. Render Period / Climate Row Headers (Col 1, Rows 2 to 10)
+  // 3. Render Period / Climate Row Headers (Col 1, Rows 2..10 for P1..P9, Row 11 divider, Rows 12..14 for P10..P12)
   const climateColors = {
     C1: '#38bdf8', // Cool/Atlantic Cyan
     C2: '#10b981', // Temperate/Continental Emerald
-    C3: '#f59e0b'  // Warm/Mediterranean Amber
+    C3: '#f59e0b', // Warm/Mediterranean Amber
+    S1: '#a855f7', // Alpha Series Ancestral
+    S2: '#f97316', // Beta Series Volcanic
+    S3: '#06b6d4'  // Gamma Series Crosses & PIWI
   };
 
   if (periods && Array.isArray(periods)) {
+    let dividerInserted = false;
     periods.forEach(p => {
+      if (p.period >= 10 && !dividerInserted) {
+        dividerInserted = true;
+        const divEl = document.createElement('div');
+        divEl.className = 'periodic-series-divider';
+        divEl.style.gridRow = '11';
+        divEl.innerHTML = currentLang === 'es'
+          ? '<span>⚗️ BLOQUE F · SERIES ESPECIALES DE TERRUÑO &amp; GENÉTICA (α Ancestrales &amp; Criollas · β Volcánicas &amp; Extremas · γ Cruces &amp; PIWI)</span>'
+          : '<span>⚗️ F-BLOCK · SPECIAL TERROIR &amp; GENETIC SERIES (α Ancestral &amp; Heritage · β Volcanic &amp; Extreme · γ Crosses &amp; PIWI)</span>';
+        grid.appendChild(divEl);
+      }
+
       const pHeader = document.createElement('div');
       pHeader.className = 'periodic-period-header';
       pHeader.style.gridColumn = '1';
-      pHeader.style.gridRow = `${p.period + 1}`;
+      pHeader.style.gridRow = p.period >= 10 ? `${p.period + 2}` : `${p.period + 1}`;
       const cColor = climateColors[p.macro] || '#38bdf8';
       pHeader.style.setProperty('--climate-col', cColor);
 
@@ -2001,7 +2082,7 @@ function renderPeriodicTable() {
     });
   }
 
-  // 4. Render Periodic Element Tiles (Cols 2 to 10, Rows 2 to 10)
+  // 4. Render Periodic Element Tiles (Cols 2..14, Rows 2..10 & 12..14)
   elements.forEach(el => {
     const tile = document.createElement('div');
     const isSelected = selectedGrapeObj && (
@@ -2016,9 +2097,9 @@ function renderPeriodicTable() {
     tile.dataset.country = el.country || '';
     tile.dataset.color = el.color;
 
-    // Grid coordinates: col is group + 1, row is period + 1
+    // Grid coordinates: col is group + 1, row is period + 1 (or +2 after divider for P10..12)
     tile.style.gridColumn = `${el.group + 1}`;
-    tile.style.gridRow = `${el.period + 1}`;
+    tile.style.gridRow = el.period >= 10 ? `${el.period + 2}` : `${el.period + 1}`;
 
     const groupDef = groups.find(g => g.group === el.group) || { color: '#38bdf8' };
     tile.style.setProperty('--group-color', groupDef.color);
@@ -2144,5 +2225,190 @@ function applyPeriodicTableFilters() {
 
     tile.classList.toggle('dimmed', !matches || (aromaNum !== null && !hasAroma));
     tile.classList.toggle('highlighted', matches && aromaNum !== null && hasAroma);
+  });
+}
+
+/* ==========================================================================
+   54 AROMAS EXPLORER & COUNTRIES / CLASSIC BLENDS (RULE OF THREE)
+   ========================================================================== */
+function renderAromasExplorer(familyFilter = 'all') {
+  const grid = document.getElementById('aromas-explorer-grid');
+  if (!grid || typeof window.AROMAS_NEZ_DU_VIN === 'undefined') return;
+
+  const isEs = currentLang === 'es';
+  const items = familyFilter === 'all'
+    ? window.AROMAS_NEZ_DU_VIN
+    : window.AROMAS_NEZ_DU_VIN.filter(a => a.family === familyFilter);
+
+  grid.innerHTML = items.map(a => {
+    const name = isEs ? a.name_es : a.name_en;
+    const fam = isEs ? a.family_es : a.family_en;
+    const chips = (a.grapes || []).map(gid => {
+      const match = allGrapes.find(g =>
+        g.id === gid ||
+        g.id.replace(/_/g, '-') === gid.replace(/_/g, '-') ||
+        g.name.toLowerCase().replace(/[^a-z0-9]/g, '') === gid.replace(/[^a-z0-9]/g, '')
+      );
+      const label = match ? match.name : gid.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+      return `<button type="button" class="aroma-grape-chip" data-grape="${label.replace(/"/g, '&quot;')}">${label}</button>`;
+    }).join('');
+
+    return `
+      <div class="aroma-card">
+        <div class="aroma-card-head">
+          <div class="aroma-card-title-row">
+            <span class="aroma-card-num">#${a.number}</span>
+            <span class="aroma-card-icon">${a.icon}</span>
+            <span class="aroma-card-name">${name}</span>
+          </div>
+          <span class="aroma-card-fam">${fam}</span>
+        </div>
+        <div class="aroma-card-mol">🧪 ${a.molecule}</div>
+        <div class="aroma-card-grapes">${chips}</div>
+      </div>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('.aroma-grape-chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      selectGrape(btn.dataset.grape);
+      document.querySelector('.grape-hero-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+}
+
+function renderCountriesAndBlends() {
+  const isEs = currentLang === 'es';
+
+  // 1. Render Classic Blends (Rule of Three)
+  const blendsGrid = document.getElementById('blends-grid');
+  if (blendsGrid && typeof window.CLASSIC_BLENDS_DATA !== 'undefined') {
+    blendsGrid.innerHTML = window.CLASSIC_BLENDS_DATA.map(b => {
+      const region = isEs ? b.region_es : b.region_en;
+      const style = isEs ? b.style_es : b.style_en;
+      const intro = isEs ? b.intro_es : b.intro_en;
+
+      const trioHtml = b.trio.map(r => {
+        const tag = isEs ? r.role_tag_es : r.role_tag_en;
+        const desc = isEs ? r.desc_es : r.desc_en;
+        return `
+          <div class="blend-role-card" data-grape="${r.searchName.replace(/"/g, '&quot;')}">
+            <div class="blend-role-tag">${tag}</div>
+            <div class="blend-role-grape">
+              <span class="blend-role-name">${r.name}</span>
+              <span class="blend-role-pct">${r.pct}</span>
+            </div>
+            <div class="blend-role-desc">${desc}</div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="blend-card" style="--blend-accent: ${b.accent};">
+          <div class="blend-card-head">
+            <div class="blend-card-title"><span>${b.icon}</span> <span>${region}</span></div>
+            <span class="blend-card-style">${style}</span>
+          </div>
+          <p class="blend-card-intro">${intro}</p>
+          <div class="blend-trio-grid">${trioHtml}</div>
+        </div>
+      `;
+    }).join('');
+
+    blendsGrid.querySelectorAll('.blend-role-card').forEach(card => {
+      card.addEventListener('click', () => {
+        selectGrape(card.dataset.grape);
+        document.querySelector('.grape-hero-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  }
+
+  // 2. Populate country filter dropdown in Countries & Blends
+  const cbSelect = document.getElementById('cb-country-select');
+  if (cbSelect && allGrapes.length > 0) {
+    const prev = cbSelect.value || 'all';
+    const countriesMap = new Map();
+    allGrapes.forEach(g => {
+      (g.countries_breakdown || []).forEach(c => {
+        const key = c.country;
+        const label = `${c.flag || ''} ${isEs ? (c.country_es || key) : (c.country_en || key)}`;
+        if (!countriesMap.has(key)) countriesMap.set(key, label);
+      });
+    });
+    const sortedCountries = Array.from(countriesMap.entries()).sort((a, b) => a[1].localeCompare(b[1]));
+    cbSelect.innerHTML = `<option value="all">${isEs ? '🌐 Top 30 Global' : '🌐 Global Top 30'}</option>` +
+      sortedCountries.map(([k, lbl]) => `<option value="${k}">${lbl}</option>`).join('');
+    cbSelect.value = countriesMap.has(prev) ? prev : 'all';
+  }
+
+  renderCountriesBars(cbSelect ? cbSelect.value : 'all');
+}
+
+function renderCountriesBars(countryFilter = 'all') {
+  const listEl = document.getElementById('countries-bars-list');
+  if (!listEl || allGrapes.length === 0) return;
+  const isEs = currentLang === 'es';
+
+  let filtered = [...allGrapes];
+  if (countryFilter !== 'all') {
+    filtered = filtered.filter(g =>
+      (g.countries_breakdown || []).some(c => c.country === countryFilter)
+    );
+    filtered.sort((a, b) => {
+      const ca = (a.countries_breakdown.find(c => c.country === countryFilter) || {}).count || 0;
+      const cb = (b.countries_breakdown.find(c => c.country === countryFilter) || {}).count || 0;
+      return cb - ca;
+    });
+  } else {
+    filtered.sort((a, b) => (b.total_regions || 0) - (a.total_regions || 0));
+  }
+
+  const top = filtered.slice(0, 30);
+  const cColors = {
+    'Francia': '#1d4ed8', 'France': '#1d4ed8',
+    'España': '#dc2626', 'Spain': '#dc2626',
+    'Italia': '#059669', 'Italy': '#059669',
+    'Alemania': '#d97706', 'Germany': '#d97706',
+    'Portugal': '#16a34a',
+    'Estados Unidos': '#2563eb', 'USA': '#2563eb',
+    'Austria': '#9333ea',
+    'Hungría': '#0284c7', 'Hungary': '#0284c7'
+  };
+
+  listEl.innerHTML = top.map((g, idx) => {
+    const dot = g.color === 'red' ? '🔴' : '🟡';
+    const breakdown = g.countries_breakdown || [];
+    let accum = 0;
+    const segs = breakdown.slice(0, 4).map(c => {
+      const pct = c.percentage || 0;
+      accum += pct;
+      const bg = cColors[c.country] || '#475569';
+      const cname = isEs ? (c.country_es || c.country) : (c.country_en || c.country);
+      const txt = pct >= 14 ? `${c.flag || ''} ${pct.toFixed(0)}%` : (pct >= 7 ? `${c.flag || ''}` : '');
+      return `<div class="cb-bar-seg" style="width:${pct}%;background:${bg}" title="${cname}: ${c.count} DOs (${pct.toFixed(1)}%)">${txt}</div>`;
+    }).join('');
+    const rem = Math.max(0, 100 - accum);
+    const remSeg = rem >= 2 ? `<div class="cb-bar-seg" style="width:${rem}%;background:#64748b" title="${isEs ? 'Otros' : 'Others'}"></div>` : '';
+
+    return `
+      <div class="cb-bar-item" data-grape="${g.name.replace(/"/g, '&quot;')}">
+        <div class="cb-bar-meta">
+          <div class="cb-bar-left">
+            <span class="cb-bar-rank">#${idx + 1}</span>
+            <span>${dot}</span>
+            <span>${g.name}</span>
+          </div>
+          <span class="cb-bar-stat">${g.total_regions || 0} DOs · ${g.countries_count || 0} ${isEs ? 'países' : 'countries'}</span>
+        </div>
+        <div class="cb-bar-track">${segs}${remSeg}</div>
+      </div>
+    `;
+  }).join('');
+
+  listEl.querySelectorAll('.cb-bar-item').forEach(row => {
+    row.addEventListener('click', () => {
+      selectGrape(row.dataset.grape);
+      document.querySelector('.grape-hero-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   });
 }

@@ -10,8 +10,8 @@
 
 | Script | Language | Primary Purpose | When to Use |
 | :--- | :--- | :--- | :--- |
-| [`start_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/start_panel.sh) | Bash | Launches the **Web Control Panel** in the background on port 5050. | **Recommended for visual use**: full management via browser at `http://localhost:5050`. |
-| [`stop_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/stop_panel.sh) | Bash | Stops the Web Control Panel and frees port 5050. | Whenever you want to turn off the administrative web interface. |
+| [`start_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/start_panel.sh) | Bash | Launches the **Web Control Panel** in the background on port 3169. | **Recommended for visual use**: full management via browser at `http://localhost:3169`. |
+| [`stop_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/stop_panel.sh) | Bash | Stops the Web Control Panel and frees port 3169. | Whenever you want to turn off the administrative web interface. |
 | [`control_panel.py`](file:///Users/jreyes13/GitHub/wine3ai/scripts/control_panel.py) | Python 3 | Lightweight HTTP server for the Control Panel (zero dependencies, Python standard library). | Invoked automatically by `start_panel.sh`. |
 | [`audit_manager.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/audit_manager.sh) | Bash | Terminal background process manager (start / stop / status / logs / quick). | For headless terminal control when you prefer not to open a browser. |
 | [`lm_studio_auditor.py`](file:///Users/jreyes13/GitHub/wine3ai/scripts/lm_studio_auditor.py) | Python 3 | Core analysis engine for wine regions, specification pliegos, and geometries. | Direct interactive terminal runs, country filtering, or specialized audits (e.g., MAPA Spain). |
@@ -31,7 +31,7 @@
 [ GRAPHICAL WEB INTERFACE ]                                [ TERMINAL CLI ]
            │                                                       │
   1. ./scripts/start_panel.sh                                      ├─ Background audit manager:
-  2. Open http://localhost:5050                                    │  └─> ./scripts/audit_manager.sh start
+  2. Open http://localhost:3169                                    │  └─> ./scripts/audit_manager.sh start
      - Check LM Studio health & active model                       │
      - Start/stop card generator (presets or custom)               ├─ Instant pliego check (2s):
      - Start/stop map & region auditor                             │  └─> ./scripts/audit_manager.sh quick
@@ -61,7 +61,7 @@ The **WINE³ai Control Panel** is an administrative dashboard providing full sys
 ./scripts/stop_panel.sh
 ```
 Once started, open your web browser at:  
-👉 **`http://localhost:5050`**
+👉 **`http://localhost:3169`**
 
 ### 3.2. Dashboard Capabilities
 1. **Real-time LM Studio Health:** Auto-detects local server connectivity at `http://127.0.0.1:1234/v1` and identifies the active model in memory (e.g. `qwen/qwen3.5-9b`).

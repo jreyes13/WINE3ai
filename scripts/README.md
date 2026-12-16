@@ -10,8 +10,8 @@
 
 | Script | Lenguaje | Propósito Principal | Cuándo Utilizarlo |
 | :--- | :--- | :--- | :--- |
-| [`start_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/start_panel.sh) | Bash | Lanza el **Panel de Control Web** en segundo plano desacoplado en el puerto 5050. | **Recomendado para uso visual**: control total desde el navegador en `http://localhost:5050`. |
-| [`stop_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/stop_panel.sh) | Bash | Detiene el Panel de Control Web liberando el puerto 5050. | Cuando desees apagar el panel administrativo web. |
+| [`start_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/start_panel.sh) | Bash | Lanza el **Panel de Control Web** en segundo plano desacoplado en el puerto 3169. | **Recomendado para uso visual**: control total desde el navegador en `http://localhost:3169`. |
+| [`stop_panel.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/stop_panel.sh) | Bash | Detiene el Panel de Control Web liberando el puerto 3169. | Cuando desees apagar el panel administrativo web. |
 | [`control_panel.py`](file:///Users/jreyes13/GitHub/wine3ai/scripts/control_panel.py) | Python 3 | Servidor HTTP del Panel de Control (cero dependencias externas, estándar library). | Invocado automáticamente por `start_panel.sh`. |
 | [`audit_manager.sh`](file:///Users/jreyes13/GitHub/wine3ai/scripts/audit_manager.sh) | Bash | Gestor de control de auditoría por terminal (start / stop / status / logs / quick). | Para arrancar y parar auditorías desatendidas desde terminal sin abrir el navegador. |
 | [`lm_studio_auditor.py`](file:///Users/jreyes13/GitHub/wine3ai/scripts/lm_studio_auditor.py) | Python 3 | Motor analítico de regiones vitivinícolas, pliegos oficiales y geometrías. | Ejecución interactiva por consola, filtros por país o auditorías específicas (ej. MAPA España). |
@@ -31,7 +31,7 @@
 [ INTERFAZ GRÁFICA WEB ]                               [ LÍNEA DE COMANDOS ]
            │                                                   │
   1. ./scripts/start_panel.sh                                  ├─ Gestor en 2º plano (auditoría):
-  2. Abrir http://localhost:5050                               │  └─> ./scripts/audit_manager.sh start
+  2. Abrir http://localhost:3169                               │  └─> ./scripts/audit_manager.sh start
      - Ver estado LM Studio y modelo activo                    │
      - Lanzar/parar generador de fichas                        ├─ Escaneo instantáneo pliegos (2s):
      - Lanzar/parar auditor de mapas                           │  └─> ./scripts/audit_manager.sh quick
@@ -61,7 +61,7 @@ El **Panel de Control WINE³ai** es un cuadro de mando integral que unifica toda
 ./scripts/stop_panel.sh
 ```
 Una vez iniciado, abre en tu navegador:  
-👉 **`http://localhost:5050`**
+👉 **`http://localhost:3169`**
 
 ### 3.2. Capacidades del Panel Web
 1. **Estado en tiempo real de LM Studio:** Comprueba automáticamente la conectividad con `http://127.0.0.1:1234/v1` e identifica el modelo activo cargado en memoria (ej. `qwen/qwen3.5-9b`).

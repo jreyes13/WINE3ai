@@ -225,11 +225,124 @@ def merge_grapes():
     print(f"Grape Varieties: Enriched {updated} varieties.")
     return updated
 
+def merge_iconic():
+    gen_file = os.path.join(GEN_DIR, "iconic_producers.json")
+    if not os.path.exists(gen_file):
+        return 0
+
+    with open(gen_file, "r", encoding="utf-8") as f:
+        producers = json.load(f)
+
+    # Save JSON assets
+    dest_json = os.path.join(ROOT, "data", "iconic_producers.json")
+    with open(dest_json, "w", encoding="utf-8") as f:
+        json.dump(producers, f, ensure_ascii=False, indent=2)
+
+    web_dest_json = os.path.join(ROOT, "web", "data", "iconic_producers.json")
+    if os.path.exists(os.path.dirname(web_dest_json)):
+        with open(web_dest_json, "w", encoding="utf-8") as f:
+            json.dump(producers, f, ensure_ascii=False, indent=2)
+
+    # Save JS assets
+    js_content = "window.ICONIC_PRODUCERS = " + json.dumps(producers, ensure_ascii=False, indent=2) + ";\n"
+    js_dest = os.path.join(ROOT, "data", "iconic_producers.js")
+    with open(js_dest, "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    web_js_dest = os.path.join(ROOT, "web", "data", "iconic_producers.js")
+    if os.path.exists(os.path.dirname(web_js_dest)):
+        with open(web_js_dest, "w", encoding="utf-8") as f:
+            f.write(js_content)
+
+    # Merge flashcards
+    gen_cards_file = os.path.join(GEN_DIR, "iconic_study_cards.json")
+    if os.path.exists(gen_cards_file):
+        with open(gen_cards_file, "r", encoding="utf-8") as f:
+            iconic_cards = json.load(f)
+
+        existing_cards = load_js_via_jsc("data/study_cards.js", "STUDY_CARDS")
+        if existing_cards:
+            existing_questions = set(c.get("question", "") for c in existing_cards)
+            added_cards = 0
+            for idx, ic in enumerate(iconic_cards, 1):
+                if ic.get("question") not in existing_questions:
+                    card_obj = {
+                        "id": f"card_iconic_{ic.get('producer_id', 'p')}_{idx}",
+                        "category": "iconic_producers",
+                        "topic": ic.get("producer_name", "Bodegas de Culto"),
+                        "difficulty": ic.get("difficulty", "advanced"),
+                        "question": ic.get("question"),
+                        "answer": ic.get("answer"),
+                        "source": "WINE³ai Hall of Fame Canon"
+                    }
+                    existing_cards.append(card_obj)
+                    existing_questions.add(ic.get("question"))
+                    added_cards += 1
+
+            if added_cards > 0:
+                js_cards = "window.STUDY_CARDS = " + json.dumps(existing_cards, ensure_ascii=False, indent=2) + ";\n"
+                with open(os.path.join(ROOT, "data", "study_cards.js"), "w", encoding="utf-8") as f:
+                    f.write(js_cards)
+                web_cards = os.path.join(ROOT, "web", "data", "study_cards.js")
+                if os.path.exists(os.path.dirname(web_cards)):
+                    with open(web_cards, "w", encoding="utf-8") as f:
+                        f.write(js_cards)
+                print(f"Iconic Flashcards: Added {added_cards} new reverse cards.")
+
+    print(f"Iconic Producers: Compiled {len(producers)} producers.")
+    return len(producers)
+
+def merge_esquire():
+    gen_file = os.path.join(GEN_DIR, "esquire_drinks_wines.json")
+    if not os.path.exists(gen_file):
+        return 0
+
+    with open(gen_file, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    wines = data.get("wines", []) if isinstance(data, dict) else []
+    js_content = "window.ESQUIRE_DRINKS_WINES = " + json.dumps(wines, ensure_ascii=False, indent=2) + ";\n"
+
+    with open(os.path.join(ROOT, "data", "esquire_drinks_wines.js"), "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    web_js_dest = os.path.join(ROOT, "web", "data", "esquire_drinks_wines.js")
+    if os.path.exists(os.path.dirname(web_js_dest)):
+        with open(web_js_dest, "w", encoding="utf-8") as f:
+            f.write(js_content)
+
+    print(f"Esquire Drinks (Santi Rivas): Compiled {len(wines)} curious wines.")
+    return len(wines)
+
+def merge_exam_questions():
+    gen_file = os.path.join(GEN_DIR, "exam_questions.json")
+    if not os.path.exists(gen_file):
+        return 0
+
+    with open(gen_file, "r", encoding="utf-8") as f:
+        questions = json.load(f)
+
+    js_content = "window.EXAM_QUESTIONS = " + json.dumps(questions, ensure_ascii=False, indent=2) + ";\n"
+
+    with open(os.path.join(ROOT, "data", "exam_questions.js"), "w", encoding="utf-8") as f:
+        f.write(js_content)
+
+    web_js_dest = os.path.join(ROOT, "web", "data", "exam_questions.js")
+    if os.path.exists(os.path.dirname(web_js_dest)):
+        with open(web_js_dest, "w", encoding="utf-8") as f:
+            f.write(js_content)
+
+    print(f"Exam Questions (WSET/CMS/ASI): Compiled {len(questions)} multiple-choice questions.")
+    return len(questions)
+
 def main():
     print("Compiling overnight generated content into production files safely...")
     merge_winepedia()
     merge_cards()
     merge_grapes()
+    merge_iconic()
+    merge_esquire()
+    merge_exam_questions()
     print("Done!")
 
 if __name__ == "__main__":

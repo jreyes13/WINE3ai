@@ -14522,19 +14522,20 @@
     "badge_color": "amber",
     "title_es": "Tokaj: Furmint, Hárslevelű y Sárgamuskotály: Mecanismo y Relevancia Enológica",
     "title_en": "Tokaj: Furmint, Hárslevelű and Sárgamuskotály: Mechanism and Enological Significance",
-    "summary_es": "El terroir de loess volcánico de Tokaj define el perfil aromático único de sus uvas principales, donde la botriza controlada enriquece los mostos con azúcares y ácidos volátiles, permitiendo una expresión equilibrada entre acidez estructural y dulzor noble.",
-    "summary_en": "The volcanic loess terroir of Tokaj defines the unique aromatic profile of its primary grapes, where controlled botrytis enriches musts with sugars and volatile acids, allowing a balanced expression between structural acidity and noble sweetness.",
-    "content_es": "Tokaj representa el epicentro histórico de la enología del vino dulce, siendo la primera región documentada en producir vinos botritizados desde 1650. La combinación geológica única de suelos de loess cálido depositados sobre riolita volcánica crea un microclima propicio para la flor de oidio y el desarrollo del Botrytis cinerea. Esta interacción biológica es fundamental: las uvas principales, Furmint y Hárslevelű, poseen una alta capacidad de adaptación a la desecación por el hongo, concentrando azúcares y extrayendo precursores aromáticos complejos como los terpenos y tioles que definen su carácter. El Sárgamuskotály aporta notas florales intensas y un cuerpo medio, complementando la acidez mineral de Furmint.",
-    "content_en": "Tokaj represents the historical epicenter of sweet wine enology, being the first region documented to produce botrytized wines since 1650. The unique geological combination of warm loess soils deposited over volcanic rhyolite creates a microclimate conducive to powdery mildew and the development of Botrytis cinerea. This biological interaction is fundamental: primary grapes, Furmint and Hárslevelű, possess high adaptability to dehydration by the fungus, concentrating sugars and extracting complex aromatic precursors such as terpenes and thiols that define their character. Sárgamuskotály contributes intense floral notes and medium body, complementing the mineral acidity of Furmint.",
+    "summary_es": "Análisis de las variedades clave del Tokaj húngaro, destacando la influencia de Botrytis cinerea en suelos de loess y riolita para vinos con alta acidez y complejidad aromática.",
+    "summary_en": "Analysis of key Hungarian Tokaj varieties, highlighting the influence of Botrytis cinerea on loess and rhyolite soils for high-acid wines with aromatic complexity.",
+    "content_es": "Tokaj representa el epicentro histórico del vino botritizado, documentado desde 1650. La uva Furmint aporta acidez y estructura mineral, ideal para la concentración de azúcares en suelos de loess y riolita. Hárslevelű añade notas florales y cítricas, mientras que Sárgamuskotály introduce el perfil frutal característico del moscatel.\n\nLa interacción entre el microclima húmedo y los suelos volcánicos permite el desarrollo controlado de Botrytis cinerea, elevando la concentración de azúcares y contribuyendo a la complejidad sensorial de los vinos de Tokaj.",
+    "content_en": "Tokaj represents the historical epicenter of botrytized wine, documented since 1650. Furmint provides acidity and mineral structure, ideal for sugar concentration on loess and rhyolite soils. Hárslevelű adds floral and citrus notes, while Sárgamuskotály introduces the characteristic fruit profile of Muscat.\n\nThe interaction between the humid microclimate and volcanic soils allows controlled development of Botrytis cinerea, increasing sugar concentration and contributing to the sensory complexity of Tokaj wines.",
     "key_takeaways_es": [
-      "El suelo de loess sobre riolita volcánica confiere una acidez mineral distintiva y aromas terrosos a las variedades principales.",
-      "La botriza en Tokaj no es un defecto, sino un mecanismo bioquímico deseado que concentra azúcares y ácidos volátiles para el equilibrio dulce-acidez.",
-      "Furmint aporta estructura y acidez; Hárslevelű añade cuerpo y notas florales; Sárgamuskotály contribuye con aromas frutales y dulzura."
+      "Furmint define la estructura y acidez base del vino.",
+      "Hárslevelű aporta complejidad aromática floral y cítrica.",
+      "Sárgamuskotály contribuye con notas frutales y florales."
     ],
     "key_takeaways_en": [
-      "Loess soil over volcanic rhyolite imparts distinct mineral acidity and earthy aromas to the primary varieties.",
-      "Botrytis in Tokaj is not a defect but a desired biochemical mechanism that concentrates sugars and volatile acids for sweet-acidity balance.",
-      "Furmint provides structure and acidity; Hárslevelű adds body and floral notes; Sárgamuskotály contributes with fruity aromas and sweetness."
+      "Furmint defines the wine's structure and base acidity.",
+      "Hárslevelű adds floral and citrus aromatic complexity.",
+      "Sárgamuskotály contributes fruity and floral notes."
+
     ],
     "related_grapes": [
       "Furmint",

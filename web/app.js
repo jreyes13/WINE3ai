@@ -61,7 +61,12 @@ const I18N = {
     hideFromMap: "Ocultar del mapa",
     exportPDF: "Exportar PDF",
     exportPDFTitle: "Exportar vista actual del mapa en PDF A4 Horizontal",
-    exportingPDF: "Generando PDF..."
+    exportingPDF: "Generando PDF...",
+    terroirLabel: "Suelos y Terruño",
+    specsLabel: "Parámetros Técnicos (Pliego)",
+    altitudeLabel: "Altitud",
+    maxYieldLabel: "Rendimiento máx.",
+    agingLabel: "Crianza"
   },
   en: {
     title: "WINE³ai",
@@ -101,6 +106,11 @@ const I18N = {
     toggleSidebarHide: "Hide sidebar",
     toggleSidebarShow: "Show sidebar",
     navGrapes: "Grape Varieties",
+    terroirLabel: "Soils & Terroir",
+    specsLabel: "Technical Specs",
+    altitudeLabel: "Altitude",
+    maxYieldLabel: "Max Yield",
+    agingLabel: "Aging",
     regionsToggle: "Wine Regions",
     regionsToggleTitle: "Toggle wine regions layer",
     climateToggle: "World Climate Layer",
@@ -846,6 +856,47 @@ function selectDO(inputProps) {
     }
   }
 
+  // Update Terroir & Technical Specs (from 677 subsanated regions)
+  const terroirItem = document.getElementById('detail-terroir-item');
+  const terroirEl = document.getElementById('detail-terroir');
+  if (terroirItem && terroirEl) {
+    const terroirParts = [];
+    if (props.terroir_and_soils) terroirParts.push(String(props.terroir_and_soils));
+    if (props.climate_profile) terroirParts.push(String(props.climate_profile));
+    if (terroirParts.length > 0) {
+      terroirEl.textContent = terroirParts.join(' · ');
+      terroirItem.style.display = 'flex';
+    } else {
+      terroirItem.style.display = 'none';
+    }
+  }
+
+  const specsItem = document.getElementById('detail-specs-item');
+  const specsEl = document.getElementById('detail-specs');
+  if (specsItem && specsEl) {
+    const specLines = [];
+    const alt = props.altitude_range_meters;
+    if (alt && typeof alt === 'object' && (alt.min != null || alt.max != null)) {
+      specLines.push(`🏔️ ${t.altitudeLabel}: ${alt.min ?? '?'}–${alt.max ?? '?'} m`);
+    } else if (alt && typeof alt === 'string') {
+      specLines.push(`🏔️ ${t.altitudeLabel}: ${alt}`);
+    }
+    if (props.max_yield_kg_ha) {
+      specLines.push(`⚖️ ${t.maxYieldLabel}: ${props.max_yield_kg_ha} kg/ha`);
+    }
+    if (Array.isArray(props.aging_categories) && props.aging_categories.length > 0) {
+      specLines.push(`🪵 ${t.agingLabel}: ${props.aging_categories.join(', ')}`);
+    } else if (typeof props.aging_categories === 'string' && props.aging_categories.trim()) {
+      specLines.push(`🪵 ${t.agingLabel}: ${props.aging_categories}`);
+    }
+    if (specLines.length > 0) {
+      specsEl.innerHTML = specLines.map(l => `<div>${l}</div>`).join('');
+      specsItem.style.display = 'flex';
+    } else {
+      specsItem.style.display = 'none';
+    }
+  }
+
   // Setup Municipalities list safely
   let munis = props.munis;
   if (typeof munis === 'string') {
@@ -1048,6 +1099,10 @@ function setLanguage(lang) {
   document.getElementById('lbl-territory').textContent = t.territory;
   document.getElementById('lbl-grapes-red').textContent = t.grapesRed;
   document.getElementById('lbl-grapes-white').textContent = t.grapesWhite;
+  const lblTerroir = document.getElementById('lbl-terroir');
+  if (lblTerroir) lblTerroir.textContent = t.terroirLabel;
+  const lblSpecs = document.getElementById('lbl-specs');
+  if (lblSpecs) lblSpecs.textContent = t.specsLabel;
   document.getElementById('btn-pliego-txt').textContent = t.viewPliego;
 
   const munisSearch = document.getElementById('munis-search');

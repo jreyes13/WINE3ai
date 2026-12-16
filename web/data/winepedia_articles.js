@@ -15501,6 +15501,43 @@
       "enologia",
       "terruño"
     ]
+  },
+  {
+    "id": "region_hungria_tokaj_seis_variedades",
+    "standard": "WSET3",
+    "category_es": "Regiones de Europa & Terruño",
+    "category_en": "Enology & Terroir",
+    "badge_color": "amber",
+    "title_es": "Tokaj: Furmint, Hárslevelű y Sárgamuskotály: Mecanismo y Relevancia Enológica",
+    "title_en": "Tokaj: Furmint, Hárslevelű and Sárgamuskotály: Mechanism and Enological Significance",
+    "summary_es": "Análisis de las variedades clave del Tokaj húngaro, destacando la influencia del botrytis cinerea en suelos de loess y riolita para vinos con alta acidez y complejidad aromática.",
+    "summary_en": "Analysis of key Hungarian Tokaj varieties, highlighting the influence of Botrytis cinerea on loess and rhyolite soils for high-acid wines with aromatic complexity.",
+    "content_es": "Tokaj representa el epicentro histórico del vino botritizado, documentado desde 1650. La uva Furmint aporta acidez málica elevada y estructura mineral debido a su piel neutra, ideal para la concentración de azúcares bajo estrés hídrico en suelos de loess y riolita. Hárslevelű añade notas florales y cítricas, mientras que Sárgamuskotály introduce el perfil frutal característico del muscatel.\n\nLa interacción entre el microclima húmedo y los suelos volcánicos permite el desarrollo controlado de Botrytis cinerea, elevando la concentración de ácidos orgánicos y azúcares sin comprometer la acidez residual. Este equilibrio bioquímico define la longevidad y complejidad sensorial única de los vinos del Tokaj.",
+    "content_en": "Tokaj represents the historical epicenter of botrytized wine, documented since 1650. The Furmint grape provides elevated malic acid and mineral structure due to its neutral skin, ideal for sugar concentration under hydric stress on loess and rhyolite soils. Hárslevelű adds floral and citrus notes, while Sárgamuskotály introduces the characteristic muscat fruit profile.\n\nThe interaction between humid microclimate and volcanic soils allows controlled development of Botrytis cinerea, elevating organic acid concentration and sugars without compromising residual acidity. This biochemical balance defines the unique longevity and sensory complexity of Tokaj wines.",
+    "key_takeaways_es": [
+      "Furmint define la estructura y acidez base del vino.",
+      "Hárslevelű aporta complejidad aromática floral y cítrica.",
+      "Sárgamuskotály contribuye con notas de fruta tropical y florales."
+    ],
+    "key_takeaways_en": [
+      "Furmint defines the wine's structure and base acidity.",
+      "Hárslevelű adds floral and citrus aromatic complexity.",
+      "Sárgamuskotály contributes with tropical fruit and floral notes."
+    ],
+    "related_grapes": [
+      "Furmint",
+      "Hárslevelű",
+      "Sárgamuskotály"
+    ],
+    "related_regions": [
+      "Tokaj",
+      "Hungary"
+    ],
+    "tags": [
+      "region hungria tokaj seis variedades",
+      "enologia",
+      "terruño"
+    ]
   }
 ];
 
