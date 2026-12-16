@@ -3787,5 +3787,17 @@
     "solution_es": "Decantar 45 min para integrar oxígeno y suavizar taninos; servir entre 16-18°C para preservar aromas terciarios sin volatiles excesivos.",
     "solution_en": "Decant for 45 mins to integrate oxygen and soften tannins; serve at 16-18°C to preserve tertiary aromas without excessive volatility.",
     "citation": "Canon oficial CMS & The Oxford Companion to Wine"
+  },
+  {
+    "id": "card_asi_211",
+    "standard": "ASI",
+    "category": "Vinos Fortificados & Aromatizados (ASI)",
+    "category_en": "Fortified & Flavored Wines (ASI)",
+    "question_es": "Analice la evolución organoléptica de un Barolo Chinato durante su proceso de maceración en frío con corteza de quina calisaya y ruibarbo. ¿Cómo interactúan los taninos del Nebbiolo con los alcaloides de la quina para definir el perfil 'meditativo', y qué implicaciones tiene esto para el servicio a largo plazo frente a un Vin Santo o un Port?",
+    "question_en": "Analyze the organoleptic evolution of a Barolo Chinato during its cold maceration process with Calisaya quinine bark and rhubarb. How do Nebbiolo tannins interact with quinine alkaloids to define the 'meditative' profile, and what implications does this have for long-term service compared to Vin Santo or Port?",
+    "answer_es": "La interacción es sinérgica: los taninos finos y astringentes del Nebbiolo (estructura) se unen a la amargor dulce de la quina (aroma/sabor), creando una tensión tónica. El ruibarbo aporta acidez fresca que equilibra el alcohol residual, facilitando la 'meditación' al limpiar el paladar sin anular la fruta roja. A diferencia del Port (oxidativo o joven) o Vin Santo (dulce y oxidado), el Chinato es un vino de medianoza: no debe envejecerse años tras la maceración; su ventana óptima es inmediata (24-72h) para preservar la frescura aromática antes de que los taninos se vuelvan excesivamente ásperos.",
+    "answer_en": "The interaction is synergistic: Nebbiolo's fine, astringent tannins (structure) bind with quinine's sweet-bitterness (aroma/flavor), creating a tonic tension. Rhubarb adds fresh acidity balancing residual alcohol, facilitating 'meditation' by cleansing the palate without masking red fruit. Unlike Port (oxidative or young) or Vin Santo (sweet and oxidative), Chinato is a medium-shelf-life wine: it should not age for years post-maceration; its optimal window is immediate (24-72h) to preserve aromatic freshness before tannins become overly harsh.",
+    "solution_es": "Servir en copas de tulipán estrechas para concentrar los aromas florales y amargos. Decantar suavemente tras 1 hora para integrar sin oxidar. Ideal como digestivo ligero o acompañante de postres amargos (chocolate negro, queso azul).",
+    "solution_en": "Serve in narrow tulip glasses to concentrate floral and bitter aromas. Gently decant after 1 hour to integrate without oxidizing. Ideal as a light digestif or accompaniment to bitter desserts (dark chocolate, blue cheese)."
   }
 ]

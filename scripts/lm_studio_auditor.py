@@ -97,8 +97,16 @@ def check_lm_studio():
         return False, str(e)
 
 
-def query_lm_studio(prompt, system_prompt=None, model="qwen/qwen3.5-9b", max_tokens=1500, timeout=120):
+def query_lm_studio(prompt, system_prompt=None, model=None, max_tokens=1500, timeout=600):
     """Realiza una consulta a LM Studio y extrae la respuesta."""
+    if not model:
+        ok, models = check_lm_studio()
+        if ok and isinstance(models, list):
+            chat_models = [m for m in models if m and "embed" not in m.lower()]
+            model = chat_models[0] if chat_models else (models[0] if models else "qwen/qwen3.5-9b")
+        else:
+            model = "qwen/qwen3.5-9b"
+
     messages = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
@@ -110,6 +118,8 @@ def query_lm_studio(prompt, system_prompt=None, model="qwen/qwen3.5-9b", max_tok
         "max_tokens": max_tokens,
         "temperature": 0.1
     }
+    if os.name == "nt":
+        payload["reasoning_effort"] = "none"
 
     req = urllib.request.Request(
         f"{LM_STUDIO_URL}/chat/completions",
@@ -118,13 +128,26 @@ def query_lm_studio(prompt, system_prompt=None, model="qwen/qwen3.5-9b", max_tok
     )
 
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            choice = data["choices"][0]
-            content = choice["message"].get("content", "").strip()
-            reasoning = choice["message"].get("reasoning_content", "").strip()
-            usage = data.get("usage", {})
-            return content, reasoning, usage
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as http_err:
+            if http_err.code == 400 and "reasoning_effort" in payload:
+                payload.pop("reasoning_effort", None)
+                req2 = urllib.request.Request(
+                    f"{LM_STUDIO_URL}/chat/completions",
+                    data=json.dumps(payload).encode("utf-8"),
+                    headers={"Content-Type": "application/json"}
+                )
+                with urllib.request.urlopen(req2, timeout=timeout) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+            else:
+                raise
+        choice = data["choices"][0]
+        content = choice["message"].get("content", "").strip()
+        reasoning = choice["message"].get("reasoning_content", "").strip()
+        usage = data.get("usage", {})
+        return content, reasoning, usage
     except Exception as e:
         return None, None, {"error": str(e)}
 

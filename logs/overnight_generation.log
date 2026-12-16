@@ -4394,3 +4394,54 @@ IndentationError: unexpected indent
 
 
 ▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-22 19:25:41
+🛑 FINALIZACIÓN PROGRAMADA : 2026-11-23 16:15:00 (Duración: 20:49:18.535877)
+💻 MOTOR LOCAL             : LM Studio (http://127.0.0.1:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : LM Studio Local (Windows · modo rápido sin thinking · timeout 900s)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+2026-11-23 16:15:00. Catalog: 1450 items.
+
+==============================================================================
+🍷 WINE³ai — GENERADOR AUTÓNOMO LOCAL CON LM STUDIO (OFFLINE)
+==============================================================================
+⏰ HORA DE INICIO           : 2026-11-22 19:25:51
+🛑 FINALIZACIÓN PROGRAMADA : INDEFINIDA (Modo continuo hasta detención manual)
+💻 MOTOR LOCAL             : LM Studio (http://127.0.0.1:1234/v1) · qwen/qwen3.5-9b
+⚡ ACELERACIÓN              : LM Studio Local (Windows · modo rápido sin thinking · timeout 900s)
+💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)
+📋 CATÁLOGO DISPONIBLE     : 1450 fichas en cola:
+   ├─ WINEp3dIA Articles   : 400 artículos enciclopédicos
+   ├─ Study Flashcards     : 550 fichas de examen (WSET 3, CMS, ASI)
+   └─ Grape Varieties      : 500 variedades de uva mundiales
+==============================================================================
+
+▶ INICIANDO COLA 1: WINEp3dIA (400 artículos)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #333/1450] Tokaj: Furmint, Hárslevelű y Sárgamuskotály [WINEp3dIA]
+   Estado: ✓ ÉXITO (508.7s)
+   📊 Tokens LM Studio : 1,469 tokens (Prompt: 545 | Gen: 924 | Razonamiento: 0)
+   📈 Acumulado sesión : 1,469 tokens locales | Fichas nuevas: 1
+──────────────────────────────────────────────────────────────────────────────
+
+
+▶ INICIANDO COLA 2: Flashcards de Examen (550 temas)...
+
+──────────────────────────────────────────────────────────────────────────────
+📦 [FICHA #611/1450] Barolo Chinato: maceración de Nebbiolo con corteza de quina calisaya, ruibarbo y especias; servicio como vino de meditación [ASI Exam]
+   Estado: ✓ ÉXITO (330.4s)
+   📊 Tokens LM Studio : 1,031 tokens (Prompt: 369 | Gen: 662 | Razonamiento: 0)
+   📈 Acumulado sesión : 2,500 tokens locales | Fichas nuevas: 2
+──────────────────────────────────────────────────────────────────────────────
+

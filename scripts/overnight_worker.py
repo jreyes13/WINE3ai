@@ -34,7 +34,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)
 sys.path.append(PROJECT_ROOT)
 
-from scripts.lm_studio import query_lm
+from scripts.lm_studio import query_lm, get_active_model, DEFAULT_TIMEOUT
 
 LOG_FILE = os.path.join(PROJECT_ROOT, "logs", "overnight_generation.log")
 GENERATED_DIR = os.path.join(PROJECT_ROOT, "data", "generated")
@@ -1518,8 +1518,14 @@ def main():
     else:
         duration_planned = end_dt - start_dt
         print(f"🛑 FINALIZACIÓN PROGRAMADA : {end_dt.strftime('%Y-%m-%d %H:%M:%S')} (Duración: {duration_planned})", flush=True)
-    print(f"💻 MOTOR LOCAL             : LM Studio (http://localhost:1234/v1) · qwen/qwen3.5-9b", flush=True)
-    print(f"⚡ ACELERACIÓN              : Apple Metal GPU (Inferencia Local en Mac)", flush=True)
+    active_model = get_active_model()
+    if platform.system() == "Darwin" and platform.machine() == "arm64":
+        accel_label = "Apple Metal GPU (Inferencia Local en Mac)"
+    else:
+        accel_label = f"LM Studio Local ({platform.system()} · modo rápido sin thinking · timeout {DEFAULT_TIMEOUT}s)"
+
+    print(f"💻 MOTOR LOCAL             : LM Studio (http://127.0.0.1:1234/v1) · {active_model}", flush=True)
+    print(f"⚡ ACELERACIÓN              : {accel_label}", flush=True)
     print(f"💰 CONSUMO EN NUBE         : 0 tokens (100% gratuito y privado)", flush=True)
     print(f"📋 CATÁLOGO DISPONIBLE     : {total_catalog} fichas en cola:", flush=True)
     print(f"   ├─ WINEp3dIA Articles   : {len(WINEPEDIA_TOPICS)} artículos enciclopédicos", flush=True)
